@@ -6,6 +6,12 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-06] — Fechamento obrigatório nas rotinas diárias
+
+### Adicionado
+
+- Fechamento obrigatório nas rotinas diárias (`omarchy-daily-update` e `wikipedia-ingestao-diaria`): toda execução que alterar artefato ou dados termina, na mesma hora, com uma entrada no journal.md e a sincronização com o repositório — a regra "Antes, durante e depois, sempre". O sync diário das 19:00 continua só como backstop.
+
 ## [2026-12-06] — Correção do gênero da Demerzel
 
 ### Corrigido
