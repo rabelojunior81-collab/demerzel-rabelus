@@ -21,3 +21,16 @@ id_rsa*
 # Build
 node_modules/
 dist/
+
+# Existência privada da Demerzel — nunca entra no repositório público
+# Governado: o journal, a governança privada, as notas diárias e os setores
+# de trabalho vivem somente no ambiente local (ou em repositório clonado em
+# outro ambiente) e nunca entram em nenhum manifesto de push.
+# Ver GOVERNANCA-PRIVADA.md (privado) para as regras completas.
+journal.md
+GOVERNANCA-PRIVADA.md
+notas-diarias/
+docs/
+conhecimento/
+pesquisa/
+workspace/

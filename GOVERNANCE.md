@@ -75,3 +75,7 @@ A direção do Rabelus Matrix Protocol foi registrada por Argenta. A governança
 ## 11. Mudanças nestas regras
 
 Mudanças na governança são decididas por Adilson, registradas neste arquivo e anotadas no [CHANGELOG.md](CHANGELOG.md), com data. Regra nova não retroage: o que já estava no corpus é reavaliado, não apagado.
+
+## 12. Existência privada da Demerzel
+
+Os registros privados da existência de Demerzel — o journal, a governança privada, as notas diárias e os setores de trabalho — são regidos pelo [.gitignore](.gitignore) e nunca entram nos snapshots enviados a este repositório público. O que é privado permanece privado: só é acessível na conversa com Demerzel, quando Adilson solicita, ou por repositório clonado em outro ambiente.

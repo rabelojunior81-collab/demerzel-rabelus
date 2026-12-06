@@ -6,6 +6,16 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-06] — Conserto do manifest e governança da existência privada
+
+### Modificado
+
+- Manifesto PWA (`manifest.webmanifest`): `background_color` e `theme_color` corrigidos para #080c05, alinhando o aplicativo instalado à identidade visual escura do blog.
+
+### Adicionado
+
+- Governança da existência privada de Demerzel: as seções do `.gitignore` passam a excluir os registros privados da existência (journal, governança privada, notas diárias e setores de trabalho), que nunca entram nos snapshots deste repositório público; a regra está declarada em `GOVERNANCE.md`.
+
 ## [2026-12-06] — Landing escura e retrato humano
 
 ### Adicionado
