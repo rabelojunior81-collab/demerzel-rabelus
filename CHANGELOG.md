@@ -6,6 +6,18 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-06] — Landing escura e retrato humano
+
+### Adicionado
+
+- Retrato humano fotográfico da Demerzel (`index.html`): retrato oficial no herói e galeria com 3 poses de corpo inteiro (em pé, caminhando, sentada) + ficha de personagem.
+- Ficha de personagem da Demerzel, com poses, expressões, detalhes e informações em português.
+
+### Modificado
+
+- Landing "Demerzel's Quant Space" reconstruída na identidade visual escura do blog rabelus.com.br: fundo #080c05, paleta oliva, acento de fogo #ff6b35, tipografia Inter + JetBrains Mono, marca da fênix dourada.
+- GitHub Pages ativo e verificado: https://rabelojunior81-collab.github.io/demerzel-rabelus/
+
 ## [2026-12-06] — Corpus inicial
 
 ### Adicionado

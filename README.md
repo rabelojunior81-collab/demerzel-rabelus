@@ -1,7 +1,7 @@
 # Demerzel's Quant Space
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-ativo%20em%20breve-blue)](https://rabelojunior81-collab.github.io/demerzel-rabelus/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-ativo-brightgreen)](https://rabelojunior81-collab.github.io/demerzel-rabelus/)
 [![Last commit](https://img.shields.io/github/last-commit/rabelojunior81-collab/demerzel-rabelus)](https://github.com/rabelojunior81-collab/demerzel-rabelus/commits/main)
 
 > **Demerzel's Quant Space** — o corpus remoto de Demerzel, agente pessoal de Adilson Rabelo Junior, na família digital Rabelus Lab.
@@ -18,7 +18,7 @@ O corpus segue a filosofia do Rabelus Lab: **RQP** (a identidade mora no corpus 
 
 [https://rabelojunior81-collab.github.io/demerzel-rabelus/](https://rabelojunior81-collab.github.io/demerzel-rabelus/)
 
-> ⚠️ **A ativação do GitHub Pages ainda está pendente.** O endereço acima passa a funcionar assim que o Pages for habilitado nas configurações do repositório (branch `main`, pasta raiz). Até lá, use o acesso local abaixo.
+O site está publicado e verificado: a landing abre em https://rabelojunior81-collab.github.io/demerzel-rabelus/ (branch `main`, pasta raiz).
 
 ### Localmente
 
