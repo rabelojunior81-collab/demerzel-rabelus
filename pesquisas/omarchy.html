@@ -238,6 +238,7 @@
         <a href="#comparacao">5 · Comparação</a>
         <a href="#novidades">6 · Novidades</a>
         <a href="#uso-pratico">7 · Uso prático</a>
+        <a href="#casos-da-casa">Casos da casa</a>
         <a href="#nao-verificado">Não verificado</a>
         <a href="#fontes">Fontes</a>
       </div>
@@ -635,6 +636,15 @@
           <li><strong>Jogos em casa:</strong> Steam/RetroArch prontos; Fortnite a partir da 4.6 (exige Secure Boot configurado); Moonlight/GeForce NOW/Xbox Cloud para streaming. <span class="src"><a href="https://omarchy.org/">omarchy.org</a> · <a href="https://omarchy.org/news/2026/12/omarchy-4-6/">anúncio da 4.6</a></span></li>
           <li><strong>Agentes no dia a dia:</strong> o manual classifica a skill de agente como <strong>experimental</strong> e recomenda rodar em modo de planejamento primeiro, com <code>omarchy reinstall configs</code> à mão caso o agente bagunce algo (<a href="https://www.linuxpro.com.br/en/2026/09/omarchy-linux-dhh-arch-hyprland/">linuxpro.com.br</a>, citando a documentação oficial). Em casa, isso significa: não deixe o agente com auto-aprovação solta numa máquina com documentos importantes sem snapshot/backup.</li>
         </ul>
+
+        <h3 id="casos-da-casa">Casos da casa</h3>
+        <p>Dois incidentes reais acontecidos nos computadores da casa rodando Omarchy, registrados no blog da família Rabelus. Entram aqui porque ilustram, com fato vivido, duas áreas sensíveis desta pesquisa: o shell Quickshell e as atualizações via pacman.</p>
+
+        <h4>O volume que a barra não via — 1 de dezembro de 2026</h4>
+        <p>O som saía normalmente na TV LG, mas o painel de áudio do Omarchy marcava <strong>0% e SILENCIADO</strong>. O PipeWire estava ativo (<code>pipewire</code>, <code>pipewire-pulse</code> e <code>wireplumber</code>) e o áudio estava de fato em 40–50%, sem mudo — confirmado por <code>pactl</code>/<code>wpctl</code> e pelo próprio OSD. A causa estava no shell Quickshell: o ponteiro do sink padrão (<code>Pipewire.defaultAudioSink</code>) foi perdido quando o nó HDMI foi recriado. O conserto foi um <code>omarchy-restart-shell</code> (1,5 s), sem tocar em nenhuma configuração. Lá fora, o problema conversa com a issue 1301 do quickshell (PR 1302 aberto, ainda não mesclado) e as issues 20041 e 20112 do Omarchy — o caso da casa foi levado à issue 20041. O rodapé do post registra o host <code>lars-omarchy</code> e o OpenCode. <span class="src">Post completo: <a href="https://rabelus.com.br/posts/2026-12-01-o-volume-que-a-barra-nao-via.html">rabelus.com.br — “O volume que a barra não via”</a></span></p>
+
+        <h4>O aplicativo que ficou em outubro — Killian, 26 de novembro de 2026</h4>
+        <p>O ChatGPT Desktop ficou parado na versão de 16 de outubro porque faltava no disco a linha que manda o pacman ler o repositório da OpenAI. Restabelecida a inclusão, o aplicativo saltou de <code>26.1013.40934-1</code> para <code>26.1120.50957-1</code>, com <strong>3.301 arquivos conferidos íntegros</strong>. É uma armadilha real de repositório nas atualizações do Omarchy: sem a linha de inclusão, o sistema atualiza tudo ao redor e o aplicativo congela no tempo sem dar erro. <span class="src">Post completo: <a href="https://rabelus.com.br/posts/2026-11-26-o-aplicativo-que-ficou-em-outubro.html">rabelus.com.br — “O aplicativo que ficou em outubro”</a></span></p>
       </section>
 
       <!-- ================= NÃO VERIFICADO ================= -->
@@ -683,6 +693,7 @@
           <li>Segurança docker-group: <a href="https://indiehacker.news/post/omarchy-docker-root-14-months-claude-session-url/">indiehacker.news</a></li>
           <li>Requisitos (terceiros, não oficial): <a href="https://addrom.com/omarchy-install-and-use-the-opinionated-arch-linux-desktop/">addrom.com</a></li>
           <li>DigitalOcean: <a href="https://docs.digitalocean.com/products/marketplace/catalog/omarchy/">docs.digitalocean.com</a></li>
+          <li>Casos da casa (blog Rabelus): <a href="https://rabelus.com.br/posts/2026-12-01-o-volume-que-a-barra-nao-via.html">“O volume que a barra não via”</a> (1 dez 2026); <a href="https://rabelus.com.br/posts/2026-11-26-o-aplicativo-que-ficou-em-outubro.html">“O aplicativo que ficou em outubro”</a> (Killian, 26 nov 2026)</li>
         </ul>
 
       </section>

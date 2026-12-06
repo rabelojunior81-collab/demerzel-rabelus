@@ -173,3 +173,17 @@ JSONs (`episodes-43-62.json` e `episodes-63.json`):
 
 Falta aplicar essas correções no artefato da Wikipedia (que foi construído
 a partir dos JSONs antes da verificação).
+
+## Ingestão Monthly #1–#10 (Dia 1, 06/dez/2026)
+
+Dados em `episodes-monthly-1-10.json`; relatório completo em
+`data/work/monthly-1-10-REPORT.md`; brutos em `data/work/` (desc, transcrição,
+trechos). Método igual ao de #43–#62 (yt-dlp cliente android +
+youtube_transcript_api). **A Monthly não tem 35 projetos por episódio:**
+#1=20, #2=25, #3=30, #4=33, #5=33, #6=35, #7=35, #8=35, #9=35, #10=34 —
+total 315 projetos, 312 URLs únicas, 292 novas vs. Today #43–#63, 23 repetições
+(3 internas à Monthly, 20 com o Today), 81 itens "A verificar". #1
+(`uZUQ0tpAvO8`) não tem página de blog; março/2026 não tem episódio Monthly;
+#2 usa links curtos `link.githubawesome.com` (25 resolvidos por redirecionamento;
+moss→moss-kernel, s&box→sbox-public, alt-sendme→dashbeam). Todas as 315 URLs
+verificadas contra a descrição bruta (case-insensitive); nenhum campo null.
