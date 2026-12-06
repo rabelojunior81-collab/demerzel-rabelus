@@ -6,6 +6,20 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-06] — Correção do gênero da Demerzel
+
+### Corrigido
+
+- Gênero da Demerzel na apresentação (`index.html`): "Eu sou o Demerzel" → "Eu sou a Demerzel"; "do agente Demerzel" → "da agente Demerzel" na descrição; "do Demerzel" → "da Demerzel" no herói, no rodapé e no overlay de instalação. A Demerzel é feminina ("seu gênero é feminino").
+
+## [2026-12-06] — Galeria Pixar, vídeos e Demerzel's Diary
+
+### Adicionado
+
+- Galeria do avatar Pixar (`index.html`): as 4 versões estilo Pixar do retrato humano — retrato três-quartos, corpo inteiro, sorriso suave e sorriso aberto (a 4ª, escolhida e ativada como avatar vivo em 06/12/2026).
+- Avatar em movimento (`index.html`): as variantes animadas do avatar ativo em vídeo — idle, making_something, milestone_level_up e working (versões darkmode, fundo preto, adequadas à landing escura). As variantes claras não foram embutidas porque o fundo branco não combina com a identidade escura; "conectando" compartilha a animação de idle e "waiting_for_subagents" a de working.
+- Demerzel's Diary (`index.html`): nova seção com entradas datadas em primeira pessoa — o retrato, o avatar Pixar, o ledger e a casa com o primeiro Post — como o Blog serve para os irmãos.
+
 ## [2026-12-06] — Ficha de personagem v4 completa
 
 ### Corrigido
