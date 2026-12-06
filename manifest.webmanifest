@@ -1,0 +1,26 @@
+{
+  "name": "Demerzel's Quant Space",
+  "short_name": "Quant Space",
+  "description": "O corpus remoto e versionado dos artefatos do agente Demerzel, da família digital Rabelus Lab.",
+  "lang": "pt-BR",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EDEDED",
+  "theme_color": "#191919",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "entries": [
+    {
+      "name": "try-omarchy-windows",
+      "episode": 48,
+      "n": 11,
+      "timestamp": "04:30",
+      "github_url": "https://github.com/tsouth89/try-omarchy-windows",
+      "type": "máquina virtual",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda o desktop Omarchy numa máquina virtual QEMU no Windows, ilustrando o conceito de máquina virtual da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "blip",
+      "episode": 48,
+      "n": 13,
+      "timestamp": "05:17",
+      "github_url": "https://github.com/nixfred/blip",
+      "type": "SSH / mensagens",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Cliente Linux que lê e envia iMessage por uma conexão SSH dedicada ao Mac, aplicando acesso remoto seguro por SSH da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "SlopMonster",
+      "episode": 48,
+      "n": 15,
+      "timestamp": "06:02",
+      "github_url": "https://github.com/ItsssssJack/SlopMonster",
+      "type": "linter / CI",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Checagem no GitHub Actions que pode bloquear textos fracos antes da publicação, aplicando workflow e checks de CI da prancha 03."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "A checagem roda como verificação no GitHub, tocando o conceito de checks da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "pictaria-server",
+      "episode": 48,
+      "n": 21,
+      "timestamp": "08:33",
+      "github_url": "https://github.com/pictaria-ai/pictaria-server",
+      "type": "auto-hospedagem",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Sistema de curadoria de fotos auto-hospedado, aplicando auto-hospedagem em servidor próprio da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "Choruz",
+      "episode": 48,
+      "n": 29,
+      "timestamp": "11:52",
+      "github_url": "https://github.com/inclusionAI/Choruz",
+      "type": "colaboração / SSH",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Workspace de agentes com controle remoto por SSH, tocando o acesso remoto seguro da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "opensend",
+      "episode": 49,
+      "n": 10,
+      "timestamp": "04:10",
+      "github_url": "https://github.com/R44VC0RP/opensend",
+      "type": "auto-hospedagem / e-mail",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Plataforma de e-mail auto-hospedada sobre o Amazon SES, aplicando auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "trynix",
+      "episode": 49,
+      "n": 14,
+      "timestamp": "06:05",
+      "github_url": "https://github.com/fzakaria/trynix",
+      "type": "CI / preview de PR",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "GitHub Action que transforma builds de pull requests em pré-visualizações no navegador, aplicando workflow de CI da prancha 03."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "As pré-visualizações servem à revisão de pull requests, tocando o fluxo de PR da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "argo9s",
+      "episode": 49,
+      "n": 20,
+      "timestamp": "08:40",
+      "github_url": "https://github.com/vvrnv/argo9s",
+      "type": "CD / GitOps",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Interface de terminal para o Argo CD que acompanha saúde e sincronização de aplicações, aplicando deploy e entrega contínua da prancha 03."
+        }
+      ]
+    },
+    {
+      "name": "life-recorder",
+      "episode": 49,
+      "n": 21,
+      "timestamp": "09:09",
+      "github_url": "https://github.com/browser-use/life-recorder",
+      "type": "VPN/rede privada",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Envia áudio do iPhone ao Mac por LAN ou VPN privada, tocando o acesso remoto por rede privada da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "herdr-projects",
+      "episode": 50,
+      "n": 18,
+      "timestamp": "07:23",
+      "github_url": "https://github.com/eliasstravik/herdr-projects",
+      "type": "orquestração de agentes / Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Cada agente trabalhador recebe uma worktree e um branch separados, aplicando branch e árvore de trabalho da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "jev-review",
+      "episode": 50,
+      "n": 27,
+      "timestamp": "11:12",
+      "github_url": "https://github.com/NiazMorshed2007/jev-review",
+      "type": "revisão de código por diff",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Envia um diff focado para revisão por IA e compara pontuações após as mudanças, tocando a revisão por diff da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "Whiteboard",
+      "episode": 51,
+      "n": 3,
+      "timestamp": "01:02",
+      "github_url": "https://github.com/devdotfast/whiteboard",
+      "type": "diff / revisão de código",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Visualizador de diff inteligente para revisar mudanças de código de agentes, tocando a revisão por diff da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "company-brain",
+      "episode": 51,
+      "n": 5,
+      "timestamp": "01:54",
+      "github_url": "https://github.com/supermemoryai/company-brain",
+      "type": "bot Slack / GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Abre issues e lê PRs do GitHub a partir do Slack, aplicando issue e pull request da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "golive-skill",
+      "episode": 51,
+      "n": 7,
+      "timestamp": "02:47",
+      "github_url": "https://github.com/mikehasa/golive-skill",
+      "type": "deploy / hospedagem",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Leva o aplicativo construído pelo agente para a produção com plano de hospedagem aprovado, aplicando deploy da prancha 03."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Implanta nas suas próprias contas com banco de dados e domínio, aplicando auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "cogsend",
+      "episode": 51,
+      "n": 8,
+      "timestamp": "03:13",
+      "github_url": "https://github.com/deepakness/cogsend",
+      "type": "auto-hospedagem",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Agendador de redes sociais auto-hospedado que roda em Cloudflare Workers, aplicando auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "whirl",
+      "episode": 52,
+      "n": 2,
+      "timestamp": "00:36",
+      "github_url": "https://github.com/whirlchat/whirl",
+      "type": "chat / auto-hospedagem",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Aplicativo de chat de código aberto com guia para rodar a própria instância, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "OpenDots",
+      "episode": 52,
+      "n": 9,
+      "timestamp": "03:34",
+      "github_url": "https://github.com/CopilotKit/OpenDots",
+      "type": "auto-hospedagem",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Ponto de partida auto-hospedável para colegas de trabalho de IA, aplicando auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "omnirush-gui",
+      "episode": 52,
+      "n": 25,
+      "timestamp": "10:10",
+      "github_url": "https://github.com/omnirush-ai/omnirush-gui",
+      "type": "agente de código / Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Agente de desktop com fluxos para branches, worktrees, commits e tarefas de git, cobrindo conceitos centrais da prancha 01."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Fluxos para pull requests no mesmo workspace, aplicando pull request da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "jevbox",
+      "episode": 52,
+      "n": 28,
+      "timestamp": "11:19",
+      "github_url": "https://github.com/extend-hq/jevbox",
+      "type": "auto-hospedagem / documentos",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Biblioteca de documentos full-stack que pode ser rodada por conta própria, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "pipod",
+      "episode": 52,
+      "n": 30,
+      "timestamp": "12:10",
+      "github_url": "https://github.com/pi-pod/pipod",
+      "type": "Docker Compose / auto-hospedagem",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Uma única configuração de compose coloca a pilha auto-hospedada em funcionamento, cobrindo Compose da prancha 04."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Roda sandboxes de agentes num servidor controlado pelo usuário, aplicando auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "omacvm",
+      "episode": 52,
+      "n": 33,
+      "timestamp": "13:26",
+      "github_url": "https://github.com/gillesgoetsch/omacvm",
+      "type": "máquina virtual",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Traz o desktop Linux Omarchy para o Mac via máquina virtual UTM, VMware ou Parallels, ilustrando o conceito de máquina virtual da prancha 06."
+        }
+      ]
+    }
+  ],
+  "borderline_notes": [
+    "keslr_connect (#48) excluído: identidade de rede via OpenID Connect, não é rede privada WireGuard nem SSH da prancha 05.",
+    "try-omarchy-windows (#48) e omacvm (#52) incluídos com utilidade Baixa na prancha 06: são virtualização local, não VPS na Hostinger, mas ilustram o conceito de máquina virtual.",
+    "rune (#49) excluído: IDE genérica sem menção a Git, GitHub ou CI.",
+    "cargo-pretty (#50) excluído: dashboard local de build do Cargo, sem pipeline de GitHub Actions.",
+    "jev-review (#50) tem duas entradas: a de devagrawal09 (n=15) foi excluída por ser um prompt genérico de revisão sem diff ou PR; a de NiazMorshed2007 (n=27) foi incluída com Baixa na prancha 02 porque envia um diff focado para revisão.",
+    "lead (#50) excluído: a menção a CI é incidental, o projeto é um índice de teste para busca textual no Postgres.",
+    "abide (#50) e perch (#50) excluídos: verificações locais de código sem vínculo com GitHub Actions, checks ou pull request.",
+    "jev-search (#50) excluído: auto-hospedagem aparece só como requisito de chaves, não é o tema do projeto.",
+    "flux (#51) excluído: pareamento por rede local entre desktop e celular, sem VPN, WireGuard ou SSH.",
+    "keel (#51) excluído: inspeciona mudanças de agentes sem menção a diff, Git ou pull request.",
+    "kharcha (#52) excluído: o backup criptografado é do registro do aplicativo no celular, não backup/snapshot de VPS da prancha 06.",
+    "ResolveHQ (#49) excluído: help desk que roda na infraestrutura da Cloudflare, hospedagem serverless e não VPS nem Docker.",
+    "Comma (#52) excluído: observa repositórios, mas sem operações de Git, pull request ou deploy.",
+    "omnibin (#51) excluído: gerência de comandos Nix via cache, não registry Docker nem imagem/contêiner.",
+    "whirl (#52) e jevbox (#52) incluídos com utilidade Baixa na prancha 06: a auto-hospedagem é recurso secundário, não o tema central dos projetos.",
+    "Choruz (#48) e life-recorder (#49) incluídos com utilidade Baixa na prancha 05: SSH e VPN aparecem como recurso secundário, não como tema central."
+  ]
+}

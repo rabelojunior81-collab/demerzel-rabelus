@@ -1,0 +1,1 @@
+Correção aplicada ao report.md em 5/dez/2026: a frase sobre dias fixos afirmava dias da semana (sexta/terça/quarta) para os episódios de 1–4/dez/2026 sem verificação — os dias da semana foram removidos, mantendo apenas as datas. Motivo: o dia da semana de uma data não pode ser afirmado sem verificação.

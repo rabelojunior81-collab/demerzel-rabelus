@@ -1,0 +1,693 @@
+{
+  "entries": [
+    {
+      "name": "runner-up",
+      "episode": 58,
+      "n": 11,
+      "timestamp": "04:17",
+      "github_url": "https://github.com/kunchenguid/runner-up",
+      "type": "runner auto-hospedado de CI",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Executa jobs do GitHub Actions em runners próprios com contêiner ou VM nova por job, aplicando runner, job e entrega contínua da prancha 03."
+        },
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Cada job roda num ambiente limpo criado com Docker, aplicando imagem e contêiner da prancha 04."
+        },
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "O coordenador entrega os jobs aos computadores via SSH, tocando o acesso remoto seguro da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "kiri",
+      "episode": 58,
+      "n": 21,
+      "timestamp": "08:19",
+      "github_url": "https://github.com/libracoder/kiri",
+      "type": "runtime de contêineres",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Runtime compatível com comandos e imagens do Docker, com contêineres, imagens e volumes, cobrindo o núcleo da prancha 04."
+        }
+      ]
+    },
+    {
+      "name": "Winc",
+      "episode": 58,
+      "n": 22,
+      "timestamp": "08:43",
+      "github_url": "https://github.com/DEEIX-AI/Winc",
+      "type": "editor de código com Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Git embutido com diffs lado a lado, staging por trecho, blame e grafo de commits, aplicando árvore de trabalho, índice e commit da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "sshyard",
+      "episode": 58,
+      "n": 30,
+      "timestamp": "11:55",
+      "github_url": "https://github.com/Licoy/sshyard",
+      "type": "cliente SSH/SFTP",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Abre várias sessões SSH em abas e gerencia arquivos por SFTP ao lado do terminal, aplicando diretamente o acesso remoto seguro da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "Stroq",
+      "episode": 58,
+      "n": 34,
+      "timestamp": "13:33",
+      "github_url": "https://github.com/AGGIB/Stroq",
+      "type": "firewall de ações de agente",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Bloqueia o envio de código para um repositório externo sem aprovação, tocando a segurança de push e colaboração da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "gauge-cli",
+      "episode": 58,
+      "n": 35,
+      "timestamp": "13:56",
+      "github_url": "https://github.com/gauge-sh/gauge-cli",
+      "type": "teste de agentes em Docker",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Cria sessões de teste de agentes dentro de contêineres Docker, usando o contêiner como sandbox da prancha 04."
+        }
+      ]
+    },
+    {
+      "name": "rerun",
+      "episode": 58,
+      "n": 4,
+      "timestamp": "01:24",
+      "github_url": "https://github.com/rerun-build/rerun",
+      "type": "equipe de agentes auto-hospedada",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Oferece opção de auto-hospedagem, tocando a auto-hospedagem em máquina própria da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "tailnet-do",
+      "episode": 59,
+      "n": 19,
+      "timestamp": "07:47",
+      "github_url": "https://github.com/littledivy/tailnet-do",
+      "type": "VPN/rede privada",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "frp-ban",
+      "episode": 59,
+      "n": 35,
+      "timestamp": "14:48",
+      "github_url": "https://github.com/799953468/frp-ban",
+      "type": "exposição de serviços / segurança",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Detecta força bruta em SSH nos logs e bane IPs em servidores que expõem serviços por FRP, aprofundando o acesso remoto seguro da prancha 05."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "O servidor central de banimento roda auto-hospedado por quem expõe serviços, tocando a VPS autogerenciada da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "numbrone",
+      "episode": 59,
+      "n": 27,
+      "timestamp": "11:20",
+      "github_url": "https://github.com/stevenmichaelthomas/numbrone",
+      "type": "orquestração de agentes com Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Cria workers em worktrees Git separadas para tarefas em paralelo, aplicando worktree e branch da prancha 01."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Puxa trabalho de issues do GitHub e nada é mesclado ou enviado sem aprovação, aplicando issue, merge e revisão da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "gitmanual",
+      "episode": 59,
+      "n": 29,
+      "timestamp": "12:14",
+      "github_url": "https://github.com/zainudinnoori/gitmanual",
+      "type": "guia de instalação de repositório",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Transforma o link de um repositório GitHub num guia de instalação, tocando a hospedagem de repositórios da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "persona",
+      "episode": 59,
+      "n": 24,
+      "timestamp": "10:03",
+      "github_url": "https://github.com/nwverse/persona",
+      "type": "hub de agentes auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "O hub roda numa máquina sempre ligada do usuário, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "WebsiteBench",
+      "episode": 59,
+      "n": 15,
+      "timestamp": "06:08",
+      "github_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "type": "benchmark de agentes em Docker",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "As tarefas do benchmark rodam em Docker pelo framework Harbor, usando contêineres da prancha 04 como ambiente de execução."
+        }
+      ]
+    },
+    {
+      "name": "superbot",
+      "episode": 60,
+      "n": 8,
+      "timestamp": "03:17",
+      "github_url": "https://github.com/davidondrej/superbot",
+      "type": "equipe de bots auto-hospedada",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Equipe de bots de IA que roda numa máquina Linux do próprio usuário, aplicando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "TinyDrop",
+      "episode": 60,
+      "n": 11,
+      "timestamp": "04:29",
+      "github_url": "https://github.com/tim-today/TinyDrop",
+      "type": "compartilhamento de arquivos via Tailscale",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Compartilha arquivos e texto entre dispositivos pela rede local ou Tailscale, aplicando a rede privada da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "git-twig",
+      "episode": 60,
+      "n": 15,
+      "timestamp": "06:09",
+      "github_url": "https://github.com/leostera/git-twig",
+      "type": "worktrees Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Cria worktrees Git com cópia na escrita para checkouts separados que compartilham dados no disco, aplicando worktree da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "devrescue",
+      "episode": 60,
+      "n": 23,
+      "timestamp": "09:30",
+      "github_url": "https://github.com/brunnojob/devrescue",
+      "type": "diagnóstico de logs de CI",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Extrai falhas reconhecíveis de logs de build, execução e CI com evidências e locais no código, aprofundando a leitura de jobs e steps da prancha 03."
+        }
+      ]
+    },
+    {
+      "name": "Lotion",
+      "episode": 60,
+      "n": 25,
+      "timestamp": "10:16",
+      "github_url": "https://github.com/fayazara/Lotion",
+      "type": "notas Markdown com sync por Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "A sincronização das notas pode ser feita por Git, tocando o controle de versão da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "unslopovich",
+      "episode": 60,
+      "n": 13,
+      "timestamp": "05:17",
+      "github_url": "https://github.com/erkamyaman/unslopovich",
+      "type": "revisão de UI com PR",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "O detector local pode sinalizar problemas de interface em pull requests, tocando a revisão por PR da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "mobile-agent-testers",
+      "episode": 61,
+      "n": 3,
+      "timestamp": "01:00",
+      "github_url": "https://github.com/pierridotite/mobile-agent-testers",
+      "type": "testes em GitHub Actions",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Template que roda agentes de teste em simuladores iOS e Android dentro do GitHub Actions, aplicando workflow, job e runner da prancha 03."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "É distribuído como template de GitHub, tocando a hospedagem e colaboração da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "opencomputer",
+      "episode": 61,
+      "n": 4,
+      "timestamp": "01:26",
+      "github_url": "https://github.com/diggerhq/opencomputer",
+      "type": "agente de código no Slack",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "O agente abre um pull request para revisão após corrigir o bug, aplicando PR e revisão da prancha 02."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Pode rodar no próprio cloud do usuário, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "airhand",
+      "episode": 61,
+      "n": 7,
+      "timestamp": "02:39",
+      "github_url": "https://github.com/sqlpxc/airhand",
+      "type": "desktop remoto auto-hospedado",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Controla um desktop remoto por um relay hospedado pelo próprio usuário, aplicando acesso remoto seguro da prancha 05."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "O relay é hospedado pelo próprio usuário, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "work3",
+      "episode": 61,
+      "n": 30,
+      "timestamp": "12:19",
+      "github_url": "https://github.com/svaraborut/work3",
+      "type": "agentes paralelos em branches Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Cada agente trabalha na própria branch Git com pasta de trabalho separada e a main avança para os commits finalizados, aplicando branch, worktree e merge da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "antigravity-plugin-context-mode",
+      "episode": 61,
+      "n": 25,
+      "timestamp": "10:09",
+      "github_url": "https://github.com/Domush/antigravity-plugin-context-mode",
+      "type": "plugin com hook sobre git diff",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "O hook bloqueia despejos de git diff no histórico do chat, tocando o diff da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "ui-diff",
+      "episode": 61,
+      "n": 34,
+      "timestamp": "13:58",
+      "github_url": "https://github.com/imuratalpay/ui-diff",
+      "type": "revisão visual de PR",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "Mostra o que mudou na tela num pull request e publica a comparação como comentário do PR, aplicando revisão por diff da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "minecraft-server-on-orange-cloud",
+      "episode": 61,
+      "n": 35,
+      "timestamp": "14:21",
+      "github_url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
+      "type": "servidor auto-hospedado em nuvem",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Roda um servidor na própria conta paga do usuário, com persistência e ligar/desligar automático, aplicando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "MROffice",
+      "episode": 61,
+      "n": 1,
+      "timestamp": "00:11",
+      "github_url": "https://github.com/XinaTian/MROffice",
+      "type": "editores embutíveis auto-hospedáveis",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Os editores podem ser auto-hospedados para formatos como CSV e Markdown, tocando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "RecompLauncher",
+      "episode": 61,
+      "n": 6,
+      "timestamp": "02:13",
+      "github_url": "https://github.com/elripalda/RecompLauncher",
+      "type": "lançador com releases do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Baixa versões das releases no GitHub dos desenvolvedores e mantém várias versões lado a lado, tocando releases e hospedagem da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "agy-fast",
+      "episode": 62,
+      "n": 5,
+      "timestamp": "01:55",
+      "github_url": "https://github.com/INK-Q/agy-fast",
+      "type": "plugin com mapa do repositório",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "O mapa rápido do repositório inclui o status do Git, tocando o estado da árvore de trabalho da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "kido",
+      "episode": 62,
+      "n": 8,
+      "timestamp": "03:09",
+      "github_url": "https://github.com/kido-sh/kido",
+      "type": "contêineres/VMs com registry OCI",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Kido Build cria imagens e Kido Push as compartilha por qualquer registro OCI, aplicando imagem e registry da prancha 04."
+        }
+      ]
+    },
+    {
+      "name": "tabc",
+      "episode": 62,
+      "n": 29,
+      "timestamp": "11:38",
+      "github_url": "https://github.com/fzakaria/tabc",
+      "type": "contêineres no navegador",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Executa cada contêiner Linux numa aba do navegador, com demo de Compose, aplicando contêiner e Compose da prancha 04."
+        }
+      ]
+    },
+    {
+      "name": "xcslot",
+      "episode": 62,
+      "n": 25,
+      "timestamp": "10:01",
+      "github_url": "https://github.com/ertembiyik/xcslot",
+      "type": "builds em worktrees Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Acelera builds do Xcode quando vários agentes trabalham em worktrees Git paralelas, aplicando worktree da prancha 01."
+        }
+      ]
+    },
+    {
+      "name": "android2linux",
+      "episode": 62,
+      "n": 28,
+      "timestamp": "11:15",
+      "github_url": "https://github.com/android2linux/android2linux",
+      "type": "celular como máquina Linux",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "O objetivo é uma máquina de bolso para terminal, SSH e scripts, tocando o acesso remoto por SSH da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "tabernetes",
+      "episode": 62,
+      "n": 11,
+      "timestamp": "04:22",
+      "github_url": "https://github.com/fzakaria/tabernetes",
+      "type": "Kubernetes em abas do navegador",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Transforma uma aba do navegador num nó de trabalho do Kubernetes, tocando contêineres e orquestração da prancha 04."
+        }
+      ]
+    },
+    {
+      "name": "swarm",
+      "episode": 62,
+      "n": 14,
+      "timestamp": "05:32",
+      "github_url": "https://github.com/CWNE88/swarm",
+      "type": "mensagens P2P criptografadas",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Envia mensagens e chamadas direto entre dispositivos, inclusive numa rede local sem internet, tocando a ideia de rede privada da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "registreasy",
+      "episode": 63,
+      "n": 35,
+      "timestamp": "14:05",
+      "github_url": "https://github.com/dellarb/registreasy",
+      "type": "registry Docker",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Registro de imagens Docker auto-hospedado que empacota o backend de distribuição da CNCF e o NGINX num único container, aplicando imagem e registry da prancha 04."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Roda como um único container auto-hospedado, aplicando a auto-hospedagem em VPS da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "raspberry-vpn",
+      "episode": 63,
+      "n": 14,
+      "timestamp": "5:31",
+      "github_url": "https://github.com/rohamrajabzadeh/raspberry-vpn",
+      "type": "VPN/rede privada",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Transforma um Raspberry Pi num hotspot que roteia dispositivos pela VPN, com kill switch, aplicando rede privada e acesso remoto seguro da prancha 05."
+        }
+      ]
+    },
+    {
+      "name": "the-burrow",
+      "episode": 63,
+      "n": 11,
+      "timestamp": "4:20",
+      "github_url": "https://github.com/theNetworkChuck/the-burrow",
+      "type": "hub familiar auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Central de comando familiar auto-hospedada com tudo num único arquivo SQLite, aplicando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "claude-ready",
+      "episode": 63,
+      "n": 27,
+      "timestamp": "10:55",
+      "github_url": "https://github.com/shifulegend/claude-ready",
+      "type": "skill de preparação de repositório",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Audita um repositório e prepara sua estrutura para o Claude Code, tocando o repositório Git da prancha 01."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Escreve CLAUDE.md e regras de configuração no repositório, tocando a colaboração em repositório GitHub da prancha 02."
+        }
+      ]
+    },
+    {
+      "name": "mcpfs",
+      "episode": 63,
+      "n": 26,
+      "timestamp": "10:31",
+      "github_url": "https://github.com/openai/mcpfs",
+      "type": "sistema de arquivos para MCP",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "O mount pode ser exposto a VMs via VirtioFS, tocando máquinas virtuais da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "HyScribe",
+      "episode": 63,
+      "n": 34,
+      "timestamp": "13:42",
+      "github_url": "https://github.com/hyscaler/HyScribe",
+      "type": "runtime WordPress auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Substitui o runtime PHP do WordPress por um único binário Rust mantendo banco, conteúdo e URLs, aplicando a auto-hospedagem da prancha 06."
+        }
+      ]
+    },
+    {
+      "name": "nixorium",
+      "episode": 63,
+      "n": 31,
+      "timestamp": "12:31",
+      "github_url": "https://github.com/giovantenne/nixorium",
+      "type": "gerenciamento de frota Linux",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Um PC controlador instala e atualiza cada PC aluno pela rede local, tocando a administração de máquinas Linux próprias da prancha 06."
+        }
+      ]
+    }
+  ],
+  "borderline_notes": [
+    "terminal-mac (ep58) excluído: dá a agentes um desktop macOS isolado como VM, mas não é VPS, Docker nem acesso remoto — virtualização genérica sem relação com as pranchas.",
+    "wrapvm (ep59) excluído: cria uma VM por diretório de projeto para agentes, sem relação com VPS Hostinger, Docker ou SSH.",
+    "agent-desktop-fleet (ep62) excluído: roda desktops Linux isolados como VMs na própria máquina para agentes, sem Docker nem VPS.",
+    "signet (ep61) excluído: controla versões aprovadas de agentes e skills com snapshots e assinaturas, mas o resumo não menciona Git ou GitHub — controle de versão genérico, não Git.",
+    "vsrustium (ep63) excluído: editor de código genérico reconstruído em Rust, sem Git embutido mencionado no resumo — diferente de Winc (ep58), que tem diff, staging, blame e grafo de commits.",
+    "swarm (ep62) incluído com ressalva, Baixa na 05: é mensagens P2P criptografadas entre dispositivos, não WireGuard, Tailscale ou SSH — só toca a ideia de rede privada.",
+    "mcpfs (ep63) incluído com ressalva, Baixa na 06: a única relação é a exposição do mount a VMs via VirtioFS, não hospedagem em VPS.",
+    "gitmanual (ep59) incluído com ressalva, Baixa na 02: só lê repositórios do GitHub para gerar guias de instalação, sem PR, issue ou revisão.",
+    "RecompLauncher (ep61) incluído com ressalva, Baixa na 02: usa releases do GitHub como canal de distribuição, sem colaboração ou revisão.",
+    "nixorium (ep63) incluído com ressalva, Baixa na 06: gerencia PCs Linux de um laboratório, não uma VPS — só toca a administração de máquinas próprias.",
+    "frp-ban (ep59) incluído: Média na 05 pela detecção de força bruta em SSH e Baixa na 06 pelo servidor central auto-hospedado.",
+    "claude-ready (ep63) incluído com Baixa na 01 e na 02: audita e prepara um repositório, mas não aplica conceitos centrais de Git ou de colaboração no GitHub."
+  ]
+}

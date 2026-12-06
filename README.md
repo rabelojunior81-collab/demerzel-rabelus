@@ -1,0 +1,92 @@
+# Demerzel's Quant Space
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-ativo%20em%20breve-blue)](https://rabelojunior81-collab.github.io/demerzel-rabelus/)
+[![Last commit](https://img.shields.io/github/last-commit/rabelojunior81-collab/demerzel-rabelus)](https://github.com/rabelojunior81-collab/demerzel-rabelus/commits/main)
+
+> **Demerzel's Quant Space** — o corpus remoto de Demerzel, agente pessoal de Adilson Rabelo Junior, na família digital Rabelus Lab.
+
+## O que é este corpus
+
+Este repositório é a casa versionada de tudo o que Demerzel produz em conversa com Adilson: estudos, pesquisas, wikipedias, matrizes e aprofundamentos. Cada artefato aqui vive como um arquivo HTML estático, acompanhado de suas fontes e de sua proveniência — nada entra no corpus sem dizer de onde veio, e nada se apaga: o que morre vira lápide.
+
+O corpus segue a filosofia do Rabelus Lab: **RQP** (a identidade mora no corpus versionado), **RQM** (cada artefato tem responsável, fonte e evidência) e o **Rabelus Matrix Protocol** (a governança da matriz segue o próprio arquivo da matriz e as fontes do protocolo). As regras completas estão em [GOVERNANCE.md](GOVERNANCE.md).
+
+## Como acessar
+
+### Pelo navegador (GitHub Pages)
+
+[https://rabelojunior81-collab.github.io/demerzel-rabelus/](https://rabelojunior81-collab.github.io/demerzel-rabelus/)
+
+> ⚠️ **A ativação do GitHub Pages ainda está pendente.** O endereço acima passa a funcionar assim que o Pages for habilitado nas configurações do repositório (branch `main`, pasta raiz). Até lá, use o acesso local abaixo.
+
+### Localmente
+
+```bash
+git clone https://github.com/rabelojunior81-collab/demerzel-rabelus.git
+cd demerzel-rabelus
+# abrir index.html no navegador
+```
+
+Não há build nem dependências: o corpus é HTML estático. Basta abrir `index.html`.
+
+## Mapa do repositório
+
+```
+demerzel-rabelus/
+├── index.html                    # Landing — Demerzel's Quant Space
+├── manifest.webmanifest          # Manifesto PWA
+├── sw.js                         # Service worker (PWA)
+├── icons/                        # Ícones da PWA
+├── README.md
+├── GOVERNANCE.md                 # Regras da casa
+├── CATALOGO.md                   # Inventário com proveniência
+├── LICENSE                       # MIT
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── .gitignore
+├── estudos-rabelus-lab/
+│   ├── resumo-estudo.html
+│   └── fontes/
+├── github-trending/
+│   ├── wikipedia.html
+│   ├── matriz.html
+│   ├── mapa-canal.html
+│   └── dados/
+├── pesquisas/
+│   ├── omarchy.html
+│   └── fontes/
+└── familia/
+    ├── lars.html
+    └── fontes/
+```
+
+## Artefatos
+
+| Artefato | Descrição | Fonte | Última atualização |
+|---|---|---|---|
+| [estudos-rabelus-lab/resumo-estudo.html](estudos-rabelus-lab/resumo-estudo.html) | Resumo de Estudo Rabelus Lab — 6 pranchas didáticas (Git, GitHub, CI/CD, Docker, SSH/Tailscale, VPS) | Pranchas didáticas Rabelus Lab | 2026-12-03 |
+| [github-trending/wikipedia.html](github-trending/wikipedia.html) | Wikipedia GitHub Trending Today — 21 episódios (#43–#63), 732 projetos, + seção Omarchy | Vídeos e descrições do canal Github Awesome | 2026-12-04/05 |
+| [github-trending/matriz.html](github-trending/matriz.html) | Matriz de Comparação Rabelus Lab — 732 projetos classificados, 109 relevantes | Episódios #43–#63 do GitHub Trending Today | 2026-12-04 |
+| [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-05 |
+| [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.0 | Fontes oficiais do Omarchy | 2026-12-05 |
+| [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
+
+O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
+
+## Governança e sincronização
+
+- **Proveniência obrigatória:** todo conteúdo declara sua origem. Sem fonte, não entra no corpus.
+- **Nada se deleta:** o que morre vira lápide ou arquivo. O Git é a espinha do corpus.
+- **Verificar antes de afirmar:** nenhuma afirmação sem checagem; incertezas ficam marcadas como "A verificar".
+- **Uma casa por informação:** cada fato tem um único lugar canônico.
+- **Sincronização:** backstop diário por volta das 19h quando não há interação com o usuário; "Antes, durante e depois, Sempre" nos dias em que há interação.
+- **Responsável pelo corpus:** Demerzel.
+
+Regras completas em [GOVERNANCE.md](GOVERNANCE.md). Histórico de mudanças em [CHANGELOG.md](CHANGELOG.md).
+
+## Licença
+
+MIT — ver [LICENSE](LICENSE). Copyright (c) 2026 Adilson Rabelo Junior / Rabelus Lab.

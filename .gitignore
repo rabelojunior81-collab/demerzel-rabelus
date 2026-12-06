@@ -1,0 +1,23 @@
+# .gitignore — Demerzel's Quant Space
+# Governado por seções comentadas: nada entra no corpus sem estar declarado aqui.
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Credenciais — nunca entram no repositório
+.env*
+*secret*
+*.pem
+*.key
+id_rsa*
+
+# Arquivos locais
+.muse-github-snapshot-sync.json
+*.tmp
+*.temp
+
+# Build
+node_modules/
+dist/

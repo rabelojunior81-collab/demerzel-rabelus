@@ -1,0 +1,175 @@
+# Notas de pesquisa — GitHub Trending Today #43–#62
+
+Coleta para a Wikipedia do GitHub Trending Today (Adilson). Dados em
+`episodes-43-62.json` (mesmo diretório). Pesquisa feita em 2026-12-04.
+Nenhuma transcrição completa foi incluída no JSON final — só resumos em pt-BR.
+
+## Método e fontes
+
+- **Enumeração dos episódios:** páginas de tag
+  https://githubawesome.com/tag/github-trending-today/ (pág. 1: #52–#63)
+  e .../page/2/ (pág. 2: #40–#51).
+- **Video IDs:** extraídos do embed de cada página própria do episódio,
+  https://githubawesome.com/github-trending-today-<N>/ (ex.: #58 confirmado
+  como `youtu.be/nXxM1lrr6o4`).
+- **Metadados (título, data, duração) + descrição do vídeo (lista de
+  projetos com timestamps e links):** yt-dlp 2026.11.23, cliente
+  `android` (`--extractor-args youtube:player_client=android`,
+  `--skip-download --write-description --write-info-json`). O cliente
+  padrão travava (timeout) e o cliente `web` devolvia "Only images are
+  available" para alguns vídeos.
+- **Transcrições (legendas automáticas em inglês):** o download direto de
+  legendas via yt-dlp retornou HTTP 429 (Too Many Requests) em 19 dos 20
+  vídeos (só o #46 veio por VTT). Contornado com `youtube_transcript_api`
+  (19 episódios, 366–409 cues cada), com pausa de 15 s entre requisições.
+- **Resumos:** 4 resumidores em paralelo (lotes #43–47, #48–52, #53–57,
+  #58–62), cada um com o trecho da transcrição do projeto
+  (`_transcript_en`, arquivado em `data/work/ep<N>.json`, fora do JSON
+  final). Resumos em pt-BR, paráfrase curta — nada copiado da transcrição.
+- **Verificação final:** script de fusão comparou nome/timestamp/URL de
+  cada projeto com a descrição bruta do vídeo e validou o JSON final:
+  **nenhuma divergência, nenhum campo null**.
+
+## Por episódio
+
+| Ep. | video_id | Publicado | Duração | Projetos | URLs verif. | Transcrição | Fonte |
+|-----|----------|-----------|---------|----------|-------------|-------------|-------|
+| 43 | e6hcbgyuZAw | 2026-08-03 | 15:04 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 44 | 3WpuTNQY5-A | 2026-08-09 | 15:34 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 45 | 8bbAkVBIRnY | 2026-08-15 | 14:55 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 46 | fwDyOvUOmy8 | 2026-08-23 | 13:28 | **32** | 32/32 | VTT (yt-dlp) | vídeo + página githubawesome |
+| 47 | 46drTvGQ4rU | 2026-08-30 | 14:50 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 48 | FNxwvVnLFp8 | 2026-09-06 | 14:48 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 49 | rjqz_whc2PQ | 2026-09-14 | 15:37 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 50 | hKfHfdVhqT8 | 2026-09-19 | 15:07 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 51 | qb3ip0NzJKo | 2026-09-27 | 14:51 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 52 | ZQcxaE7yTbQ | 2026-10-05 | 14:42 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 53 | WzrekAqDBP4 | 2026-10-10 | 14:55 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 54 | auAbwspHNnU | 2026-10-15 | 15:00 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 55 | Ie9AjUvfw_s | 2026-10-21 | 15:06 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 56 | ab2e5811SN0 | 2026-10-27 | 15:00 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 57 | PeJqgL1NW0c | 2026-10-31 | 14:55 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 58 | nXxM1lrr6o4 | 2026-11-06 | 14:22 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 59 | i5OYXeCUHwY | 2026-11-11 | 15:15 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 60 | nrxB2WWBBi4 | 2026-11-17 | 14:57 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 61 | RuhuvsofJg8 | 2026-11-23 | 14:49 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+| 62 | LNfNSnFnFJo | 2026-11-29 | 14:28 | 35 | 35/35 | youtube_transcript_api | vídeo + página githubawesome |
+
+**Total: 20 episódios, 697 projetos, 697 URLs verificadas, 697 resumos
+de projeto + 20 resumos de episódio. Nenhum campo null no JSON final.**
+
+## Pendências e ressalvas
+
+- **#46 tem 32 projetos, não 35.** É o que a própria descrição do vídeo
+  lista (32 linhas + Introduction) e os capítulos do YouTube confirmam
+  (33 entradas). Não é falha de coleta — não inventei 3 projetos.
+- **#43, #48, #52 — metadados recuperados com ressalva de método:** o
+  yt-dlp falhou neles com "Requested format is not available" (experimento
+  SABR do YouTube); resolvido com `--ignore-no-formats-error`. Título,
+  data e duração vieram do mesmo `info.json` dos demais.
+- **Aviso nas descrições:** as 20 descrições trazem o aviso (em inglês)
+  de que o conteúdo foi criado com assistência de IA e pode conter
+  imprecisões ou erros — vale o mesmo cuidado do #63 com números e
+  afirmações de desempenho citadas no vídeo.
+- **Transcrição automática ruidosa:** os nomes dos projetos no JSON são
+  os da descrição do vídeo (verificados); a narração automática às vezes
+  deturpa nomes. Casos registrados pelo lote #43–47 (o `name` foi mantido
+  como na descrição): #43 Wave-Racer ouvido como "Inktide", rabbet como
+  "Rabbit"; #44 paritok-4b-v1 como "Parrot Talk", wyzer como "Wiser",
+  codex-router/Kimi como "Kimmy", wptui como "WP2I", KADATH como
+  "Catnap", kage como "Kodge"; #45 eve-software-factory-template como
+  "Foreman", blueferry como "Blue Fairy", zsvirt/ZStack como "Zeus
+  Fart", colite/COLMAP como "Collide"/"coal map", mcptoon como "MCP
+  tune"; #46 inteiro com palavras triplicadas no VTT ("screenshot tool
+  that screenshot tool that…") e Maka como "Apache Moka", threeui como
+  "Three UI", bare-browser ouvido como "Brave"; #47 4DAnyone como "Ford
+  Anyone", PRAXIST como "Praxis", OpenInstinct/Vercel como "Versel",
+  refactoring-ui-skill (Adam Wathan/Steve Schoger) como "Adam Wan and
+  Steve Scogger". Trechos truncados: #45 oss-pr-reviewer e mcp-memory
+  (resumido só o que estava completo), #47 tsrx.
+- **Incertezas do lote #48–52:** ep48 #10
+  `GLM-5.3-Flash-J-Space-Capability-Realization-Report` — o trecho
+  descreve uma skill "J Space Cognition Suite", sem relação aparente com
+  o nome do repositório (URL verificada contra a descrição; vale conferir
+  o conteúdo); SlopMonster ouvido como "Slot machine", Choruz como
+  "Corvus"; "Omari/Omarky" interpretado como Omarchy e "Alama" como
+  modelos locais genéricos (ep48 #13, #17, #21; ep51 #23, #27, #30, #34;
+  ep52 #33) — se o nome correto for outro, ajustar. Dois pares de nomes
+  quase idênticos no mesmo episódio, com resumos distintos: ep49 #5
+  Mac-Duo (sumimakito) vs #29 MacDuo (DhananjayBhosale); ep50 #15
+  jev-review (devagrawal09) vs #27 jev-review (NiazMorshed2007). Trechos
+  cortados/vazando para o projeto seguinte (resumido só a parte
+  completa): ep49 #2, #17, #27; ep50 #31, #32; ep51 #7, #15; ep52 #31.
+  Interpretações de ASR aplicadas com cautela: "Laura adapter" → LoRA
+  (ep49 #4), "Muoko" → MuJoCo (ep49 #15), "Quen 3.5" → Qwen 3.5 (ep51
+  #4), "Quen 38B" → Qwen3 de 8B e "parody" → paridade (ep51 #6),
+  "hyperland" → Hyprland (ep51 #23), "Mastadon" → Mastodon (ep51 #8),
+  "Amazon SCEs" → Amazon SES (ep49 #10). ep50 #25 "lead": "TIN"
+  mantido sem interpretar. ep51 #20 YuE2-Studio: "a 338 song in about 46
+  seconds" garbado — resumo diz só "gera uma música em cerca de 46
+  segundos em uma RTX 4090". ep52 #2 whirl: domínio garbado omitido.
+  ep52 #10 REDox: "Seabore" interpretado como CBOR (ao lado de
+  MessagePack) — corrigir se for outro formato.
+- **Incertezas do lote #53–57:** #54 Remory (#28): "incluindo o Kodak"
+  provavelmente deturpado, agente não identificado; #55 zero-breach
+  (#10): campanha "Ad fection" (Candiru) mantida como "Adfection"; #55
+  kapitsa (#26): "Qwen and Neumotron" interpretado como Nemotron
+  (NVIDIA); #56 neuron-explorer (#7): "Qwen 354B" interpretado como
+  Qwen3 54B — **verificar antes de publicar**; #57 crowdbricks (#26):
+  abertura truncada, resumido só o núcleo seguro; #56 ascii-reveal (#8):
+  fim truncado, detalhe omitido; #54 glide (#22)/VyManager (#23):
+  vazamento entre trechos. Nomes divergentes (ASR): #53 rea
+  ("Re-engineer"), #53 SeeCode ("Cody"), #54 yobiru ("Yobaru"), #55
+  scrawl ("Scroll"), #57 shisei ("She Say"), #57 krd ("Kitty").
+- **Incertezas do lote #58–62:** vazamentos entre trechos (resumido só a
+  parte pertencente): #58 latch/gputaskman; #60 phonedriver/workflows e
+  boring-marketing-skills/allo; #61 restaurant-ai-skills/
+  a-better-antivirus; #62 tdl-next/kido e lumreels/android2linux. Nomes
+  falados deturpados: #58 "Herder" (herdr-app), "Pokey" (poki), "Sam 3D"
+  (sand3d), "Strock" (Stroq), "Wink" (Winc), "Gage" (gauge-cli), "Image
+  Gallery" (ImmichGallery), "LivLiv Player" (player); #59 "Reya"
+  (raea), "Sofon" (sophon-realtime), "Sakudo" (sakutto), "Fly" (Flide),
+  "Rap VM" (wrapvm), "Yumi" (yami), "Dalabray" (dalibre), "T80
+  Humanizer" (ste80-humanizer), "Number One" (numbrone), "Flash dates"
+  (FlashStates); #60 "Rumi" (roomy), "Unslope of Itch" (unslopovich),
+  "Gowain" (gawain), "Criabim" (CreaBIM), "Capricor" (CapriCore), "CS"
+  (cis); #61 "Crnarium" (Kernarium), "Sange" (songe), "Windroid"
+  (winedroid), "Integrative dashboard" (antigrative-dashboard); #62
+  "Taber Net" (tabernetes), "Ashy Sky" (ascii-sky), "Kestrel"
+  (Kestryl), "XC Slot" (xcslot), "Kito Run/Build/Push" (kido). #59
+  Flide: token "1H 200" omitido (provável "H200"). #59 chrome-capture:
+  trecho truncado no fim. #60 PrintLab: "Kodak" mantido como no trecho,
+  sem inventar.
+- **Versão em texto no site:** as páginas githubawesome.com de cada
+  episódio mostram gratuitamente só o início do item 1 (restante para
+  assinantes). Nada foi assinado nem pago; todo o conteúdo veio do vídeo,
+  da transcrição oficial e da descrição do YouTube.
+- **Nada pendente de navegador ao vivo:** nenhum episódio precisou de
+  navegação ao vivo; nenhum cronjob foi criado; nenhum artefato foi criado
+  (a Wikipedia é trabalho posterior do agente principal).
+
+## Verificações de 2026-12-04 (pós-Wikipedia)
+
+As 5 incertezas marcadas como "a verificar" na Wikipedia foram conferidas
+diretamente nos READMEs dos repositórios em 2026-12-04 e corrigidas nos
+JSONs (`episodes-43-62.json` e `episodes-63.json`):
+
+- **#56 neuron-explorer:** o modelo é o **Qwen3.5-4B** — o README diz
+  "Steering-first neuron explorer for Qwen3.5-4B". A transcrição automática
+  ("Qwen 354B") e a interpretação "Qwen3 54B" estavam erradas.
+- **#52 REDox:** **CBOR confirmado** — o README lista CBOR e MessagePack
+  como formatos suportados, com o pacote `CAPCOM.REDox.Cbor`. "Seabore"
+  era CBOR.
+- **#48 GLM-5.3-Flash-J-Space:** o conteúdo **é** a J-Space Cognition
+  Suite V3.7, skill de controle em tempo de inferência; o nome do
+  repositório é o título do relatório de benchmark GLM-5.3-Flash ×
+  J-Space. Os números do benchmark são do próprio autor, marcados como
+  estimativa.
+- **#63 ane-native:** é **MIL (Model Intermediate Language)**, da Apple —
+  não MLIR. O README: o SDK gera o MIL a partir do grafo, ou aceita o
+  próprio texto MIL.
+- **#63 Elijah:** contexto **128 tokens no pré-treino, estendido a 2048
+  com YaRN** — conforme a tabela Model do README.
+
+Falta aplicar essas correções no artefato da Wikipedia (que foi construído
+a partir dos JSONs antes da verificação).

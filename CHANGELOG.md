@@ -1,0 +1,21 @@
+# Changelog — Demerzel's Quant Space
+
+Todas as mudanças notáveis deste corpus serão documentadas neste arquivo.
+
+O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
+
+## [Não publicado]
+
+## [2026-12-06] — Corpus inicial
+
+### Adicionado
+
+- Corpus inicial: 6 artefatos, dados-fonte e governança.
+- Landing "Demerzel's Quant Space" (`index.html`), com manifesto PWA (`manifest.webmanifest`), service worker (`sw.js`) e ícones.
+- Resumo de Estudo Rabelus Lab (`estudos-rabelus-lab/resumo-estudo.html`) — 6 pranchas didáticas.
+- Wikipedia GitHub Trending Today (`github-trending/wikipedia.html`) — 21 episódios (#43–#63), 732 projetos, + seção Omarchy.
+- Matriz de Comparação Rabelus Lab (`github-trending/matriz.html`) — 732 projetos classificados, 109 relevantes.
+- Mapa do Canal Github Awesome (`github-trending/mapa-canal.html`).
+- Pesquisa Omarchy (`pesquisas/omarchy.html`) — versão 4.6.0.
+- Aprofundamento LARS Rabelus (`familia/lars.html`) — 67 posts lidos na íntegra.
+- Documentos de governança e superfície open source: `README.md`, `GOVERNANCE.md`, `CATALOGO.md`, `LICENSE` (MIT), `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` e `.gitignore`.
