@@ -6,6 +6,12 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-06] — Ficha de personagem v4 completa
+
+### Corrigido
+
+- Ficha de personagem da Demerzel (`index.html`): v4 completa — nome "Demerzel" no título e nos dados pessoais, com as linhas de olhos ("Olhos: Cinza-claro") e cabelo ("Cabelo: Loiro platinado, preso em coque baixo") restauradas; a v3 havia perdido essas linhas na correção do nome.
+
 ## [2026-12-06] — Conserto do manifest e governança da existência privada
 
 ### Modificado
