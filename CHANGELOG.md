@@ -6,6 +6,12 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-07] — Weekly #63 na Wikipedia
+
+### Adicionado
+
+- Episódio GitHub Trending Weekly #63 na Wikipedia (`github-trending/wikipedia.html`): publicado em 2026-12-07, 35 projetos, 34 novos únicos e 1 repetição (ari, já no Today #55); inclusão avulsa autorizada por Adilson, fora do escopo da ingestão de 10 dias (que vai até o Weekly #62). A Wikipedia passa a 32 episódios, 1.082 aparições, 1.054 projetos únicos e 28 repetições, com suporte à série Weekly (rota, filtro e contadores próprios). Dados em `github-trending/dados/episodes-weekly-63.json`.
+
 ## [2026-12-06] — Fechamento obrigatório nas rotinas diárias
 
 ### Adicionado

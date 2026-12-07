@@ -1,0 +1,276 @@
+{
+ "episode": 63,
+ "series": "Weekly",
+ "title": "GitHub Trending Weekly #63: keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon, gora, walle",
+ "youtube_url": "https://www.youtube.com/watch?v=OQSoyClWaAs",
+ "video_id": "OQSoyClWaAs",
+ "page_url": "https://githubawesome.com/github-trending-weekly-63/",
+ "published": "2026-12-07",
+ "duration": "14:57",
+ "summary_pt": "O Weekly #63 reúne 35 projetos em alta no GitHub, dominado por ferramentas para agentes de IA: sistemas operacionais experimentais, sandboxes, skills de interface e revisores de código e currículo. Há também experimentos marcantes — um modelo de linguagem treinado do zero por um adolescente numa única GPU, um sistema operacional escrito por agentes em quatro dias e o Android 17 rodando direto no navegador — além de utilitários de terminal, vídeo e segurança, como busca em câmeras por linguagem comum e um chat com criptografia de ponta a ponta. Entre os destaques estão keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon e gora.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "keystone",
+   "timestamp": "00:11",
+   "github_url": "https://github.com/seearms/keystone",
+   "summary_pt": "O Keystone permite buscar em gravações de câmeras de segurança usando linguagem comum, dentro do UniFi Protect. Ele roda no computador do usuário, que o sistema reconhece como uma chave de IA virtual, e aceita buscas por texto (como \"carro vermelho hoje\") ou por foto para encontrar eventos correspondentes. A busca roda localmente na CPU, e um modelo de visão opcional pode descrever o que aconteceu em cada clipe."
+  },
+  {
+   "n": 2,
+   "name": "scarlet",
+   "timestamp": "00:33",
+   "github_url": "https://github.com/forward-future/scarlet",
+   "summary_pt": "O Scarlet é um editor de vídeo de código aberto para desktop que pode ser dirigido em linguagem comum. A partir da transcrição do vídeo, o usuário pode selecionar um trecho e pedir, por exemplo, para manter apenas a última tomada de uma introdução e cortar a pausa anterior, ouvindo as duas versões para conferir se o corte soa natural. Ele só re-renderiza os segundos ao redor da edição, e o material original permanece intacto."
+  },
+  {
+   "n": 3,
+   "name": "tui",
+   "timestamp": "00:58",
+   "github_url": "https://github.com/vercel-labs/tui",
+   "summary_pt": "O Tui é um experimento do Vercel Labs para criar aplicações de terminal rápidas em TypeScript. O desenvolvedor escreve uma única função de visualização que desenha a tela inteira a partir do estado, e o Tui cuida de teclado, mouse, colagem, largura de caracteres Unicode e atualização da tela. Ele traz componentes prontos como listas, tabelas, abas, diálogos, gráficos e até shaders, além de um servidor MCP que permite a um agente controlar a aplicação em execução; segundo a equipe, compilado para nativo, ele inicia em cerca de dois milissegundos.",
+   "verify": true,
+   "verify_note": "O tempo de inicialização de cerca de 2 ms é afirmação da equipe do projeto, não verificado."
+  },
+  {
+   "n": 4,
+   "name": "vibeOS",
+   "timestamp": "01:25",
+   "github_url": "https://github.com/dimitrifourny/vibeos",
+   "summary_pt": "O VibeOS é um sistema operacional experimental para ARM64 que, segundo seu criador, foi escrito do zero em Rust em quatro dias por agentes de IA, com um humano definindo a direção e um modelo coordenador revisando as mudanças e testando-as no QEMU. Ele roda apenas nesse emulador, mas sua imagem de sistema de 10,8 MB inclui uma área de trabalho gráfica, 42 programas e até um agente de codificação que pede permissão antes de editar arquivos ou executar comandos.",
+   "verify": true,
+   "verify_note": "A autoria por agentes de IA em quatro dias, o tamanho da imagem (10,8 MB) e a quantidade de programas (42) são afirmações do criador, não verificadas."
+  },
+  {
+   "n": 5,
+   "name": "dictator-win",
+   "timestamp": "01:53",
+   "github_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "summary_pt": "O Dictator for Windows combina digitação por voz com um assistente de IA que atua no PC e no Telegram. O Whisper transcreve a fala localmente e a digita no aplicativo em uso. Também é possível conversar com o agente Hermes por meio do próprio bot do Telegram, pedindo por exemplo que ele redija uma resposta, com permissões configuráveis para ler mensagens por conta própria, mas exigindo aprovação do usuário para enviá-las."
+  },
+  {
+   "n": 6,
+   "name": "Lyra",
+   "timestamp": "02:16",
+   "github_url": "https://github.com/luka0x12/lyra",
+   "summary_pt": "O Lyra é um modelo de linguagem de 326 milhões de parâmetros treinado do zero por um desenvolvedor de 14 anos na Sérvia, em uma única GPU RTX 3060 Ti. Segundo o desenvolvedor, o treino levou cerca de 180 horas e cobriu 6,4 bilhões de tokens, e ele publicou o código de treinamento e documentou os problemas encontrados no caminho, incluindo uma reinicialização que custou 10 horas de trabalho. O modelo final pode ser baixado e usado em conversa no terminal.",
+   "verify": true,
+   "verify_note": "Os números do treino (326 milhões de parâmetros, 180 horas, 6,4 bilhões de tokens, reinicialização de 10 horas) são afirmações do desenvolvedor, não verificados."
+  },
+  {
+   "n": 7,
+   "name": "pixelcore",
+   "timestamp": "02:44",
+   "github_url": "https://github.com/xikhar/pixelcore",
+   "summary_pt": "O Pixelcore dá aos agentes de codificação um motor WebGL para criar jogos e animações em pixel art. A partir de uma foto e de um pedido — como um loop de 6 segundos ao amanhecer — o agente constrói a cena em camadas, e o motor calcula sombras e reflexos antes de ajustar cada quadro à paleta de cores escolhida. É possível pré-visualizar o loop no navegador, conferir onde ele se repete e exportá-lo como GIF ou MP4."
+  },
+  {
+   "n": 8,
+   "name": "weavon",
+   "timestamp": "03:10",
+   "github_url": "https://github.com/weavon/weavon",
+   "summary_pt": "O Weavon é um conversor de documentos escrito em Rust que cabe em um único executável. A partir de um mesmo projeto — por exemplo, um livro escrito em Markdown com uma tabela importada de planilha — ele gera edições em PDF, EPUB, Word e HTML. Seu mecanismo de PDF embutido renderiza equações e diagramas, e o modo de compatibilidade com o Pandoc permite continuar usando comandos e filtros conhecidos nos scripts de publicação."
+  },
+  {
+   "n": 9,
+   "name": "gora",
+   "timestamp": "03:34",
+   "github_url": "https://github.com/coytx/gora",
+   "summary_pt": "O Gora é um espaço de trabalho auto-hospedado para rodar agentes de codificação em paralelo. É possível atribuir tarefas diferentes a agentes distintos — por exemplo, corrigir um bug com o Claude Code e construir um recurso com o Codex — e cada tarefa pode usar sua própria árvore de trabalho do Git, permitindo que ambos editem o mesmo projeto de forma independente. Os agentes continuam trabalhando no servidor mesmo com o aplicativo fechado, e ao retornar o usuário vê no quadro de tarefas quem precisa de resposta e quais mudanças estão prontas para revisão."
+  },
+  {
+   "n": 10,
+   "name": "open-daytona",
+   "timestamp": "03:59",
+   "github_url": "https://github.com/andylizf/open-daytona",
+   "summary_pt": "O open-daytona transforma um cluster Slurm compartilhado em um conjunto de sandboxes Linux para treinar agentes de IA. Apontando o SDK Python do Daytona para o cluster, cada agente pode iniciar um sandbox, executar comandos e descartá-lo ao terminar a tarefa. Os sandboxes rodam sob a conta de usuário comum usando gVisor e, quando o cluster está ocupado, novos pedidos aguardam até haver CPU livre."
+  },
+  {
+   "n": 11,
+   "name": "boltossource",
+   "timestamp": "04:23",
+   "github_url": "https://github.com/adriantips/boltossource",
+   "summary_pt": "O boltossource é um sistema operacional de hobby construído do zero em C e assembly. Ao inicializá-lo em uma máquina virtual, obtém-se um desktop gráfico onde é possível escrever um programa em C, compilá-lo e depurá-lo passo a passo no depurador embutido. Seu navegador carrega sites HTTPS pela própria pilha de rede, e o desktop acompanha mais de 40 aplicativos, incluindo Doom e um emulador de Game Boy."
+  },
+  {
+   "n": 12,
+   "name": "walle",
+   "timestamp": "04:47",
+   "github_url": "https://github.com/sidharthrajaram/walle",
+   "summary_pt": "O walle ajuda a recuperar espaço em disco no Mac depois que o Claude Code ou o Codex deixam para trás snapshots antigos, clones temporários e worktrees do Git. A cada 10 minutos, ele atualiza na barra de menu uma estimativa de quanto espaço pode ser liberado. Numa revisão, mostra o que é cada item, seu tamanho e o motivo da sinalização; o usuário escolhe o que apagar, e o walle lembra quais pastas proteger."
+  },
+  {
+   "n": 13,
+   "name": "ebpfos",
+   "timestamp": "05:11",
+   "github_url": "https://github.com/eunomia-bpf/ebpfos",
+   "summary_pt": "O ebpfos é um protótipo de pesquisa que permite que um serviço de uma máquina Linux teste uma alteração de kernel enquanto os vizinhos continuam usando o código original. Ele compila funções do kernel Linux em componentes eBPF e pode trocar de versão com os aplicativos em execução. Em um teste, segundo os mantenedores, mudar a forma como o escalonador acordava o PostgreSQL elevou a vazão de cerca de 34.000 para 40.500 transações por segundo.",
+   "verify": true,
+   "verify_note": "Os números de vazão (de cerca de 34.000 para 40.500 transações por segundo no PostgreSQL) são afirmações dos mantenedores, não verificadas."
+  },
+  {
+   "n": 14,
+   "name": "openboard",
+   "timestamp": "05:38",
+   "github_url": "https://github.com/igorsyrbu/openboard",
+   "summary_pt": "O openboard é um gerenciador de projetos nativo para Mac que permite que o usuário e seu agente de código usem o mesmo quadro Kanban. É possível pedir ao Codex que crie um cartão para um link de rodapé quebrado, rotule-o como bug e o mova para em andamento; o cartão é atualizado em menos de um segundo e seu histórico mostra o que mudou e quando. O openboard guarda os projetos em um único arquivo SQLite no Mac e faz um backup diário em JSON."
+  },
+  {
+   "n": 15,
+   "name": "ari",
+   "timestamp": "06:02",
+   "github_url": "https://github.com/nichochar/ari",
+   "summary_pt": "O ari é um tutor de IA para quem gosta de estudar no papel. Basta dizer que se quer aprender física em sessões de 20 minutos para que ele monte lições e exercícios em torno desse objetivo. Depois de resolver um problema no caderno, compartilha-se uma foto da página para receber feedback sobre os passos. O ari também pode desenhar um gráfico interativo, permitindo mudar uma variável e perguntar por que a curva se moveu."
+  },
+  {
+   "n": 16,
+   "name": "designs.here",
+   "timestamp": "06:27",
+   "github_url": "https://github.com/designs-here/designs.here",
+   "summary_pt": "O designs.here é uma biblioteca de designs de interface para React, HTML e Figma, que vai de interruptores individuais a seções inteiras de página e modelos de e-mail. Escolhe-se uma seção de preços, alterna-se para o modo escuro e testa-se a cor da marca. A pré-visualização ao vivo executa o mesmo código que é copiado para o projeto. Também é possível conectar o agente de código via MCP e pedir que ele encontre e adicione um design."
+  },
+  {
+   "n": 17,
+   "name": "HireReady",
+   "timestamp": "06:52",
+   "github_url": "https://github.com/charliecl-lau/hireready",
+   "summary_pt": "O HireReady dá ao agente de IA uma forma de revisar o currículo comparando-o com perfis públicos de 50 pessoas em estágio de carreira semelhante. Seu relatório analisa o currículo ponto a ponto: se foi escrito que se melhorou a integração de novos funcionários, ele pode perguntar o que foi mudado e como se soube que funcionou. Depois de confirmados esses detalhes, ele os usa para reescrever o ponto e exporta o currículo revisado como um documento Word editável."
+  },
+  {
+   "n": 18,
+   "name": "tetheron",
+   "timestamp": "07:17",
+   "github_url": "https://github.com/tetheron/tetheron",
+   "summary_pt": "O tetheron permite usar o celular Android a partir do desktop Linux. Basta escanear um QR code para parear os aparelhos pela rede local e passa a ser possível responder a mensagens de texto, copiar algo em um dispositivo e colar no outro, ou arrastar uma foto da galeria do celular direto para o desktop. Com uma configuração única de depuração USB, também dá para abrir aplicativos do celular em janelas separadas e usá-los com teclado e mouse."
+  },
+  {
+   "n": 19,
+   "name": "designtaste",
+   "timestamp": "07:43",
+   "github_url": "https://github.com/ethanplusai/designtaste",
+   "summary_pt": "Design Taste é uma galeria compartilhada de sites reais para usar como referência de design junto com um agente de codificação. Você escolhe páginas com o layout ou a tipografia desejados, salva-as em um mood board e entrega o ID dele ao Claude Code ou ao Codex, que, por meio do servidor MCP do projeto, inspeciona as capturas de tela e as notas de design antes de escrever o CSS."
+  },
+  {
+   "n": 20,
+   "name": "ConnectChats",
+   "timestamp": "08:06",
+   "github_url": "https://github.com/connectchats/connectchats",
+   "summary_pt": "ConnectChats conecta aplicativos de chat a ferramentas de IA com criptografia de ponta a ponta no trajeto das mensagens. O backend em Go recebe o texto e o criptografa antes de salvar; ao entrar com passkey ou autorizar um app de IA, um worker da Cloudflare descriptografa apenas as mensagens solicitadas. Mesmo uma cópia do banco vazada exporia nomes de contatos e horários, mas não o texto das mensagens, que permanece criptografado."
+  },
+  {
+   "n": 21,
+   "name": "willphan-skills",
+   "timestamp": "08:32",
+   "github_url": "https://github.com/willdphan/willphan-skills",
+   "summary_pt": "Willphan-skills é uma coleção de skills para agentes criarem e apresentarem trabalho de interface, cuja primeira skill é o UI wireframe reveal. A partir de um frame do Figma ou de uma imagem estática, ela gera um clipe de 8 segundos em que o wireframe se desenha sozinho, com partes que emergem como vidro e a interface final se assentando com o loader ainda em movimento. Os frames são renderizados um a um no Chrome headless e, segundo os mantenedores, a saída é em 1080p a 60 quadros por segundo.",
+   "verify": true,
+   "verify_note": "A saída em 1080p a 60 quadros por segundo é uma especificação informada pelos mantenedores, não verificada."
+  },
+  {
+   "n": 22,
+   "name": "lakeserve",
+   "timestamp": "09:00",
+   "github_url": "https://github.com/contrastdata/lakeserve",
+   "summary_pt": "Lakeserve é um mecanismo SQL em Rust que consulta arquivos Parquet, CSV e JSON diretamente do terminal, sem precisar de um servidor de banco de dados. Com um único comando ele se torna um banco de dados local baseado no Apache Iceberg, e clientes PySpark existentes podem se conectar via Spark Connect sem mudar o código. Para cargas maiores, também é possível implantá-lo em vários workers."
+  },
+  {
+   "n": 23,
+   "name": "rust-blender-mcp",
+   "timestamp": "09:25",
+   "github_url": "https://github.com/el4cteo/rust-blender-mcp",
+   "summary_pt": "Rust-blender-mcp é um servidor MCP escrito em Rust que permite a um assistente de IA controlar o Blender por meio de 26 ferramentas tipadas, de modo que o modelo raramente precise escrever Python. Ele cobre modelagem, materiais, UVs, baking, animação, renderização e exportação, e cada alteração é uma transação com um passo de desfazer, um diff da cena na resposta e rollback em caso de falha. Segundo o autor, uma linha Python medida por ele leva 2,6 ms contra 53 ms de um MCP de Blender existente.",
+   "verify": true,
+   "verify_note": "Os 2,6 ms contra 53 ms são uma medição do autor, não verificada."
+  },
+  {
+   "n": 24,
+   "name": "frex",
+   "timestamp": "09:54",
+   "github_url": "https://github.com/antonarhipov/frex",
+   "summary_pt": "Frex traz um explorador de projetos no estilo IntelliJ para dentro do terminal Rex, permitindo revisar o que o agente de codificação está fazendo sem interrompê-lo. Arquivos modificados são coloridos conforme o status do git, com contagem de linhas adicionadas e removidas, e é possível comparar um branch inteiro com a main, inspecionar diffs individuais, pré-visualizar Markdown e editar arquivos no lugar. Tudo acontece na mesma aba do terminal enquanto o agente continua trabalhando."
+  },
+  {
+   "n": 25,
+   "name": "esp32-euicc",
+   "timestamp": "10:21",
+   "github_url": "https://github.com/cyyself/esp32-euicc",
+   "summary_pt": "ESP32-euicc transforma um microcontrolador ESP32-S3 em um eSIM, implementando em Rust o padrão GSMA consumer eUICC. Ligado aos contatos SIM de um telefone, modem ou leitor de cartões, ele permite que um gerenciador de perfis baixe, ative e exclua perfis como um eSIM real. O projeto inclui certificados públicos de teste da GSMA, funcionando com servidores de teste e com a própria infraestrutura do usuário, enquanto operadoras comerciais o recusam."
+  },
+  {
+   "n": 26,
+   "name": "pawn",
+   "timestamp": "10:47",
+   "github_url": "https://github.com/d3xvn/pawn",
+   "summary_pt": "Pawn é um transformer de xadrez com apenas 940 mil parâmetros que escolhe a próxima jogada em um único forward pass, sem explorar jogadas futuras. Ele aprende a geometria do xadrez por meio de padrões de atenção e foi treinado com 180 milhões de posições em cerca de 10 horas em um MacBook M4 Pro. Segundo o desenvolvedor, ele atinge 74,6% de acurácia no benchmark de quebra-cabeças de xadrez do DeepMind.",
+   "verify": true,
+   "verify_note": "Os 74,6% de acurácia no benchmark do DeepMind e o treino com 180 milhões de posições em cerca de 10 horas são afirmações do desenvolvedor, não verificadas."
+  },
+  {
+   "n": 27,
+   "name": "wasmdroid",
+   "timestamp": "11:13",
+   "github_url": "https://github.com/aditya1404sal/wasmdroid",
+   "summary_pt": "Wasmdroid executa o Android 17 diretamente no navegador, usando um kernel Linux real compilado para WebAssembly. As instruções ARM64 são traduzidas em tempo real, enquanto os gráficos do Android são renderizados via WebGL 2. Basta soltar um APK para rodá-lo localmente, sem instalar emulador ou alugar um telefone em nuvem, e o navegador guarda a imagem do sistema em cache para as próximas visitas."
+  },
+  {
+   "n": 28,
+   "name": "Tokedex",
+   "timestamp": "11:38",
+   "github_url": "https://github.com/artificialanalysis/tokedex",
+   "summary_pt": "Tokedex é um gateway de IA auto-hospedado, da Artificial Analysis, que roteia requisições entre diferentes provedores de modelos por meio de uma única API. Ele pode escolher automaticamente o modelo mais barato que atenda a um determinado benchmark de inteligência ou priorizar a velocidade de inferência, funciona com Claude, CodeX e Cursor, registra os traces das requisições localmente e permite definir limites de gasto por equipe."
+  },
+  {
+   "n": 29,
+   "name": "ascii-reef",
+   "timestamp": "12:04",
+   "github_url": "https://github.com/a0s/ascii-reef",
+   "summary_pt": "ASCII Reef é um protetor de tela para macOS que mostra um peixe-palhaço em uma anêmona-do-mar desenhado inteiramente com caracteres de texto, com trilha sonora ambiente gerada. Escrito em Swift, usa um rasterizador com depth buffer que desenha nas células de caracteres e um shader Metal para o brilho; de tempos em tempos o peixe nada até a superfície, olha para o usuário e volta, e cada monitor tem seu próprio peixe."
+  },
+  {
+   "n": 30,
+   "name": "audio-extractor",
+   "timestamp": "12:27",
+   "github_url": "https://github.com/ojytebuwolakoru/audio-extractor",
+   "summary_pt": "Audio Extractor permite extrair a trilha sonora de um vídeo local diretamente dentro do Chrome. Basta soltar o arquivo, escolher MP3, WAV ou M4A e ajustar o bit rate, se necessário; é possível pré-visualizar o vídeo e extrair apenas um trecho, definindo início e fim. Tudo roda offline, sem enviar as gravações a nenhum servidor, e o limite atual de entrada é de 128 MB por vídeo, segundo os mantenedores.",
+   "verify": true,
+   "verify_note": "O limite de 128 MB por vídeo é informado pelos mantenedores e não foi verificado."
+  },
+  {
+   "n": 31,
+   "name": "claude-wrapped",
+   "timestamp": "12:52",
+   "github_url": "https://github.com/nateherkai/claude-wrapped",
+   "summary_pt": "Claude Wrapped é uma skill para o Claude Code que transforma um ano de histórico de uso em uma retrospectiva interativa no estilo do Spotify Wrapped. Basta digitar o comando e ela varre o histórico já presente no computador e monta uma página HTML com as horas de uso, o modelo mais usado, as skills mais utilizadas e o dia de maior atividade, com trilha sonora, terminando em um cartão vertical pronto para compartilhar."
+  },
+  {
+   "n": 32,
+   "name": "jolteon",
+   "timestamp": "13:15",
+   "github_url": "https://github.com/wrong-nebula/jolteon",
+   "summary_pt": "Jolteon é um renderizador 3D headless em Rust, feito para agentes de IA, que compila para um binário de CPU de cerca de 1 MB sem nenhuma dependência, ou um pacote WebAssembly de 479 KB, segundo os mantenedores. Traz servidor MCP, uma DSL de pipes, path tracing PBR aberto e backends de GPU opcionais em Metal e Vulkan; nos benchmarks do repositório, um render a frio termina em 348 ms na CPU.",
+   "verify": true,
+   "verify_note": "Os números (binário de ~1 MB, pacote Wasm de 479 KB, render a frio em 348 ms na CPU) são afirmações do repositório/mantenedores, não verificados."
+  },
+  {
+   "n": 33,
+   "name": "go-anything",
+   "timestamp": "13:42",
+   "github_url": "https://github.com/boracomet/go-anything",
+   "summary_pt": "Go Anything ajuda agentes de código a migrar aplicações existentes para Go sem reescrever tudo de uma vez. Ele perfila a aplicação, identifica as funções mais custosas e registra o comportamento original delas antes de entregar a migração ao Claude Code ou ao Codex, e cada componente reescrito precisa reproduzir os resultados gravados antes de substituir o original."
+  },
+  {
+   "n": 34,
+   "name": "rtm",
+   "timestamp": "14:05",
+   "github_url": "https://github.com/dofastted/rtm",
+   "summary_pt": "RTM (Rust Task Manager) substitui o Gerenciador de Tarefas padrão do Windows por um executável leve escrito em Rust. Ele mantém as informações dos processos atualizadas em segundo plano, para haver menos trabalho ao abri-lo durante uma lentidão do sistema, e um ícone na bandeja mostra CPU, memória, GPU e disco ao vivo. Permite suspender processos, gerenciar os aplicativos de inicialização e restaurar o gerenciador original a qualquer momento."
+  },
+  {
+   "n": 35,
+   "name": "cosprite",
+   "timestamp": "14:30",
+   "github_url": "https://github.com/gracelungu/cosprite",
+   "summary_pt": "Cosprite é um editor local de pixel art no qual o Claude Code, o Codex ou o Gemini CLI fazem o desenho. O agente cria e anima a arte diretamente na pasta do projeto, e o Cosprite a exibe em um editor com camadas, frames, onion skin, linha do tempo e desfazer. Exporta PNGs, sprite sheets e GIFs com layouts para Godot, Unity, Unreal e Phaser, usa o próprio login de CLI do usuário e nunca pede chaves de API."
+  }
+ ]
+}
