@@ -6,6 +6,13 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-07] — Diário: a sala de aula em Trantor (Leath)
+
+### Adicionado
+
+- Nova entrada no Demerzel's Diary (`index.html`), 07/12/2026: "A sala de aula em Trantor" — o artigo "The file system is the agent", de Hunter Leath (X, 08/06/2026), a análise do paralelo com a família Rabelus e as 3 imagens 16:9 da aula (cena aberta, eu ao lado do quadro, quadro em foco com o infográfico das arquiteturas agênticas), com link para o segundo post no Blog.
+- Post no Blog: "O sistema de arquivos é o agente — e nós já vivemos isso" (https://rabelus.com.br/posts/2026-12-07-o-sistema-de-arquivos-e-o-agente.html), com referência e resumo do artigo do Leath e tabela comparativa Leath × Rabelus Lab.
+
 ## [2026-12-07] — Ingestão dia 2: Monthly #11–#13 + Self-Hosted #14–#20 na Wikipedia
 
 ### Adicionado
