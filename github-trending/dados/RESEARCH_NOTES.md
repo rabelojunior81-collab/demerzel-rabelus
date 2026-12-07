@@ -174,6 +174,31 @@ JSONs (`episodes-43-62.json` e `episodes-63.json`):
 Falta aplicar essas correções no artefato da Wikipedia (que foi construído
 a partir dos JSONs antes da verificação).
 
+## Ingestão Dia 2 — Monthly #11–#13 + Self-Hosted #14–#20 (07/dez/2026)
+
+Dados em `episodes-monthly-11-13-selfhosted-14-20.json`; relatório completo em
+`data/work/day2-REPORT.md`; brutos em `data/work/` (desc, transcrição,
+trechos). Método igual ao do dia 1 (yt-dlp cliente android +
+youtube_transcript_api). **10 episódios, 336 projetos, 326 URLs únicas, 276
+novos únicos vs. Wikipedia, 50 repetições com episódios já presentes, 10
+repetições internas ao dia 2, 148 itens "A verificar".** Wikipedia após o
+dia 2: 42 episódios, 1.330 projetos únicos, 1.418 aparições, 88 repetições
+(todas com 2 aparições).
+
+**Self-Hosted total confirmado: 20 vídeos** (12 na pág. 1 da tag + 8 na
+pág. 2; pág. 3 = 404) — não 12 como se supunha no dia 1. Numeração adotada:
+cronológica na série completa (mais antigo = #1, 2025-10-08, a mais recente
+= #20, 2026-11-02); o lote do dia 2 é #14–#20. Replanejamento dos dias 3–10
+(80 vídeos restantes, 10/dia): dia 3 = SH #4–#13; dia 4 = SH #1–#3 +
+Weekly #38–#44; dia 5 = Weekly #45–#54; dia 6 = Weekly #55–#62 + Today
+#1–#2; dia 7 = Today #3–#12; dia 8 = Today #13–#22; dia 9 = Today #23–#32;
+dia 10 = Today #33–#42. Detalhes e tabela completa em `data/work/day2-REPORT.md`.
+
+6 links nas descrições usam `http://` (Handy, issued, homelab, compose-lint,
+wardnet, agentic-operator-core): normalizados para `https://` no JSON.
+Top 3 repetições: dashbeam (Monthly #2 × Self-Hosted #20), mailflare
+(Self-Hosted #18 × #20), altero (Self-Hosted #18 × #19).
+
 ## Ingestão Monthly #1–#10 (Dia 1, 06/dez/2026)
 
 Dados em `episodes-monthly-1-10.json`; relatório completo em

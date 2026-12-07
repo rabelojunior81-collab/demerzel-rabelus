@@ -6,6 +6,17 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-07] — Ingestão dia 2: Monthly #11–#13 + Self-Hosted #14–#20 na Wikipedia
+
+### Adicionado
+
+- Ingestão do dia 2 na Wikipedia (`github-trending/wikipedia.html`): Monthly #11 (33 projetos, set/2026), #12 (35, out/2026) e #13 (35, nov/2026) e a nova série Self-Hosted #14–#20 (35, 35, 35, 30, 35, 35, 28 projetos; vídeos de 2026-07-08 a 2026-11-02) — 336 projetos, 276 novos únicos. A Wikipedia passa a 42 episódios, 1.418 aparições, 1.330 projetos únicos e 88 repetições (todas com 2 aparições), com rota, filtro e contadores próprios para a Self-Hosted. Dados em `github-trending/dados/episodes-monthly-11-13-selfhosted-14-20.json`; relatório em `github-trending/dados/day2-REPORT.md`.
+- 148 novos itens "A verificar" na página Fontes e ressalvas (230 no total), com as notas de cada projeto.
+
+### Confirmado
+
+- Total de vídeos da Self-Hosted: 20 (12 na pág. 1 da tag + 8 na pág. 2; pág. 3 = 404) — não 12 como se supunha. Numeração cronológica na série completa (mais antigo = #1); o lote do dia 2 é #14–#20. Replanejamento dos dias 3–10 sem passar de 10 vídeos/dia (dia 3: SH #4–#13; dia 4: SH #1–#3 + Weekly #38–#44; dia 5: Weekly #45–#54; dia 6: Weekly #55–#62 + Today #1–#2; dias 7–10: Today #3–#42), detalhado em `github-trending/dados/day2-REPORT.md`.
+
 ## [2026-12-07] — Selos Verificado do Weekly #63
 
 ### Adicionado
