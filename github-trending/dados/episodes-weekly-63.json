@@ -29,8 +29,7 @@
    "timestamp": "00:58",
    "github_url": "https://github.com/vercel-labs/tui",
    "summary_pt": "O Tui é um experimento do Vercel Labs para criar aplicações de terminal rápidas em TypeScript. O desenvolvedor escreve uma única função de visualização que desenha a tela inteira a partir do estado, e o Tui cuida de teclado, mouse, colagem, largura de caracteres Unicode e atualização da tela. Ele traz componentes prontos como listas, tabelas, abas, diálogos, gráficos e até shaders, além de um servidor MCP que permite a um agente controlar a aplicação em execução; segundo a equipe, compilado para nativo, ele inicia em cerca de dois milissegundos.",
-   "verify": true,
-   "verify_note": "O tempo de inicialização de cerca de 2 ms é afirmação da equipe do projeto, não verificado."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 1db2900): início em ~2 ms, até 80x mais rápido ao primeiro frame que Node.js, binário ~50x menor (2,2 MB) e ~20x menos memória (~4 MB vs 93 MB); método de medição `pnpm bench:node-vs-native`."
   },
   {
    "n": 4,
@@ -38,8 +37,7 @@
    "timestamp": "01:25",
    "github_url": "https://github.com/dimitrifourny/vibeos",
    "summary_pt": "O VibeOS é um sistema operacional experimental para ARM64 que, segundo seu criador, foi escrito do zero em Rust em quatro dias por agentes de IA, com um humano definindo a direção e um modelo coordenador revisando as mudanças e testando-as no QEMU. Ele roda apenas nesse emulador, mas sua imagem de sistema de 10,8 MB inclui uma área de trabalho gráfica, 42 programas e até um agente de codificação que pede permissão antes de editar arquivos ou executar comandos.",
-   "verify": true,
-   "verify_note": "A autoria por agentes de IA em quatro dias, o tamanho da imagem (10,8 MB) e a quantidade de programas (42) são afirmações do criador, não verificadas."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 95012b3): código escrito por agentes Claude Opus 5.5, coordenado e revisado por Claude Fable 5.2, nada escrito à mão, em 4 dias (30 nov–3 dez 2026); imagem do sistema de 10,8 MiB com 42 programas."
   },
   {
    "n": 5,
@@ -54,8 +52,7 @@
    "timestamp": "02:16",
    "github_url": "https://github.com/luka0x12/lyra",
    "summary_pt": "O Lyra é um modelo de linguagem de 326 milhões de parâmetros treinado do zero por um desenvolvedor de 14 anos na Sérvia, em uma única GPU RTX 3060 Ti. Segundo o desenvolvedor, o treino levou cerca de 180 horas e cobriu 6,4 bilhões de tokens, e ele publicou o código de treinamento e documentou os problemas encontrados no caminho, incluindo uma reinicialização que custou 10 horas de trabalho. O modelo final pode ser baixado e usado em conversa no terminal.",
-   "verify": true,
-   "verify_note": "Os números do treino (326 milhões de parâmetros, 180 horas, 6,4 bilhões de tokens, reinicialização de 10 horas) são afirmações do desenvolvedor, não verificados."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit aeb08df): 326M parâmetros, 6,4B tokens, treino numa única RTX 3060 Ti 8 GB por ~180h e 195.312 passos, loss 2,32; o restart descartou 10h (Failure Ledger #2)."
   },
   {
    "n": 7,
@@ -105,8 +102,7 @@
    "timestamp": "05:11",
    "github_url": "https://github.com/eunomia-bpf/ebpfos",
    "summary_pt": "O ebpfos é um protótipo de pesquisa que permite que um serviço de uma máquina Linux teste uma alteração de kernel enquanto os vizinhos continuam usando o código original. Ele compila funções do kernel Linux em componentes eBPF e pode trocar de versão com os aplicativos em execução. Em um teste, segundo os mantenedores, mudar a forma como o escalonador acordava o PostgreSQL elevou a vazão de cerca de 34.000 para 40.500 transações por segundo.",
-   "verify": true,
-   "verify_note": "Os números de vazão (de cerca de 34.000 para 40.500 transações por segundo no PostgreSQL) são afirmações dos mantenedores, não verificadas."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit b81a6b9): pg-wakeup elevou o PostgreSQL de 34.113,83 para 40.502,67 TPS; números registrados em docs/evaluation/paper-numbers.md."
   },
   {
    "n": 14,
@@ -163,8 +159,7 @@
    "timestamp": "08:32",
    "github_url": "https://github.com/willdphan/willphan-skills",
    "summary_pt": "Willphan-skills é uma coleção de skills para agentes criarem e apresentarem trabalho de interface, cuja primeira skill é o UI wireframe reveal. A partir de um frame do Figma ou de uma imagem estática, ela gera um clipe de 8 segundos em que o wireframe se desenha sozinho, com partes que emergem como vidro e a interface final se assentando com o loader ainda em movimento. Os frames são renderizados um a um no Chrome headless e, segundo os mantenedores, a saída é em 1080p a 60 quadros por segundo.",
-   "verify": true,
-   "verify_note": "A saída em 1080p a 60 quadros por segundo é uma especificação informada pelos mantenedores, não verificada."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit fa7c571): saída 1080p a 60 fps, MP4 renderizado frame a frame em headless Chrome; demo de 7,1 s (8 s como construído)."
   },
   {
    "n": 22,
@@ -178,9 +173,8 @@
    "name": "rust-blender-mcp",
    "timestamp": "09:25",
    "github_url": "https://github.com/el4cteo/rust-blender-mcp",
-   "summary_pt": "Rust-blender-mcp é um servidor MCP escrito em Rust que permite a um assistente de IA controlar o Blender por meio de 26 ferramentas tipadas, de modo que o modelo raramente precise escrever Python. Ele cobre modelagem, materiais, UVs, baking, animação, renderização e exportação, e cada alteração é uma transação com um passo de desfazer, um diff da cena na resposta e rollback em caso de falha. Segundo o autor, uma linha Python medida por ele leva 2,6 ms contra 53 ms de um MCP de Blender existente.",
-   "verify": true,
-   "verify_note": "Os 2,6 ms contra 53 ms são uma medição do autor, não verificada."
+   "summary_pt": "Rust-blender-mcp é um servidor MCP escrito em Rust que permite a um assistente de IA controlar o Blender por meio de 21 ferramentas tipadas, de modo que o modelo raramente precise escrever Python. Ele cobre modelagem, materiais, UVs, baking, animação, renderização e exportação, e cada alteração é uma transação com um passo de desfazer, um diff da cena na resposta e rollback em caso de falha. Segundo o autor, uma linha Python medida por ele leva 1,3 ms contra 53 ms de um MCP de Blender existente.",
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 7420647): 21 ferramentas tipadas; linha Python de 1,3 ms contra 53 ms no gráfico Speed. Ressalva: o título do README diz '30x faster' e a descrição do repositório diz '20x faster'; o README avisa que a captura de tela e a linha do servidor Python são de medição anterior."
   },
   {
    "n": 24,
@@ -202,8 +196,7 @@
    "timestamp": "10:47",
    "github_url": "https://github.com/d3xvn/pawn",
    "summary_pt": "Pawn é um transformer de xadrez com apenas 940 mil parâmetros que escolhe a próxima jogada em um único forward pass, sem explorar jogadas futuras. Ele aprende a geometria do xadrez por meio de padrões de atenção e foi treinado com 180 milhões de posições em cerca de 10 horas em um MacBook M4 Pro. Segundo o desenvolvedor, ele atinge 74,6% de acurácia no benchmark de quebra-cabeças de xadrez do DeepMind.",
-   "verify": true,
-   "verify_note": "Os 74,6% de acurácia no benchmark do DeepMind e o treino com 180 milhões de posições em cerca de 10 horas são afirmações do desenvolvedor, não verificadas."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 35d3900): 0,94M parâmetros, 74,6% dos 10.000 puzzles DeepMind, treino de ~10h num MacBook M4 Pro com 180M posições Lichess, ~5.000 pos/s. Atenção: o próprio README diz em Caveats que o Elo ~2109 vs Stockfish é inflado."
   },
   {
    "n": 27,
@@ -231,9 +224,8 @@
    "name": "audio-extractor",
    "timestamp": "12:27",
    "github_url": "https://github.com/ojytebuwolakoru/audio-extractor",
-   "summary_pt": "Audio Extractor permite extrair a trilha sonora de um vídeo local diretamente dentro do Chrome. Basta soltar o arquivo, escolher MP3, WAV ou M4A e ajustar o bit rate, se necessário; é possível pré-visualizar o vídeo e extrair apenas um trecho, definindo início e fim. Tudo roda offline, sem enviar as gravações a nenhum servidor, e o limite atual de entrada é de 128 MB por vídeo, segundo os mantenedores.",
-   "verify": true,
-   "verify_note": "O limite de 128 MB por vídeo é informado pelos mantenedores e não foi verificado."
+   "summary_pt": "Audio Extractor permite extrair a trilha sonora de um vídeo local diretamente dentro do Chrome. Basta soltar o arquivo, escolher MP3, WAV ou M4A e ajustar o bit rate, se necessário; é possível pré-visualizar o vídeo e extrair apenas um trecho, definindo início e fim. Tudo roda offline, sem enviar as gravações a nenhum servidor, e o limite atual de entrada é de 128 MiB por vídeo, segundo os mantenedores.",
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 1f3e5d2): limite de entrada de 128 MiB (não 128 MB); limite de saída de 256 MiB."
   },
   {
    "n": 31,
@@ -248,8 +240,7 @@
    "timestamp": "13:15",
    "github_url": "https://github.com/wrong-nebula/jolteon",
    "summary_pt": "Jolteon é um renderizador 3D headless em Rust, feito para agentes de IA, que compila para um binário de CPU de cerca de 1 MB sem nenhuma dependência, ou um pacote WebAssembly de 479 KB, segundo os mantenedores. Traz servidor MCP, uma DSL de pipes, path tracing PBR aberto e backends de GPU opcionais em Metal e Vulkan; nos benchmarks do repositório, um render a frio termina em 348 ms na CPU.",
-   "verify": true,
-   "verify_note": "Os números (binário de ~1 MB, pacote Wasm de 479 KB, render a frio em 348 ms na CPU) são afirmações do repositório/mantenedores, não verificados."
+   "note": "Verificado em 2026-12-07 no README do repositório (commit 446504e): binário de 0,9–1,1 MB, Wasm de 479 KB, cold-start 1024² em 348 ms na CPU (119 MB RSS), medido em Apple M1 macOS arm64."
   },
   {
    "n": 33,

@@ -6,6 +6,17 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+## [2026-12-07] — Selos Verificado do Weekly #63
+
+### Adicionado
+
+- Selos "Verificado" na Wikipedia (`github-trending/wikipedia.html`) para 9 projetos do Weekly #63, com os números confirmados no README de cada repositório em 2026-12-07: tui, vibeOS, Lyra, ebpfos, willphan-skills, pawn, audio-extractor, jolteon e rust-blender-mcp. Os 9 saem da lista "A verificar" na página Fontes e ressalvas.
+
+### Corrigido
+
+- Audio Extractor: limite de entrada corrigido para 128 MiB (não 128 MB); limite de saída de 256 MiB.
+- rust-blender-mcp: 21 ferramentas tipadas (não 26) e 1,3 ms contra 53 ms (não 2,6 ms); selado como "Verificado" por decisão de Adilson em 2026-12-07, mantida a ressalva da divergência entre o título do README ("30x faster") e a descrição do repositório ("20x faster").
+
 ## [2026-12-07] — Weekly #63 na Wikipedia
 
 ### Adicionado
