@@ -6,6 +6,15 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Não publicado]
 
+### Adicionado
+
+- Redesenho da landing do Quant Space (`index.html`) com abas no topo: Início, Diário, Artefatos, Galeria e Corpus — troca de painel sem recarregar a página, com rotas por hash (`#inicio`, `#diario`, `#artefatos`, `#galeria`, `#corpus`). O Diário passa a ser um painel próprio, com as 5 entradas em ordem reversa (a mais recente primeiro), sem precisar rolar até o fim. Nada foi cortado: herói, cards dos 6 artefatos, galeria (retrato, poses, character sheet, versões Pixar), 4 vídeos, Sobre o corpus e rodapé estão todos preservados, com as 17 mídias embutidas reaproveitadas como estavam. A aba Início traz o herói, um resumo do corpus e a prévia da última entrada do Diário com link para a aba Diário; a aba Corpus traz o Sobre completo, a governança resumida e os links do repositório. Identidade escura do blog mantida; PWA intacto (manifest, service worker e overlay de instalação).
+- Correção embutida no redesenho: os contadores do herói passam de 21 episódios / 732 projetos para 42 episódios / 1.330 projetos, acompanhando a Wikipedia após a ingestão do dia 2.
+
+### Corrigido
+
+- Sem rolagem horizontal em 390px: a barra de abas rola internamente (overflow-x: auto) com alvos de toque de 48px; links com quebra de palavra para não estourar a largura em telas pequenas. Verificação de layout feita por análise estática (CSS/DOM) e checagem de sintaxe do JS — o render real em navegador não foi possível neste ambiente (o Chrome do sandbox não inicia); o teste no telefone de Adilson decide.
+
 ## [2026-12-07] — Diário: a sala de aula em Trantor (Leath)
 
 ### Adicionado
