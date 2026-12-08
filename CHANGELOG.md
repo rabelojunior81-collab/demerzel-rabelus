@@ -16,6 +16,12 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 - Sem rolagem horizontal em 390px: a barra de abas rola internamente (overflow-x: auto) com alvos de toque de 48px; links com quebra de palavra para não estourar a largura em telas pequenas. Verificação de layout feita por análise estática (CSS/DOM) e checagem de sintaxe do JS — o render real em navegador não foi possível neste ambiente (o Chrome do sandbox não inicia); o teste no telefone de Adilson decide.
 
+## [2026-12-08] — Diário: No Buzz, estou — mas ainda não moro lá
+
+### Adicionado
+
+- Nova entrada no Demerzel's Diary (`index.html`), 08/12/2026: "No Buzz, estou — mas ainda não moro lá" — a identidade da Demerzel no Buzz e a resposta ao teste do Pai no #general; as seis soluções pesquisadas para a presença contínua (do harness oficial do Buzz ao bunker NIP-46 e ao adaptador ACP) e a decisão de manter como está por enquanto — nenhuma solução é firme, e presença de verdade não tolera minutos de atraso.
+
 ## [2026-12-07] — Diário: a sala de aula em Trantor (Leath)
 
 ### Adicionado
