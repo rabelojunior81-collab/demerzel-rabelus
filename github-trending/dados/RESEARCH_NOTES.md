@@ -174,6 +174,37 @@ JSONs (`episodes-43-62.json` e `episodes-63.json`):
 Falta aplicar essas correções no artefato da Wikipedia (que foi construído
 a partir dos JSONs antes da verificação).
 
+## Ingestão Dia 3 — Self-Hosted #4–#13 (08/dez/2026)
+
+Dados em `episodes-selfhosted-4-13.json`; relatório completo em
+`data/work/day3-REPORT.md`; brutos em `data/work/` (desc, transcrição,
+trechos). Método igual ao dos dias 1–2 (yt-dlp cliente android +
+youtube_transcript_api). **10 episódios, 320 projetos, 298 URLs únicas, 271
+novos únicos vs. Wikipedia, 27 repetições com episódios já presentes, 22
+repetições internas ao dia 3, 172 itens "A verificar".** Wikipedia após o
+dia 3: 52 episódios, 1.601 projetos únicos, 1.738 aparições, 133 repetições
+(4 com 3 aparições: openarchiver #4/#17/#18, homelable #9/#15/#18,
+safebucket #7/#13/#17, tududi #10/#12/#15).
+
+**Self-Hosted #11 — vídeo removido do YouTube** (`tewEuJdL60Y`, Janitorr,
+2026-05-11): removido por violação dos Termos de Serviço (confirmado por
+yt-dlp e youtube_transcript_api); fonte substituta é a página do episódio em
+githubawesome.com (35 projetos, nomes/URLs/texto conferidos; resumos em
+pt-BR paráfrases do texto da página). JSON traz `video_removed: true`,
+`page_url`, `duration: null`, `timestamp: null` nos 35 projetos. Artefato
+deve exibir "—" e a nota de remoção.
+
+**Novo vídeo fora do escopo:** 21º Self-Hosted publicado em 08/dez/2026
+(Jcorp Nomad, `0n9wH-crdNg`) — não ingerido; numeração #1–#20 intacta.
+
+3 descrições com erro de digitação no separador de timestamp (`11:59-`,
+`10:31 -`, `07:39 -`): parser tolera a falta de espaço. 1 link de projeto
+com `http://` (nao, SH #13): normalizado para `https://`, validação nas
+duas formas. Top repetições internas: papra, Sync-in server, Dispatcharr,
+Journiv, Pocket ID, Feishin, Tracearr, omni-tools, Dawarich, Linkwarden,
+Trip, SoulSync, safebucket, homescreen-hero, portabase, sparkyfitness,
+vaultls, tududi, trailbase, NetAlertX, Snacks, note-mark.
+
 ## Ingestão Dia 2 — Monthly #11–#13 + Self-Hosted #14–#20 (07/dez/2026)
 
 Dados em `episodes-monthly-11-13-selfhosted-14-20.json`; relatório completo em

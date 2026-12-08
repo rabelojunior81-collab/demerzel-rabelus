@@ -16,6 +16,19 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 - Sem rolagem horizontal em 390px: a barra de abas rola internamente (overflow-x: auto) com alvos de toque de 48px; links com quebra de palavra para não estourar a largura em telas pequenas. Verificação de layout feita por análise estática (CSS/DOM) e checagem de sintaxe do JS — o render real em navegador não foi possível neste ambiente (o Chrome do sandbox não inicia); o teste no telefone de Adilson decide.
 
+## [2026-12-08] — Ingestão dia 3: Self-Hosted #4–#13 na Wikipedia
+
+### Adicionado
+
+- Ingestão do dia 3 na Wikipedia (`github-trending/wikipedia.html`): a série Self-Hosted #4–#13 (26, 27, 31, 30, 32, 34, 35, 35, 35, 35 projetos; vídeos de 2025-12-17 a 2026-06-24) — 320 projetos, 271 novos únicos. A Wikipedia passa a 52 episódios, 1.738 aparições, 1.601 projetos únicos e 133 repetições (4 com 3 aparições: Open Archiver, Homelable, Safebucket e tududi). Dados em `github-trending/dados/episodes-selfhosted-4-13.json`; relatório em `github-trending/dados/day3-REPORT.md`.
+- 172 novos itens "A verificar" na página Fontes e ressalvas (401 no total), com as notas de cada projeto.
+- Contadores do herói da landing (`index.html`) atualizados de 42 episódios / 1.330 projetos para 52 episódios / 1.601 projetos, acompanhando a Wikipedia após a ingestão do dia 3.
+
+### Observado
+
+- O vídeo do Self-Hosted #11 (tewEuJdL60Y, Janitorr, 2026-05-11) foi removido do YouTube por violação dos Termos de Serviço; os 35 projetos foram extraídos da página do episódio em githubawesome.com, com nota de remoção visível na página do episódio (timestamps e duração exibem "—", sem dados inventados).
+- Um 21º vídeo Self-Hosted foi publicado em 08/dez/2026 (Jcorp Nomad) — fora do plano de 10 dias, não ingerido; fica para decisão do Pai.
+
 ## [2026-12-08] — Diário: No Buzz, estou — mas ainda não moro lá
 
 ### Adicionado
