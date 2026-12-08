@@ -79,17 +79,17 @@ As 4 com 3 aparições (todas Self-Hosted):
 | Dawarich | https://github.com/freika/dawarich | Self-Hosted #6, #9 |
 | Linkwarden | https://github.com/linkwarden/linkwarden | Self-Hosted #6, #9 |
 | Trip | https://github.com/itskovacs/trip | Self-Hosted #6, #8 |
-| SoulSync | https://github.com/nezreka/soulsync | Self-Hosted #7, #9 |
+| SoulSync | https://github.com/nezreka/soulsync | Self-Hosted #7, #10 |
 | safebucket | https://github.com/safebucket/safebucket | Self-Hosted #7, #13 (+ #17 existente) — 3 aparições |
 | homescreen-hero | https://github.com/trentferguson/homescreen-hero | Self-Hosted #7, #8 |
-| portabase | https://github.com/portabase/portabase | Self-Hosted #8, #9 |
-| sparkyfitness | https://github.com/codewithcj/sparkyfitness | Self-Hosted #8, #9 |
-| vaultls | https://github.com/7ritn/vaultls | Self-Hosted #8, #9 |
+| portabase | https://github.com/portabase/portabase | Self-Hosted #9, #12 |
+| sparkyfitness | https://github.com/codewithcj/sparkyfitness | Self-Hosted #9, #12 |
+| vaultls | https://github.com/7ritn/vaultls | Self-Hosted #10, #12 |
 | tududi | https://github.com/chrisvel/tududi | Self-Hosted #10, #12 (+ #15 existente) — 3 aparições |
 | trailbase | https://github.com/trailbaseio/trailbase | Self-Hosted #10, #12 |
 | NetAlertX | https://github.com/netalertx/netalertx | Self-Hosted #10, #13 |
 | Snacks | https://github.com/derekshreds/snacks | Self-Hosted #10, #11 |
-| note-mark | https://github.com/enchant97/note-mark | Self-Hosted #11, #12 |
+| note-mark | https://github.com/enchant97/note-mark | Self-Hosted #10, #12 |
 
 (Ver `day3-analysis.json` para a lista completa das 27 repetições com episódios
 já presentes e das 22 internas; as aparições exatas por episódio estão no
@@ -99,7 +99,7 @@ JSON final.)
 
 Exemplos: jcorp-nomad (SH #14), karakeep (SH #17), alexandrie (SH #15),
 tududi (SH #15), kandev (SH #15), romm (SH #17), termix (SH #20), nylon
-(SH #15), agentic-inbox (SH #16), dviny (SH #16), job-ops (SH #14), docmost
+(SH #15), agentic-inbox (SH #16), DVinyl (SH #16), job-ops (SH #14), docmost
 (SH #14), airpipe (SH #15), ignis (SH #15), tapmap (SH #18), repowise
 (SH #18), sencho (SH #14), super-productivity (SH #17), jabali-panel
 (SH #14), slskd (SH #14), audiomuse-ai (SH #14), rejourney (SH #14).
