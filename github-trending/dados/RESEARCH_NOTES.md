@@ -243,3 +243,28 @@ total 315 projetos, 312 URLs únicas, 292 novas vs. Today #43–#63, 23 repetiç
 #2 usa links curtos `link.githubawesome.com` (25 resolvidos por redirecionamento;
 moss→moss-kernel, s&box→sbox-public, alt-sendme→dashbeam). Todas as 315 URLs
 verificadas contra a descrição bruta (case-insensitive); nenhum campo null.
+
+## Ingestão Dia 4 — Self-Hosted #1–#3 + #21 + Weekly #38–#44 (09/dez/2026)
+
+Dados em `episodes-selfhosted-1-3-21-weekly-38-44.json`; relatório completo em
+`data/work/day4-REPORT.md`; brutos em `data/work/` (desc, transcrição,
+trechos). Método igual ao dos dias 1–3 (yt-dlp cliente android +
+youtube_transcript_api). **11 episódios, 321 projetos, 319 URLs únicas, 278
+novos únicos vs. Wikipedia, 41 repetições com episódios já presentes, 2
+repetições internas ao dia 4 (rybbit SH #1 × #2; waku-agent W43 × W44), 173
+itens "A verificar".** Wikipedia após o dia 4: 63 episódios, 1.879 projetos
+únicos, 2.059 aparições, 172 repetições (8 com 3 aparições: jcorp-nomad,
+dispatcharr, omni-tools, bento — novos neste dia — mais openarchiver,
+homelable, safebucket, tududi).
+
+**Self-Hosted #21 incluído por decisão do Pai (08/dez):** os 9 repetições e 26
+novos da prévia (`data/work/sh21-PREVIEW.md`) foram confirmados exatamente
+pelo merge; jcorp-nomad chega à 3ª aparição. Os brutos em /tmp/sh21 citados
+na prévia já não existiam — o vídeo foi recolhido do zero na ingestão.
+
+Vazamentos entre trechos: SH #2 Umami→Rybbit; SH #21 AcruxCore→everydashcam;
+W41 openworker→thinking-orbs; W39 tau→tutti. Resumido só a parte pertencente
+a cada projeto.
+
+**Próximo dia (10/dez, dia 5): Weekly #45–#54.** Atenção: segundo a tag do
+Weekly, o #45 tem 30 projetos e o #47 tem 34 (não 35) — confirmar na coleta.

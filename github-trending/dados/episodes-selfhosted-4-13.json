@@ -16,8 +16,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/moldytaint/cinephage",
      "summary_pt": "Aplicativo self-hosted tudo-em-um para gerenciar mídia: reúne descoberta, download, organização e legendas de filmes e séries. Integra-se ao TMDB para tendências, busca em indexadores públicos e privados, avalia lançamentos por qualidade e envia downloads automaticamente; depois casa metadados e monitora episódios faltantes ou melhorias de qualidade.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Cinnaphage'/'Cineifage' na transcrição; 'Cuba' parece erro de transcrição (provável qBittorrent)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fa0c3e2bd0f8): nome confirmado no README; gerenciador de mídia self-hosted tudo-em-um com TMDB, indexadores e clientes de download (qBittorrent, SABnzbd, NZBGet, Debrid) — 'Cuba' era qBittorrent."
     },
     {
      "n": 2,
@@ -25,8 +24,7 @@
      "timestamp": "00:43",
      "github_url": "https://github.com/papra-hq/papra",
      "summary_pt": "Plataforma minimalista de gestão e arquivamento de documentos, pensada para armazenamento de longo prazo. Permite enviar e recuperar documentos rapidamente, criar organizações para gerenciar arquivos em família, e oferece busca de texto completo com extração de conteúdo até de imagens escaneadas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Popra' na transcrição automática."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 457c887326a5): nome confirmado no README; plataforma minimalista de gestão de documentos com organizações, busca de texto completo e extração de conteúdo de imagens escaneadas."
     },
     {
      "n": 3,
@@ -41,8 +39,7 @@
      "timestamp": "01:45",
      "github_url": "https://github.com/logiclabs-ou/openarchiver",
      "summary_pt": "Plataforma segura de arquivamento de e-mails em conformidade legal, para organizações que precisam de um registro permanente e à prova de adulteração. Importa e-mails do Gmail, Microsoft 365, IMAP e arquivos compactados, com importação em massa e sincronização em tempo real; os e-mails são armazenados em formato padrão, sem duplicatas, com suporte a armazenamento local ou S3.",
-     "verify": true,
-     "verify_note": "Trecho truncado no fim ('like Mo')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 5c6377c3b112): nome confirmado no README; arquivamento de e-mails com Gmail, Microsoft 365, IMAP e PST, retenção legal e hash de arquivos."
     },
     {
      "n": 5,
@@ -50,8 +47,7 @@
      "timestamp": "02:16",
      "github_url": "https://github.com/fosrl/pangolin",
      "summary_pt": "Plataforma de acesso remoto zero-trust com reconhecimento de identidade, construída sobre WireGuard. Combina VPN e proxy reverso em um só sistema para acessar redes e sites remotos sem IPs públicos nem portas abertas, com acesso pelo navegador, autenticação e balanceamento de carga.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Panggalan' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b5dcc15733bb): nome confirmado no README; acesso remoto zero-trust sobre WireGuard, com VPN e proxy reverso, RBAC e acesso por navegador."
     },
     {
      "n": 6,
@@ -59,8 +55,7 @@
      "timestamp": "02:46",
      "github_url": "https://github.com/sethcottle/littlelink",
      "summary_pt": "Alternativa self-hosted ao Linktree para criar uma página de links na bio, hospedada onde você quiser. Sem contas, rastreamento ou mensalidade; traz mais de 100 estilos de botões de marcas, temas claro e escuro, e um construtor visual de botões.",
-     "verify": true,
-     "verify_note": "'Mais de 100 estilos de botões' é afirmação do vídeo, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 699237860797): nome confirmado no README; 'more than 100 branded button styles' e alternativa self-hosted ao Linktree."
     },
     {
      "n": 7,
@@ -68,8 +63,7 @@
      "timestamp": "03:17",
      "github_url": "https://github.com/ironcalc/ironcalc",
      "summary_pt": "Motor de planilhas moderno e open-source escrito em Rust, que pode ser embutido em outras aplicações. Rápido, com poucas dependências, roda até no navegador via WebAssembly, e suporta importação e exportação compatíveis com Excel, centenas de funções e tabelas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ironal' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b1dd130cf1fc): nome confirmado no README; motor de planilhas em Rust, com WebAssembly e compatibilidade com Excel."
     },
     {
      "n": 8,
@@ -84,17 +78,15 @@
      "timestamp": "04:14",
      "github_url": "https://github.com/henrygd/beszel",
      "summary_pt": "Plataforma leve de monitoramento de servidores, com painel web limpo, métricas históricas, estatísticas de contêineres Docker e alertas embutidos. Acompanha CPU, memória, disco e carga, além do uso detalhado por contêiner, e permite alertas para picos de banda e sistemas fora do ar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Basel'/'Bessel' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 62e53be0774d): nome confirmado no README; plataforma leve de monitoramento com estatísticas de Docker, dados históricos e alertas."
     },
     {
      "n": 10,
      "name": "MediaManager",
      "timestamp": "04:43",
      "github_url": "https://github.com/maxdorninger/mediamanager",
-     "summary_pt": "Sistema self-hosted de gerenciamento de biblioteca de TV e filmes, pensado como substituto do Sonarr, Radarr e Jellyseerr. Integra-se ao TVDB e ao TMDB para metadados, suporta OIDC e OAuth 2.0 para autenticação e conecta-se ao Prowlarr e ao Jackett para descoberta automática de conteúdo.",
-     "verify": true,
-     "verify_note": "'OOTH 2.0' deturpado na transcrição (provável OAuth 2.0); 'jelly' provavelmente é Jellyfin."
+     "summary_pt": "Sistema self-hosted de gerenciamento de biblioteca de TV e filmes, sucessor moderno da pilha fragmentada dos *arr, para gerenciar, descobrir e automatizar a coleção em uma só interface. Integra-se ao TVDB e ao TMDB para metadados e suporta OIDC e OAuth para autenticação.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 19dda158d54d): README confirma o sucessor moderno da pilha *arr, integração com TVDB e TMDB e suporte a OAuth/OIDC. Correção: Prowlarr, Jackett e Jellyfin não constam no README e foram removidos do resumo."
     },
     {
      "n": 11,
@@ -102,8 +94,7 @@
      "timestamp": "05:09",
      "github_url": "https://github.com/clemcer/loggifly",
      "summary_pt": "Ferramenta leve que monitora logs de contêineres Docker e envia alertas instantâneos. Observa palavras-chave ou padrões regex nos logs e notifica via ntfy ou mais de 100 canais como Slack e Telegram; útil para detectar invasões, depurar falhas e até reiniciar ou parar contêineres em eventos críticos.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Logifly'; 'NT Arise' deturpado (provável ntfy)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b9b278a7ee25): nome confirmado no README; monitora logs de contêineres Docker por palavras-chave/regex e notifica via Ntfy ou Apprise para mais de 100 serviços."
     },
     {
      "n": 12,
@@ -132,8 +123,7 @@
      "timestamp": "06:48",
      "github_url": "https://github.com/timothepoznanski/poznote",
      "summary_pt": "Plataforma leve de anotações e documentação, com controle total dos dados. Traz editor de texto rico, suporte a Markdown, listas de tarefas e integração de diagramas, além de anexos, tags, busca e compartilhamento público quando necessário.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Pausnote'; 'Excel' provavelmente é Excalidraw."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 3568ecb13fb3): nome confirmado no README; anotações com editor de texto rico, Markdown e diagramas (Excalidraw e Mermaid)."
     },
     {
      "n": 16,
@@ -141,8 +131,7 @@
      "timestamp": "07:14",
      "github_url": "https://github.com/sync-in/server",
      "summary_pt": "Plataforma self-hosted de armazenamento, compartilhamento, colaboração e sincronização de arquivos, com controle total dos dados. Oferece espaços colaborativos, rastreamento de atividades, edição de documentos em tempo real via integração com OnlyOffice, busca de texto completo e cotas de armazenamento.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Sync server'; 'only office' deturpado (provável OnlyOffice)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 55da63aafdcc): nome confirmado no README; plataforma self-hosted de arquivos e colaboração, com edição online via OnlyOffice."
     },
     {
      "n": 17,
@@ -156,9 +145,8 @@
      "name": "Posterizarr",
      "timestamp": "08:10",
      "github_url": "https://github.com/fscorrupt/posterizarr",
-     "summary_pt": "Gerador automatizado de pôsteres e artes para bibliotecas de mídia, em PowerShell com interface web completa. Busca artes sem texto no TMDB, Plex e IMDb e aplica sobreposições ou textos personalizados; suporta Plex, Jellyfin e Emby e integra-se a ferramentas como Lidarr e Radarr para atualizações automáticas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Posterazar'; 'MB' e 'Tuli' deturpados (prováveis Emby e Lidarr)."
+     "summary_pt": "Gerador automatizado de pôsteres e artes para bibliotecas de mídia, em PowerShell com interface web completa. Busca artes sem texto no TMDB, Plex e IMDb e aplica sobreposições ou textos personalizados; suporta Plex, Jellyfin e Emby e integra-se ao Radarr e ao Tautulli para atualizações automáticas.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 389a6712e479): README confirma Plex, Jellyfin e Emby, artes via TMDb/TheTVDB/Fanart.tv/Plex e webhooks nativos de Sonarr e Radarr, além de Tautulli. Correção: Lidarr não consta no README e foi removido do resumo."
     },
     {
      "n": 19,
@@ -173,8 +161,7 @@
      "timestamp": "09:00",
      "github_url": "https://github.com/sassanix/warracker",
      "summary_pt": "Rastreador self-hosted de garantias para pessoas e equipes, centralizando a organização de garantias, datas de expiração, recibos e manuais. Suporta vários números de série, alertas proativos por e-mail ou mais de 100 serviços de push, gerenciamento completo de sinistros, busca e importação de dados, multiusuário e permissões por função.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Warer' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 06c1282e3365): nome confirmado no README; rastreador self-hosted de garantias com alertas proativos por e-mail ou mais de 100 serviços de push via Apprise."
     },
     {
      "n": 21,
@@ -182,8 +169,7 @@
      "timestamp": "09:28",
      "github_url": "https://github.com/steveiliop56/tinyauth",
      "summary_pt": "Forma simples de adicionar autenticação a aplicativos, com tela de login leve ou suporte a OAuth para Google, GitHub e outros provedores. Configura-se apenas com variáveis de ambiente, sem painéis ou arquivos de configuração complexos, e funciona com proxies populares como Nginx e Caddy.",
-     "verify": true,
-     "verify_note": "Nome ouvido apenas como 'Tiny' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 471617889199): nome confirmado no README; servidor de autenticação simples e mínimo, com OAuth e configuração por variáveis de ambiente."
     },
     {
      "n": 22,
@@ -191,8 +177,7 @@
      "timestamp": "09:53",
      "github_url": "https://github.com/dispatcharr/dispatcharr",
      "summary_pt": "Companheiro self-hosted de IPTV e gerenciamento de streams, para controle total sobre streams e conteúdo VOD. Suporta importação de M3U, filtragem de playlists e gerenciamento de VOD, com motor de proxy de streaming que otimiza banda e confiabilidade, painéis de estatísticas em tempo real e compatibilidade de saída com Plex e Jellyfin.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Dispatch R'; 'IPV' deturpado (IPTV)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 19083df929ae): nome confirmado no README; gerenciador de IPTV e streams com M3U, EPG e saída para Plex e Jellyfin."
     },
     {
      "n": 23,
@@ -200,17 +185,15 @@
      "timestamp": "10:21",
      "github_url": "https://github.com/journiv/journiv-app",
      "summary_pt": "Aplicativo self-hosted de diário, feito para manter pensamentos e memórias sob controle do usuário. Combina registro de humor, escrita guiada por perguntas e busca avançada em interface limpa; sem telemetria ou coleta de dados, com visualizações de humor, vários diários e memórias de 'neste dia'.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Jourive' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e4401e27552d): nome confirmado no README; diário privado self-hosted com registro de humor, escrita guiada e busca avançada."
     },
     {
      "n": 24,
      "name": "TimeTracker",
      "timestamp": "10:48",
      "github_url": "https://github.com/drytrix/timetracker",
-     "summary_pt": "Plataforma web de controle de tempo e gerenciamento de projetos, com faturas e controle total dos dados. Permite registrar horas, gerenciar projetos e gerar faturas; segundo o vídeo, reúne mais de 130 recursos em 13 grandes categorias, com foco em segurança.",
-     "verify": true,
-     "verify_note": "'Mais de 130 recursos em 13 categorias' é afirmação do vídeo, não verificada de forma independente."
+     "summary_pt": "Plataforma web de controle de tempo e gerenciamento de projetos, com faturas e controle total dos dados. Permite registrar horas, gerenciar projetos e gerar faturas; segundo o README, reúne mais de 140 recursos em 14 grandes categorias, com foco em segurança.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 6746ab5afa2e): README aponta para docs/FEATURES_COMPLETE.md ('All 130+ features'); o documento completo registra '140+ Features across 14 major categories'. Correção: 'mais de 130 recursos em 13 categorias' virou 'mais de 140 recursos em 14 categorias'."
     },
     {
      "n": 25,
@@ -225,8 +208,7 @@
      "timestamp": "11:44",
      "github_url": "https://github.com/yusing/godoxy",
      "summary_pt": "Proxy reverso leve com interface web elegante, feito para self-hosters que querem velocidade e simplicidade. Detecta contêineres Docker automaticamente e configura rotas sem intervenção, coloca contêineres ociosos para dormir e os acorda quando necessário, e permite controle de acesso por IP e CIDR, com monitoramento de CPU, memória e disco.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Go Docy'; 'CR' deturpado (provável CIDR)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e56e678a9243): nome confirmado no README; proxy reverso leve com WebUI e detecção automática de contêineres Docker."
     }
    ]
   },
@@ -246,8 +228,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/mayswind/ezbookkeeping",
      "summary_pt": "Aplicativo leve de finanças pessoais que se instala com um comando Docker e roda em qualquer lugar. Interface limpa, otimizada para celular e desktop, com suporte a PWA; oferece contas em vários níveis, transações recorrentes, reconhecimento de recibos por imagem, registro de localização e análises profundas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'ease bookkeeping' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit da75875f72e2): nome confirmado no README; app open-source de finanças pessoais, self-hosted, com Docker e contas em dois níveis."
     },
     {
      "n": 2,
@@ -255,8 +236,7 @@
      "timestamp": "00:38",
      "github_url": "https://github.com/jeffvli/feishin",
      "summary_pt": "Tocador de música moderno para desktop, feito para quem leva a coleção a sério. Compatível com Subsonic e Jellyfin, usa o MPV para reprodução de alta qualidade, com interface limpa e moderna, scrobbling de servidor e suporte a letras sincronizadas e não sincronizadas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Fashion'/'Fasian'; 'scrabbling' deturpado (provável scrobbling)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e50b9407f585): nome confirmado no README; tocador desktop com MPV, scrobbling para o servidor e letras sincronizadas e não sincronizadas."
     },
     {
      "n": 3,
@@ -264,8 +244,7 @@
      "timestamp": "01:04",
      "github_url": "https://github.com/investbrainapp/investbrain",
      "summary_pt": "Rastreador inteligente de investimentos que consolida todos os ativos em um só painel. Importa dados de mercado de vários provedores e permite plugar fontes próprias; traz chat com IA sobre a carteira (OpenAI ou Ollama) para perguntas, análise de desempenho e insights em linguagem simples.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Investrain'; 'Alama' deturpado (provável Ollama)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 83c901c3299d): nome confirmado no README; rastreador inteligente de investimentos, self-hosted com Docker, com chat de IA sobre a carteira (docs citam AI chat e provedores de dados de mercado)."
     },
     {
      "n": 4,
@@ -273,8 +252,7 @@
      "timestamp": "01:28",
      "github_url": "https://github.com/nook24/lagident",
      "summary_pt": "Ferramenta que monitora a rede continuamente, testando alvos a cada 15 segundos para registrar latência e perda de pacotes. Exibe tudo em gráficos de dispersão que tornam picos e quedas óbvios e guarda três dias de histórico por alvo, ajudando a identificar padrões.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Lagidant' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 009164b1bccc): nome confirmado no README; 'Lagident pings each target every 15 seconds'."
     },
     {
      "n": 5,
@@ -296,8 +274,7 @@
      "timestamp": "02:53",
      "github_url": "https://github.com/rommapp/romm",
      "summary_pt": "Gerenciador e tocador self-hosted de ROMs retrô, que escaneia a biblioteca e a enriquece com metadados do IGDB, ScreenScraper e MobyGames. Oferece conquistas via RetroAchievements, suporte a centenas de plataformas e jogos direto no navegador com EmulatorJS e Ruffle.",
-     "verify": true,
-     "verify_note": "'400 plataformas' é afirmação do vídeo, não verificada; nome ouvido como 'ROM M'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 45e988e53eef): nome confirmado no README; 'supports over 400 platforms' e metadados de 10+ provedores."
     },
     {
      "n": 8,
@@ -305,8 +282,7 @@
      "timestamp": "03:18",
      "github_url": "https://github.com/notifuse/notifuse",
      "summary_pt": "Alternativa self-hosted a plataformas como Mailchimp e Brevo para enviar newsletters e e-mails transacionais por uma fração do custo, com controle total dos dados. Inclui construtor visual de e-mails por arrastar e soltar, gestão de campanhas, perfis de contatos e análises detalhadas de abertura, cliques e métricas em tempo real.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Notif'/'Notuse'; 'Brievo' deturpado (provável Brevo)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit ce6a3b790714): nome confirmado no README; 'The open-source alternative to Mailchimp, Brevo, Mailjet...'."
     },
     {
      "n": 9,
@@ -314,8 +290,7 @@
      "timestamp": "03:44",
      "github_url": "https://github.com/pierridotite/stonks-dashboard",
      "summary_pt": "Monitor financeiro em estilo cyberpunk, direto no terminal, para acompanhar mercados em tempo real sem sair da linha de comando. Visualiza criptomoedas, ações e ETFs com gráficos ASCII e cores dinâmicas, com lista de observação, tendências de 1 a 90 dias e métricas como variação de preço e máximas e mínimas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ston's dashboard'; 'ASKY charts' deturpado (provável ASCII)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 98dcc44acca0): nome confirmado no README; painel de mercado em tempo real para o terminal, com watchlist de cripto, ações e ETFs e gráficos de tendência de 1D a 90D."
     },
     {
      "n": 10,
@@ -323,8 +298,7 @@
      "timestamp": "04:13",
      "github_url": "https://github.com/karakeep-app/karakeep",
      "summary_pt": "Aplicativo de 'guardar tudo' com organização por IA, para quem acumula conteúdo. Salva links, notas, imagens, PDFs e até conteúdo de feeds RSS ou vídeos via yt-dlp; busca títulos, descrições e imagens automaticamente e usa marcação e resumo por IA, inclusive com modelos locais como Ollama.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Carakeep'; 'autohoord' e 'Olama' deturpados (prováveis auto-hoard e Ollama)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit bfc26c23af48): nome confirmado no README; app 'bookmark-everything' com marcação e resumo por IA, inclusive com modelos locais via Ollama, e arquivamento automático de RSS e vídeos via yt-dlp."
     },
     {
      "n": 11,
@@ -339,8 +313,7 @@
      "timestamp": "05:03",
      "github_url": "https://github.com/smaug6739/alexandrie",
      "summary_pt": "Aplicativo self-hosted de anotações em Markdown estendido, com editor aprimorado e formatação avançada. Organiza notas com workspaces e tags, busca instantânea, exportação e impressão em vários formatos como PDF e Markdown, e acesso offline de qualquer dispositivo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Alexandria' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 5643bc0f828e): nome confirmado no README; base de conhecimento self-hosted com editor Markdown estendido, offline e diagramas."
     },
     {
      "n": 13,
@@ -362,8 +335,7 @@
      "timestamp": "06:22",
      "github_url": "https://github.com/wizarrrr/wizarr",
      "summary_pt": "Sistema self-hosted de convites e gerenciamento de usuários para Plex, Jellyfin e Emby. Basta enviar um link de convite e o Wizarr cuida do resto, com assinaturas por tempo limitado, vários níveis de acesso e fluxo de convite seguro e amigável.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Wizar'; 'ROM' na lista de integrações parece deturpado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e47fa6ad4330): nome confirmado no README; sistema de convites para Plex, Jellyfin, Emby, Audiobookshelf, Romm, Komga e Kavita."
     },
     {
      "n": 16,
@@ -385,8 +357,7 @@
      "timestamp": "07:45",
      "github_url": "https://github.com/connorgallopo/tracearr",
      "summary_pt": "Gerenciador self-hosted de acesso a streaming para Plex, Jellyfin e Emby, criado para detectar abuso de contas em tempo real. Não apenas exibe dados: sinaliza atividades suspeitas e notifica na hora, com visualização dos streams em um mapa-múndi interativo.",
-     "verify": true,
-     "verify_note": "Nome ouvido apenas como 'Tra' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit aab3671e562f): nome confirmado no README; monitoramento em tempo real para Plex, Jellyfin e Emby, com detecção de compartilhamento de contas."
     },
     {
      "n": 19,
@@ -401,8 +372,7 @@
      "timestamp": "08:40",
      "github_url": "https://github.com/voidauth/voidauth",
      "summary_pt": "Solução self-hosted de SSO que protege todo o ecossistema de aplicativos hospedados. Suporta OpenID Connect, encaminhamento por proxy e gestão completa de usuários e grupos, facilitando o controle de acesso entre todos os aplicativos.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Void Ooth' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c29e6895e9db): nome confirmado no README; SSO open-source para o universo self-hosted ('Single Sign-On for Your Self-Hosted Universe')."
     },
     {
      "n": 21,
@@ -410,8 +380,7 @@
      "timestamp": "09:08",
      "github_url": "https://github.com/taskosaur/taskosaur",
      "summary_pt": "Plataforma open-source de gerenciamento de projetos que integra IA conversacional ao fluxo de trabalho. Em vez de clicar em menus, basta falar com a IA para criar tarefas, atribuir trabalho e gerenciar sprints; comandos em linguagem natural, como criar um sprint com os bugs de alta prioridade da semana passada, executam automaticamente.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Tascosaur' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c7ee807a5618): nome confirmado no README; gestão de projetos com IA conversacional ('Create sprint with high-priority bugs from last week' executa automaticamente)."
     },
     {
      "n": 22,
@@ -425,9 +394,8 @@
      "name": "Rockbox Zig",
      "timestamp": "10:00",
      "github_url": "https://github.com/tsirysndr/rockbox-zig",
-     "summary_pt": "Releitura moderna do clássico tocador de áudio Rockbox, reconstruída com Zig e Rust para desempenho. É um player completo com APIs gRPC, GraphQL e HTTP, várias interfaces, reprodução sem intervalos, navegação por pastas ou banco de tags e suporte a 20 codecs de áudio.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Rockbox Zigg'; 'gateless playback' deturpado (provável gapless)."
+     "summary_pt": "Releitura moderna do clássico tocador de áudio Rockbox, reconstruída com Zig e Rust para desempenho. É um player completo com APIs gRPC, GraphQL e HTTP, várias interfaces, reprodução sem intervalos, navegação por pastas ou banco de tags e suporte a mais de 20 codecs de áudio.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c8d13270b6eb): README (que apresenta o projeto como 'Rockbox Daemon') confirma 'gapless playback, DSP, 20+ codecs' e as APIs gRPC/GraphQL/HTTP. Correção: '20 codecs' virou 'mais de 20 codecs'."
     },
     {
      "n": 24,
@@ -442,26 +410,23 @@
      "timestamp": "10:51",
      "github_url": "https://github.com/fossbilling/fossbilling",
      "summary_pt": "Sistema open-source de faturamento e gestão de clientes para negócios de serviços online, como hospedagem, downloads digitais, licenciamento de software ou assinaturas. Automatiza faturas, pagamentos e comunicação com clientes, com cobrança e faturamento automáticos, painel central de clientes e suporte a vários gateways de pagamento.",
-     "verify": true,
-     "verify_note": "Trecho truncado no fim; nome ouvido como 'Foss billing'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fcad857668d2): nome confirmado no README; sistema gratuito e open-source de faturamento e gestão de clientes para negócios online."
     },
     {
      "n": 26,
      "name": "Secluso",
      "timestamp": "11:17",
      "github_url": "https://github.com/secluso/secluso",
-     "summary_pt": "Sistema de câmeras de segurança residencial que preserva a privacidade, para quem quer controle total sobre os vídeos. Usa criptografia de ponta a ponta com OpenMLS: o vídeo é cifrado na câmera e só pode ser decifrado no aplicativo do celular, nem o servidor que retransmite consegue acessá-lo; construído em Rust.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Seco' na transcrição."
+     "summary_pt": "Sistema de câmeras de segurança residencial que preserva a privacidade, para quem quer controle total sobre os vídeos. Usa criptografia de ponta a ponta: o vídeo é cifrado na câmera e só pode ser decifrado no aplicativo do celular, nem o servidor que retransmite consegue acessá-lo; instalação em 5 minutos no Raspberry Pi.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1d12e2d1acae): README confirma sistema privado de câmeras para Raspberry Pi com acesso remoto criptografado de ponta a ponta e setup em 5 minutos. Correção: OpenMLS e Rust não constam no README e foram removidos do resumo."
     },
     {
      "n": 27,
      "name": "Melodee",
      "timestamp": "11:43",
      "github_url": "https://github.com/melodee-project/melodee",
-     "summary_pt": "Servidor de música self-hosted projetado para lidar com dezenas de milhões de faixas. Construído com .NET 10 e Blazor, processa, organiza e transmite grandes bibliotecas, com APIs REST e compatíveis com OpenSubsonic, rodando bem desde um Raspberry Pi até servidores completos.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Melody'; 'Blazer' deturpado (provável Blazor)."
+     "summary_pt": "Servidor de música auto-hospedado para gerenciar e transmitir a biblioteca: gerencia artistas, lançamentos e faixas, normaliza e ingere áudio e expõe a música por APIs nativas e players compatíveis, com implantação em Docker Compose em um só host.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 2902a730ab66): README descreve a nova arquitetura consolidada (1.0.0 como base de engenharia, ainda sem qualificação para produção; a implementação C# estabelecida continua em melodee-net). Correção: .NET 10, Blazor, OpenSubsonic e Raspberry Pi não constam neste README e foram removidos do resumo."
     }
    ]
   },
@@ -480,9 +445,8 @@
      "name": "Lidify",
      "timestamp": "00:13",
      "github_url": "https://github.com/chevron7locked/lidify",
-     "summary_pt": "O elo que conecta a descoberta do Spotify diretamente ao servidor Lidarr. O bot observa músicas curtidas e playlists em tempo real: ao curtir uma faixa no celular, ele faz o Lidarr monitorar o artista e baixar o álbum para o servidor de casa; roda em Docker e usa os algoritmos de streaming para construir uma coleção própria.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Litify'; 'LAR' deturpado (provável Lidarr)."
+     "summary_pt": "Servidor de música auto-hospedado que combina músicas pelo som e pela sensação: analisa a biblioteca com um modelo de áudio (CLAP) e monta descobertas, mapas de vibe e playlists a partir de faixas parecidas. Importa playlists do Spotify, Deezer e YouTube, baixa o que falta via Lidarr ou Soulseek e roda em Docker.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 79a40ee747d3): O repositório chama-se lidify, mas o README apresenta o projeto como Kima, um servidor de música com motor de vibe (som, sensação e gênero via CLAP), importação de playlists e downloads via Lidarr/Soulseek. Correção: a descrição antiga (músicas curtidas no Spotify fazendo o Lidarr monitorar o artista) não corresponde ao README atual."
     },
     {
      "n": 2,
@@ -497,8 +461,7 @@
      "timestamp": "01:10",
      "github_url": "https://github.com/zhfahim/anchor",
      "summary_pt": "Alternativa self-hosted ao Google Keep que respeita a privacidade, com a interface familiar de cartões e suporte a Markdown. Traz PWA móvel que parece nativo, funciona totalmente offline e sincroniza ao reconectar; sobe com um único comando Docker e não tem anúncios.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ankor' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 3dfa5a8d363b): nome confirmado no README; alternativa ao Google Keep com cartões, Markdown, PWA e importação do Google Keep."
     },
     {
      "n": 4,
@@ -507,7 +470,7 @@
      "github_url": "https://github.com/iib0011/omni-tools",
      "summary_pt": "Canivete suíço self-hosted que substitui sites de utilitários duvidosos, com mais de 80 ferramentas em um só painel. Inclui junção de PDFs, compressão de imagens, corte de vídeos e remoção de fundo com IA; roda 100% local no navegador, sem anúncios, rastreamento ou saída de dados da rede.",
      "verify": true,
-     "verify_note": "'Mais de 80 ferramentas' é afirmação do vídeo, não verificada de forma independente."
+     "verify_note": "README descreve 'a variety of online tools' e imagem Docker de 28 MB, mas não traz a contagem de ferramentas — 'mais de 80 ferramentas' segue como afirmação do vídeo (verificado em 2026-12-09, README commit 5444667cdf42)."
     },
     {
      "n": 5,
@@ -515,8 +478,7 @@
      "timestamp": "02:04",
      "github_url": "https://github.com/solidtime-io/solidtime",
      "summary_pt": "Alternativa open-source a Toggl e Harvest para controle de tempo, com interface ágil e responsiva. Gerencia clientes, define taxas faturáveis e visualiza onde o dia foi gasto, com relatórios detalhados para faturas e várias organizações sem paywall; instala-se instantaneamente com Docker.",
-     "verify": true,
-     "verify_note": "'Toggle' deturpado (provável Toggl)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a3a31bd826ff): nome confirmado no README; rastreador de tempo open-source com importação de Toggl, Clockify e Timeentry."
     },
     {
      "n": 6,
@@ -524,8 +486,7 @@
      "timestamp": "02:31",
      "github_url": "https://github.com/amir20/dozzle",
      "summary_pt": "Visualizador de logs em tempo real para contêineres Docker, leve e sem banco de dados nem configuração complexa. Oferece interface web bonita, busca difusa de erros, estatísticas de CPU e memória em tempo real e tela dividida para depurar dois serviços lado a lado.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Dazzle' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit eb6d883d8790): nome confirmado no README; visualizador de logs Docker em tempo real, leve, sem banco de dados, com busca e tela dividida."
     },
     {
      "n": 7,
@@ -533,8 +494,7 @@
      "timestamp": "03:01",
      "github_url": "https://github.com/ellite/wallos",
      "summary_pt": "Ferramenta open-source de finanças pessoais para acompanhar cada pagamento recorrente, da Netflix à mensalidade da academia. Visualiza a taxa de gasto mensal, suporta várias moedas e, principalmente, envia um alerta antes do pagamento, dando a chance de cancelar o serviço antes da cobrança.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Wallace' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit cf022d92d482): nome confirmado no README; rastreador open-source de assinaturas com alertas antes da cobrança."
     },
     {
      "n": 8,
@@ -542,8 +502,7 @@
      "timestamp": "03:27",
      "github_url": "https://github.com/freika/dawarich",
      "summary_pt": "Alternativa self-hosted à linha do tempo do Google Maps, para controlar o próprio histórico de localização. Importa arquivos antigos do Google Takeout e sincroniza ao vivo com apps como Overland, gerando mapas de calor, estatísticas de viagem (países visitados, quilômetros percorridos) e visualização da vida em escala global.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Dwarich'/'Darich' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 38f70a47a434): nome confirmado no README; substituto self-hosted do Google Timeline, com importação do Google Takeout."
     },
     {
      "n": 9,
@@ -551,8 +510,7 @@
      "timestamp": "03:58",
      "github_url": "https://github.com/linkwarden/linkwarden",
      "summary_pt": "Gerenciador self-hosted de favoritos que garante nunca mais perder uma página: ao salvar uma URL, captura uma imagem e um PDF da página, arquivando-a para sempre no servidor como uma Wayback Machine privada, mesmo que o site original desapareça.",
-     "verify": true,
-     "verify_note": "Trecho termina em frase cortada ('Run Tippy,')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 6a0f3de9e0c5): nome confirmado no README; gerenciador self-hosted de favoritos que preserva páginas com imagem e PDF."
     },
     {
      "n": 10,
@@ -560,8 +518,7 @@
      "timestamp": "04:27",
      "github_url": "https://github.com/runtipi/runtipi",
      "summary_pt": "Sistema operacional que torna o self-hosting acessível a todos, transformando um Raspberry Pi ou computador antigo em servidor plug-and-play com painel bonito. Traz loja de aplicativos em um clique para instalar Nextcloud, Plex ou AdGuard Home instantaneamente, cuidando de portas e configurações em segundo plano.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'TP'; 'NexCloud' deturpado (provável Nextcloud)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a523b230060c): nome confirmado no README; 'A personal homeserver for everyone', com loja de aplicativos em um clique."
     },
     {
      "n": 11,
@@ -583,8 +540,7 @@
      "timestamp": "05:58",
      "github_url": "https://github.com/majcheradam/ocrbase",
      "summary_pt": "Motor self-hosted que transforma PDFs bagunçados em JSON utilizável, combinando ferramentas como PaddleOCR e LLMs locais em uma API. Basta subir o contêiner Docker e enviar imagens; ideal para processar faturas, escanear recibos ou digitalizar arquivos mantendo dados privados e custo zero.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'OCRBS' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 9d05f985cea6): nome confirmado no README; API de OCR que extrai JSON estruturado de documentos."
     },
     {
      "n": 14,
@@ -592,8 +548,7 @@
      "timestamp": "06:25",
      "github_url": "https://github.com/gomaink/your_lastfm",
      "summary_pt": "Painel mínimo que respeita o histórico de escuta, sincronizando cada scrobble em um banco de dados local e rápido. Permite analisar faixas, álbuns e obsessões instantaneamente, com interface limpa e mobile-first que roda no próprio hardware, via Docker Compose.",
-     "verify": true,
-     "verify_note": "'scrabble' deturpado (provável scrobble)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 885b69878c4f): nome confirmado no README (como 'YourLastFM'); painel que sincroniza os scrobbles do Last.fm em SQLite local."
     },
     {
      "n": 15,
@@ -601,8 +556,7 @@
      "timestamp": "06:54",
      "github_url": "https://github.com/chaitin/safeline",
      "summary_pt": "Firewall de aplicação web que abandona expressões regulares em favor de análise semântica inteligente, distinguindo uma injeção SQL real de uma URL de aparência estranha. Instala-se com um comando Docker e traz um painel bonito.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Safeeline'; 'WFTs' e 'rejects' deturpados (prováveis WAFs e regexes)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 464cd3a8863b): nome confirmado no README; WAF self-hosted com análise semântica e instalação por um comando Docker."
     },
     {
      "n": 16,
@@ -610,8 +564,7 @@
      "timestamp": "07:19",
      "github_url": "https://github.com/myfear/open-pace",
      "summary_pt": "Plataforma self-hosted para registrar atividades físicas sem entregar os arquivos GPS a um servidor corporativo. Usa ActivityPub: ao publicar uma corrida, amigos em outros servidores (inclusive no Mastodon) podem ver, curtir e comentar; descentralizado, com o histórico de treinos sob controle do usuário.",
-     "verify": true,
-     "verify_note": "'Mastadon' deturpado (provável Mastodon)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 021910309186): nome confirmado no README; alternativa federada ao Strava sobre ActivityPub, com seguidores no Mastodon e dados GPX."
     },
     {
      "n": 17,
@@ -627,7 +580,7 @@
      "github_url": "https://github.com/securitycrux/secrux",
      "summary_pt": "Ferramenta de linha de comando que usa IA para entender o contexto do código em auditorias de segurança, em vez de despejar falsos positivos. Aponta-se para o repositório e ela analisa a lógica para encontrar vulnerabilidades reais, como injeções SQL ou chaves embutidas no código.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'Crrux' na transcrição."
+     "verify_note": "Repositório indisponível em 2026-12-09 (404 na API do GitHub; a organização SecurityCrux não tem mais repositórios públicos). Não foi possível verificar o README."
     },
     {
      "n": 19,
@@ -642,8 +595,7 @@
      "timestamp": "09:09",
      "github_url": "https://github.com/yooooomi/your_spotify",
      "summary_pt": "Armazém pessoal de dados de escuta do Spotify, rodando no próprio servidor. Registra cada reprodução em tempo real, com estatísticas detalhadas — contagens, artistas mais ouvidos e horas de escuta — em qualquer dia, sem esperar o Wrapped de dezembro.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('death. Taylor Swift', provável 'death metal e Taylor Swift')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit dcf2300aed3a): nome confirmado no README; aplicativo self-hosted que registra as reproduções do Spotify e oferece estatísticas."
     },
     {
      "n": 21,
@@ -651,8 +603,7 @@
      "timestamp": "09:37",
      "github_url": "https://github.com/operacle/checkcle",
      "summary_pt": "Monitor self-hosted de uptime que substitui serviços pagos como o UptimeRobot. Não apenas testa URLs: faz verificações distribuídas de várias regiões, observa certificados SSL antes de expirarem, acompanha métricas de CPU e Docker e gera páginas públicas de status profissionais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Czechly' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit cb16fe58076b): nome confirmado no README; monitoramento de uptime com verificações distribuídas por região, SSL e métricas de CPU/Docker."
     },
     {
      "n": 22,
@@ -660,17 +611,15 @@
      "timestamp": "10:08",
      "github_url": "https://github.com/timelinize/timelinize",
      "summary_pt": "Ferramenta self-hosted que reúne exportações de dados dispersas — logs de GPS, mensagens, fotos — e as costura em uma linha do tempo interativa gigante. Funciona como uma autobiografia privada que vive no próprio servidor.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Timeline Eyes' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 37276c05940c): nome confirmado no README; reúne fotos, vídeos, chats, mensagens, histórico de localização e redes sociais em uma só linha do tempo no próprio computador."
     },
     {
      "n": 23,
      "name": "vito",
      "timestamp": "10:39",
      "github_url": "https://github.com/vitodeploy/vito",
-     "summary_pt": "Suíte completa de gerenciamento de servidores, com configuração de Nginx, bancos de dados, certificados SSL gratuitos e deploys em um clique, tudo em um painel comparável aos pagos. Gerencia setups com vários servidores e roda no próprio hardware.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Veto'; 'EngineX' deturpado (provável Nginx); trecho vaza para o projeto seguinte ('Cache is the')."
+     "summary_pt": "Aplicativo web auto-hospedado para gerenciar servidores e implantar aplicações PHP (como Laravel) sem complicação. Provisiona e gerencia o servidor, bancos MySQL e MariaDB, firewall, certificados SSL gratuitos (Let's Encrypt), filas, serviços, chaves SSH e cron jobs, com API.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 5a378d49c5dc): README confirma gestão de servidores e deploy de aplicações PHP, MySQL/MariaDB, firewall, SSL Let's Encrypt, filas, serviços, SSH e cron. Correção: Nginx e setups com vários servidores não constam no README e foram removidos do resumo."
     },
     {
      "n": 24,
@@ -678,8 +627,7 @@
      "timestamp": "11:04",
      "github_url": "https://github.com/cachethq/cachet",
      "summary_pt": "Página de status open-source que substitui assinaturas caras como o statuspage.io. Oferece painel automatizado com status do sistema, linha do tempo de incidentes e métricas em tempo real, agendamento de manutenção, inscrição de usuários para atualizações por e-mail e integração via API com ferramentas de monitoramento.",
-     "verify": true,
-     "verify_note": "Início do trecho vazou para o projeto anterior; segmento começa no meio da frase."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8cb6f58eda8d): nome confirmado no README; 'the open source self-hosted status page system'."
     },
     {
      "n": 25,
@@ -687,8 +635,7 @@
      "timestamp": "11:32",
      "github_url": "https://github.com/kbroose/stash",
      "summary_pt": "Serviço self-hosted de 'ler depois' que salva artigos completos, destaques e até notas do Kindle no próprio banco de dados. Lê em qualquer lugar, offline, sem assinatura; traz extensão para Chrome, app web, bookmarklet, atalho iOS, busca de texto completo e texto-para-fala neural, conectado ao próprio backend Supabase.",
-     "verify": true,
-     "verify_note": "'superbase' deturpado (provável Supabase)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 90fb0b0ef960): nome confirmado no README; app self-hosted 'read-it-later' com extensão para Chrome, Kindle, busca de texto completo, texto-para-fala e backend Supabase."
     },
     {
      "n": 26,
@@ -696,8 +643,7 @@
      "timestamp": "11:59",
      "github_url": "https://github.com/grishy/any-sync-bundle",
      "summary_pt": "Pacote que permite hospedar o próprio nó de sincronização do Anytype, aplicativo local-first com criptografia total. Em vez de depender dos servidores da comunidade, o usuário controla o armazenamento de arquivos e os nós de consenso com um único comando Docker.",
-     "verify": true,
-     "verify_note": "'any type' deturpado (provável Anytype)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8bff00caa9a5): nome confirmado no README; 'Self-host Anytype in 60 seconds. One command.' para o app local-first Anytype."
     },
     {
      "n": 27,
@@ -705,8 +651,7 @@
      "timestamp": "12:29",
      "github_url": "https://github.com/zscole/gru",
      "summary_pt": "Centro de orquestração self-hosted que permite controlar uma frota de agentes de IA direto do Telegram ou Slack. Basta enviar uma mensagem ao bot pedindo para rodar um script, ler ou escrever arquivos ou buscar uma URL; os agentes executam bash, tocam arquivos e coordenam-se via filas e banco de dados local.",
-     "verify": true,
-     "verify_note": "Trecho truncado no fim ('This is'); 'viauler' deturpado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 635f43c8a26d): nome confirmado no README; orquestração de agentes via bot do Telegram, com instalação self-hosted."
     },
     {
      "n": 28,
@@ -714,8 +659,7 @@
      "timestamp": "12:54",
      "github_url": "https://github.com/gabehf/koito",
      "summary_pt": "Rastreador self-hosted de música que transforma o histórico de escuta em insights compartilháveis. Conecta-se ao Navidrome ou ao Plexamp e monta retrospectivas mensais, gráficos de interesse ao longo do tempo e análises profundas de artistas no próprio servidor; compatível com ListenBrainz e instala-se instantaneamente com Docker.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Quaido'; 'Panoscr' deturpado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit d170aa3d1e10): nome confirmado no README; scrobbler compatível com ListenBrainz para retrospectivas e insights de escuta."
     },
     {
      "n": 29,
@@ -723,8 +667,7 @@
      "timestamp": "13:17",
      "github_url": "https://github.com/lklynet/aurral",
      "summary_pt": "A peça que faltava para o Lidarr: um supervisor da coleção de música com interface baseada em pedidos. Permite buscar qualquer artista no MusicBrainz e adicioná-lo com um clique, e roda um mecanismo de descoberta que analisa a biblioteca atual para recomendar novas bandas com base nos gêneros que o usuário coleciona.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'oral'; 'LiDAR' deturpado (provável Lidarr)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c55463d7da7b): nome confirmado no README; supervisor de coleção musical sobre dados abertos do MetaBrainz/MusicBrainz, com descoberta de artistas."
     },
     {
      "n": 30,
@@ -732,17 +675,15 @@
      "timestamp": "13:48",
      "github_url": "https://github.com/madalinpopa/gocost-web",
      "summary_pt": "Rastreador de despesas anti-assinatura, feito para ser brutalmente simples. Substitui planilhas complexas por uma visão mensal limpa que separa contas fixas recorrentes de compras por impulso; permite alternar o que está pago ou pendente e ver exatamente para onde o salário vai.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Go web'; 'SAS' deturpado (provável SaaS)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fd62945a883c): nome confirmado no README; app web em Go para gestão de despesas pessoais com fluxo mensal e custos recorrentes e não recorrentes."
     },
     {
      "n": 31,
      "name": "job-ops",
      "timestamp": "14:14",
      "github_url": "https://github.com/dakheera47/job-ops",
-     "summary_pt": "Quadro kanban para a busca de emprego, que substitui planilhas bagunçadas. Arrasta candidaturas de 'aplicado' a 'entrevista' e 'oferta', registra qual versão do currículo foi enviada a cada empresa e mostra análises da taxa de sucesso; roda de forma privada via Docker.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('job hunted', 'canbon', 'ré version' — prováveis 'job hunt', 'kanban' e 'CV')."
+     "summary_pt": "Assistente de busca de emprego que reúne a pesquisa em vários quadros de vagas (LinkedIn, Indeed, Glassdoor e mais de 10 outros) em uma só tela, reescreve o currículo para cada vaga, avalia a compatibilidade, verifica patrocínio de visto e acompanha todas as candidaturas em um só lugar; roda via Docker.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 7d2965d1936c): README confirma busca em 10+ quadros de vagas, reescrita de CV por vaga, pontuação de compatibilidade, verificação de visto e acompanhamento de candidaturas, com Docker. Correção: quadro kanban de arrastar candidaturas e análises de taxa de sucesso não constam no README e foram removidos do resumo."
     }
    ]
   },
@@ -762,8 +703,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/nezreka/soulsync",
      "summary_pt": "Sincroniza playlists do Spotify, Tidal e YouTube com o servidor Plex, baixando as faixas faltantes do Soulseek em qualidade FLAC. Faz correspondência inteligente, adiciona capas e letras sincronizadas do LRClib, organiza os arquivos e dispara varreduras da biblioteca automaticamente; inclui descoberta de artistas e lista de desejos que tenta novamente downloads falhos a cada hora.",
-     "verify": true,
-     "verify_note": "'Soulsek' e 'flack' deturpados (prováveis Soulseek e FLAC)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 981d6dc22464): nome confirmado no README; sincroniza Spotify, Tidal e YouTube com o Plex, com downloads via Soulseek, FLAC 24-bit, letras sincronizadas e lista de desejos."
     },
     {
      "n": 2,
@@ -772,7 +712,7 @@
      "github_url": "https://github.com/bluewave-labs/checkmate",
      "summary_pt": "Monitoramento open-source e gratuito de uptime e infraestrutura, alternativa a Datadog e New Relic. Monitora sites, velocidade de página, certificados SSL, contêineres Docker, portas e servidores de jogos, com alertas em tempo real por e-mail, Discord, Slack ou webhooks, páginas públicas de status e registro de incidentes; segundo o vídeo, foi testado com mais de mil monitores usando apenas 100 MB de RAM.",
      "verify": true,
-     "verify_note": "Trecho truncado no fim ('Running a'); '100 MB de RAM' e 'mais de mil monitores' são afirmações do vídeo, não verificadas."
+     "verify_note": "README confirma monitoramento open-source de uptime e infraestrutura (sites, SSL, Docker, alertas, páginas de status), mas '100 MB de RAM' e 'mais de mil monitores' não constam no README — seguem como afirmações do vídeo (verificado em 2026-12-09, README commit becce7643088)."
     },
     {
      "n": 3,
@@ -787,8 +727,7 @@
      "timestamp": "01:30",
      "github_url": "https://github.com/sam1am/backlogia",
      "summary_pt": "Agregador self-hosted de biblioteca de jogos que reúne tudo em um só painel: Steam, Amazon, EA, Xbox Game Pass e pastas locais. A deduplicação inteligente mostra jogos comprados em várias plataformas uma só vez, com todas as informações de compra; enriquece com metadados do IGDB, avaliações, datas de lançamento e gêneros, com filtros por plataforma e ordenação por avaliação ou tempo de jogo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Backlogger'; 'dduplication' deturpado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 9fe3480e350b): nome confirmado no README; agrega Steam, Epic, GOG, Xbox e Amazon em uma só biblioteca, com deduplicação e metadados do IGDB."
     },
     {
      "n": 5,
@@ -796,8 +735,7 @@
      "timestamp": "01:52",
      "github_url": "https://github.com/easychen/ask4me",
      "summary_pt": "Traz o 'humano no loop' em uma única requisição síncrona, sem construir um sistema de aprovação inteiro. Envia-se uma chamada de API com botões ou entrada de texto; um link de notificação chega ao celular via ServerChan ou Apprise, e ao clicar ou digitar, a requisição HTTP original recebe o resultado imediatamente.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ask for me'; 'a prize' e 'Longpole' deturpados (prováveis Apprise e long-poll)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 78fbdb911575): nome confirmado no README; 'human-in-the-loop' por uma única requisição, com notificação via ServerChan ou Apprise."
     },
     {
      "n": 6,
@@ -806,7 +744,7 @@
      "github_url": "https://github.com/outline/outline",
      "summary_pt": "Base de conhecimento open-source com edição colaborativa em tempo real, interface no estilo Notion, comandos de barra, documentos aninhados, coleções, permissões e histórico de versões. Compatível com Markdown, com importação e exportação, e roda em Docker Compose com Postgres, Redis e armazenamento S3 — tudo no próprio servidor.",
      "verify": true,
-     "verify_note": "'postgra, reddus' deturpados (prováveis Postgres e Redis); 'SL commands' provavelmente são slash commands."
+     "verify_note": "README é apenas introdutório ('A fast, collaborative, knowledge base for your team built using React and Node.js') e remete à documentação; os recursos específicos do resumo (edição colaborativa em tempo real, slash commands, Postgres/Redis/S3) não constam no README (verificado em 2026-12-09, README commit d2322f6e876f)."
     },
     {
      "n": 7,
@@ -814,8 +752,7 @@
      "timestamp": "02:37",
      "github_url": "https://github.com/connorgallopo/tracearr",
      "summary_pt": "Sistema de detecção que flagra automaticamente o compartilhamento de contas do Plex. Usa cinco tipos de regras — viagem impossível, locais simultâneos, velocidade de dispositivo, limites de streams concorrentes e restrições geográficas — e dispara webhooks do Discord na hora quando uma regra é acionada.",
-     "verify": true,
-     "verify_note": "Nome ouvido apenas como 'Trace' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit aab3671e562f): nome confirmado no README; monitoramento em tempo real para Plex/Jellyfin/Emby com alertas de 'impossible travel' e destinos Discord/webhook (a enumeração dos cinco tipos de regra é do vídeo)."
     },
     {
      "n": 8,
@@ -823,8 +760,7 @@
      "timestamp": "03:03",
      "github_url": "https://github.com/bansheetech/homedockos",
      "summary_pt": "Sistema operacional de nuvem completo que roda em praticamente qualquer hardware, de Raspberry Pi a workstations, em Linux, macOS e Windows, ARM ou x86. O destaque é o gerenciador de janelas Prism, que leva uma experiência de desktop de verdade ao navegador, com multitarefa, vários temas, loja de aplicativos em um clique, SSL pré-configurado e migração automática do Umbrel ou CasaOS.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Home.OS Mac OS'; 'Umbrell' deturpado (provável Umbrel)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 4ed3f7f817f4): nome confirmado no README; '800+ self-hosted apps, a real desktop in your browser', com gerenciador de janelas Prism, 3 sistemas operacionais e migração do Umbrel/CasaOS."
     },
     {
      "n": 9,
@@ -832,8 +768,7 @@
      "timestamp": "03:28",
      "github_url": "https://github.com/crocodilestick/calibre-web-automated",
      "summary_pt": "Combina os recursos do Calibre com a interface leve do Calibre-Web: basta soltar eBooks em uma pasta de ingestão para análise, conversão e importação automáticas. Suporta 27 formatos, com conversão para EPUB, MOBI, AZW3, KEPUB ou PDF; mudanças de capa e metadados na interface aplicam-se aos arquivos reais, aparecendo em dispositivos como o Kindle.",
-     "verify": true,
-     "verify_note": "'Caliber' deturpado; 'MOI, AW3, KEub' deturpados (prováveis MOBI, AZW3 e KEPUB); '27 formatos' é afirmação do vídeo."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 2aac31702235): nome confirmado no README; 'CWA currently supports automatic ingest of 27 different popular ebook formats', com conversão para EPUB, MOBI, AZW3, KEPUB e PDF."
     },
     {
      "n": 10,
@@ -848,8 +783,7 @@
      "timestamp": "04:17",
      "github_url": "https://github.com/piratuks/invoice-builder",
      "summary_pt": "Aplicativo offline de faturas para freelancers, sem dependência de nuvem. Cria faturas e orçamentos, exporta PDFs e configura formatação de números e datas; os dados ficam em um arquivo de banco local — SQLite para um usuário ou PostgreSQL para vários dispositivos — com implantação opcional em Docker, construído com React e Node.js.",
-     "verify": true,
-     "verify_note": "'poster SQL' deturpado (provável PostgreSQL)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 76d75c390199): nome confirmado no README; app offline-first de faturas para freelancers, com SQLite ou PostgreSQL."
     },
     {
      "n": 12,
@@ -857,8 +791,7 @@
      "timestamp": "04:43",
      "github_url": "https://github.com/octelium/octelium",
      "summary_pt": "Plataforma unificada de acesso seguro self-hosted sobre Kubernetes, reunindo VPN de acesso remoto, ZTNA, gateway de API, gateway de IA e gateway MCP em uma só. Usa túneis WireGuard e QUIC, com modo sem cliente para navegadores e controle de acesso por requisição em camada 7 usando CEL e Open Policy Agent, sem regras amplas de rede.",
-     "verify": true,
-     "verify_note": "'pass and enrock' e 'beyond court mode' deturpados na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 156f400614d1): nome confirmado no README; plataforma unificada de acesso zero-trust sobre Kubernetes, com VPN WireGuard/QUIC, ZTNA, gateway de API e de MCP, e controle por requisição em camada 7 com CEL."
     },
     {
      "n": 13,
@@ -866,8 +799,7 @@
      "timestamp": "05:07",
      "github_url": "https://github.com/mmcdole/kino",
      "summary_pt": "Cliente de terminal para Plex ou Jellyfin, com navegação no estilo Vim pelo teclado: HJKL para mover, F para busca global, barra para filtro local, espaço para playlists e I para o inspetor de metadados. Detecta o tipo de servidor e guia a autenticação na primeira execução; encontra e configura MPV, VLC ou celluloid, com retomada automática, e ordena por título, data ou avaliação com uma tecla.",
-     "verify": true,
-     "verify_note": "'init' deturpado; 'resumeuming' deturpado (provável resuming)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 65ccc19ea7f0): nome confirmado no README; cliente de terminal para Plex e Jellyfin (e Kivo), com detecção automática do servidor, autenticação guiada e detecção de players (MPV, VLC, celluloid) com retomada."
     },
     {
      "n": 14,
@@ -888,9 +820,8 @@
      "name": "Safebucket",
      "timestamp": "06:28",
      "github_url": "https://github.com/safebucket/safebucket",
-     "summary_pt": "Compartilhamento seguro de arquivos sobre a infraestrutura S3 existente, sem baixar, enviar por e-mail ou expor credenciais. A plataforma open-source cria buckets com acesso baseado em funções em qualquer armazenamento compatível com S3 (AWS S3, Google Cloud Storage, MinIO); conecta-se ao SSO corporativo para eliminar login local.",
-     "verify": true,
-     "verify_note": "'Mo' deturpado (provável MinIO)."
+     "summary_pt": "Compartilhamento seguro de arquivos com infraestrutura plugável, sem que os arquivos passem pelo servidor: uploads e downloads diretos por URLs pré-assinadas. A plataforma open-source cria buckets com acesso baseado em funções e conecta-se ao SSO corporativo (qualquer provedor OIDC) para eliminar login local.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f604002aeb98): README confirma plataforma open-source de compartilhamento com infraestrutura plugável, URLs pré-assinadas, SSO via qualquer provedor OIDC e controle de acesso baseado em funções. Correção: AWS S3, Google Cloud Storage e MinIO não constam no README e foram removidos do resumo."
     },
     {
      "n": 17,
@@ -898,8 +829,7 @@
      "timestamp": "06:56",
      "github_url": "https://github.com/calibrain/shelfmark",
      "summary_pt": "Interface web que agrega livros e audiolivros em um só lugar, com download em tempo real. Oferece nomeação de arquivos por modelo, configurações separadas para livros e audiolivros, hard links e diretórios personalizados para integração com Audiobookshelf, suporte multiusuário com gestão de administradores, destinos de download por usuário e quatro métodos de autenticação, incluindo OIDC e proxy.",
-     "verify": true,
-     "verify_note": "'four O methods' deturpado (métodos de autenticação não identificados)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 6c66e3b1b142): nome confirmado no README; interface web para buscar e solicitar livros e audiolivros, com quatro métodos de autenticação (login embutido, OIDC, proxy e base Calibre-Web) e integração com Audiobookshelf."
     },
     {
      "n": 18,
@@ -914,17 +844,15 @@
      "timestamp": "07:47",
      "github_url": "https://github.com/trentferguson/homescreen-hero",
      "summary_pt": "Painel self-hosted para servidores Plex, com widgets de arrastar e soltar. Combina métricas de streaming do Tautulli, gestão de pedidos do Jellyseerr e estatísticas da biblioteca Plex em uma interface; a rotação automática de coleções troca as coleções da tela inicial por estratégias ponderadas ou LRU, e ferramentas de limpeza corrigem datas de adição quebradas e marcam itens não assistidos para zerar o 'continuar assistindo'.",
-     "verify": true,
-     "verify_note": "'Tuli' e 'Jell Seere' deturpados (prováveis Tautulli e Jellyseerr)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1ff5578472b5): nome confirmado no README; app self-hosted para Plex com painel de widgets de arrastar e soltar para Tautulli, Seerr e estatísticas da biblioteca."
     },
     {
      "n": 20,
      "name": "Doppelganger",
      "timestamp": "08:14",
      "github_url": "https://github.com/mnemosyne-artificial-intelligence/doppelganger",
-     "summary_pt": "Plataforma self-hosted de automação de navegador construída sobre Playwright, com editor de blocos de arrastar e soltar para cliques, digitação, esperas, passagens de mouse e execução de JavaScript. Oferece rotação de proxy com HTTP e SOCKS, troca automática de IP por tarefa e importação de listas de proxies em um clique; captura telas e gravações automaticamente e guarda cookies, com aba para visualizar ou baixar recursos.",
-     "verify": true,
-     "verify_note": "'weights' deturpado (provável waits)."
+     "summary_pt": "Plataforma auto-hospedada de automação de navegador construída sobre Playwright, com editor visual de tarefas para cliques, digitação, esperas e execução de JavaScript. Executa tarefas por agendamento ou via API e permite revisar resultados, capturas de tela e gravações nas execuções.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 11bb5d3e9cfa): O repositório chama-se doppelganger, mas o README apresenta o projeto como Figranium Browsers ('Build browser automation Tasks visually. Run them on a schedule or through the API'), com editor visual de tarefas sobre Playwright e revisão de capturas e gravações. Correção: rotação de proxy com HTTP/SOCKS, troca automática de IP por tarefa e importação de listas de proxies não constam no README e foram removidos do resumo."
     },
     {
      "n": 21,
@@ -939,17 +867,15 @@
      "timestamp": "09:02",
      "github_url": "https://github.com/value1338/selfhost-roi-calculator",
      "summary_pt": "Um único arquivo HTML que calcula se o self-hosting economiza dinheiro em comparação com serviços de streaming. Basta informar custos de NAS e discos, consumo mensal de energia em watts vezes o preço do kWh, custos de VPS, VPN e outros, e as assinaturas que seriam canceladas; mostra a diferença mensal e o tempo de retorno do investimento em meses ou anos, com serviços personalizados.",
-     "verify": true,
-     "verify_note": "'USET' deturpado na lista de custos."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 99ac92008933): nome confirmado no README ('A standalone HTML/JS calculator...'); calcula o ponto de equilíbrio entre custos do servidor caseiro (hardware, energia, VPS, VPN) e assinaturas canceladas."
     },
     {
      "n": 23,
      "name": "nutalert",
      "timestamp": "09:26",
      "github_url": "https://github.com/rmfatemi/nutalert",
-     "summary_pt": "Sistema self-hosted de monitoramento para o Network UPS Tools (NUT). Conecta-se ao servidor NUT, detecta dispositivos UPS automaticamente na primeira execução e gera a configuração padrão; visualiza em tempo real nível de bateria, carga, autonomia e tensão de entrada na porta 8087, com alertas personalizáveis e notificações para Discord, Slack, e-mail, Telegram ou mais de 80 serviços via Apprise.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'New Alert'; 'a prize' deturpado (provável Apprise)."
+     "summary_pt": "Sistema self-hosted de monitoramento para o Network UPS Tools (NUT). Conecta-se ao servidor NUT, detecta dispositivos UPS automaticamente na primeira execução e gera a configuração padrão; visualiza em tempo real nível de bateria, carga, autonomia e tensão de entrada na porta 8087, com alertas personalizáveis e notificações para dezenas de destinos, como Discord, Slack, Telegram e e-mail, via Apprise.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 0ad51dce4c50): README confirma detecção automática de UPS na primeira execução, porta 8087, alertas configuráveis e 'dozens of notification destinations' (Discord, Slack, Telegram, e-mail e outros via Apprise). Correção: 'mais de 80 serviços via Apprise' não consta no README."
     },
     {
      "n": 24,
@@ -958,7 +884,7 @@
      "github_url": "https://github.com/ponzischeme89/faveswitch",
      "summary_pt": "Gerenciador self-hosted de favoritos para Plex, Jellyfin, Emby, Stremio e Audiobookshelf. Troca entre qualquer usuário dos servidores em uma só interface e adiciona ou remove favoritos instantaneamente; o painel mostra totais de favoritos por usuário e tipo de mídia, com busca unificada e cache para sugestões rápidas; roda em um contêiner Docker na porta 5050.",
      "verify": true,
-     "verify_note": "'MBI' e 'Streo' deturpados (prováveis Emby e Stremio)."
+     "verify_note": "Repositório indisponível em 2026-12-09 (404 na API do GitHub; o possível sucessor favarr também retorna 404). Não foi possível verificar o README."
     },
     {
      "n": 25,
@@ -966,8 +892,7 @@
      "timestamp": "10:21",
      "github_url": "https://github.com/bradgroux/veritas-kanban",
      "summary_pt": "Quadro kanban leve em que as tarefas são arquivos Markdown simples. Traz API REST completa para integração com agentes, com serviço de agente embutido usando orquestração OpenClaw: ao clicar em 'iniciar agente' numa tarefa de código, o servidor escreve numa fila, o agente pega o trabalho, atualiza o status, registra o tempo, commita o código e chama o endpoint de conclusão ao terminar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Veraritoss canban'; trecho vaza para o projeto seguinte ('PAM is a')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 26df85dfe3fd): nome confirmado no README; quadro kanban com tarefas em arquivos Markdown, API REST e camadas opcionais de OpenClaw e MCP."
     },
     {
      "n": 26,
@@ -975,8 +900,7 @@
      "timestamp": "10:44",
      "github_url": "https://github.com/eduardofuncao/pam",
      "summary_pt": "Ferramenta de linha de comando para salvar e executar consultas SQL, construída com Bubble Tea. Guarda consultas com tags e descrições e as executa em PostgreSQL, MySQL, SQLite, SQL Server ou Oracle; armazenamento baseado em arquivos, sem banco externo, em um único binário Go multiplataforma, instalável com go install ou via flake Nix.",
-     "verify": true,
-     "verify_note": "'bubble t2i', 'postgrql', 'GP' e 'Nyx' deturpados (prováveis Bubble Tea, PostgreSQL, Go e Nix)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 11a33e2ac630): nome confirmado no README; CLI em Go com Bubble Tea para gerenciar e executar consultas SQL em vários bancos."
     },
     {
      "n": 27,
@@ -984,17 +908,15 @@
      "timestamp": "11:08",
      "github_url": "https://github.com/kyonew/dvinyl",
      "summary_pt": "Gerenciador self-hosted de coleções de vinil, CD e cassete, com integração à API do Discogs. Adiciona itens escaneando códigos de barras ou informando IDs de lançamento, com metadados e estimativas de mercado; biblioteca unificada para todos os formatos, sistema de lista de desejos e autenticação para compartilhar a coleção com amigos; localizado em inglês e francês, com modos claro e escuro otimizados para celular.",
-     "verify": true,
-     "verify_note": "'Discog's' deturpado (provável Discogs); trecho vaza para o projeto seguinte ('Neatmail is an AI')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit eca8e99908bd): nome confirmado no README; gerenciador self-hosted de coleções físicas com integração ao Discogs, lista de desejos e modos claro/escuro."
     },
     {
      "n": 28,
      "name": "NeatMail",
      "timestamp": "11:32",
      "github_url": "https://github.com/lakshay1509/neatmail",
-     "summary_pt": "Organizador de e-mail com IA que observa o Gmail em tempo real via webhooks Pub/Sub, classifica os e-mails com GPT-4 ao chegarem e aplica rótulos na interface do Gmail. As categorias predefinidas incluem ação necessária, resposta pendente, alertas automatizados, discussão e marketing; permite criar rótulos personalizados com cores próprias, com limite de 95% de confiança — só rotula quando a IA está confiante.",
-     "verify": true,
-     "verify_note": "Início do trecho vazou para o projeto anterior; '95% de confiança' é afirmação do vídeo, não verificada."
+     "summary_pt": "Assistente de e-mail com IA para Gmail e Outlook que acompanha cada promessa feita e recebida: arquiva os compromissos com prazo em um marcador 'Follow up', redige o e-mail de entrega antes do prazo e o lembrete quando a promessa de outra pessoa vence. Classifica e rotula automaticamente com OpenAI e observa o Gmail em tempo real via webhooks Pub/Sub.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 4d7c1edf6f49): README descreve rastreamento de promessas com prazos, marcador 'Follow up', rascunhos automáticos, classificação por IA (OpenAI/Azure OpenAI) e webhooks Pub/Sub do Gmail. Correção: as categorias predefinidas (ação necessária, resposta pendente etc.) e o limite de 95% de confiança não constam no README e foram removidos do resumo."
     },
     {
      "n": 29,
@@ -1002,8 +924,7 @@
      "timestamp": "11:59",
      "github_url": "https://github.com/xprivo/ai-chat",
      "summary_pt": "Aplicativo open-source de chat com IA que guarda conversas no armazenamento local do navegador, sem registro e sem conta. Pode ser auto-hospedado ou usado na versão hospedada em xprivo.com, com modelos Mistral 3 e DeepSeek V3.2 hospedados na UE e garantia de zero retenção de dados; aceita chaves próprias de OpenAI ou Anthropic, ou conexão com Ollama para operação offline.",
-     "verify": true,
-     "verify_note": "'DeepSseecv3.2' e 'Lama' deturpados (prováveis DeepSeek V3.2 e Ollama)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1a2b09c16539): nome confirmado no README; chat de IA open-source com dados locais no navegador, modelos Mistral 3 e DeepSeek V3.2 hospedados na UE e conexão com Ollama."
     },
     {
      "n": 30,
@@ -1011,8 +932,7 @@
      "timestamp": "12:25",
      "github_url": "https://github.com/techfort/cronpulse-community",
      "summary_pt": "Serviço self-hosted de monitoramento para tarefas agendadas: os jobs enviam pings de início e de sucesso, e se o sinal esperado não chegar, chegam alertas instantâneos por webhook para Slack, Discord, PagerDuty ou e-mail opcional. Usa banco SQLite com persistência em volume, API REST completa com documentação e interface web na porta 8000, com segurança empresarial incluindo JWT, HTTPS via proxy reverso e restrição de CORS.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Kron pulse'; 'course restriction' deturpado (provável CORS)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8f28a4fcaab4): nome confirmado no README; monitoramento self-hosted de jobs com alertas por webhook (Slack, Discord, PagerDuty), SQLite, JWT, CORS e interface web na porta 8000."
     }
    ]
   },
@@ -1032,8 +952,7 @@
      "timestamp": "00:09",
      "github_url": "https://github.com/ridafkih/keeper.sh",
      "summary_pt": "Ferramenta self-hosted de sincronização que une três calendários separados — Google, Outlook e iCloud — para acabar com reservas duplicadas, mantendo a disponibilidade precisa em todos os lugares. Também é distribuída como servidor MCP, para que agentes de IA locais leiam e gerenciem a agenda diretamente.",
-     "verify": true,
-     "verify_note": "Trecho truncado no fim ('It also ships as an')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a8fdf2f9fd0a): nome confirmado no README; sincronização de calendários Google, Outlook e iCloud, com servidor MCP para agentes de IA."
     },
     {
      "n": 2,
@@ -1041,17 +960,15 @@
      "timestamp": "00:31",
      "github_url": "https://github.com/grimmory-tools/grimmory",
      "summary_pt": "Gerenciador self-hosted de biblioteca para ePubs, PDFs e quadrinhos, incluindo formatos CBZ e CBR. Traz leitor embutido no navegador, busca automática de metadados e sincronização do progresso de leitura direto para e-readers Kobo e apps compatíveis com OPDS; a biblioteca digital inteira em um só lugar, sem conta na Amazon.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Grimoire'; início do trecho pertence ao projeto anterior (servidor MCP do Keeper)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 39b1dd471d1c): nome confirmado no README; biblioteca digital self-hosted para ePubs, PDFs e quadrinhos (CBZ/CBR), com leitor embutido e sincronização com Kobo e apps OPDS."
     },
     {
      "n": 3,
      "name": "MiniStack",
      "timestamp": "00:59",
      "github_url": "https://github.com/nahuel990/ministack",
-     "summary_pt": "Substituto gratuito do LocalStack, que emula 20 serviços AWS em um único contêiner Docker — mas, em vez de simular respostas de API, sobe bancos Postgres e instâncias Redis reais e executa SQL via DuckDB. Usa 30 MB de RAM, inicia em menos de 2 segundos, e basta apontar o código existente para a porta 4566, sem mudar mais nada.",
-     "verify": true,
-     "verify_note": "'Local Stack' deturpado (provável LocalStack); '30 MB de RAM' e 'menos de 2 segundos' são afirmações do vídeo, não verificadas."
+     "summary_pt": "Substituto gratuito do LocalStack, que emula mais de 60 serviços AWS em um único contêiner Docker — mas, em vez de simular respostas de API, sobe bancos Postgres e instâncias Redis reais e executa SQL via DuckDB. Usa 30 MB de RAM, inicia em menos de 2 segundos, e basta apontar o código existente para a porta 4566, sem mudar mais nada.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8a72360695bf): README confirma '60+ AWS services emulated on a single port (4566)', '~30MB RAM at idle' e 'Fast startup — under 2 seconds', com Postgres/Redis reais e SQL via DuckDB. Correção: '20 serviços' virou 'mais de 60 serviços'."
     },
     {
      "n": 4,
@@ -1059,8 +976,7 @@
      "timestamp": "01:28",
      "github_url": "https://github.com/sync-in/server",
      "summary_pt": "Alternativa self-hosted ao Google Drive e Dropbox, implantada na própria infraestrutura. Oferece armazenamento e sincronização de arquivos, colaboração em equipe, controles de acesso detalhados, suporte multiusuário e interface moderna, com propriedade total dos dados.",
-     "verify": true,
-     "verify_note": "Início do trecho pertence ao projeto anterior; nome ouvido como 'Sync and Server'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 55da63aafdcc): nome confirmado no README; plataforma self-hosted de arquivos, sincronização e colaboração em equipe."
     },
     {
      "n": 5,
@@ -1068,8 +984,7 @@
      "timestamp": "01:53",
      "github_url": "https://github.com/katspaugh/ichinichi",
      "summary_pt": "Aplicativo de notas que dá uma nota por dia: quando o dia termina, a nota é trancada para sempre, sem voltar para limpar, reformular ou duvidar. Tudo é armazenado localmente com criptografia AES-GCM, sem pastas, tags ou sistema de organização para procrastinar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ichi Nichi' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b0a74bec462e): nome confirmado no README; app minimalista de notas diárias com criptografia AES-GCM de ponta a ponta e dias passados trancados ('Read-Only Past')."
     },
     {
      "n": 6,
@@ -1084,8 +999,7 @@
      "timestamp": "02:40",
      "github_url": "https://github.com/caronc/apprise",
      "summary_pt": "Biblioteca única que substitui as várias APIs de notificação dos serviços self-hosted. Uma linha de código ou um simples webhook envia alertas para Discord, Slack, Telegram, SMS e mais de 80 outras plataformas ao mesmo tempo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Aprize' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit ca19ba3499e3): nome confirmado no README; biblioteca de notificações — a tabela de serviços do README lista 209 serviços suportados, confirmando 'mais de 80 plataformas'."
     },
     {
      "n": 8,
@@ -1107,8 +1021,7 @@
      "timestamp": "03:51",
      "github_url": "https://github.com/0pandadev/ziit",
      "summary_pt": "Alternativa self-hosted ao WakaTime para acompanhar hábitos de programação sem entregar dados pessoais a terceiros. Instala-se a extensão de VS Code ou JetBrains e ela registra linguagens, editores, branches e horas de código silenciosamente; o painel de análises roda no próprio servidor.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'ZT' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 06ea334c30ae): nome confirmado no README; alternativa self-hosted ao WakaTime, com extensões de VS Code/JetBrains e painel de estatísticas."
     },
     {
      "n": 11,
@@ -1130,8 +1043,7 @@
      "timestamp": "05:05",
      "github_url": "https://github.com/iflytek/skillhub",
      "summary_pt": "Registro self-hosted de skills de agentes, da iFlytek, para gerenciar habilidades e ferramentas personalizadas em vários agentes de IA com um registro central. Permite publicar, versionar e compartilhar skills reutilizáveis na organização, como pacotes ou imagens de contêiner, com controle de acesso por função e implantação on-premise com Docker.",
-     "verify": true,
-     "verify_note": "'My Fly Tech' deturpado (provável iFlytek)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a19e8f42a6c7): nome confirmado no README; registro self-hosted de skills de agentes da iFlytek, com publicação, versionamento e controle de acesso por função."
     },
     {
      "n": 14,
@@ -1146,17 +1058,15 @@
      "timestamp": "05:57",
      "github_url": "https://github.com/vercel-labs/openreview",
      "summary_pt": "Ferramenta self-hosted de revisão de código por IA, do Vercel Labs, para equipes que não querem enviar o código-fonte a servidores de terceiros. Instala-se na própria infraestrutura, conecta-se como um aplicativo privado do GitHub e revisa pull requests automaticamente, detecta bugs e commita correções de formatação direto no branch.",
-     "verify": true,
-     "verify_note": "'Versa Labs' deturpado (provável Vercel Labs)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 6b3e99f30117): nome confirmado no README; bot open-source e self-hosted de revisão de código por IA do Vercel Labs, com GitHub App e Claude."
     },
     {
      "n": 16,
      "name": "Rudel",
      "timestamp": "06:21",
      "github_url": "https://github.com/obsessiondb/rudel",
-     "summary_pt": "Ferramenta que se conecta ao terminal, envia transcrições para um banco ClickHouse local e gera painéis que acompanham uso de tokens, duração de sessões e custos exatos por modelo. Auto-hospedada e local, responde finalmente para onde estão indo todos os tokens.",
-     "verify": true,
-     "verify_note": "'cloud code' deturpado (provável Claude Code)."
+     "summary_pt": "Aplicativo local para acompanhar sessões de Claude Code, Codex e Gemini: importa as sessões existentes e mostra o que encheu a janela de contexto, onde os agentes travaram, quanto custaram e quanto tempo duraram, com pilha local embutida (ClickHouse e Postgres), sem conta, sem Docker e sem nada sair da máquina.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fa78567f67a3): O repositório chama-se rudel, mas o README apresenta o projeto como Opaline, app local para sessões de Claude Code, Codex e Gemini, com pilha local embutida (ClickHouse e Postgres) e painéis de uso de tokens, duração e custo. Correção: a descrição antiga (conectar ao terminal e enviar transcrições) não corresponde ao README atual."
     },
     {
      "n": 17,
@@ -1178,8 +1088,7 @@
      "timestamp": "07:41",
      "github_url": "https://github.com/secops-7/mikrodash",
      "summary_pt": "Painel web self-hosted que substitui a interface WinBox do MikroTik, com a mesma aparência há anos, por gráficos em tempo real de banda, carga de CPU e conexões de clientes ativas. Mesmo roteador, visibilidade bem melhor do que ele realmente faz.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Micro Dash' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8da2a662910f): nome confirmado no README; painel web self-hosted para MikroTik RouterOS v7, com gráficos em tempo real de banda, CPU e clientes."
     },
     {
      "n": 20,
@@ -1207,9 +1116,8 @@
      "name": "malhaus",
      "timestamp": "09:25",
      "github_url": "https://github.com/toorandom/malhaus",
-     "summary_pt": "Rastreador self-hosted de anime e mangá, com interface web moderna à altura das alternativas em nuvem. Mantém histórico de assistidos, avaliações e progresso de leitura no próprio hardware, sem depender de um serviço de terceiros que pode sair do ar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Mal House' na transcrição."
+     "summary_pt": "Plataforma self-hosted de triagem estática de malware com LLMs: envia-se um arquivo suspeito ou uma URL e o malhaus passa por ferramentas de análise estática (radare2, strings, FLOSS, objdump, pefile, oletools, binwalk, exiftool e Ghidra opcional) e alimenta os resultados a um LLM para gerar um relatório de triagem.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit feb3abd067f3): README: 'Self-hosted malware static triage platform powered by LLMs'. Correção: o resumo anterior (rastreador de anime e mangá) não corresponde ao projeto; resumo reescrito conforme o README."
     },
     {
      "n": 24,
@@ -1217,8 +1125,7 @@
      "timestamp": "09:49",
      "github_url": "https://github.com/openphotos-ca/openphotos",
      "summary_pt": "Solução de fotos no estilo Google Fotos, rodando no próprio NAS. Gera miniaturas rapidamente, organiza por data e álbum, e nenhum servidor corporativo escaneia as fotos da família para segmentação de anúncios.",
-     "verify": true,
-     "verify_note": "Início do trecho truncado/vazado (frase começa no meio: 'Google running on your own NAS')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit d4fcedcce998): nome confirmado no README; plataforma self-hosted de fotos com álbuns trancados (E2EE), álbuns aninhados e descoberta por IA."
     },
     {
      "n": 25,
@@ -1240,8 +1147,7 @@
      "timestamp": "11:01",
      "github_url": "https://github.com/adiiverma40/tunelog",
      "summary_pt": "Traz a ideia do motor de recomendação do Spotify para a biblioteca de música auto-hospedada: monitora o que o usuário repete e o que pula, constrói um perfil de gosto ao longo do tempo e gera recomendações da própria coleção, sem avaliações manuais e sem dados saindo da máquina.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Tunelogue' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c87bd4da8f45): nome confirmado no README; sistema self-hosted de recomendação musical para Navidrome, que aprende com repetições, pulos e reproduções parciais."
     },
     {
      "n": 28,
@@ -1256,8 +1162,7 @@
      "timestamp": "11:49",
      "github_url": "https://github.com/aha-hyeong/kumiho",
      "summary_pt": "Leitor self-hosted de quadrinhos, mangás, webtoons e ebooks, com suporte a CBZ, EPUB e PDF. Lê direto da estrutura de pastas existente, sem varreduras de banco de dados, o que torna a configuração quase instantânea; o destaque é o suporte a áudio — solte um MP3 na pasta de um quadrinho e ele toca como música de fundo durante a leitura.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Kumiko' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 07b8e902ac4d): nome confirmado no README; servidor web self-hosted de mídia para quadrinhos e e-books (CBZ, EPUB, PDF), com leitura direto da estrutura de pastas e áudio de fundo (BGM) com MP3."
     },
     {
      "n": 30,
@@ -1265,8 +1170,7 @@
      "timestamp": "12:13",
      "github_url": "https://github.com/tiehfood/xpferd",
      "summary_pt": "Aplicativo web self-hosted com editor de PDF WYSIWYG que gera faturas conforme os padrões alemães XRechnung e ZUGFeRD, incluindo os arquivos XML embutidos exigidos por lei. Suporte a fontes personalizadas, implantação via Docker e sem assinatura mensal.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'XPfered' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 52c6ff34cd85): nome confirmado no README; app web self-hosted com editor WYSIWYG de PDF para faturas XRechnung e ZUGFeRD."
     },
     {
      "n": 31,
@@ -1281,8 +1185,7 @@
      "timestamp": "13:02",
      "github_url": "https://github.com/vitosicz/heorot",
      "summary_pt": "Cliente Matrix no estilo Discord, com canais de voz drop-in alimentados por LiveKit. A mesma experiência de entrar em um canal de voz do Discord, rodando inteiramente no próprio servidor Matrix — para quem está migrando uma comunidade do Discord para infraestrutura própria, fecha a lacuna de experiência que costuma dificultar a migração.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Hayrot' na transcrição."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 689bbedd35d0): nome confirmado no README; cliente Matrix auto-hospedado com cara de Discord, espaços e canais, e voz via LiveKit."
     }
    ]
   },
@@ -1309,8 +1212,7 @@
      "timestamp": "00:40",
      "github_url": "https://github.com/freika/dawarich",
      "summary_pt": "Alternativa auto-hospedada ao histórico de localização do Google Maps, após o fim do painel web do Timeline. Importa o arquivo do Google Takeout e plota todo o histórico de localização em um mapa interativo privado; também importa Strava e GPX e registra a localização contínua pelo OwnTracks no celular.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Duwarich'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 38f70a47a434): nome confirmado no README; substituto self-hosted do Google Timeline, com importação do Google Takeout, Strava, GPX e OwnTracks."
     },
     {
      "n": 3,
@@ -1324,9 +1226,8 @@
      "name": "Stirling Image",
      "timestamp": "01:36",
      "github_url": "https://github.com/stirling-image/stirling-image",
-     "summary_pt": "Alternativa auto-hospedada para conversão de imagens, no espírito do Stirling-PDF, reunindo mais de 30 ferramentas em um único contêiner Docker, como conversão de formato, redimensionamento e junção de imagens. Inclui modelos locais de IA para remoção de fundo, upscale com Real-ESRGAN, OCR com PaddleOCR e redimensionamento com seam carving.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Asheem is Sterling PDF'); contagem de ferramentas (30+) não verificada."
+     "summary_pt": "Caixa de ferramentas self-hosted gratuita para imagens, vídeos, áudio e PDFs, com mais de 200 ferramentas em um único contêiner Docker, como conversão de formato, redimensionamento e junção de imagens. Roda na própria máquina ou servidor, sem enviar arquivos para terceiros.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 208dff4702d2): O repositório chama-se stirling-image, mas o README apresenta o projeto como SnapOtter, 'a free, self-hosted toolbox for images, videos, audio, and PDFs' com '200+ tools'. Correção: 'mais de 30 ferramentas' virou 'mais de 200 ferramentas'; remoção de fundo com IA, upscale Real-ESRGAN, OCR PaddleOCR e seam carving não constam no README e foram removidos do resumo."
     },
     {
      "n": 5,
@@ -1334,17 +1235,15 @@
      "timestamp": "02:00",
      "github_url": "https://github.com/xaspx/hermes-control-interface",
      "summary_pt": "Painel web auto-hospedado para o agente de IA auto-evolutivo Hermes, da Nous Research. Oferece terminal no navegador para conversar, explorador de arquivos do workspace, visão de sessões, gestão de tarefas agendadas (cron), análise de tokens em tempo real, métricas do sistema e administração de múltiplos agentes.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Hermes by now research', provavelmente 'Nous Research')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 92c1f11f98df): nome confirmado no README; painel web self-hosted para o agente Hermes da Nous Research, com chat, terminais, arquivos, cron e análise de tokens."
     },
     {
      "n": 6,
      "name": "paper-console",
      "timestamp": "02:22",
      "github_url": "https://github.com/travmiller/paper-console",
-     "summary_pt": "Aparelho auto-hospedado e offline de impressão térmica: girando um botão físico e apertando um botão, imprime notícias, clima, feeds RSS, agenda, e-mails e estatísticas do sistema em papel térmico. Roda em Raspberry Pi com impressora de recibo de 58 mm, tem 16 módulos distribuíveis em oito canais e até jogos offline como Sudoku e labirintos.",
-     "verify": true,
-     "verify_note": "Contagem de módulos (16) e canais (8) não verificada."
+     "summary_pt": "Aparelho auto-hospedado e offline de impressão térmica: girando um botão físico e apertando um botão, imprime notícias, clima, feeds RSS, agenda, e-mails e estatísticas do sistema em papel térmico. Roda em Raspberry Pi com impressora de recibo de 58 mm, tem 18 módulos distribuíveis em oito canais e até jogos offline como Sudoku e labirintos.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 371f90a0184f): README confirma '8 Channel Positions' (canais 1–8) e lista 18 módulos (News API, RSS, Weather, Email, Sudoku, Maze, Adventure, Astronomy, Calendar, Webhook, Print Endpoint, QR Code, Text/Note, Quotes, Journal Prompt, History, System Monitor, Word of the Day). Correção: '16 módulos' virou '18 módulos'."
     },
     {
      "n": 7,
@@ -1359,8 +1258,7 @@
      "timestamp": "03:14",
      "github_url": "https://github.com/whwangovo/pyre-code",
      "summary_pt": "Plataforma auto-hospedada com 68 problemas práticos de implementação, de normalização de camada do zero até flash attention, RLHF, flow matching e decodificação especulativa. O usuário lê o artigo, escreve o código em Python no navegador e o backend local em FastAPI avalia contra uma suíte oculta de testes PyTorch, sem nuvem, conta ou GPU.",
-     "verify": true,
-     "verify_note": "Quantidade de problemas (68) não verificada."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 73804b1bc049): nome confirmado no README; '68 problems covering Transformers, vLLM, TRL, diffusion models, and more', com avaliação local em FastAPI/PyTorch."
     },
     {
      "n": 9,
@@ -1383,7 +1281,7 @@
      "github_url": "https://github.com/gitroomhq/postiz-app",
      "summary_pt": "Alternativa auto-hospedada a Buffer e Hypefury para gestão de redes sociais, com mais de 28 canais suportados, incluindo X, LinkedIn, Instagram, TikTok, Reddit, Bluesky, Discord, Mastodon e WordPress. Traz editor rich text, publicação cruzada, IA embutida com geração de vídeo e slides, horários otimizados e nós dedicados para n8n.",
      "verify": true,
-     "verify_note": "Quantidade de canais suportados (28+) não verificada."
+     "verify_note": "README exibe 14 redes sociais (Instagram, YouTube, LinkedIn, Reddit, TikTok, Facebook, Pinterest, Threads, X, Slack, Discord, Mastodon, Bluesky, Dribbble) e não traz contagem de canais nem WordPress — 'mais de 28 canais' segue como afirmação do vídeo (verificado em 2026-12-09, README commit 1b21e0a0d886)."
     },
     {
      "n": 12,
@@ -1391,8 +1289,7 @@
      "timestamp": "04:59",
      "github_url": "https://github.com/sapphosys/chiri",
      "summary_pt": "Gerenciador de tarefas multiplataforma para desktop, em Tauri, com compatibilidade nativa com CalDAV. Sincroniza com Nextcloud, Radicale e Baikal, além de funcionar com Apple Reminders e tasks.org; tem subtarefas, acompanhamento de progresso, rotinas repetidas e tags, com os dados 100% na própria infraestrutura.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Cheery'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 057179340115): nome confirmado no README; app multiplataforma de tarefas com CalDAV, sincronizando com Nextcloud, Radicale e Baikal."
     },
     {
      "n": 13,
@@ -1442,8 +1339,7 @@
      "timestamp": "07:53",
      "github_url": "https://github.com/unslothai/unsloth",
      "summary_pt": "Biblioteca para fine-tuning local de LLMs que reduz o tempo de treino e o consumo de VRAM com kernels Triton personalizados e otimizações matemáticas. O novo Unsloth Studio adiciona interface web para treinar e rodar modelos como Qwen, DeepSeek e Gemma sem usar a linha de comando.",
-     "verify": true,
-     "verify_note": "Números de desempenho (tempo de treino pela metade, até 70% menos VRAM) não verificados de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1399db902055): nome confirmado no README; 'Train LLMs... 2× faster with 70% less VRAM', com Unsloth Studio para treinar e rodar modelos sem linha de comando."
     },
     {
      "n": 20,
@@ -1458,17 +1354,15 @@
      "timestamp": "08:42",
      "github_url": "https://github.com/dispatcharr/dispatcharr",
      "summary_pt": "Proxy IPTV e gerenciador de streams de código aberto, no estilo da família *arr. Recebe playlists M3U, filtra milhares de canais, associa guias EPG automaticamente e define permissões por usuário; emula um sintonizador HDHomeRun, para que Plex, Emby e Jellyfin o descubram como fonte de TV ao vivo com gravação DVR.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Dispatch are'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 19083df929ae): nome confirmado no README; gerenciador de IPTV com M3U, EPG, permissões por usuário e emulação de HDHomeRun."
     },
     {
      "n": 22,
      "name": "Conduit",
      "timestamp": "09:09",
      "github_url": "https://github.com/cogwheel0/conduit",
-     "summary_pt": "Aplicativo nativo para iOS e Android feito para o backend auto-hospedado do Open WebUI. Oferece streaming em tempo real via WebSocket, renderização de Markdown com destaque de sintaxe, diagramas Mermaid e LaTeX, com destaque para o modo de chamada de voz que usa o CallKit nativo do iOS.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Depot OS integration')."
+     "summary_pt": "Aplicativo nativo para iOS e Android feito para o backend auto-hospedado do Open WebUI. Oferece streaming em tempo real via WebSocket, renderização de Markdown com destaque de sintaxe, diagramas Mermaid e LaTeX.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 6b7b9797ee67): README confirma cliente nativo iOS/Android para Open WebUI, streaming token a token via WebSocket, Mermaid e LaTeX. Correção: o modo de chamada de voz com CallKit nativo do iOS não consta no README e foi removido do resumo."
     },
     {
      "n": 23,
@@ -1484,16 +1378,15 @@
      "github_url": "https://github.com/agentsmesh/agentsmesh",
      "summary_pt": "Centro de comando para frotas de agentes de IA de codificação. Cria pods de agentes por um console web, cada um com sua própria árvore Git e sandbox isolados, distribui tarefas por um quadro Kanban e acompanha o trabalho em paralelo, com troca de mensagens e contexto compartilhado entre agentes.",
      "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Agent Smash'."
+     "verify_note": "Repositório removido do GitHub (404 sem redirecionamento em 2026-12-09; o projeto AgentsMesh/AgentsMesh foi removido por volta de 2026-10-29). Não foi possível verificar o README."
     },
     {
      "n": 25,
      "name": "scrumboy",
      "timestamp": "10:23",
      "github_url": "https://github.com/markrai/scrumboy",
-     "summary_pt": "Alternativa auto-hospedada ao Jira, pensada para a era dos agentes de codificação, com quadros Kanban, sprints, story points e painéis em tempo real em um único binário Go estático. Implanta com Docker em segundos, sem arquivos de configuração complexos, e agentes como o Claude Code podem ler tickets e criar relatórios de bug automaticamente.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('single static leg', provavelmente 'single static Go binary')."
+     "summary_pt": "Alternativa auto-hospedada ao Jira, pensada para a era dos agentes de codificação, com quadros Kanban, sprints, story points e painéis em tempo real. Implanta com Docker em segundos, sem arquivos de configuração complexos, e agentes como o Claude Code podem ler tickets e criar relatórios de bug automaticamente.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 35847616324f): README confirma Kanban, sprints, story points, implantação via imagem Docker oficial e integração MCP com Claude Code/Cursor. Correção: 'único binário Go estático' não consta no README e foi removido do resumo."
     },
     {
      "n": 26,
@@ -1521,9 +1414,8 @@
      "name": "Feishin",
      "timestamp": "12:09",
      "github_url": "https://github.com/jeffvli/feishin",
-     "summary_pt": "Player de música desktop moderno e multiplataforma, reescrita completa do Sonixd, para quem usa Navidrome ou Jellyfin. Tem backends MPV e web player, letras sincronizadas, edição inteligente de playlists, scrobbling e um visualizador de áudio estilo MilkDrop em tempo real.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Fiery Lion'."
+     "summary_pt": "Player de música desktop moderno e multiplataforma, reescrita completa do Sonixd, para quem usa Navidrome ou Jellyfin. Tem backends MPV e web player, letras sincronizadas, edição inteligente de playlists e scrobbling.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e50b9407f585): README confirma reescrita do Sonixd, backends MPV e web player, letras sincronizadas e scrobbling. Correção: o visualizador de áudio estilo MilkDrop não consta no README e foi removido do resumo."
     },
     {
      "n": 30,
@@ -1531,8 +1423,7 @@
      "timestamp": "12:37",
      "github_url": "https://github.com/terry90/soulbeet",
      "summary_pt": "Pipeline automatizado que conecta o Soulseek à biblioteca de mídia: analisa o histórico do Last.fm para recomendar músicas, dispara downloads pelo backend do Soulseek e depois marca e organiza tudo com o Beets. Descoberta, download e arquivamento sem trabalho manual.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Soulseek bridges Soulseek', provavelmente 'Soulbeet bridges Soulseek')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 37bfc9da10d8): nome confirmado no README; pipeline que conecta Soulseek (via slskd) ao Last.fm e ao Beets para descoberta, download e organização."
     },
     {
      "n": 31,
@@ -1547,8 +1438,7 @@
      "timestamp": "13:28",
      "github_url": "https://github.com/papra-hq/papra",
      "summary_pt": "Plataforma auto-hospedada de gestão de documentos com sistema estritamente baseado em tags. Regras personalizadas categorizam arquivos automaticamente pelo texto extraído dos documentos, e a ingestão por e-mail permite encaminhar faturas para um endereço próprio, com OCR e arquivamento automático.",
-     "verify": true,
-     "verify_note": "Trecho possivelmente deturpado no início ('Paperless self-hosted...')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 457c887326a5): nome confirmado no README; gestão de documentos com tags, regras de categorização automática, ingestão por e-mail e extração de conteúdo."
     },
     {
      "n": 33,
@@ -1556,8 +1446,7 @@
      "timestamp": "13:52",
      "github_url": "https://github.com/pouzor/homelable",
      "summary_pt": "Documentação automática da rede doméstica: escaneia a rede, identifica máquinas e portas abertas e gera um mapa interativo do homelab. Opcionalmente expõe um servidor MCP para que agentes de IA consultem a topologia da rede em tempo real.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Home label'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 4ede7d9c89f4): nome confirmado no README; visualização self-hosted de infraestrutura com varredura de rede, identificação de máquinas e servidor MCP opcional."
     },
     {
      "n": 34,
@@ -1605,8 +1494,7 @@
      "timestamp": "01:37",
      "github_url": "https://github.com/vavallee/bindery",
      "summary_pt": "Substituto limpo do Readarr, construído do zero em Go com frontend React 19, após o projeto original ter sido arquivado e seu backend de metadados sair do ar. Resolve o problema de metadados usando apenas APIs públicas documentadas, sem web scraping; monitora autores, acompanha lançamentos em calendário e organiza a biblioteca.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Read Air', 'Binary' — provavelmente 'Readarr' e 'Bindery')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 657c4164a57d): nome confirmado no README; substituto do Readarr (aposentado em junho de 2025) construído em Go, com metadados só de APIs públicas documentadas, monitoramento de autores e calendário de lançamentos."
     },
     {
      "n": 5,
@@ -1614,8 +1502,7 @@
      "timestamp": "02:03",
      "github_url": "https://github.com/zoriya/kyoo",
      "summary_pt": "Servidor de mídia que dispensa a renomeação meticulosa de arquivos e as pastas rígidas exigidas por Plex e Jellyfin. Aponta-se para o diretório de downloads e o mecanismo de varredura identifica o conteúdo, mesmo com nomes de arquivos complexos de anime e séries; usa arquitetura multi-contêiner com transcodificação distribuída.",
-     "verify": true,
-     "verify_note": "Transcrição menciona 'Kavita', divergente do projeto kyoo."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f06054a2c752): nome confirmado no README; servidor de mídia self-hosted alternativo a Plex e Jellyfin, sem exigir estrutura de pastas nem renomeação, com transcodificação distribuída."
     },
     {
      "n": 6,
@@ -1630,17 +1517,15 @@
      "timestamp": "02:52",
      "github_url": "https://github.com/budgetbee/budgetbee",
      "summary_pt": "Alternativa auto-hospedada para finanças pessoais, em um único contêiner Docker, com 100% de propriedade dos dados. Tem frontend em React e Tailwind, controle de despesas, orçamentos por categoria, acompanhamento de contas recorrentes, suporte a várias moedas e contas multiusuário para a família.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Budget B'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c49930b1b0fd): nome confirmado no README; gerenciador open-source e self-hosted de finanças pessoais em um só contêiner Docker, com '100% self-hosted'."
     },
     {
      "n": 8,
      "name": "tududi",
      "timestamp": "03:19",
      "github_url": "https://github.com/chrisvel/tududi",
-     "summary_pt": "Gerenciador de tarefas auto-hospedado focado em produtividade calma, com hierarquia mínima: áreas contêm projetos, projetos contêm tarefas e notas. Tem tarefas recorrentes inteligentes, subtarefas, sincronização CalDAV, SSO empresarial e integração com Telegram para capturar ideias e receber um resumo diário.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'To Doody'."
+     "summary_pt": "Gerenciador de tarefas auto-hospedado focado em produtividade calma, com hierarquia mínima: áreas contêm projetos, projetos contêm tarefas e notas. Tem tarefas recorrentes inteligentes, subtarefas, sincronização CalDAV e SSO empresarial.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f169ec284b9f): README confirma hierarquia (áreas, projetos, tarefas, notas, tags), tarefas recorrentes, CalDAV e SSO/OIDC. Correção: a integração com Telegram para capturar ideias e receber resumo diário não consta no README e foi removida do resumo."
     },
     {
      "n": 9,
@@ -1648,8 +1533,7 @@
      "timestamp": "03:45",
      "github_url": "https://github.com/jstudner/jcorp-nomad",
      "summary_pt": "Servidor de mídia offline em um microcontrolador ESP32-S3 de baixo custo, em formato de pendrive USB. Conectado a uma bateria, transmite seu próprio hotspot Wi-Fi com portal cativo; quem estiver por perto conecta o celular, tablet ou laptop e assiste filmes, séries, ouve música e lê ebooks do cartão microSD, sem aplicativo nem internet.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Jaycorp Nomad'; preço do hardware (US$ 20) não verificado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 47a939377901): nome confirmado no README; servidor de mídia offline portátil com ESP32-S3 em formato de pendrive, hotspot Wi-Fi próprio e cartão microSD (o preço de US$ 20 não consta no README)."
     },
     {
      "n": 10,
@@ -1664,8 +1548,7 @@
      "timestamp": "04:36",
      "github_url": "https://github.com/danielbrendel/hortusfox-web",
      "summary_pt": "Aplicativo gratuito e open-source de cuidado com plantas, auto-hospedável no NAS com um comando Docker. Painel web para catalogar a coleção, locais personalizados por cômodo, controle de estoque de vasos e fertilizantes, dados de clima integrados e reconhecimento de plantas para identificar espécies desconhecidas.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Hortis Fox'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 9c874ccacb64): nome confirmado no README; sistema gratuito, open-source e self-hosted para gerenciar plantas, com Docker."
     },
     {
      "n": 12,
@@ -1680,8 +1563,7 @@
      "timestamp": "05:25",
      "github_url": "https://github.com/trailbaseio/trailbase",
      "summary_pt": "Alternativa ao Firebase em um único executável de alta performance, em Rust com SQLite, com latências abaixo de um milissegundo que dispensam camadas de cache. Gera APIs REST type-safe automaticamente, oferece assinaturas em tempo real via WebSocket e runtime WebAssembly para lógica de servidor personalizada.",
-     "verify": true,
-     "verify_note": "Afirmação de desempenho (latências abaixo de um milissegundo) não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 75e721b96d7d): nome confirmado no README; alternativa ao Firebase em um só executável Rust/SQLite, com 'sub-millisecond latencies'."
     },
     {
      "n": 14,
@@ -1695,9 +1577,8 @@
      "name": "selfsync",
      "timestamp": "06:18",
      "github_url": "https://github.com/loyalpartner/selfsync",
-     "summary_pt": "Servidor auto-hospedado de sincronização do Chrome. Um contêiner Docker leve e o Chrome iniciado com a flag de URL de sincronização apontando para o servidor local fazem o navegador sincronizar tudo com um banco SQLite próprio, sem extensões, com suporte nativo à criptografia de ponta a ponta Nigori do Chromium.",
-     "verify": true,
-     "verify_note": "Transcrição grafa 'Negori' (criptografia Nigori do Chromium)."
+     "summary_pt": "Servidor auto-hospedado de sincronização do Chrome e do Edge. Um contêiner Docker leve e o Chrome iniciado com a flag de URL de sincronização apontando para o servidor local fazem o navegador sincronizar favoritos, senhas, configurações e mais com um banco SQLite próprio, sem extensões.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 0414fb76ba5c): README confirma servidor próprio de sincronização do Chrome e Edge (favoritos, senhas, configurações) com banco SQLite em um só arquivo. Correção: a criptografia Nigori do Chromium não consta no README e foi removida do resumo."
     },
     {
      "n": 16,
@@ -1712,8 +1593,7 @@
      "timestamp": "07:10",
      "github_url": "https://github.com/fosrl/newt",
      "summary_pt": "Cliente de túnel WireGuard em espaço de usuário e proxy TCP/UDP em Go, conector de borda do ecossistema Pangolin. Fica atrás do firewall doméstico, conecta-se ao servidor Pangolin, negocia um túnel WireGuard criptografado sobre websockets e expõe serviços da LAN com segurança, sem abrir portas.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Nute'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e83b2af7da67): nome confirmado no README; cliente de túnel WireGuard em espaço de usuário e proxy TCP/UDP, conector do ecossistema Pangolin."
     },
     {
      "n": 18,
@@ -1721,8 +1601,7 @@
      "timestamp": "07:39",
      "github_url": "https://github.com/calagopus/panel",
      "summary_pt": "Alternativa ultrarrápida ao Pterodactyl, reescrita do zero, com Docker como base — não se limita a Minecraft ou ARK, rodando qualquer aplicação em contêiner. Conecta-se a um daemon wings próprio em Rust, com consumo de memória muito baixo, do Raspberry Pi a racks corporativos.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Caligopus panel'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b59a61f68f07): nome confirmado no README; 'a ground-up reimplementation of Pterodactyl Panel in Rust', com Docker e daemon wings próprio."
     },
     {
      "n": 19,
@@ -1765,8 +1644,7 @@
      "timestamp": "10:05",
      "github_url": "https://github.com/maintainerr/maintainerr",
      "summary_pt": "Ferramenta automatizada de manutenção de bibliotecas de mídia, o oposto do Overseerr: em vez de solicitar conteúdo, caça arquivos não assistidos ou desatualizados. Integra-se a Radarr, Sonarr e Tautulli e aplica regras personalizadas para liberar espaço em disco.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('looks like Searr', provavelmente 'Overseerr')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit da351effab66): nome confirmado no README; manutenção automatizada de bibliotecas com regras sobre Plex, Jellyfin, Emby, Radarr, Sonarr e Tautulli para liberar espaço."
     },
     {
      "n": 25,
@@ -1781,8 +1659,7 @@
      "timestamp": "10:55",
      "github_url": "https://github.com/thewicklowwolf/lidify",
      "summary_pt": "Motor de recomendação personalizado para a biblioteca local de música. Conecta-se ao Lidarr, analisa os artistas favoritos e usa a API do Last.fm para sugerir novas bandas; roda via Docker e busca automaticamente os álbuns ausentes assim que um novo artista é adicionado.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Lidarrfy'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c2cd9e596456): nome confirmado no README; ferramenta de descoberta musical com recomendações baseadas em artistas do Lidarr, com Last.fm e ListenBrainz e busca de álbuns ausentes."
     },
     {
      "n": 27,
@@ -1797,8 +1674,7 @@
      "timestamp": "11:45",
      "github_url": "https://github.com/mrmodest/reisenotiz",
      "summary_pt": "Aplicativo web progressivo offline-first para gerenciar viagens. Painel auto-hospedado com voos, hotéis e passageiros em uma linha do tempo, com busca automática de aeroportos por códigos IATA e cálculo de fusos horários; instalado no celular, permite consultar o itinerário no avião, sem internet.",
-     "verify": true,
-     "verify_note": "Transcrição grafa 'Rise Notes' e 'IAT codes' (códigos IATA)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit db6d9368c5fc): nome confirmado no README; PWA offline-first para viagens, com voos (busca por códigos IATA e fusos horários), hotéis e passageiros."
     },
     {
      "n": 29,
@@ -1820,8 +1696,7 @@
      "timestamp": "13:02",
      "github_url": "https://github.com/dedicatedcode/paikka",
      "summary_pt": "Serviço auto-hospedado e especializado de geocodificação reversa, em Java, que ingere dados brutos do OpenStreetMap (PBF) e oferece um motor de resolução offline em contêiner Docker. Recebe coordenadas e devolve local, cidade e rua instantaneamente, processando milhões de pontos localmente, sem custo de API.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Pica' e menciona 'Ryte location tracker' — a confirmar."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 360f5096a37b): nome confirmado no README; serviço especializado de geocodificação reversa em Java, com dados OpenStreetMap (PBF) e motor offline — 'Ryte' da transcrição é o Reitti, o rastreador de localização para o qual o Paikka resolve localizações."
     },
     {
      "n": 32,
@@ -1836,17 +1711,15 @@
      "timestamp": "13:55",
      "github_url": "https://github.com/leandrobattochio/trackarr",
      "summary_pt": "Painel único para acompanhar vários trackers privados de torrents. Registra integrações, agenda sincronizações com expressões cron, guarda snapshots históricos e mostra por tracker a proporção (ratio), totais de upload e download, bônus de seed e buffer, com alertas visuais ao cair abaixo do mínimo.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Tracker' (projeto é trackarr)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1a55b53ff89c): nome confirmado no README; painel para acompanhar trackers privados de torrents, com integrações, sincronizações por cron e snapshots."
     },
     {
      "n": 34,
      "name": "familiar",
      "timestamp": "14:22",
      "github_url": "https://github.com/seethroughlab/familiar",
-     "summary_pt": "Player de música que busca por som, não por artista, álbum ou gênero: descreve-se algo como 'melancólico com piano' e ele consulta o próprio áudio, sem tags. Cada faixa recebe um embedding CLAP de um modelo treinado em milhões de pares áudio-texto; inclui Claude com 25 ferramentas, busca semântica e recomendações de compra no Bandcamp.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Lyon model', provavelmente o modelo CLAP)."
+     "summary_pt": "Player de música que busca por som, não por artista, álbum ou gênero: descreve-se algo como 'melancólico com piano' e ele consulta o próprio áudio, sem tags. Cada faixa recebe um embedding CLAP de um modelo treinado em milhões de pares áudio-texto; inclui Claude com 27 ferramentas, busca semântica e recomendações de compra no Bandcamp.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a50ac7160b6a): README confirma busca semântica por CLAP, assistente de IA com '27 tools' e recomendações de compra no Bandcamp. Correção: '25 ferramentas' virou '27 ferramentas'."
     },
     {
      "n": 35,
@@ -1904,8 +1777,7 @@
      "timestamp": null,
      "github_url": "https://github.com/jay-sahnan/signal",
      "summary_pt": "Signal é um agente de IA auto-hospedado, em TypeScript. A partir de um perfil de cliente ideal, ele vasculha a internet para montar listas de contas-alvo, e sua habilidade de pesquisa de empresas investiga cada prospecto, lê suas notícias e detecta sinais de intenção de compra antes do contato comercial.",
-     "verify": true,
-     "verify_note": "Autoria e eficácia na detecção de sinais de compra são afirmações do autor, não verificadas de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a36cc92ce669): nome confirmado no README; agente que observa a web em busca de sinais de compra (contratações, financiamento, lançamentos) e enriquece empresas e contatos."
     },
     {
      "n": 6,
@@ -1913,8 +1785,7 @@
      "timestamp": null,
      "github_url": "https://github.com/slskd/slskd",
      "summary_pt": "slskd é um aplicativo cliente-servidor para a rede Soulseek, pensado para a era do self-hosting: roda como um daemon Docker leve em um NAS, em vez de um aplicativo de desktop pesado. Tem interface web moderna acessível de qualquer navegador, com buscas rápidas, filtros rigorosos, gerenciamento de fila de downloads e salas de bate-papo.",
-     "verify": true,
-     "verify_note": "\"Buscas relâmpago\" é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 95a4f1eeb1da): nome confirmado no README; app cliente-servidor moderno para a rede Soulseek, como daemon Docker, com buscas, filtros, fila de downloads e salas de bate-papo."
     },
     {
      "n": 7,
@@ -1922,8 +1793,7 @@
      "timestamp": null,
      "github_url": "https://github.com/nduckmink/arkon",
      "summary_pt": "arkon é uma plataforma de middleware auto-hospedada que funciona como um cérebro de conhecimento central da organização: ao enviar políticas, especificações e manuais, ela os organiza em uma wiki hierárquica estruturada. Os funcionários conectam o Claude Desktop ou o Claude Code uma única vez via MCP, e um modelo de permissões por espaço de trabalho separa o contexto por área — finanças só vê finanças, engenharia só vê engenharia.",
-     "verify": true,
-     "verify_note": "Compilação \"autônoma\" da wiki e o modelo de permissões são descritos pelo autor, sem verificação independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b01fdfafeda0): nome confirmado no README; camada de conhecimento auto-hospedada que compila SOPs e políticas em uma wiki hierárquica via MCP, com permissões por espaço de trabalho."
     },
     {
      "n": 8,
@@ -1931,8 +1801,7 @@
      "timestamp": null,
      "github_url": "https://github.com/docmd-io/docmd",
      "summary_pt": "docmd é uma CLI sem dependências que gera sites de documentação prontos para produção a partir de Markdown, com o lema \"sem React, sem peso, só conteúdo\". Não usa frameworks no cliente — apenas HTML, CSS e um pouco de JavaScript puro — e oferece navegação automática, modos claro e escuro, abas, cartões e avisos pré-estilizados. O novo suporte a múltiplos projetos orquestra vários sites a partir de um único repositório.",
-     "verify": true,
-     "verify_note": "\"Extremamente rápido\" é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit cc5eb2250f11): nome confirmado no README; CLI que gera sites de documentação a partir de Markdown, 'static HTML with minimal vanilla JavaScript', sem framework no cliente, com workspaces para vários projetos."
     },
     {
      "n": 9,
@@ -1940,8 +1809,7 @@
      "timestamp": null,
      "github_url": "https://github.com/tech1k/helloesp",
      "summary_pt": "helloesp é um site público completo hospedado inteiramente em um microcontrolador ESP32 com 520 KB de RAM: cada página HTML, leitura de sensor em tempo real e o livro de visitas dinâmico são servidos por um chip sobre a mesa. O truque é um túnel WebSocket de saída persistente para um Cloudflare Worker, que retransmite o tráfego pelo túnel seguro — assim o ESP32 nunca aceita conexões TCP de entrada.",
-     "verify": true,
-     "verify_note": "Especificações do ESP32 e o funcionamento do túnel seguem a descrição do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fd3f8fe4caef): nome confirmado no README; site público rodando em um só ESP32 com 520 KB de RAM, com túnel WebSocket de saída persistente para um Cloudflare Worker e sem aceitar TCP de entrada."
     },
     {
      "n": 10,
@@ -1970,8 +1838,7 @@
      "timestamp": null,
      "github_url": "https://github.com/future-agi/future-agi",
      "summary_pt": "Future-AGI reúne em uma única plataforma auto-hospedável tudo o que é preciso para manter agentes de IA em produção: monitoramento nativo em OpenTelemetry, um gateway em Go e um motor de avaliação que verifica dezenas de métricas com uma única chamada evaluate().",
-     "verify": true,
-     "verify_note": "Os números de 29.000 requisições por segundo e 50+ métricas são do autor, não verificados de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 522af08047d0): nome confirmado no README; plataforma com monitoramento em OpenTelemetry, gateway e motor de avaliação (evaluate) — os números de 29.000 req/s e 50+ métricas não constam no README nem no resumo."
     },
     {
      "n": 14,
@@ -1994,7 +1861,7 @@
      "github_url": "https://github.com/beenuar/aisoc",
      "summary_pt": "AiSOC é um centro de operações de segurança com IA, gratuito e auto-hospedado, em uma única edição, sem paywalls nem taxas de execução. Tem 16 integrações de fontes, correlação de eventos via Kafka e um sistema de alertas baseado em risco que reduz o ruído em 50 para 1; seus agentes de triagem lembram casos anteriores e rastreiam o alcance de uma violação em tempo real.",
      "verify": true,
-     "verify_note": "Os números de 16 integrações e da redução de ruído de 50 para 1 são do autor, não verificados de forma independente."
+     "verify_note": "README confirma SOC com IA (Kafka, triagem automatizada, fila de risco), mas '16 integrações' e a redução de ruído 'de 50 para 1' não constam no README — seguem como afirmações do autor no vídeo (verificado em 2026-12-09, README commit 585b7cd5892e)."
     },
     {
      "n": 17,
@@ -2002,8 +1869,7 @@
      "timestamp": null,
      "github_url": "https://github.com/euzu/tuliprox",
      "summary_pt": "tuliprox é um proxy de IPTV auto-hospedado escrito em Rust, que roda em um Raspberry Pi sem precisar de banco de dados externo e com consumo quase nulo de memória. Um único contêiner Docker recebe listas M3U, Xtream e mídia local, permite filtrar e renomear canais com uma linguagem própria (DSL) e serve tudo como M3U, Xtream ou HDHomeRun.",
-     "verify": true,
-     "verify_note": "O consumo \"quase nulo\" de memória é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c6ae598773f9): nome confirmado no README; proxy de IPTV em Rust, com 'Low CPU and memory overhead' e operação com apenas 256 MB de RAM, sem banco externo."
     },
     {
      "n": 18,
@@ -2025,8 +1891,7 @@
      "timestamp": null,
      "github_url": "https://github.com/coreworxlab/caal",
      "summary_pt": "CAAL é um assistente de voz auto-hospedado em que as credenciais ficam no armazenamento criptografado do n8n, e não no modelo — o LLM nunca vê as chaves de API. Qualquer fluxo do n8n vira uma ferramenta ativada por voz: dá para controlar o Home Assistant, consultar APIs e encadear ferramentas em um único comando. Ele acompanha um modelo 8B ajustado especificamente para chamadas de ferramentas por voz.",
-     "verify": true,
-     "verify_note": "O modelo 8B ajustado para voz é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 22b18abe97c6): nome confirmado no README; assistente de voz com credenciais no cofre criptografado do n8n e modelo 8B ajustado para chamadas de ferramentas por voz ('a fine-tuned 8B model trained specifically for voice tool calling')."
     },
     {
      "n": 21,
@@ -2040,9 +1905,8 @@
      "name": "Stash",
      "timestamp": null,
      "github_url": "https://github.com/alash3al/stash",
-     "summary_pt": "Stash é uma camada de memória persistente auto-hospedada para agentes compatíveis com MCP — Claude Desktop, Cursor, Ollama, OpenRouter e outros. Observações brutas passam por um pipeline de 8 etapas que transforma episódios em fatos, fatos em relacionamentos e relacionamentos em padrões, tudo armazenado em Postgres com pgvector. É um único binário, instalado com um comando Docker.",
-     "verify": true,
-     "verify_note": "O pipeline de 8 etapas é descrito pelo autor, sem verificação independente."
+     "summary_pt": "Stash é uma camada de memória persistente auto-hospedada para agentes compatíveis com MCP — Claude Desktop, Cursor, Ollama, OpenRouter e outros. Observações brutas passam por um pipeline de 9 etapas que transforma episódios em fatos, fatos em relacionamentos e relacionamentos em padrões, tudo armazenado em Postgres com pgvector. É um único binário, instalado com um comando Docker.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit dfc35470ac97): README confirma 'A 9-stage consolidation pipeline turns raw observations into structured knowledge — facts, relationships, causal links, patterns...'. Correção: 'pipeline de 8 etapas' virou 'pipeline de 9 etapas'."
     },
     {
      "n": 23,
@@ -2063,9 +1927,8 @@
      "name": "BugPin",
      "timestamp": null,
      "github_url": "https://github.com/aranticlabs/bugpin",
-     "summary_pt": "BugPin é uma ferramenta auto-hospedada de relato visual de bugs, instalada em qualquer aplicativo web com uma única tag de script. O usuário clica, anota a captura de tela e envia; os relatos chegam a um painel com todo o contexto, e a integração com o GitHub os encaminha direto para as issues. A implantação em Docker leva menos de um minuto e os dados ficam no próprio servidor.",
-     "verify": true,
-     "verify_note": "A implantação \"em menos de um minuto\" é afirmação do autor, não verificada de forma independente."
+     "summary_pt": "BugPin é uma ferramenta auto-hospedada de relato visual de bugs, instalada em qualquer aplicativo web com uma única tag de script. O usuário clica, anota a captura de tela e envia; os relatos chegam a um painel com todo o contexto, e a integração com o GitHub os encaminha direto para as issues. A implantação em Docker leva menos de cinco minutos e os dados ficam no próprio servidor.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b6baae8c1207): README: 'Get BugPin up and running in under 5 minutes'. Correção: 'menos de um minuto' virou 'menos de cinco minutos'."
     },
     {
      "n": 26,
@@ -2079,18 +1942,16 @@
      "name": "EDDI",
      "timestamp": null,
      "github_url": "https://github.com/labsai/eddi",
-     "summary_pt": "EDDI é um motor de orquestração multiagente orientado por configuração, construído em Quarkus e Java 25: os agentes são definidos em JSON, e não em código. Suporta 12 provedores de LLM, os protocolos MCP e A2A, RAG e memória persistente, e traz conformidade com GDPR, HIPAA e o AI Act da UE embutida, com um registro de auditoria imutável.",
-     "verify": true,
-     "verify_note": "Os 12 provedores e as alegações de conformidade (GDPR, HIPAA, AI Act) são do autor, não verificados de forma independente."
+     "summary_pt": "EDDI é um motor de orquestração multiagente orientado por configuração, construído em Quarkus e Java 25: os agentes são definidos em JSON, e não em código. Suporta 19 provedores de modelo de LLM, os protocolos MCP e A2A, RAG e memória persistente, e traz guias de implantação para GDPR, HIPAA e o AI Act da UE, com um registro de auditoria imutável.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8dc677dbeb60): README confirma 'any of 19 model providers', agentes como JSON versionado, MCP (128 tools), A2A, Java 25 em Quarkus e registro de auditoria. Correção: '12 provedores' virou '19 provedores'; a conformidade é apresentada como guias de implantação (guides, not certifications), não como certificação."
     },
     {
      "n": 28,
      "name": "wakit",
      "timestamp": null,
-     "github_url": "https://github.com/matiasbattocchia/wakit-api",
-     "summary_pt": "wakit é uma plataforma de código aberto para WhatsApp Business, construída sobre Supabase e Deno. Multi-inquilino, pode ser auto-hospedada em menos de 15 minutos bastando forkar o repositório e conectar um projeto Supabase. Suporta agentes de IA via Chat Completions e protocolo A2A, inclui servidor MCP, processa mídia de áudio, imagem e PDF e tem um plugin de Claude Code que permite ao Claude responder mensagens do WhatsApp diretamente.",
-     "verify": true,
-     "verify_note": "A instalação \"em menos de 15 minutos\" é afirmação do autor, não verificada de forma independente."
+     "github_url": "https://github.com/matiasbattocchia/open-bsp-api",
+     "summary_pt": "OpenBSP é uma plataforma de código aberto para WhatsApp Business (e Instagram), construída sobre Supabase e Deno. Multi-inquilino, pode ser auto-hospedada em menos de 15 minutos bastando forkar o repositório e conectar um projeto Supabase. Suporta agentes de IA via Chat Completions, inclui servidor MCP, processa mídia de áudio, imagem e PDF e tem um plugin de Claude Code que permite ao Claude responder mensagens do WhatsApp diretamente.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit eae6248d2426): O repositório wakit-api foi renomeado para open-bsp-api e o projeto hoje se apresenta como OpenBSP; README confirma plataforma open-source de WhatsApp/Instagram Business, Deno + Supabase, multi-tenant, 'Deploy your own instance in under 15 minutes', Chat Completions, servidor MCP e plugin de Claude Code. Correção: o protocolo A2A não consta no README e foi removido do resumo; URL atualizada para o canônico https://github.com/matiasbattocchia/open-bsp-api."
     },
     {
      "n": 29,
@@ -2126,8 +1987,7 @@
      "timestamp": null,
      "github_url": "https://github.com/scibilo/telepage",
      "summary_pt": "Telepage é um aplicativo PHP auto-hospedado que transforma qualquer canal do Telegram em um site pesquisável e amigável a SEO, por meio de webhooks. Não precisa de MySQL nem de Node.js e roda em hospedagem compartilhada comum. Cada nova postagem aparece no site em poucos segundos, e uma integração opcional com o Google Gemini marca e resume o conteúdo automaticamente.",
-     "verify": true,
-     "verify_note": "A aparição de novos posts \"em poucos segundos\" é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 283103730c44): nome confirmado no README; 'Every new Telegram post appears on your site within seconds via webhooks', em PHP, sem MySQL nem Node.js."
     },
     {
      "n": 34,
@@ -2160,9 +2020,8 @@
      "name": "tududi",
      "timestamp": "00:10",
      "github_url": "https://github.com/chrisvel/tududi",
-     "summary_pt": "Alternativa auto-hospedada a Todoist e Things, construída sobre outra filosofia: tarefas, projetos, notas e áreas com fluxos inteligentes, no próprio servidor. Sem sequências gamificadas, selos de notificação ou interface que gere ansiedade — apenas um lugar tranquilo para pensar e planejar.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Todudy'."
+     "summary_pt": "Gerenciador de tarefas auto-hospedado com hierarquia clara: áreas contêm projetos, projetos contêm tarefas e notas, com tags. Tarefas recorrentes inteligentes, subtarefas, sincronização CalDAV, SSO empresarial e compartilhamento de projetos com a equipe, tudo no próprio servidor.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f169ec284b9f): README confirma hierarquia (áreas, projetos, tarefas, notas, tags), tarefas recorrentes, CalDAV, SSO/OIDC e compartilhamento de projetos. Correção: a comparação com Todoist e Things e o enquadramento sobre gamificação/ansiedade não constam no README e foram removidos do resumo."
     },
     {
      "n": 2,
@@ -2177,8 +2036,7 @@
      "timestamp": "01:04",
      "github_url": "https://github.com/simjanos-dev/linguacafe",
      "summary_pt": "Plataforma auto-hospedada de aprendizado de idiomas, nascida da frustração com alternativas comerciais caras ou cheias de recursos inúteis. Importa ebooks e legendas de YouTube para leitura no idioma-alvo, analisa as palavras automaticamente e agenda revisões por repetição espaçada, com os registros de estudo locais.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Linguee Cafe'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f94faa58d36b): nome confirmado no README; software gratuito e self-hosted que ajuda a aprender idiomas lendo, com busca de palavras e revisão."
     },
     {
      "n": 4,
@@ -2214,8 +2072,7 @@
      "timestamp": "03:13",
      "github_url": "https://github.com/murtaza-nasir/speakr",
      "summary_pt": "Alternativa auto-hospedada a plataformas SaaS que cobram por minuto e guardam gravações de reuniões na nuvem. Transforma arquivos de áudio em uma base de conhecimento pesquisável e privada, com diarização de falantes e busca semântica totalmente no próprio hardware, gravação ao vivo e prompts personalizados de resumo por IA.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Speaker'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit a3b73118a672): nome confirmado no README; plataforma self-hosted de transcrição com IA, com diarização de falantes e busca semântica no próprio hardware."
     },
     {
      "n": 9,
@@ -2223,17 +2080,15 @@
      "timestamp": "03:39",
      "github_url": "https://github.com/iib0011/omni-tools",
      "summary_pt": "Caixa de ferramentas auto-hospedada no navegador, em uma imagem Docker de apenas 28 MB. Tudo executa no lado do cliente, na própria máquina, garantindo privacidade total sem rastreamento; cobre dezenas de utilitários do dia a dia, de cortar vídeo a codificar hexadecimal, totalmente offline.",
-     "verify": true,
-     "verify_note": "Tamanho da imagem Docker (28 MB) não verificado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 5444667cdf42): nome confirmado no README; 'the Docker image is super lightweight at just 28MB', com execução 100% no lado do cliente."
     },
     {
      "n": 10,
      "name": "homarr",
      "timestamp": "04:07",
      "github_url": "https://github.com/homarr-labs/homarr",
-     "summary_pt": "Painel moderno para o homelab que reúne todos os serviços em uma única página, em vez de uma dúzia de combinações de IP e porta. Traz mais de 40 integrações com status ao vivo dos aplicativos, mais de 20.000 ícones embutidos e autenticação pronta, sem YAML.",
-     "verify": true,
-     "verify_note": "Contagens (40+ integrações, 20.000+ ícones) não verificadas."
+     "summary_pt": "Painel moderno para o homelab que reúne todos os serviços em uma única página, em vez de uma dúzia de combinações de IP e porta. Traz mais de 40 integrações com status ao vivo dos aplicativos, mais de 11 mil ícones embutidos e autenticação pronta, sem YAML.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit cb8352e74cb8): README lista 95 integrações (seção gerada automaticamente) e 'Icon picker with over 11K icons'; as 40+ integrações estão confirmadas pela lista do README. Correção: 'mais de 20.000 ícones' virou 'mais de 11 mil ícones'."
     },
     {
      "n": 11,
@@ -2248,8 +2103,7 @@
      "timestamp": "05:02",
      "github_url": "https://github.com/termix-ssh/termix",
      "summary_pt": "Alternativa gratuita e auto-hospedada ao Termius para sincronizar chaves SSH e favoritos de servidores entre dispositivos. O servidor roda em Docker e sincroniza perfis de conexão e túneis ativos em todas as telas, com editor de arquivos SFTP embutido e gerenciador básico de contêineres no navegador.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Termux' (projeto é Termix)."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 756ac31a7140): nome confirmado no README; 'a free, self-hosted Termius' para sincronizar chaves SSH e servidores entre dispositivos."
     },
     {
      "n": 13,
@@ -2264,8 +2118,7 @@
      "timestamp": "05:54",
      "github_url": "https://github.com/lupinemachines/lupine",
      "summary_pt": "Ponte de GPU pela rede que libera a placa de vídeo presa em uma máquina para outra sem GPU. Anexa a GPU de uma máquina remota a um servidor só com CPU, pela rede doméstica, para que ele rode inferência ou treinamento na placa que fica fisicamente em outro lugar da casa.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Loopline'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit fb0f19512d4f): nome confirmado no README; 'LUPINE: GPU-over-IP' — anexa a GPU de uma máquina remota a um servidor só com CPU pela rede."
     },
     {
      "n": 15,
@@ -2294,8 +2147,7 @@
      "timestamp": "07:39",
      "github_url": "https://github.com/databasus/databasus",
      "summary_pt": "Ferramenta de backup e restauração de Postgres que cobre as duas metades do problema: quase ninguém verifica se os backups restauram até precisar deles. Oferece recuperação point-in-time para voltar a qualquer momento exato antes de uma migração ruim e verificação real de restauração dos backups.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Databases'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 85bc8bf06cde): nome confirmado no README; ferramenta de backup de PostgreSQL com recuperação point-in-time (PITR) e verificação real de restauração ('Restore verification')."
     },
     {
      "n": 19,
@@ -2338,8 +2190,7 @@
      "timestamp": "10:11",
      "github_url": "https://github.com/remsky/kokoro-fastapi",
      "summary_pt": "Serviço Docker que expõe o modelo TTS Kokoro, pequeno (82 milhões de parâmetros) e de voz surpreendentemente natural, atrás de uma API limpa. Tem suporte a CPU via ONNX e aceleração por GPU Nvidia via PyTorch, com junção automática para que textos longos virem um único arquivo de áudio contínuo.",
-     "verify": true,
-     "verify_note": "Tamanho do modelo (82 milhões de parâmetros) não verificado."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f50b3bc72f91): nome confirmado no README; wrapper FastAPI do modelo Kokoro-82M (82 milhões de parâmetros), com CPU via ONNX e GPU Nvidia via PyTorch."
     },
     {
      "n": 25,
@@ -2347,8 +2198,7 @@
      "timestamp": "10:39",
      "github_url": "https://github.com/journiv/journiv-app",
      "summary_pt": "Aplicativo auto-hospedado e privado de diário pessoal. As entradas diárias — reflexões, memórias e dias ruins — ficam no próprio servidor, em vez de em uma nuvem de assinatura que pode mudar termos, vazar ou fechar.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Journav'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e4401e27552d): nome confirmado no README; diário privado self-hosted ('Journiv - Private Journal')."
     },
     {
      "n": 26,
@@ -2391,8 +2241,7 @@
      "timestamp": "13:09",
      "github_url": "https://github.com/m4r1k/eneru",
      "summary_pt": "Orquestrador inteligente de desligamento para o Network UPS Tools: em vez de cortar a energia de imediato, monitora a bateria do nobreak e desliga máquinas virtuais ou contêineres Docker com segurança, em sequência ordenada. Traz painel no navegador e métricas Prometheus embutidas.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Anaru'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 40dcbf0d714f): nome confirmado no README; daemon Python de monitoramento de UPS para NUT, que orquestra o desligamento de VMs e contêineres e expõe painel no navegador e métricas Prometheus."
     },
     {
      "n": 32,
@@ -2407,8 +2256,7 @@
      "timestamp": "14:02",
      "github_url": "https://github.com/rejourneyco/rejourney",
      "summary_pt": "Alternativa leve e auto-hospedada de observabilidade para aplicativos móveis, sem SDK pesado nem dados de usuários na nuvem de terceiros. Fornece dados de crashes, erros e uso com baixo impacto no desempenho e no tamanho do binário.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Red Journey'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 8c3283acec99): nome confirmado no README; plataforma open-source para encontrar problemas em jornadas web e móveis, com replay de sessão, eventos de negócio, crashes e ANRs."
     },
     {
      "n": 34,
@@ -2416,8 +2264,7 @@
      "timestamp": "14:26",
      "github_url": "https://github.com/orangecoding/fredy",
      "summary_pt": "Buscador automatizado de imóveis para aluguel na Alemanha: um scraper auto-hospedado que percorre vários portais imobiliários, usa engenharia reversa de APIs móveis para captar anúncios no instante em que entram no ar e envia atualizações imediatas para Telegram ou Discord.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Freddy'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 1a6c8385f0fd): nome confirmado no README; 'Fredy watches 36 real estate portals' na Alemanha e vizinhos, com APIs móveis de engenharia reversa (ex.: ImmoScout Mobile API) e notificações instantâneas via Telegram/Discord."
     },
     {
      "n": 35,
@@ -2444,8 +2291,7 @@
      "timestamp": "00:09",
      "github_url": "https://github.com/getnao/nao",
      "summary_pt": "Agente open-source de analytics em dois passos: primeiro constrói-se contexto sobre os dados com o CLI Nao Core, ensinando ao agente o esquema e o significado das métricas; depois implanta-se uma interface de chat para que a equipe pergunte em linguagem natural e receba respostas reais. Auto-hospedado, dados e definições nunca saem do controle do usuário.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Now'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 13ded77423a3): nome confirmado no README; agente open-source de analytics com camada de contexto (Nao Core) e interface de chat em linguagem natural, auto-hospedado."
     },
     {
      "n": 2,
@@ -2495,8 +2341,7 @@
      "timestamp": "03:00",
      "github_url": "https://github.com/heyputer/puter",
      "summary_pt": "Alternativa open-source a Google Drive, Dropbox e iCloud que roda no navegador: um sistema operacional de nuvem completo e auto-hospedado, com armazenamento de arquivos, aplicativos, terminal, suporte multiusuário e APIs para desenvolvedores criarem apps que rodam dentro dele.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Computer'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit df55c4ea92f8): nome confirmado no README; 'open-source, self-hostable internet computer' com arquivos, apps, terminal e multiusuário no navegador."
     },
     {
      "n": 9,
@@ -2504,8 +2349,7 @@
      "timestamp": "03:27",
      "github_url": "https://github.com/grregis/muckscraper",
      "summary_pt": "Agregador de notícias auto-hospedado que roda localmente com um LLM: raspa artigos completos, pontua viés político e escreve os próprios resumos, sem APIs externas — nenhum dado sai da máquina. Usa embeddings vetoriais para agrupar matérias e mostrar como diferentes veículos tratam o mesmo evento.",
-     "verify": true,
-     "verify_note": "Trecho truncado no início, sem o nome do projeto."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit c891673e9543): nome confirmado no README; agregador de notícias self-hosted com agrupamento multi-fonte, pontuação de viés e resumos de LLM local, com embeddings em pgvector."
     },
     {
      "n": 10,
@@ -2576,17 +2420,15 @@
      "timestamp": "07:46",
      "github_url": "https://github.com/logiccrafter56/notyx",
      "summary_pt": "Caderno PHP de conhecimento zero que criptografa cada byte com AES-256 no navegador antes de chegar ao servidor. Sem banco de dados para gerenciar e sem etapas de build, a instalação leva segundos; o servidor só guarda os arquivos criptografados e só o usuário tem a chave.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Noted'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit b3ebffc0d37d): nome confirmado no README; caderno PHP de conhecimento zero com criptografia AES-256 no navegador, sem banco de dados e sem build."
     },
     {
      "n": 20,
      "name": "lingarr",
      "timestamp": "08:10",
      "github_url": "https://github.com/lingarr-translate/lingarr",
-     "summary_pt": "Aplicativo auto-hospedado que traduz arquivos de legenda para o idioma desejado, com flexibilidade de método: usa tradutores SaaS como DeepL ou Google, ou mantém tudo privado com um LLM local via Ollama. Integra-se a Sonarr e Radarr para traduzir legendas de episódios novos automaticamente.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Lingar'."
+     "summary_pt": "Aplicativo auto-hospedado que traduz arquivos de legenda para o idioma desejado, com flexibilidade de método: usa tradutores SaaS como DeepL ou Google, ou mantém tudo privado com um LLM local via Ollama.",
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 16148878f8d4): README confirma tradução de legendas com LibreTranslate, DeepL e vários provedores de IA, incluindo LLM local via Ollama. Correção: a integração com Sonarr e Radarr não consta no README e foi removida do resumo."
     },
     {
      "n": 21,
@@ -2601,8 +2443,7 @@
      "timestamp": "09:04",
      "github_url": "https://github.com/memtly/memtly.community",
      "summary_pt": "Plataforma auto-hospedada para eventos como casamentos e festivais, em que convidados escaneiam um QR code para ver galerias e enviar suas fotos na hora. Totalmente no navegador, ninguém precisa criar conta nem baixar aplicativo, mantendo a barreira para compartilhar a mais baixa possível.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Memtl'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 78c3be0d28ef): nome confirmado no README; site para compartilhar memórias de eventos via link ou QR code impresso, sem conta nem aplicativo."
     },
     {
      "n": 23,
@@ -2631,8 +2472,7 @@
      "timestamp": "10:44",
      "github_url": "https://github.com/dietrichmax/colota",
      "summary_pt": "Aplicativo Android open-source que registra o GPS e o envia para um servidor controlado pelo usuário, como alternativa ao histórico de localização do Google. Rastreamento em segundo plano, com economia de bateria, e os deslocamentos nunca tocam uma nuvem de terceiros.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Collota'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit ae700249845c): nome confirmado no README; app Android open-source de rastreamento GPS para um servidor controlado pelo usuário, alternativo ao histórico do Google."
     },
     {
      "n": 27,
@@ -2654,8 +2494,7 @@
      "timestamp": "11:54",
      "github_url": "https://github.com/mortennordbye/homelab",
      "summary_pt": "Referência de um homelab sério em infraestrutura como código: toda a configuração Kubernetes de um engenheiro gerenciada como código, com Talos Linux nos nós, Argo CD sincronizando aplicativos do repositório e Terraform provisionando a infraestrutura — sem kubectl manual nem servidores únicos e frágeis.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Push a change to get', provavelmente 'to git')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 128c8c4dc43f): nome confirmado no README; homelab em infraestrutura como código com Talos Linux, Argo CD ('Argo CD reconciles k8s/talos/** onto the cluster') e Terraform provisionando as VMs no Proxmox."
     },
     {
      "n": 30,
@@ -2663,8 +2502,7 @@
      "timestamp": "12:19",
      "github_url": "https://github.com/est4ever/acoulm",
      "summary_pt": "Camada local de gestão de IA construída especificamente para Windows, para rodar modelos na própria máquina com mais rapidez e menos complicação. Um só lugar para orquestrar a IA local, em vez de vários terminais, com tudo no próprio hardware.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Acu LM'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit f5f9d44b2c70): nome confirmado no README; camada local de IA para Windows, que roda o próprio modelo na máquina com servidor local e interface web."
     },
     {
      "n": 31,
@@ -2672,8 +2510,7 @@
      "timestamp": "12:44",
      "github_url": "https://github.com/rgcsekaraa/brows3",
      "summary_pt": "Cliente de armazenamento S3 com velocidade de desktop: combina um núcleo rápido em Rust com cache local dos buckets, mantendo a navegação ágil mesmo com centenas de milhares de arquivos. Inclui um editor Monaco embutido para editar JSON e arquivos de configuração direto no storage.",
-     "verify": true,
-     "verify_note": "Trecho deturpado ('Browse 3', 'Tory')."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit e3bcd64caa74): nome confirmado no README; cliente S3 de desktop com núcleo Rust, cache local de buckets e editor Monaco embutido."
     },
     {
      "n": 32,
@@ -2681,8 +2518,7 @@
      "timestamp": "13:13",
      "github_url": "https://github.com/passteque/gluetun",
      "summary_pt": "Cliente VPN leve em um contêiner Docker fino, com suporte a dezenas de provedores via OpenVPN ou WireGuard, kill switch embutido, DNS over TLS e servidores proxy. Aponta-se os outros contêineres para ele e o tráfego deles é forçado pelo túnel, sem exceções.",
-     "verify": true,
-     "verify_note": "Transcrição grafa o nome como 'Glutton'."
+     "note": "Verificado em 2026-12-09 no README do repositório (commit 3f4e9bd8fd2b): nome confirmado no README; cliente VPN leve em contêiner Docker com OpenVPN/WireGuard, kill switch e DNS over TLS."
     },
     {
      "n": 33,
