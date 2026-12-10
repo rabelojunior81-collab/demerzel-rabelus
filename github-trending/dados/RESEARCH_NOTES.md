@@ -268,3 +268,32 @@ a cada projeto.
 
 **Próximo dia (10/dez, dia 5): Weekly #45–#54.** Atenção: segundo a tag do
 Weekly, o #45 tem 30 projetos e o #47 tem 34 (não 35) — confirmar na coleta.
+
+## Ingestão Dia 5 — Weekly #45–#54 (10/dez/2026)
+
+Dados em `episodes-weekly-45-54.json`; relatório completo em
+`data/work/day5-REPORT.md`; brutos em `data/work/` (desc, transcrição,
+trechos). Método igual ao dos dias 1–4 (yt-dlp cliente android +
+youtube_transcript_api). **10 episódios, 344 projetos, 343 URLs únicas, 312
+novos únicos vs. Wikipedia, 31 repetições com episódios já presentes, 1
+repetição interna ao dia 5 (editable-design, Weekly #47 × #49), 227 itens
+"A verificar".** Contagens da tag confirmadas: #45 tem 30 e #47 tem 34
+projetos. Wikipedia após o dia 5: 74 episódios, 2.225 projetos únicos, 2.438
+aparições, 204 repetições (9 com 3 aparições, nenhum com 4+).
+
+**Enriquecimento no mesmo dia (regra viva nº 9):** metadados dos 312 novos
+únicos coletados via rota sem aprovação por repositório
+(`/opt/hatch/bin/github call-read-tool`, meta-driver-resume.py): 305 ok, 7
+indisponíveis, 0 erros. Snapshot `repo-metadata.json` atualizado para
+2026-12-10: 2.225 repos (2.186 ok, 39 indisponíveis, 141 renomeados),
+integridade 1:1 verificada (0 faltando, 0 sobrando).
+
+Destaques: vol-rs (#47) com número inconsistente ("~600x mais rápido" vs.
+281s → 47s, ~6x); "Claude Code" ouvido recorrentemente como "clawed code"
+e "Codex" como "codec"; conflitos potenciais de nome — mailcheap ouvido
+como "Mailchimp" (#53) e git-ai como "Gitea" (#54); cascata de vazamentos
+no #51 (4 pares) e vazamentos em #45, #46, #47 (4 pares), #48, #49 e #52 —
+resumido só a parte pertencente a cada projeto. 26 das 31 repetições são com
+a Monthly #10–#12 (a Monthly recapitula ago–out/2026).
+
+**Próximo dia (11/dez, dia 6): Weekly #55–#62 + Today #1–#2.**

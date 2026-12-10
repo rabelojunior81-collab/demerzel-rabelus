@@ -1,7 +1,9 @@
 # Matriz Rabelus — notas de método e casos limítrofes
 
-Fonte: `episodes-43-63.json` (21 episódios, #43 a #63, 732 projetos).
-Arquivo da matriz: `matrix-rabelus.json` (109 projetos relevantes, 136 marcações prancha-projeto).
+Fonte: 64 episódios, 1.913 projetos únicos varridos (ver "Merge dos novos lotes" abaixo).
+Arquivo da matriz: `matrix-rabelus.json` (594 projetos relevantes, 751 marcações prancha-projeto).
+
+Base original: `episodes-43-63.json` (21 episódios Today #43 a #63, 732 aparições / 728 únicos, 109 relevantes). As seções "Método", "Achados gerais", "Casos limítrofes", "O que foi excluído como ambíguo" e "Exclusões notáveis" descrevem essa base. O merge de 2026-12-10 acrescentou 485 relevantes dos lotes Monthly #1–#13, Self-Hosted #1–#21, Weekly #38–#44 e #63, e Today #64 — ver seção própria ao final.
 
 ## Método
 
@@ -9,7 +11,7 @@ Arquivo da matriz: `matrix-rabelus.json` (109 projetos relevantes, 136 marcaçõ
 - Classificação SOMENTE pelo `summary_pt` e pelo nome do projeto. Nenhum caso exigiu conferência de README: os resumos foram suficientes para decidir; os ambíguos foram resolvidos como exclusão com nota, não por checagem externa.
 - Níveis de utilidade: Alta = cobre conceito central da prancha e é usável na prática ou no estudo; Média = complementa ou aprofunda um conceito; Baixa = tangencial, só toca o tema. Um projeto pode cobrir várias pranchas, cada uma com nível e justificativa próprios.
 - Rigor aplicado: não forçar relevância. Editor de código genérico só entra se tiver relação real com Git/GitHub/CI; skill de agente só entra se tocar em Git, GitHub, CI/CD, Docker, rede ou hospedagem; virtualização genérica não conta como VPS; sandbox não conta como Docker; menção incidental a Git não conta.
-- Top picks por prancha (até 5, utilidade Alta): prioridade para projetos que cobrem várias pranchas; na prancha 05, um representante por subtema (VPN, tailnet, SSH). A prancha 06 não tem nenhum Alta — ver achado abaixo.
+- Top picks por prancha (até 5, utilidade Alta): prioridade para projetos que cobrem várias pranchas; na prancha 05, um representante por subtema (VPN, tailnet, SSH). Na base, a prancha 06 não tinha nenhum Alta — ver achado abaixo (o merge de 2026-12-10 trouxe os 5 primeiros Alta da 06).
 
 ## Achados gerais
 
@@ -103,6 +105,56 @@ Arquivo da matriz: `matrix-rabelus.json` (109 projetos relevantes, 136 marcaçõ
 - Identidade OIDC, não rede privada (ex.: keslr_connect #48).
 - Editor genérico sem Git embutido (ex.: vsrustium #63, ao contrário de Winc).
 - Projetos com resumo truncado ou garbado, classificados só pelo que estava seguro no resumo.
+
+## Merge dos novos lotes (2026-12-10)
+
+### Escopo e contabilidade da varredura
+
+- Episódios varridos: 64 no total — Today #43–#63 (21, base), Monthly #1–#10 (10), Monthly #11–#13 + Self-Hosted #14–#20 (10), Self-Hosted #4–#13 (10), Self-Hosted #1–#3 e #21 + Weekly #38–#44 (11), Weekly #63 (1) e Today #64 (1).
+- Projetos únicos varridos: 1.913. Contagem por lote (aparições → novos únicos): Today #43–#63: 732 → 728 (4 repetições internas: SCM, atticus-mac, tv-detox, TwinDesk); Monthly #1–#10: 315 → 292; Monthly #11–#13 + SH #14–#20: 336 → 275; SH #4–#13: 320 → 271; SH #1–#3, #21 + Weekly #38–#44: 321 → 278; Weekly #63: 35 → 34 (1 repetição: 'ari', já nos 732); Today #64: 35 → 35. Soma: 728 + 292 + 275 + 271 + 278 + 34 + 35 = 1.913.
+- Atenção: o episódio 63 existe em duas séries diferentes — Today #63 (base original) e Weekly #63 (lote novo) — com 35 projetos cada e zero sobreposição. O mesmo vale para 43 e 44 (Today na base, Weekly no lote novo). Por isso as entradas novas carregam o campo `series` (`Monthly`, `Self-Hosted`, `Weekly`, `Today`); o número do episódio sozinho é ambíguo entre séries. As 109 entradas originais foram mantidas byte a byte, sem o campo (todas Today #43–#63).
+- Resultado do merge: 594 relevantes de 1.913 (31,1%); 751 marcações; 147 multi-board; cobertura por prancha: 06 VPS/auto-hospedagem 455 · 04 Docker 103 · 01 Git 69 · 02 GitHub 51 · 05 SSH/Tailscale 49 · 03 CI/CD 24. Utilidade: Alta 59 · Média 320 · Baixa 372.
+
+### Método do merge
+
+- Mesmo método da base: classificação somente pelo `summary_pt` e pelo nome do projeto, mesmo rigor (não forçar relevância), mesmos níveis de utilidade.
+- Recebidas 515 entradas relevantes nos 4 arquivos de classificação (27 + 145 + 255 + 88); após deduplicação, 485 entraram no arquivo.
+- Deduplicação por URL normalizada do GitHub (owner/repo em minúsculas, sem barra final, sem `.git`). Nenhuma URL nova coincide com as 109 originais (conferido).
+- Critério de desempate entre duplicados: manter a entrada com boards/justificativa mais completos; se equivalentes, manter a primeira na ordem dos arquivos (Monthly #1–#10, Monthly #11–#13 + SH #14–#20, SH #4–#13, SH #1–#3 + #21 + Weekly #38–#44 + #63 + Today #64).
+- Top picks recompostos com a mesma regra da base (até 5 por prancha, só Alta, prioridade a multi-board; prancha 05 com um representante por subtema — VPN, tailnet, SSH). Mudanças: prancha 01 — entram walgit e git-bug, saem global-law e drydock; prancha 02 — entra OpenReview (3 pranchas), sai farol; prancha 04 — entram sencho, Dockhand e compose-lint, sai kiri; prancha 05 — entram Termix (termix-ssh/termix), Pangolin, warpgate e Octelium, ficam só tailnet-do dos originais; prancha 06 — os 5 Alta estreiam no top 5. Prancha 03 sem mudanças (continua com os mesmos 3 Alta).
+- Ordem das entradas no arquivo: as 109 originais primeiro, na ordem original; depois as 485 novas, na ordem dos arquivos de classificação. `cross_board`: os 25 originais verbatim, seguidos dos 122 novos (3+ pranchas primeiro, depois 2, na ordem de entrada).
+
+### Deduplicação: 30 URLs removidas
+
+- Total de duplicados entre os 4 arquivos novos: 30 (cada URL aparecia exatamente duas vezes; nenhum arquivo tinha duplicado interno). Correção ao briefing da tarefa: entre SH #4–#13 e Monthly #11–#13 + SH #14–#20 são 18 sobreposições, não 26 — Karakeep, citado como exemplo, aparece só em SH #4–#13 (`karakeep-app/karakeep`). As outras 12 sobreposições são entre os demais pares de arquivos.
+- 18 entre SH #4–#13 e Monthly #11–#13 + SH #14–#20 (mantida → descartada): tududi (SH #10, 06 Média → SH #15, 06 Baixa); Docmost (SH #9, 06 Média → SH #14, 06 Baixa); DVinyl (SH #7, 06 Média → SH #16, 06 Baixa); Open Archiver (SH #4, 06 Média → SH #18, 06 Baixa); RomM (SH #5, 06 Média → SH #17, 06 Baixa); Safebucket (SH #7, 06 Média → SH #17, 06 Baixa); Alexandrie (SH #5, 06 Média → SH #15, 06 Baixa); ignis (SH #12, 06 Média → SH #15, 06 Baixa); Airpipe (SH #13, 05 Média → SH #15, 05 Baixa); Jabali (SH #11, 06 Alta + 04 Baixa → SH #14, só 06 Alta); slskd (SH #11, 06 Média + 04 Baixa → SH #14, só 06 Baixa); agentic-inbox (SH #16 → SH #9, equivalentes); nylon (SH #15 → SH #13, equivalentes, ambas 05 Alta); jcorp-nomad (SH #14 → SH #10, equivalentes); homelab (SH #17, 06 Média + 02 Baixa → SH #13, 06 Média + 03 Baixa; mantida a justificativa mais rica da 06); kandev (SH #15, 4 pranchas → SH #11, 2 pranchas); sencho (SH #14, 04 Alta → SH #13, 04 Média); Termix termix-ssh (SH #20 → SH #12, equivalentes, 3 pranchas).
+- 2 entre Monthly #1–#10 e Monthly #11–#13 + SH #14–20: NoteDiscovery (SH #17 → Monthly #2, equivalentes); dashbeam (SH #20, nome atual → Monthly #2, que trazia o nome antigo 'alt-sendme').
+- 7 entre SH #4–#13 e SH #1–#3 + #21 + Weekly #38–#44 + #63 + Today #64: Dispatcharr (SH #4, 06 Média → SH #1, 06 Baixa); zerobyte (SH #21, cita "backup vs snapshot" → SH #4); omni-tools (SH #1, cita imagem Docker 28 MB → SH #6); Aurral (SH #21 → SH #6, cuja justificativa ressalva não afirmar a hospedagem); Swetrix (SH #2, cita Docker Compose → SH #13); soulbeet (SH #21 → SH #9); kyoo (SH #10, 06 Média + 04 Baixa → SH #21, só 06 Baixa).
+- 3 entre Monthly #11–#13 + SH #14–20 e SH #1–#3 + #21 + Weekly #38–#44 + #63 + Today #64: kept (SH #18 → SH #21, equivalentes); talivia (SH #17 → Weekly #42, equivalentes); compose-lint (SH #16, 04 Alta + 03 Média → SH #21, só 04 Média).
+
+### Timestamps nulos do SH #11
+
+- As 31 entradas do SH #11 no arquivo de SH #4–#13 têm `timestamp: null` na fonte. Mantidos como null — nenhum timestamp foi inventado.
+- Das 31, 30 entraram no arquivo merged (Janitorr, Trailarr, Prismarr, Signal, slskd, arkon, docmd, helloesp, AudioMuse-AI, Refearnapp, Future-AGI, fireshare, Initiative, AiSOC, tuliprox, Binderly, Torii, CAAL, Stonks, Stash, oPodSync, Twenty, BugPin, Omni, wakit, LubeLogger, Jabali, LitePay, Telepage, Questarr). A 31ª é Kandev, descartada na deduplicação em favor da entrada de SH #15 (que tem timestamp 05:53).
+- Atenção para o rebuild do artefato: o campo `timestamp` aceita null; a interface deve tratar null como "sem timestamp" e não como "00:00".
+
+### Homônimos (URLs diferentes, entradas separadas)
+
+- Lidify: `chevron7locked/lidify` (SH #6, 06 Média + 04 Baixa) e `thewicklowwolf/lidify` (SH #10, 06 Baixa + 04 Baixa) — projetos diferentes com o mesmo nome.
+- Termix: `termix-ssh/termix` (SH #20, 05 Alta + 04 Média + 06 Baixa; top pick da prancha 05) e `lukegus/termix` (SH #1, 05 Alta + 06 Baixa) — projetos diferentes com o mesmo nome.
+
+### Correção aplicada no merge
+
+- laranode (SH #19): a justificativa do worker afirmava ser a "Primeira Alta da prancha 06", o que é falso no corpus fundido — Sidekick (SH #5) e Fractera (SH #16) são Alta na 06 e anteriores. A frase foi removida da justificativa; o restante foi mantido verbatim. Nenhum outro dado de worker foi alterado.
+
+### Novos achados
+
+- Prancha 06 tem enfim Alta: 5 projetos — Sidekick (SH #5, o primeiro Alta da prancha), vito, Jabali, Fractera e laranode. A prancha segue a mais coberta (455) e deixa de ser a mais rasa: agora tem 5 Alta, 223 Média e 227 Baixa.
+- Prancha 04 salta de 13 para 103 coberturas e de 3 para 11 Alta (sencho, Dockhand, compose-lint, dockge, arcane, Dockpeek, dd, gvx somam-se a pipod, kiri e registreasy).
+- Prancha 05 salta de 6 para 19 Alta (nylon, wardnet, warpgate, webssh, Termix ×2, Pangolin, XPipe, Octelium, newt, terminator-desktop, Gluetun, tailremote).
+- Prancha 03 continua a mais escassa: 24 coberturas e os mesmos 3 Alta; nenhum projeto novo de CI/CD chegou a Alta.
+- Prancha 01: 12 Alta (5 novos: walgit, git-ai, git-bug, claude-code-merge-queue, git-knife). Prancha 02: 9 Alta (2 novos: OpenReview, Finn-loop).
+- Cobertura geral sobe de 14,9% (109/732) para 31,1% (594/1.913) — o salto reflete a natureza dos lotes novos (sobretudo Self-Hosted, dominado por projetos auto-hospedáveis da prancha 06).
 
 ## Exclusões notáveis por lote (além das notas acima)
 
