@@ -17,6 +17,44 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 - Sem rolagem horizontal em 390px: a barra de abas rola internamente (overflow-x: auto) com alvos de toque de 48px; links com quebra de palavra para não estourar a largura em telas pequenas. Verificação de layout feita por análise estática (CSS/DOM) e checagem de sintaxe do JS — o render real em navegador não foi possível neste ambiente (o Chrome do sandbox não inicia); o teste no telefone de Adilson decide.
 - Alvos de toque da Wikipedia em 44px: as etiquetas "Aparece em:" de cada card (.tag, 32→44), os links de cada card (.proj-links a, 36→44), o "← Todos os episódios" (.crumb a, 36→44), a navegação de letras do índice A–Z (.alpha-nav a, 40→44), as linhas do índice (.idx-row a, 36→44) e os 3 links do rodapé (footer a, ~30→44). Só min-height alterado; cores, fontes e layout intactos. Verificação a 390px: home sem estouro horizontal (scrollWidth 390, overflow 0) e a auditoria registra 0 alvos pequenos; os 44px são estabelecidos pelo cálculo do CSS (sem medição direta por elemento) — o teste no telefone de Adilson decide.
 
+## [2026-12-10] — GitHub Trending Today #64 na Wikipedia
+
+### Adicionado
+
+- Episódio GitHub Trending Today #64 na Wikipedia (`github-trending/wikipedia.html`): publicado em 09/dez, 14:58, 35 projetos com resumo em pt-BR — Visualize, Game-Anything, mimvox, OpenUU, formal-papers, sleepytoken, walzer, tailremote, theta, circuitplan.com, dew, blender-procedural-animation-skill, tstt, extensa, zword, ohmyrust, unrender, fastsh, vhs-productions, ferrite, PastePlus, nanolize, seppia, splat-walkthrough, roto, neogeo-launcher, systomic, explainer-video, paper-terrain, threejs-cinematic-skill-for-agents, FormFrame, just-add-z, shanflow, gvx e minimail. Todos os 35 são novos no acervo (zero repetições). A Wikipedia passa a 64 episódios, 2.094 aparições, 1.913 projetos únicos. Dados em `github-trending/dados/episodes-64.json`.
+- Metadados do GitHub dos 35 projetos novos coletados e somados ao snapshot (`github-trending/dados/repo-metadata.json`, snapshot 2026-12-10): 35/35 ok, nenhum indisponível; o snapshot passa a 1.913 repositórios (1.881 ok, 32 indisponíveis). Os cards do #64 nascem já enriquecidos (estrelas, forks, descrição, linguagem, licença, última atualização, site oficial).
+- Contadores do herói da landing (`index.html`) atualizados de 63 episódios / 1.878 projetos para 64 episódios / 1.913 projetos, acompanhando a Wikipedia.
+
+## [2026-12-09] — Verificação total do backlog "A verificar", enriquecimento de metadados e reconstrução da Wikipedia
+
+### Adicionado
+
+- Verificação total do backlog "A verificar" dos dias 1–4: 521 selos "Verificado" aplicados em 574 aparições (relatórios em `github-trending/dados/verify-day1-REPORT.md` a `verify-day4-REPORT.md`), com os dados-fonte dos 4 JSONs de episódios corrigidos e selados. O artefato passa a 535 selos "Verificado"; 53 itens permanecem "A verificar".
+- Enriquecimento de metadados do GitHub com novo snapshot 2026-12-09 (`github-trending/dados/repo-metadata.json`): 1.846 projetos com metadados, 32 indisponíveis marcados sem dados inventados; 549 projetos coletados neste dia 5 (relatório em `github-trending/dados/meta-day5-REPORT.md`).
+- Wikipedia reconstruída (`github-trending/wikipedia.html`) a partir dos 6 JSONs de episódios e do snapshot de 09/dez: 63 episódios, 2.059 aparições, 1.878 projetos únicos; 9 projetos com 3 aparições. Inspeção a 390px: sem estouro horizontal, sem erros de console, contadores conferidos.
+- Índice privado de auto-revisão criado, com rotina diária de revisão (antes do sync de backstop das 19:00). Conteúdo privado, fora do repositório por governança.
+
+### Corrigido
+
+- Fusão dashbeam: as entradas alt-sendme e dashbeam eram o mesmo projeto — fundidas, reduzindo o total de projetos únicos de 1.879 para 1.878. Contadores do herói da landing (`index.html`) e do card da Wikipedia atualizados para 63 episódios / 1.878 projetos.
+
+## [2026-12-09] — Ingestão dia 4: Self-Hosted #1–#3 + #21 + Weekly #38–#44 na Wikipedia
+
+### Adicionado
+
+- Ingestão do dia 4 na Wikipedia (`github-trending/wikipedia.html`): Self-Hosted #1 (16 projetos), #2 (10), #3 (25) e #21 (35), e Weekly #38–#43 (35 cada) e #44 (25) — 321 projetos, 278 novos únicos. A Wikipedia passa a 63 episódios, 2.059 aparições, 1.879 projetos únicos e 172 repetições (8 com 3 aparições: openarchiver, homelable, safebucket, tududi, jcorp-nomad, dispatcharr, omni-tools e bento). Dados em `github-trending/dados/episodes-selfhosted-1-3-21-weekly-38-44.json`; relatório em `github-trending/dados/day4-REPORT.md`.
+- 173 novos itens "A verificar" na página Fontes e ressalvas (575 linhas no total, contando por aparição: 574 dos lotes de ingestão mais o BatteryHub, do Today #63, cuja nota não é selo "Verificado").
+- Contadores do herói da landing (`index.html`) atualizados de 52 episódios / 1.601 projetos para 63 episódios / 1.879 projetos, acompanhando a Wikipedia após a ingestão do dia 4.
+
+### Corrigido
+
+- Frases históricas da home que atribuíam os totais acumulados atuais a eventos passados: a frase do Weekly #63 (7/dez) passa a 35 aparições e 34 projetos novos, e a da Self-Hosted #4–#13 (8/dez) a 553 aparições e 489 projetos novos — os totais atuais da série (270/266 e 639/558) seguem corretos nos quadros de estatísticas e na página Fontes.
+
+### Observado
+
+- Self-Hosted #21 incluído por decisão do Pai (08/dez): os 26 novos e 9 repetições da prévia foram confirmados exatamente pelo merge; jcorp-nomad chega à 3ª aparição. Os brutos em /tmp/sh21 citados na prévia já não existiam — o vídeo foi recolhido do zero.
+- Próximo dia (10/dez, dia 5): Weekly #45–#54. Atenção: a tag indica o #45 com 30 projetos e o #47 com 34 (não 35) — confirmar na coleta.
+
 ## [2026-12-08] — Ingestão dia 3: Self-Hosted #4–#13 na Wikipedia
 
 ### Adicionado
