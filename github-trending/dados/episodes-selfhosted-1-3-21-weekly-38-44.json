@@ -42,16 +42,15 @@
      "github_url": "https://github.com/aapanel/billionmail",
      "summary_pt": "Solução open-source de e-mail marketing e servidor de e-mail, feita para desenvolvedores que odeiam limites. Permite hospedar uma plataforma completa de newsletters, prospecção e e-mails transacionais, com analytics avançados, visualizações de dados e assistentes de configuração de SPF, DKIM e DMARC para entregabilidade perfeita. Acompanha taxas de abertura, cliques e rejeições em tempo real no próprio dashboard, com envio ilimitado, sem dependência de fornecedor e com privacidade total.",
      "verify": true,
-     "verify_note": "README não menciona SPF, DKIM ou DMARC (verificado em 2026-12-09); 'Demark' = DMARC segue sem confirmação no README. Nome BillionMail e descrição geral confirmados."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit 9a5c51f944d653504a76f4e53852786d8badd5d5): confirmados nome BillionMail e descrição geral — 'Open-Source MailServer, NewsLetter, Email Marketing Solution', 'advanced analytics', 'Unlimited Sending' e 'Privacy-First'; o README fala apenas em 'Verify DNS records' ao conectar o domínio e continua sem mencionar SPF, DKIM ou DMARC, logo os assistentes de configuração de SPF/DKIM/DMARC do resumo seguem sem confirmação no README."
     },
     {
      "n": 5,
      "name": "HeadlessX",
      "timestamp": "03:09",
      "github_url": "https://github.com/saifyxpro/headlessx",
-     "summary_pt": "Servidor de automação sem navegador, construído para automação web e extração de dados. Feito para desenvolvedores que precisam de um motor de scraping API-first e rápido, com respostas em menos de um segundo, Playwright por baixo e endpoints REST que se conectam a Zapier, n8n ou qualquer cliente HTTP. Foca em comportamento de navegação realista e consistência entre perfis de dispositivo, com padrões naturais de mouse e rolagem e impressões digitais detalhadas para parecer humano. Casos de uso legítimos: testes automatizados, arquivamento de conteúdo aberto, monitoramento dos próprios sites e geração de capturas e PDFs em pipelines.",
-     "verify": true,
-     "verify_note": "Playwright confirmado no README; 'n8n' e 'respostas em menos de um segundo' não constam no README (verificado em 2026-12-09)."
+     "summary_pt": "Servidor de automação sem navegador, construído para automação web e extração de dados. Feito para desenvolvedores que precisam de um motor de scraping API-first e rápido, com respostas em menos de um segundo, Camoufox/Headfox JS por baixo na versão atual (v2.1.2; Playwright só é citado para o futuro v2.5/Hexium) e endpoints de API que se conectam a Zapier, n8n ou qualquer cliente HTTP. Foca em comportamento de navegação realista e consistência entre perfis de dispositivo, com padrões naturais de mouse e rolagem e impressões digitais detalhadas para parecer humano. Casos de uso legítimos: testes automatizados, arquivamento de conteúdo aberto, monitoramento dos próprios sites e geração de capturas e PDFs em pipelines.",
+     "note": "Verificado em 2026-12-11 no README do repositório (commit 83e228798878d8f6c2306d0001646166142c4591): o README atual contradiz 'Playwright por baixo': a versão corrente é 'v2.1.2 is powered by Camoufox — a Firefox-based anti-detect browser', com operadores 'powered by Headfox JS and Camoufox'; Playwright aparece só no futuro v2.5 ('v2.5 launches Hexium (hexium-browser / Playwright launch() → Chrome 151)'). Corrigido o resumo para Camoufox/Headfox JS. Permanecem sem constar no README 'n8n'/'Zapier' e 'respostas em menos de um segundo'."
     },
     {
      "n": 6,
@@ -89,7 +88,7 @@
      "github_url": "https://github.com/modsetter/surfsense",
      "summary_pt": "Agente de pesquisa de IA auto-hospedado, como um NotebookLM ou Perplexity privado e personalizável. Conecta-se direto à base de conhecimento pessoal e a fontes externas como Notion, Gmail, YouTube e até ClickUp; aceita documentos, imagens, vídeos e mais de 50 formatos de arquivo na base local. Depois, basta buscar, conversar e receber respostas com citações em linguagem natural. Suporta LLMs locais, pipelines RAG, índices hierárquicos e busca híbrida, e ainda gera podcasts a partir das conversas. Tudo totalmente auto-hospedado e open-source.",
      "verify": true,
-     "verify_note": "README confirma a geração de podcast (áudio com transcrição, voz na própria máquina), mas não o tempo de 'menos de 20 segundos' (verificado em 2026-12-09)."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit 4ed60e4e0b9f86b476ffce9c6066ed62a6d8d8cf): confirmados o agente privado estilo NotebookLM ('Open-source NotebookLM alternative that runs on your computer') e a geração de podcast ('Podcast (audio) … with a transcript, voiced on your machine by default'); o tempo de 'menos de 20 segundos' continua sem constar no README."
     },
     {
      "n": 11,
@@ -174,7 +173,7 @@
      "github_url": "https://github.com/matomo-org/matomo",
      "summary_pt": "Para quem quer algo mais próximo do poder total do Google Analytics, sem o Google. Antes conhecido como Piwik, é uma das plataformas open-source de analytics mais completas, com mapas de calor, testes A/B, SEO, rastreamento de palavras-chave, analytics de mídia e mais de 100 integrações. Pode ser auto-hospedado gratuitamente ou usado via Matomo Cloud, em servidores focados em privacidade na Alemanha; de qualquer forma, os dados são do usuário, sem compartilhamento nem rastreamento de terceiros. O preço é uma pegada um pouco mais pesada: o script de rastreamento é cerca de 22 KB maior que os de Umami ou Rybbit, mas é o custo de uma capacidade de analytics tão profunda.",
      "verify": true,
-     "verify_note": "Matomo (formerly Piwik) e Matomo Cloud confirmados no README; 'cerca de 22 KB maior' não consta no README (verificado em 2026-12-09)."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit 8dcee2296ffdb70465732af782a2869592b1a5ca): confirmados 'Matomo (formerly Piwik)', plataforma open-source de analytics alternativa ao Google Analytics e o Matomo Cloud ('you can use our Matomo Cloud service'); 'cerca de 22 KB maior' que Umami/Rybbit continua sem constar no README."
     },
     {
      "n": 4,
@@ -183,7 +182,7 @@
      "github_url": "https://github.com/plausible/analytics",
      "summary_pt": "Enquanto o Matomo busca igualar o Google Analytics recurso por recurso, o Plausible faz o oposto: limpo, simples e focado só no que realmente importa. Oferece o essencial — visitantes únicos, visualizações de página, taxa de rejeição e fontes de tráfego — em um dashboard mínimo e fácil de ler, sem excesso nem inchaço de rastreamento. O script de analytics é incrivelmente leve, com menos de 1 KB, o que o torna uma das ferramentas de analytics mais rápidas que existem, e é totalmente livre de cookies e conforme à privacidade. Por baixo, roda em Elixir e ClickHouse, com consultas de analytics muito rápidas e boa escalabilidade para sites maiores; pode ser auto-hospedado ou usado no cloud gerenciado, hospedado na Alemanha.",
      "verify": true,
-     "verify_note": "README confirma a descrição geral (leve, sem cookies, Elixir + ClickHouse, cloud gerenciado), mas não traz o número 'menos de 1 KB' para o script (verificado em 2026-12-09)."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit 6320d91e4b69b40da0c6a5433a258bf23e0f51ce): confirmada a descrição geral — 'Lightweight, cookie-free alternative to Google Analytics', 'Available in managed cloud or self-hosted', backend 'Elixir + Phoenix' e 'ClickHouse (analytics)', hospedagem na UE ('Made and hosted in the EU'); o README chama o script apenas de 'tiny'/'Lightweight script' e continua sem trazer o número 'menos de 1 KB'."
     },
     {
      "n": 5,
@@ -208,7 +207,7 @@
      "github_url": "https://github.com/openpanel-dev/openpanel",
      "summary_pt": "Posiciona-se como o meio-termo perfeito, combinando o poder do Mixpanel com a simplicidade do Plausible. O dashboard ao vivo é super dinâmico, mostrando visitantes, sessões, taxa de rejeição, localização dos usuários, referenciadores e até as páginas em tendência em tempo real. O que realmente o diferencia é a camada de analytics de produto, com primeira e última visita, duração de sessão, navegador e SO e histórico detalhado de interações — e dá até para inspecionar o perfil e mergulhar no comportamento individual de um usuário. Para crescimento e otimização, inclui análise de funil, retenção de usuários e testes A/B integrados, além de alertas inteligentes para eventos específicos ou quedas de conversão.",
      "verify": true,
-     "verify_note": "Mixpanel confirmado no README ('combines the power of Mixpanel with the ease of Plausible'); 'first and last seen dates' não consta no README (verificado em 2026-12-09)."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit f4e4adc10354fb814d4a032054e3a7eb5b0721da): confirmado 'combines the power of Mixpanel with the ease of Plausible', além de funis, perfis de usuário, histórico de sessões, dashboards em tempo real, testes A/B e alertas; 'primeira e última visita' (first/last seen) continua sem constar no README."
     },
     {
      "n": 8,
@@ -225,7 +224,7 @@
      "github_url": "https://github.com/electerious/ackee",
      "summary_pt": "Solução de analytics auto-hospedada construída em Node.js, totalmente gratuita e open-source, com estatísticas em tempo real em uma interface fluida. O dashboard é limpo e minimalista, com uma visão direta do tráfego do site e monitoramento de visitantes em tempo real. Mas tem algumas ressalvas: não há comparação de dados ao longo do tempo e, por ser só auto-hospedada, a instalação e a manutenção ficam por conta do usuário. Do ponto de vista técnico, é leve, somando poucas requisições HTTP com menos de meio kilobyte. Resumindo: ótima para desenvolvedores que querem uma ferramenta minimalista e focada em privacidade sob controle total.",
      "verify": true,
-     "verify_note": "Nome Ackee e descrição confirmados no README (Node.js, auto-hospedado, minimalista); 'menos de meio kilobyte' não consta no README (verificado em 2026-12-09)."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit fb604c47aa21c0b0950673b6be648dbae7533f92): confirmados nome Ackee e descrição — 'Self-hosted, Node.js based analytics tool for those who care about privacy', interface mínima e 'Lightweight Node.js and MongoDB architecture'; 'menos de meio kilobyte' continua sem constar no README."
     },
     {
      "n": 10,
@@ -2335,9 +2334,8 @@
      "name": "diri",
      "timestamp": "12:58",
      "github_url": "https://github.com/cristicretu/diri",
-     "summary_pt": "O diri roda vários agentes de código lado a lado no macOS, cada um em sua própria worktree do Git ou em um host remoto. A decisão de design que vale roubar é a separação de processos: um daemon Swift headless é dono dos PTYs e sobrevive ao aplicativo, com um pequeno helper separado segurando o mestre do PTY para que as sessões sobrevivam a uma falha do daemon. Fechar a janela não mata nada. Adicionar um novo agente é um manifesto JSON em vez de código.",
-     "verify": true,
-     "verify_note": "Nome diri confirmado no README; 'Sessions that outlive the app' e 'holder process' por terminal confirmados, mas o README não descreve um 'daemon Swift' dono dos PTYs nem o helper segurando o mestre do PTY — a arquitetura de processos do resumo não consta no README (verificado em 2026-12-09)."
+     "summary_pt": "O diri roda vários agentes de código lado a lado no macOS, cada um em sua própria worktree do Git ou em um host remoto. A decisão de design que vale roubar é a separação de processos: nativo em Rust e GPUI, cada terminal tem seu próprio processo holder, e as sessões sobrevivem ao aplicativo — fechar o diri, reiniciar o Engine ou atualizar o app não mata os agentes. Adicionar um novo agente é um manifesto JSON em vez de código.",
+     "note": "Verificado em 2026-12-11 no README do repositório (commit fd117530721b1cbfd1d6c38fb7f46912d76fb828): o README atual contradiz a arquitetura do resumo: o diri é 'Native, Rust and GPUI, no Electron' e 'Everything that ships is built from the Rust workspace' — não há daemon Swift. Confirmados 'Sessions that outlive the app. Every terminal has its own holder process', 'Quit diri, restart the Engine, update the app: your agents keep running', worktree por tarefa, sessões remotas via SSH e manifesto JSON por agente ('Agent support is data. Each JSON file …'). Corrigida a frase da separação de processos; o helper citado no README é o das sessões remotas ('Remote sessions bootstrap a small helper over SSH'), não um segurador do mestre do PTY."
     },
     {
      "n": 31,

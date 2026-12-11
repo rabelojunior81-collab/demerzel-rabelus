@@ -322,3 +322,15 @@ Snapshot `repo-metadata.json` atualizado para 2026-12-11: 2.507 repos
 (2.452 ok, 55 indisponíveis, 141 renomeados), integridade 1:1 verificada.
 
 **Próximo dia (12/dez, dia 7): Today #3–#12.**
+
+## Verificação 48h — primeira execução (11/dez/2026, 15:00)
+
+Backlog "A verificar": 528 (53 remanescentes + 227 dia 5 + 248 dia 6).
+Download de READMEs via conector GitHub com 8 workers paralelos atingiu
+HTTP 429 após 31 repositórios (34 itens); 10 itens sem README nos caminhos
+tentados; 483 repositórios não baixados. Decididos 44: 6 confirmados,
+6 corrigidos pelo README (agent-browser, zeroclaw, ponytail, HeadlessX,
+diri, mydb→wodenbase), 32 mantidos com nota atualizada. Restam 516
+"A verificar"; selos "Verificado" 535→547. Relatório em
+`data/work/verify-48h-20261211-REPORT.md`. Próxima verificação: baixar
+sequencial/lento (1–2 workers, com pausas) para não repetir o 429.

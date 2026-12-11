@@ -325,7 +325,7 @@
      "github_url": "https://github.com/bryllim/workout-guide",
      "summary_pt": "O workout-guide empacota 302 ilustrações de exercícios para apps que precisam de visuais de movimento consistentes sem encomendar cada pose. Cada exercício inclui três quadros correspondentes, metadados pesquisáveis, helpers de busca tipados e assets SVG transparentes que funcionam sem amarrar o projeto a React ou outro framework. Há também uma galeria estática para navegar pelo catálogo.",
      "verify": true,
-     "verify_note": "'302 ilustrações' é número do autor, sem verificação independente."
+     "verify_note": "'302 ilustrações' é número do autor, sem verificação independente. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 8,
@@ -512,7 +512,7 @@
      "github_url": "https://github.com/apodexai/frontieragent",
      "summary_pt": "O FrontierAgent empacota pesquisa longa e trabalho com arquivos num agente de terminal que dá para inspecionar de verdade. Um worker com estado único trabalha na tarefa, enquanto uma equipe de agentes dá ao coordenador um quadro de tarefas ao vivo com subagentes paralelos limitados. Entradas ficam somente para leitura, escritas mostram diffs para aprovação, cada ação é rastreada e as sessões podem ser retomadas ou revertidas.",
      "verify": true,
-     "verify_note": "Trechos deturpados pelo ASR ('React keeps one stateful worker', 'sub aents', 'Inputs stay red only')."
+     "verify_note": "Trechos deturpados pelo ASR ('React keeps one stateful worker', 'sub aents', 'Inputs stay red only'). Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 29,
@@ -868,7 +868,7 @@
      "github_url": "https://github.com/syv-ai/qwen38-27b-rtx3090",
      "summary_pt": "Qwen38-27b-rtx3090 é uma receita para encaixar um modelo de 27 bilhões de parâmetros em uma única placa gamer de 24 GB, indo além de simplesmente carregar. Ela alcança 417 tokens por segundo em lote, e os ganhos são pouco glamourosos da melhor forma. Os embeddings não amarrados do Qwen chegam como duas matrizes não quantizadas de 2,5 GB que ninguém havia tratado, então requantizar ambas para int8 devolve 2,6 GB. Nessa arquitetura, memória livre vira diretamente tamanho de lote.",
      "verify": true,
-     "verify_note": "Modelo ouvido como 'Quen' na transcrição; número de 417 tokens/s e economia de 2,6 GB são dos autores, não verificados de forma independente."
+     "verify_note": "Modelo ouvido como 'Quen' na transcrição; número de 417 tokens/s e economia de 2,6 GB são dos autores, não verificados de forma independente. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 33,
@@ -1015,7 +1015,7 @@
      "github_url": "https://github.com/flectar/mail",
      "summary_pt": "Flectar Mail dispensa o cliente de e-mail que é secretamente uma aba de navegador. Ele é escrito inteiramente em Rust e renderiza o HTML dos e-mails por um pipeline próprio, em vez de uma web view, então nada na caixa de entrada ganha um motor de script para executar. Os mantenedores dizem que ele inicia instantaneamente com apenas 20 megabytes de RAM. Sincroniza Gmail, Outlook e IMAP ou JMAP comuns, armazena tudo localmente e bloqueia imagens remotas por padrão.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'Flector Mail' na transcrição; 'inicia instantaneamente com 20 MB de RAM' é afirmação dos mantenedores, não verificada de forma independente."
+     "verify_note": "Nome ouvido como 'Flector Mail' na transcrição; 'inicia instantaneamente com 20 MB de RAM' é afirmação dos mantenedores, não verificada de forma independente. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 15,
@@ -1766,7 +1766,7 @@
      "github_url": "https://github.com/logan-markewich/jeff",
      "summary_pt": "Substituto auto-hospedado da API do Jev, da Type-Safe. Aponte o SDK oficial para o seu servidor e ele responde perguntas de escolha, pontuação e sim/não com um modelo Glyformer de 400 milhões de parâmetros. O mantenedor estima cerca de US$ 2,60 por milhão de requisições de pergunta única num L4, contra US$ 15,60 do Jev. O benchmark mostra o trade-off: o Jeff fica atrás do Jev em tarefas de raciocínio mais difíceis.",
      "verify": true,
-     "verify_note": "Valores de custo (US$ 2,60 vs US$ 15,60 por milhão) são estimativas do mantenedor, não verificados."
+     "verify_note": "Valores de custo (US$ 2,60 vs US$ 15,60 por milhão) são estimativas do mantenedor, não verificados. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 34,
@@ -2850,8 +2850,7 @@
      "timestamp": "07:24",
      "github_url": "https://github.com/tencent-hunyuan/hy-memory",
      "summary_pt": "Dá a agentes de IA um sistema de memória que separa o que aconteceu do que vale reutilizar: o modo de trabalho guarda fatos da sessão junto de lições para tarefas futuras. Para código, também mantém uma cadeia das mudanças reais, incluindo revisões que resumos podem perder. A Tencent inclui um SDK em Python e o MemHub, ferramenta de desktop e linha de comando para relembrar o histórico entre apps de IA autorizados.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'High memory' (ASR)."
+     "note": "Verificado em 2026-12-11 no README do repositório (commit 95dbfe211a2150e2ee574b4a8bbebfd7b4b9bef2): nome Hy-Memory confirmado (não 'High memory'); o README descreve 'two-layer fact and reusable-experience memory for Working' ('session facts + reusable experiences'), para código 'version-evolution diff-chain tracking' ('The chain stores the real diff of every version … filling in exactly the information a summary inevitably drops'), 'Python SDK (hy-memory)' e o MemHub como 'local-first desktop and CLI product' que unifica histórico de 'user-authorized AI applications', com 'governed cross-application memory recall'."
     },
     {
      "n": 19,
@@ -2912,8 +2911,7 @@
      "timestamp": "10:54",
      "github_url": "https://github.com/sorrycc/mayoi",
      "summary_pt": "Editor de código escrito em Go que desenha a interface direto na GPU: dá para dividir arquivos em colunas, editar com movimentos Vim e preparar mudanças individuais a partir da margem. Um terminal embutido usa um emulador, e o modo remoto via SSH é um detalhe útil — o explorador de arquivos, o Git e a busca rodam no host remoto pelo SSH do seu sistema, sem nada extra instalado lá.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Mio'; trecho sobre o emulador deturpado ('Ghosty's')."
+     "note": "Verificado em 2026-12-11 no README do repositório (commit f4265b96144aac5b60b45bc67774f36a2e9ad721): nome Mayoi confirmado (não 'Mio'); o README diz 'a small, fast code editor written in Go. It draws a native UI on the GPU', com 'Columns: split the editor side by side or stacked', 'Vim mode', marcas na margem ('gutter marks that revert or stage a change'), terminal com 'Ghostty's emulator (libghostty-vt)' (não 'Ghosty's') e 'Remote SSH: open a folder on another machine with the system's ssh, nothing installed there: the Explorer, search, Git and terminals run on the host'."
     },
     {
      "n": 27,

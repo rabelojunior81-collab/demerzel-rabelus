@@ -1083,7 +1083,7 @@
      "github_url": "https://github.com/anomalyco/textjs",
      "summary_pt": "O textjs é um framework React da Anomaly, equipe do OpenCode, para aplicativos que renderizam dentro do console de desenvolvedor do navegador. Escrevem-se componentes como caixa e texto, tratam-se teclas com um gancho de entrada e roteiam-se páginas com um roteador de aplicativo. Cada quadro é disposto com Yoga e escrito num único registro de console, usando trechos estilizados, e um quadro sem mudanças não registra nada; há ainda extensões para VS Code e Chrome DevTools.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'Text JS' e trecho deturpado ('written in one console, log') na transcrição automática."
+     "verify_note": "Nome ouvido como 'Text JS' e trecho deturpado ('written in one console, log') na transcrição automática. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 19,
@@ -1599,8 +1599,7 @@
      "timestamp": "01:51",
      "github_url": "https://github.com/h4ckf0r0day/obscura",
      "summary_pt": "O obscura é um navegador headless escrito em Rust, voltado a raspagem web e agentes de IA. Ele executa JavaScript com V8 e renderiza as páginas com seu próprio motor. É possível conectar Playwright ou Puppeteer pelo protocolo Chrome DevTools, carregar uma página e tirar uma captura de tela ou exportar um PDF. Para tarefas rápidas, como extrair todos os links de uma página, dá para usar diretamente a linha de comando.",
-     "verify": true,
-     "verify_note": "Trecho vaza para o projeto seguinte no fim, com o nome tamserve deturpado como 'Tamsurf' pela ASR; resumida só a parte do obscura."
+     "note": "Verificado em 2026-12-11 no README do repositório (commit 42beb79146427243e410bb202f51ac0aebba855d): o README descreve 'The open-source headless browser for AI agents and web scraping', 'built in Rust', 'It runs JavaScript through V8 and exposes a Chrome DevTools Protocol endpoint for Puppeteer and Playwright', 'Native rendering without a Chromium browser process', 'Capture screenshots … and export PDFs', e na CLI 'Extract all links: obscura fetch https://example.com --dump links'."
     },
     {
      "n": 6,
@@ -1627,7 +1626,7 @@
      "github_url": "https://github.com/vincegher/openwren",
      "summary_pt": "O openwren é um aplicativo desktop aberto de e-mail para Linux, Windows e macOS. Ele reúne contas Gmail e outras contas IMAP em uma única caixa de entrada, guarda as mensagens sincronizadas criptografadas no computador e as indexa localmente. Assim, lembrando uma frase de um e-mail antigo sem saber em qual conta ele chegou, é possível buscar em todas elas. Ele também remove rastreadores e sinaliza mensagens suspeitas antes do clique.",
      "verify": true,
-     "verify_note": "Nome deturpado pela ASR como 'Open Ran' (correto: openwren) e trecho vaza para o projeto seguinte no fim."
+     "verify_note": "Nome deturpado pela ASR como 'Open Ran' (correto: openwren) e trecho vaza para o projeto seguinte no fim. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 9,
@@ -2030,9 +2029,8 @@
      "name": "mydb",
      "timestamp": "07:52",
      "github_url": "https://github.com/yzsind/mydb",
-     "summary_pt": "O mydb é um banco de dados compatível com MySQL, escrito em Rust. Um aplicativo pode registrar um pedido e rodar um relatório de vendas sobre os mesmos dados usando seu driver MySQL existente. Ele também oferece busca de texto completo e busca vetorial via SQL, para um agente localizar um nome exato de produto ou itens com descrições parecidas, e os agentes alcançam o mesmo banco pela interface MCP embutida.",
-     "verify": true,
-     "verify_note": "Trecho truncado no início (começa em \"written in Rust\"); a frase de abertura vazou para o fim do projeto anterior (unfold) e foi usada para completar o sentido."
+     "summary_pt": "O projeto, hoje chamado wodenbase (antes MyDB), é um banco de dados compatível com MySQL, escrito em Rust. Um aplicativo pode registrar um pedido e rodar um relatório de vendas sobre os mesmos dados usando seu driver MySQL existente. Ele também oferece busca de texto completo e busca vetorial via SQL, para um agente localizar um nome exato de produto ou itens com descrições parecidas, e os agentes alcançam o mesmo banco pela interface MCP opcional, habilitada explicitamente.",
+     "note": "Verificado em 2026-12-11 no README do repositório (commit 2ecf1644bc96584aab4daeae62793144e8552d0f): o README atual apresenta o projeto renomeado — título 'wodenbase', 'For upgrades from pre-rename releases' e relatórios que identificam 'the original MyDB build' — e o MCP não é embutido: 'The optional MCP Server … Both interfaces are enabled explicitly'. Confirmados o restante: 'MySQL-compatible database … built in Rust', cargas transacionais e analíticas 'over the same business data', 'Applications can reuse MySQL clients and drivers' e 'Native full-text and vector retrieval … through familiar SQL'. Corrigidos nome e MCP no resumo."
     },
     {
      "n": 20,
@@ -2508,7 +2506,7 @@
      "github_url": "https://github.com/deepseek-ai/deepseek-ocr",
      "summary_pt": "O DeepSeek-OCR aborda a compressão de contexto longo por mapeamento óptico: em vez de sequências de texto enormes, que consomem muita memória de GPU pelo escalonamento quadrático, ele comprime o texto em tokens de visão usando um codificador profundo. Segundo o vídeo, o modelo se destaca em benchmarks de OCR e supera concorrentes citados pelo autor. Além de OCR, ele também interpreta gráficos, fórmulas químicas, figuras geométricas e imagens.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'DeepS OCR'/'Deepsee OCR' e benchmarks deturpados ('omnidok bench', 'God OCR 2.0', 'minor U2.0') na transcrição automática; superioridade em benchmarks é afirmação do autor, sem verificação independente."
+     "verify_note": "Verificado em 2026-12-11 no README do repositório (commit cbbbd701f7df5f921f93598c6fda4726253ff243): confirmados nome DeepSeek-OCR e a compressão óptica de contexto ('DeepSeek-OCR: Contexts Optical Compression', 'Explore the boundaries of visual-text compression', tokens de visão por resolução, ex. 'Base: 1024×1024 (256 vision tokens)') e prompts como 'Parse the figure'; o README apenas agradece benchmarks e modelos ('We appreciate the benchmarks: Fox, OminiDocBench' e cita GOT-OCR2.0 e MinerU nos agradecimentos), sem afirmar superioridade em benchmarks nem interpretação específica de gráficos, fórmulas químicas e figuras geométricas — a superioridade segue como afirmação do autor/vídeo, sem confirmação no README e sem verificação independente."
     },
     {
      "n": 2,
@@ -2763,8 +2761,7 @@
      "timestamp": "06:09",
      "github_url": "https://github.com/xiongsiheng/deepverify",
      "summary_pt": "O DeepVerify é um framework de verificação de afirmações científicas baseado em evidências, combinando modelos de linguagem de ponta com ferramentas de busca e raciocínio para avaliar afirmações contra a literatura publicada. Construído sobre o framework modular de servidores MCP, é fácil de estender com ferramentas próprias ou agentes de pesquisa especializados. Traz ainda o MARS, sistema multiagente de raciocínio que usa grafos de implicação (entailment) para raciocínio em vários passos, melhorando precisão e transparência.",
-     "verify": true,
-     "verify_note": "Trecho começa com a chamada vinda do projeto anterior; resumida só a parte do projeto."
+     "note": "Verificado em 2026-12-11 no README do repositório (commit 7e0e39fcbc00d81fa530adb316a0a540b05c69cb): o README descreve 'evidence-based expert-Level scientific claim verification', com modelos de linguagem equipados 'with search and reasoning tools' e veracidade prevista a partir de 'retrieved literature'; 'Built on the MCP server framework, DeepVerify is simple, modular, and extensible, allowing to easily integrate custom tools'; e o MARS '(Multi-Agent Reasoning System)' que 'leverages entailment graphs to guide multi-step reasoning, improving the accuracy and transparency of the verification process'."
     },
     {
      "n": 11,
@@ -2816,7 +2813,7 @@
      "github_url": "https://github.com/cogitatortech/infera",
      "summary_pt": "O Infera é uma extensão do DuckDB que traz inferência de machine learning para dentro das consultas SQL: escrito em Rust e movido pelo motor de inferência tract, ele roda modelos ONNX sobre dados em tabelas do DuckDB. Sem exportar dados nem pipelines em Python ou R — a inferência acontece no próprio banco, eliminando o ciclo lento e propenso a erros de exportar, rodar o modelo fora e reimportar. Permite previsões de valor único ou múltiplo direto em colunas de tabelas ou dados tensoriais brutos.",
      "verify": true,
-     "verify_note": "'duct DB' interpretado como DuckDB, 'tracked' como tract (incerto) e 'ONX' como ONNX."
+     "verify_note": "'duct DB' interpretado como DuckDB, 'tracked' como tract (incerto) e 'ONX' como ONNX. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 17,
@@ -2825,7 +2822,7 @@
      "github_url": "https://github.com/otsobear/chrome2moz",
      "summary_pt": "O chrome2moz é um conversor de extensões do Chrome para o Firefox, em CLI Rust e WebAssembly, que ajuda a migrar extensões Manifest V3 do Chrome para formatos compatíveis com o Firefox. Como algumas APIs só existem no Chrome, ele detecta mais de 170 APIs exclusivas do Chrome, converte manifestos, fornece shims de runtime e até checa conflitos de atalhos de teclado com os padrões do Firefox, segundo o vídeo. Suporta vários formatos e tem interface no navegador, sem instalação.",
      "verify": true,
-     "verify_note": "Número de 'mais de 170 APIs' é do autor do vídeo, sem verificação independente."
+     "verify_note": "Número de 'mais de 170 APIs' é do autor do vídeo, sem verificação independente. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     },
     {
      "n": 18,
@@ -2834,7 +2831,7 @@
      "github_url": "https://github.com/tanin47/backdoor",
      "summary_pt": "O backdoor é uma ferramenta moderna e incorporável de consulta e edição de dados PostgreSQL, construída em Java: ao contrário de ferramentas desktop como pgAdmin ou DBeaver, é minúscula — menos de 2 MB, segundo o vídeo — e sem dependências transitivas, ideal para embutir em aplicações Java. Permite consultar, editar, ordenar, filtrar, renomear e apagar tabelas ou rodar SQL arbitrário, sem implantação separada. Traz suporte multiusuário com registro por usuário e recursos Pro de histórico de atividades e controle de acesso refinado.",
      "verify": true,
-     "verify_note": "'Postgress' interpretado como PostgreSQL, 'DBver' como DBeaver e 'fine-trained' como refinado (fine-grained); tamanho é número do autor, sem verificação independente."
+     "verify_note": "'Postgress' interpretado como PostgreSQL, 'DBver' como DBeaver e 'fine-trained' como refinado (fine-grained); tamanho é número do autor, sem verificação independente. Sem README acessível no repositório (caminhos README.md/README/readme.md/README.rst/README.txt/Readme.md não encontrados via conector GitHub em 2026-12-11); mantido 'A verificar', sem dados inventados."
     }
    ]
   }
