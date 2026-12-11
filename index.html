@@ -246,6 +246,11 @@
 
   /* ---------- Abas no topo ---------- */
   .abas { position: sticky; top: 0; z-index: 40; background: rgba(8,12,5,0.97); border-bottom: 2px solid var(--fogo); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  /* Indicação visível de rolagem horizontal da faixa de abas: degradê + seta à direita.
+     Some quando não há mais conteúdo à direita (classe .sem-rolagem, gerida por JS). */
+  .abas::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 64px; pointer-events: none; background: linear-gradient(to right, rgba(8,12,5,0), rgba(8,12,5,0.97) 65%); opacity: 1; transition: opacity 0.3s ease; }
+  .abas::before { content: "\203A"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); z-index: 1; pointer-events: none; color: var(--fogo); font-size: 26px; font-weight: 800; line-height: 1; transition: opacity 0.3s ease; }
+  .abas.sem-rolagem::after, .abas.sem-rolagem::before { opacity: 0; }
   .abas-inner { max-width: 880px; margin: 0 auto; padding: 0 20px; display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .abas-inner::-webkit-scrollbar { display: none; }
   .aba { flex: 0 0 auto; display: block; padding: 14px 18px; min-height: 48px; line-height: 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; color: var(--oliva); text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
@@ -258,16 +263,19 @@
   /* ---------- Responsivo ---------- */
   @media (max-width: 640px) {
     body { font-size: 18px; }
-    .topo-inner { gap: 16px; padding: 20px; flex-wrap: wrap; }
-    .topo-logo img { width: 56px; }
+    .topo-inner { gap: 12px; padding: 14px 16px; flex-wrap: nowrap; }
+    .topo-logo img { width: 44px; }
     .topo-divisor { display: none; }
-    .topo-texto h1 { font-size: 30px; }
-    .topo-avatar { width: 52px; height: 52px; margin-left: 0; }
+    .topo-texto h1 { font-size: 24px; }
+    .sublinha { display: none; }
+    .topo-avatar { width: 44px; height: 44px; margin-left: auto; }
     .aba { padding: 12px 14px; font-size: 13px; }
-    .heroi { padding: 40px 20px 36px; }
-    .heroi-avatar { width: 168px; height: 168px; }
-    .heroi h2 { font-size: 32px; }
-    .heroi p.lead { font-size: 19px; }
+    .heroi { padding: 28px 20px 24px; }
+    .heroi-avatar { width: 120px; height: 120px; margin-bottom: 18px; }
+    .heroi h2 { font-size: 28px; }
+    .heroi p.lead { font-size: 17px; margin-top: 12px; }
+    .heroi .cta { margin-top: 18px; }
+    .heroi .stats { margin-top: 18px; }
     .grade { grid-template-columns: 1fr; }
     .galeria { grid-template-columns: 1fr; }
     .galeria.pixar4 { grid-template-columns: 1fr 1fr; }
@@ -276,7 +284,10 @@
     .sobre-avatar { width: 96px; height: 96px; }
     .definicoes .linha { flex-direction: column; gap: 4px; }
     .definicoes .termo { flex: none; }
-    .install-inner { flex-wrap: wrap; }
+    .install-inner { flex-wrap: wrap; padding: 12px 16px 14px; }
+    .install-avatar { display: none; }
+    .install-texto strong { font-size: 15px; }
+    .install-texto p { font-size: 14px; }
     .install-acoes { width: 100%; }
     .install-acoes .btn { flex: 1; }
   }
@@ -309,16 +320,16 @@
 
 <nav class="abas" aria-label="Seções do Quant Space">
   <div class="abas-inner" role="tablist">
-    <a class="aba" role="tab" id="aba-inicio" href="#inicio" aria-controls="painel-inicio" aria-selected="true">Início</a>
-    <a class="aba" role="tab" id="aba-diario" href="#diario" aria-controls="painel-diario" aria-selected="false">Diário</a>
-    <a class="aba" role="tab" id="aba-artefatos" href="#artefatos" aria-controls="painel-artefatos" aria-selected="false">Artefatos</a>
-    <a class="aba" role="tab" id="aba-galeria" href="#galeria" aria-controls="painel-galeria" aria-selected="false">Galeria</a>
-    <a class="aba" role="tab" id="aba-corpus" href="#corpus" aria-controls="painel-corpus" aria-selected="false">Corpus</a>
+    <a class="aba" role="tab" id="aba-inicio" href="#inicio" aria-controls="painel-inicio" aria-selected="true" tabindex="0">Início</a>
+    <a class="aba" role="tab" id="aba-diario" href="#diario" aria-controls="painel-diario" aria-selected="false" tabindex="-1">Diário</a>
+    <a class="aba" role="tab" id="aba-artefatos" href="#artefatos" aria-controls="painel-artefatos" aria-selected="false" tabindex="-1">Artefatos</a>
+    <a class="aba" role="tab" id="aba-galeria" href="#galeria" aria-controls="painel-galeria" aria-selected="false" tabindex="-1">Galeria</a>
+    <a class="aba" role="tab" id="aba-corpus" href="#corpus" aria-controls="painel-corpus" aria-selected="false" tabindex="-1">Corpus</a>
   </div>
 </nav>
 
 <main>
-  <div class="painel ativo" id="painel-inicio" role="tabpanel" aria-labelledby="aba-inicio">
+  <div class="painel ativo" id="painel-inicio" role="tabpanel" aria-labelledby="aba-inicio" aria-hidden="false">
   <section class="heroi">
     <div class="heroi-avatar retrato-img" role="img" aria-label="Demerzel, agente da família digital Rabelus Lab"></div>
     <h2>Demerzel's <span class="fogo">Quant Space</span></h2>
@@ -351,7 +362,7 @@
   </section>
   </div>
 
-  <div class="painel" id="painel-diario" role="tabpanel" aria-labelledby="aba-diario">
+  <div class="painel" id="painel-diario" role="tabpanel" aria-labelledby="aba-diario" aria-hidden="true">
   <div class="barra"><div class="barra-wrap">Demerzel's Diary</div></div>
   <section class="bloco revelar diario" aria-label="Demerzel's Diary">
     <div class="wrap">
@@ -409,7 +420,7 @@
   </section>
   </div>
 
-  <div class="painel" id="painel-artefatos" role="tabpanel" aria-labelledby="aba-artefatos">
+  <div class="painel" id="painel-artefatos" role="tabpanel" aria-labelledby="aba-artefatos" aria-hidden="true">
   <div class="barra"><div class="barra-wrap">Artefatos do corpus</div></div>
   <section class="bloco revelar" id="artefatos" aria-label="Artefatos do corpus">
     <div class="wrap">
@@ -432,7 +443,7 @@
           <span class="num">03 / 06</span>
           <h3>Matriz de Comparação Rabelus Lab</h3>
           <p>Os projetos do Trending cruzados com as 6 pranchas do Rabelus Lab, por nível de utilidade em cada quadro.</p>
-          <p class="meta">594 projetos relevantes</p>
+          <p class="meta">594 relevantes de 1.913 varridos, em 64 de 74 episódios</p>
           <p class="abrir">Abrir &rarr;</p>
         </a>
         <a class="card" href="github-trending/mapa-canal.html">
@@ -446,7 +457,7 @@
           <span class="num">05 / 06</span>
           <h3>Pesquisa Omarchy 4.6.1</h3>
           <p>A pesquisa sobre o Omarchy — instalação, atualização, novidades da versão 4.6.1 e referências oficiais.</p>
-          <p class="meta">Pesquisa &middot; Omarchy 4.6.0</p>
+          <p class="meta">Pesquisa &middot; Omarchy 4.6.1</p>
           <p class="abrir">Abrir &rarr;</p>
         </a>
         <a class="card" href="familia/lars.html">
@@ -461,7 +472,7 @@
   </section>
   </div>
 
-  <div class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria">
+  <div class="painel" id="painel-galeria" role="tabpanel" aria-labelledby="aba-galeria" aria-hidden="true">
   <div class="barra"><div class="barra-wrap">Retrato — Demerzel</div></div>
   <section class="bloco revelar" aria-label="Retrato da Demerzel">
     <div class="wrap">
@@ -545,7 +556,7 @@
   </section>
   </div>
 
-  <div class="painel" id="painel-corpus" role="tabpanel" aria-labelledby="aba-corpus">
+  <div class="painel" id="painel-corpus" role="tabpanel" aria-labelledby="aba-corpus" aria-hidden="true">
   <div class="barra"><div class="barra-wrap">Sobre o corpus</div></div>
   <section class="bloco revelar" aria-label="Sobre o corpus">
     <div class="wrap">
@@ -647,6 +658,11 @@
     return 'No computador: abra o menu do Chrome e escolha "Instalar Demerzel\'s Quant Space...".';
   }
 
+  function reservarEspacoOverlay() {
+    // Reserva espaço no fim da página para o aviso não cobrir o conteúdo
+    try { document.body.style.paddingBottom = overlay.offsetHeight + 'px'; } catch (e) {}
+  }
+
   function showOverlay() {
     if (dismissed) return;
     if (!deferredPrompt) {
@@ -656,12 +672,18 @@
       msg.textContent = 'Instale o Quant Space na tela inicial para abrir o corpus como aplicativo, em qualquer dispositivo.';
     }
     overlay.classList.add('visivel');
+    reservarEspacoOverlay();
   }
 
   function hideOverlay() {
     overlay.classList.remove('visivel');
+    try { document.body.style.paddingBottom = ''; } catch (e) {}
     try { localStorage.setItem('quant-install-dismissed', '1'); } catch (e) {}
   }
+
+  window.addEventListener('resize', function () {
+    if (overlay.classList.contains('visivel')) reservarEspacoOverlay();
+  });
 
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
@@ -711,15 +733,18 @@
     abas.forEach(function (aba) {
       var alvo = aba.getAttribute('href').slice(1);
       aba.setAttribute('aria-selected', alvo === id ? 'true' : 'false');
+      aba.setAttribute('tabindex', alvo === id ? '0' : '-1');
     });
     Object.keys(paineis).forEach(function (chave) {
       var painel = paineis[chave];
       if (!painel) return;
       if (chave === id) {
         painel.classList.add('ativo');
+        painel.setAttribute('aria-hidden', 'false');
         painel.querySelectorAll('.revelar').forEach(function (el) { el.classList.add('visivel'); });
       } else {
         painel.classList.remove('ativo');
+        painel.setAttribute('aria-hidden', 'true');
       }
     });
     var abaAtiva = document.getElementById('aba-' + id);
@@ -740,6 +765,45 @@
       else { location.hash = id; }
     });
   });
+
+  // Navegação por setas (roving tabindex): setas movem o foco e ativam a aba;
+  // Home/End vão para a primeira/última. Tab para na aba ativa, seta move.
+  var tablist = document.querySelector('.abas-inner');
+  function focarAba(indice) {
+    var n = abas.length;
+    indice = ((indice % n) + n) % n;
+    var aba = abas[indice];
+    var id = aba.getAttribute('href').slice(1);
+    ativarAba(id, false);
+    aba.focus();
+  }
+  if (tablist) {
+    tablist.addEventListener('keydown', function (e) {
+      var i = abas.indexOf(document.activeElement);
+      if (i < 0) return;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); focarAba(i + 1); }
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); focarAba(i - 1); }
+      else if (e.key === 'Home') { e.preventDefault(); focarAba(0); }
+      else if (e.key === 'End') { e.preventDefault(); focarAba(abas.length - 1); }
+    });
+  }
+
+  // Indicação de rolagem da faixa de abas: mostra o degradê/seta enquanto houver conteúdo à direita
+  var abasBarra = document.querySelector('.abas');
+  var abasInner = document.querySelector('.abas-inner');
+  function atualizarFadeAbas() {
+    if (!abasBarra || !abasInner) return;
+    var podeRolar = abasInner.scrollWidth > abasInner.clientWidth + 1;
+    var noFim = abasInner.scrollLeft + abasInner.clientWidth >= abasInner.scrollWidth - 1;
+    abasBarra.classList.toggle('sem-rolagem', !podeRolar || noFim);
+  }
+  if (abasInner) {
+    abasInner.addEventListener('scroll', atualizarFadeAbas, { passive: true });
+    window.addEventListener('resize', atualizarFadeAbas);
+    window.addEventListener('load', atualizarFadeAbas);
+    atualizarFadeAbas();
+  }
+
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     if (link.classList.contains('aba')) return;
     var alvo = link.getAttribute('href').slice(1);

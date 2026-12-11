@@ -15,18 +15,18 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — episódios #43 a #63 do GitHub Trending Today; seção Omarchy a partir das fontes oficiais do Omarchy
-- **Data:** 2026-12-04/05
-- **Verificação feita:** 21 episódios, 732 projetos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data); layout verificado em 390 px, sem estouro horizontal
+- **Origem:** vídeos e descrições do canal Github Awesome — 74 episódios: Today #43–#64 (22), Weekly #38–#54 e #63 (18), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy
+- **Data:** 2026-12-04 a 2026-12-10
+- **Verificação feita:** 74 episódios, 2.438 aparições, 2.225 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data); layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** episódios #43–#63 do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
-- **Data:** 2026-12-04
-- **Verificação feita:** 732 projetos classificados; 109 relevantes (14,9%); contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** 64 de 74 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Data:** 2026-12-04 a 2026-12-10
+- **Verificação feita:** 1.913 projetos varridos; 594 relevantes (31,1%); 751 marcações (Alta 59, Média 320, Baixa 372); escopo: 64 de 74 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Mapa do Canal Github Awesome
@@ -43,8 +43,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Pesquisa Omarchy
 - **Caminho no repositório:** `pesquisas/omarchy.html`
 - **Origem:** fontes oficiais do Omarchy (site, documentação e repositório)
-- **Data:** 2026-12-05
-- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.0; fontes e ressalvas preservadas no artefato
+- **Data:** 2026-12-05 a 2026-12-10
+- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.1; fontes e ressalvas preservadas no artefato
 - **Responsável:** Demerzel
 
 ## 6. Aprofundamento LARS Rabelus
@@ -59,3 +59,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 ---
 
 Novos artefatos entram neste catálogo no momento em que entram no corpus, com os mesmos campos: nome, caminho, origem, data, verificação feita e responsável.
+
+---
+
+**Verificação deste catálogo:** os contadores acima são conferidos por `scripts/check-catalogo.cjs` contra os dados em `github-trending/dados/` (episódios, aparições, projetos únicos, matriz, metadados, Omarchy e LARS). A publicação é reprovada se o catálogo divergir dos dados — ver [GOVERNANCE.md](GOVERNANCE.md) §13. Rodar antes de cada push: `node scripts/check-catalogo.cjs` (a partir da raiz do repositório).

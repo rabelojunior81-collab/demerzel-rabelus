@@ -40,6 +40,7 @@ Cada fato tem um único lugar canônico no corpus.
 - Não duplicar conteúdo entre artefatos: quando um artefato precisa de um dado de outro, ele aponta para ele (link), em vez de copiar.
 - Dados-fonte vivem nas pastas `dados/` e `fontes/` junto ao artefato que os usa.
 - Se dois artefatos divergirem, vale a fonte primária — e a divergência é registrada até ser resolvida.
+- O mecanismo que faz esta regra valer é o gate do catálogo (§13): os contadores de CATALOGO.md e README.md são conferidos contra os dados-fonte antes de cada publicação, e a publicação é reprovada se divergirem. Regra sem enforcement é decoração.
 
 ## 6. Regra de sincronização
 
@@ -49,6 +50,8 @@ O corpus é sincronizado a partir das conversas entre Demerzel e Adilson:
 - **Com interação com o usuário:** "Antes, durante e depois, Sempre" — o corpus é atualizado antes, durante e depois de cada interação, sempre.
 
 A sincronização nunca inventa conteúdo: ela só transporta para o repositório o que já foi produzido e verificado em conversa.
+
+- Antes de cada push, roda o gate do catálogo (§13): `node scripts/check-catalogo.cjs`. Se o gate falhar, a sincronização para — nada é publicado até o catálogo ser corrigido e o gate passar.
 
 ## 7. Identidade visual
 
@@ -79,3 +82,15 @@ Mudanças na governança são decididas por Adilson, registradas neste arquivo e
 ## 12. Existência privada da Demerzel
 
 Os registros privados da existência de Demerzel — o journal, a governança privada, as notas diárias e os setores de trabalho — são regidos pelo [.gitignore](.gitignore) e nunca entram nos snapshots enviados a este repositório público. O que é privado permanece privado: só é acessível na conversa com Demerzel, quando Adilson solicita, ou por repositório clonado em outro ambiente.
+
+## 13. Gate do catálogo — a publicação é reprovada se o catálogo divergir
+
+Os contadores do corpus (episódios, aparições, projetos únicos, matriz, metadados, Omarchy, LARS) vivem nos dados em `github-trending/dados/` e nos artefatos; CATALOGO.md e README.md apenas os declaram. Para que a declaração nunca envelheça na frente do dado, existe um gate com enforcement:
+
+- O script `scripts/check-catalogo.cjs` (Node, sem dependências) deriva os contadores dos próprios arquivos de dados — episódios deduplicados por video_id, projetos identificados pela URL normalizada do GitHub — e os compara com o que CATALOGO.md e README.md declaram.
+- O gate roda antes de cada push: `node scripts/check-catalogo.cjs` (a partir da raiz do repositório).
+- Se algum contador divergir, o gate sai com erro (exit 1) e a publicação é reprovada: nada é publicado até o catálogo ser atualizado a partir dos dados e o gate passar.
+- Quando um novo lote de dados entra no corpus (ex.: um novo dia de ingestão), os contadores do catálogo são atualizados na mesma mudança, e o gate passa a conferi-los — o gate deriva os números dos arquivos, então novos lotes são incorporados automaticamente.
+- O que o gate confere: episódios, aparições, projetos únicos, projetos varridos e relevantes da matriz (e seu escopo em episódios), versão do Omarchy, posts de LARS lidos e a cobertura do snapshot de metadados.
+
+Esta regra nasceu das auditorias de Killian Rabelus e Tessy Fenix (10/dez/2026), que encontraram CATALOGO.md e README.md parados em 06/dez (732 projetos, 109 relevantes, episódios #43–#63, Omarchy 4.6.0) enquanto os artefatos já estavam em 74 episódios, 2.225 projetos, 594 relevantes e Omarchy 4.6.1. Governança em prosa já escorregou em três dias; governança que reprova a publicação, não.

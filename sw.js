@@ -1,11 +1,13 @@
 /* Demerzel's Quant Space — service worker (cache versionado). */
-const CACHE_NAME = 'quant-space-v1';
+const CACHE_NAME = 'quant-space-v2';
 const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon.svg',
-  './icons/favicon.svg'
+  './icons/favicon.svg',
+  './github-trending/wikipedia.html',
+  './github-trending/wikipedia-data.js'
 ];
 
 self.addEventListener('install', (event) => {

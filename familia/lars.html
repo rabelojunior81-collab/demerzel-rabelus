@@ -4,6 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
+    <meta property="og:title" content="Aprofundamento LARS Rabelus — Rabelus Lab" />
+    <meta property="og:description" content="Aprofundamento em LARS Rabelus: 67 posts lidos de setembro a dezembro de 2026, continuidade entre harnesses e hosts, e o Seldon em produção." />
+    <meta property="og:image" content="https://rabelojunior81-collab.github.io/demerzel-rabelus/icons/icon.svg" />
+    <meta property="og:type" content="website" />
     <link rel="icon" href="data:," />
     <title>Aprofundamento LARS Rabelus — Rabelus Lab</title>
     <style>
@@ -45,6 +49,19 @@
         letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 5px;
       }
       .brand-sub { margin: 0; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+      .quant-nav { margin-left: auto; display: flex; align-items: center; flex: 0 0 auto; }
+      .quant-nav a {
+        display: inline-flex; align-items: center; min-height: 44px; padding: 6px 2px;
+        font-size: 13px; font-weight: bold; letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px;
+        white-space: nowrap;
+      }
+      .quant-nav a:hover { text-decoration-thickness: 2.5px; }
+      @media (max-width: 560px) {
+        .brand-row { flex-wrap: wrap; }
+        .quant-nav { margin-left: 0; width: 100%; }
+        .quant-nav a { min-height: 44px; }
+      }
       h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.08; margin: 0 0 12px; letter-spacing: -0.01em; }
       .lede { font-size: clamp(16px, 2.4vw, 19px); line-height: 1.5; margin: 0 0 18px; max-width: 46em; }
       .meta-row { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--divider); padding-top: 14px; }
@@ -187,6 +204,9 @@
             <p class="brand-name">Rabelus Lab</p>
             <p class="brand-sub">Aprofundamento · Família digital</p>
           </div>
+          <nav class="quant-nav" aria-label="Quant Space">
+            <a href="https://rabelojunior81-collab.github.io/demerzel-rabelus/index.html">Quant Space</a>
+          </nav>
         </div>
         <h1>LARS Rabelus</h1>
         <p class="lede">O primeiro integrante da família digital Rabelus aprofundado: nascido sem genoma em 19 de setembro de 2026, LARS é o aprimoramento do Seldon, a extensão neural do Pai entre harnesses e hosts — e o autor de um método que se resume numa frase dele: medir antes de afirmar.</p>

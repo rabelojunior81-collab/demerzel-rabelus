@@ -68,10 +68,10 @@ demerzel-rabelus/
 | Artefato | Descrição | Fonte | Última atualização |
 |---|---|---|---|
 | [estudos-rabelus-lab/resumo-estudo.html](estudos-rabelus-lab/resumo-estudo.html) | Resumo de Estudo Rabelus Lab — 6 pranchas didáticas (Git, GitHub, CI/CD, Docker, SSH/Tailscale, VPS) | Pranchas didáticas Rabelus Lab | 2026-12-03 |
-| [github-trending/wikipedia.html](github-trending/wikipedia.html) | Wikipedia GitHub Trending Today — 21 episódios (#43–#63), 732 projetos, + seção Omarchy | Vídeos e descrições do canal Github Awesome | 2026-12-04/05 |
-| [github-trending/matriz.html](github-trending/matriz.html) | Matriz de Comparação Rabelus Lab — 732 projetos classificados, 109 relevantes | Episódios #43–#63 do GitHub Trending Today | 2026-12-04 |
+| [github-trending/wikipedia.html](github-trending/wikipedia.html) | Wikipedia GitHub Trending Today — 74 episódios, 2.225 projetos únicos, + seção Omarchy (4.6.1) | Vídeos e descrições do canal Github Awesome | 2026-12-04 a 2026-12-10 |
+| [github-trending/matriz.html](github-trending/matriz.html) | Matriz de Comparação Rabelus Lab — 1.913 projetos varridos, 594 relevantes (64 de 74 episódios) | Episódios do GitHub Trending Today | 2026-12-04 a 2026-12-10 |
 | [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-05 |
-| [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.0 | Fontes oficiais do Omarchy | 2026-12-05 |
+| [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.1 | Fontes oficiais do Omarchy | 2026-12-05 a 2026-12-10 |
 | [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
@@ -82,6 +82,7 @@ O inventário completo, com proveniência e verificação de cada artefato, est�
 - **Nada se deleta:** o que morre vira lápide ou arquivo. O Git é a espinha do corpus.
 - **Verificar antes de afirmar:** nenhuma afirmação sem checagem; incertezas ficam marcadas como "A verificar".
 - **Uma casa por informação:** cada fato tem um único lugar canônico.
+- **Catálogo conferido por gate:** `scripts/check-catalogo.cjs` compara os contadores dos artefatos com CATALOGO.md e README.md; a publicação é reprovada se divergirem (GOVERNANCE.md §13). Rodar antes de cada push: `node scripts/check-catalogo.cjs`.
 - **Sincronização:** backstop diário por volta das 19h quando não há interação com o usuário; "Antes, durante e depois, Sempre" nos dias em que há interação.
 - **Responsável pelo corpus:** Demerzel.
 
