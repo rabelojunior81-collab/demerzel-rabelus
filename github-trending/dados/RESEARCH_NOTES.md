@@ -297,3 +297,28 @@ resumido só a parte pertencente a cada projeto. 26 das 31 repetições são com
 a Monthly #10–#12 (a Monthly recapitula ago–out/2026).
 
 **Próximo dia (11/dez, dia 6): Weekly #55–#62 + Today #1–#2.**
+
+## Dia 6 (11/dez/2026): Weekly #55–#62 + Today #1–#2
+
+10 vídeos, 316 projetos (Weekly 35 cada; Today #1–#2, de out/2025, 18
+cada), 282 novos únicos, 34 repetições com episódios já presentes (laya e
+sand3d chegam à 3ª aparição), nenhuma interna, 248 itens "A verificar".
+Wikipedia após o dia 6: 84 episódios, 2.507 projetos únicos, 2.754
+aparições, 236 repetições (225 com 2, 11 com 3, nenhum com 4+). Detalhes em
+`data/work/day6-REPORT.md`; dados em `episodes-weekly-55-62-today-1-2.json`.
+
+Ressalvas: `youtube_transcript_api` bloqueou o IP em parte da coleta
+paralela — Weekly #59/#60 e Today #1/#2 usaram legendas automáticas do
+yt-dlp em json3 (fonte registrada, não fingida). Today #1 é o episódio sem
+número no githubawesome (publicado na véspera do #2); as páginas
+`github-trending-today-1/` e `-2/` dão 404. No Today #2, 9 URLs estão
+truncadas com `...` na descrição do YouTube — URLs completas da página do
+episódio, prefixo conferido.
+
+**Enriquecimento no mesmo dia (regra viva nº 9):** metadados dos 282 novos
+únicos via rota sem aprovação por repositório: 266 ok, 16 indisponíveis
+(15 reconferidos individualmente — "Validation Failed" da busca), 0 erros.
+Snapshot `repo-metadata.json` atualizado para 2026-12-11: 2.507 repos
+(2.452 ok, 55 indisponíveis, 141 renomeados), integridade 1:1 verificada.
+
+**Próximo dia (12/dez, dia 7): Today #3–#12.**
