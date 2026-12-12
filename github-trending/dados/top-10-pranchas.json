@@ -1,0 +1,885 @@
+{
+ "generated": "2026-12-12",
+ "snapshot_date": "2026-12-12",
+ "episodes": 95,
+ "unique": 2747,
+ "relevant": 722,
+ "markings": 930,
+ "utility_totals": {
+  "Alta": 81,
+  "Média": 393,
+  "Baixa": 456
+ },
+ "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
+ "boards": [
+  {
+   "id": "01",
+   "title": "Git",
+   "concepts": "Controle de versão distribuído: árvore de trabalho, índice, commit, branch, tag, merge, conflito, push/fetch, local e remoto.",
+   "markings": 113,
+   "counts": {
+    "Alta": 16,
+    "Média": 45,
+    "Baixa": 52
+   },
+   "top10": [
+    {
+     "name": "git-bug",
+     "url": "https://github.com/git-bug/git-bug",
+     "utility": "Alta",
+     "stars": 10901,
+     "forks": 350,
+     "tags": [
+      "Self-Hosted #13"
+     ],
+     "summary": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: issues do GitHub desaparecem sem internet e migrar de plataforma significa abandonar o histórico de bugs.",
+     "justification": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: cobre controle de versão distribuído da prancha 01 de forma exemplar.",
+     "position": 1
+    },
+    {
+     "name": "omnirush-gui",
+     "url": "https://github.com/omnirush-ai/omnirush-gui",
+     "utility": "Alta",
+     "stars": 5170,
+     "forks": 146,
+     "tags": [
+      "Today #52"
+     ],
+     "summary": "O OmniRush é um agente de código para desktop, para macOS e Linux.",
+     "justification": "Agente de desktop com fluxos para branches, worktrees, commits e tarefas de git, cobrindo conceitos centrais da prancha 01.",
+     "position": 2
+    },
+    {
+     "name": "walgit",
+     "url": "https://github.com/tobi/walgit",
+     "utility": "Alta",
+     "stars": 2747,
+     "forks": 185,
+     "tags": [
+      "Monthly #10",
+      "Weekly #46"
+     ],
+     "summary": "Servidor Git que dispensa banco de dados e eleição de líder: um único binário na frente de S3 ou GCS, com um write-ahead log no object storage como fonte da verdade.",
+     "justification": "Servidor Git em um único binário: qualquer instância aceita push e os clones saem do bucket, cobrindo push, clone e repositório, conceitos centrais da prancha 01.",
+     "position": 3
+    },
+    {
+     "name": "global-law",
+     "url": "https://github.com/lexifina/global-law",
+     "utility": "Alta",
+     "stars": 2387,
+     "forks": 226,
+     "tags": [
+      "Today #57"
+     ],
+     "summary": "Coloca a lei de muitos países num único histórico Git em que cada commit é uma lei entrando em vigor na sua data real.",
+     "justification": "Cada lei é um commit datado num histórico Git, com diff, busca e blame por palavra, cobrindo commit, diff e histórico da prancha 01 de forma exemplar para estudo.",
+     "position": 4
+    },
+    {
+     "name": "git-rewrite-commits",
+     "url": "https://github.com/f/git-rewrite-commits",
+     "utility": "Alta",
+     "stars": 1417,
+     "forks": 59,
+     "tags": [
+      "Today #7"
+     ],
+     "summary": "O git-rewrite-commits é um reescritor de mensagens de commit com IA que limpa o histórico inteiro do Git usando GPT.",
+     "justification": "Reescreve mensagens e limpa o histórico de commits antes de mesclar uma branch: conceitos centrais de commit, histórico e branch da prancha 01.",
+     "position": 5
+    },
+    {
+     "name": "git-ai",
+     "url": "https://github.com/feder-cr/git-ai",
+     "utility": "Alta",
+     "stars": 943,
+     "forks": 95,
+     "tags": [
+      "Monthly #12",
+      "Weekly #54"
+     ],
+     "summary": "O git-ai é um sistema de controle de versão de código aberto feito para muitos agentes de código trabalhando no mesmo projeto: em vez de cada agente baixar o repositório inteiro, ele…",
+     "justification": "Sistema de controle de versão em que agentes buscam só os arquivos de que precisam, agrupam mudanças por branch e propõem correções de conflitos de merge: cobre branch e merge, conceitos centrais da prancha 01.",
+     "position": 6
+    },
+    {
+     "name": "sphinx",
+     "url": "https://github.com/parthh01/sphinx",
+     "utility": "Alta",
+     "stars": 515,
+     "forks": 25,
+     "tags": [
+      "Today #55"
+     ],
+     "summary": "Pausa um push do Git para testar o que suas mudanças de código realmente fazem.",
+     "justification": "Pausa um push do Git e faz um revisor ler o diff commitado, cobrindo push e diff, conceitos centrais da prancha 01.",
+     "position": 7
+    },
+    {
+     "name": "git-knife",
+     "url": "https://github.com/TheRealYT/git-knife",
+     "utility": "Alta",
+     "stars": 476,
+     "forks": 19,
+     "tags": [
+      "Weekly #44"
+     ],
+     "summary": "O git-knife é uma GUI de desktop para editar metadados de commits Git em forma de tabela — mensagem, autor, e-mail e ambas as datas — com busca e substituição em massa por regex em todos…",
+     "justification": "GUI para editar mensagem, autor, e-mail e datas de commits em tabela, delegando ao commit-tree e registrando a edição num ref de notas: cobre commit e refs da prancha 01.",
+     "position": 8
+    },
+    {
+     "name": "git-twig",
+     "url": "https://github.com/leostera/git-twig",
+     "utility": "Alta",
+     "stars": 399,
+     "forks": 18,
+     "tags": [
+      "Today #60"
+     ],
+     "summary": "Cria worktrees Git usando cópia na escrita do sistema de arquivos, para que agentes de código tenham checkouts separados compartilhando os dados de arquivos inalterados no disco.",
+     "justification": "Cria worktrees Git com cópia na escrita para checkouts separados que compartilham dados no disco, aplicando worktree da prancha 01.",
+     "position": 9
+    },
+    {
+     "name": "drydock",
+     "url": "https://github.com/yetidevworks/drydock",
+     "utility": "Alta",
+     "stars": 372,
+     "forks": 12,
+     "tags": [
+      "Today #44"
+     ],
+     "summary": "Responde, em todos os checkouts do disco, o que ainda tem trabalho parado: arquivos não commitados, commits nunca enviados em qualquer branch — não só a atual — e commits após a última tag.",
+     "justification": "Audita arquivos não commitados, commits nunca enviados em qualquer branch e commits após a última tag: cobre árvore de trabalho, branch, tag e push da prancha 01.",
+     "position": 10
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "GitHub",
+   "concepts": "Hospedagem e colaboração: pull request, revisão por diff, issue, checks, permissões e regras de merge.",
+   "markings": 75,
+   "counts": {
+    "Alta": 13,
+    "Média": 23,
+    "Baixa": 39
+   },
+   "top10": [
+    {
+     "name": "open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "utility": "Alta",
+     "stars": 59170,
+     "forks": 4678,
+     "tags": [
+      "Weekly #49"
+     ],
+     "summary": "Ferramenta de revisão de código criada internamente pela Alibaba para revisores de IA que pulam metade do pull request.",
+     "justification": "Revisão de pull request com comentários na linha certa: cobre revisão de PR da prancha 02.",
+     "position": 1
+    },
+    {
+     "name": "tstack",
+     "url": "https://github.com/t3dotgg/tstack",
+     "utility": "Alta",
+     "stars": 4578,
+     "forks": 379,
+     "tags": [
+      "Today #56",
+      "Monthly #12"
+     ],
+     "summary": "Coleção do Theo com as skills de agente que ele usa todo dia no Claude Code e Codex, limpas para qualquer um usar.",
+     "justification": "O fluxo 'full send' abre PR, acompanha a revisão e faz o merge, cobrindo pull request e merge da prancha 02.",
+     "position": 2
+    },
+    {
+     "name": "pr-lens",
+     "url": "https://github.com/coldteadotai/pr-lens",
+     "utility": "Alta",
+     "stars": 2478,
+     "forks": 106,
+     "tags": [
+      "Weekly #48"
+     ],
+     "summary": "PR Lens resolve o problema de revisar um PR cheio de mudanças geradas por IA, em que é preciso rolar o diff tentando reconstruir o que mudou.",
+     "justification": "Insere diagramas no pull request e roda como aplicativo do GitHub: cobre revisão de PR da prancha 02.",
+     "position": 3
+    },
+    {
+     "name": "opencomputer",
+     "url": "https://github.com/diggerhq/opencomputer",
+     "utility": "Alta",
+     "stars": 2032,
+     "forks": 248,
+     "tags": [
+      "Today #61"
+     ],
+     "summary": "Permite que a equipe entregue uma tarefa de código a um agente direto num thread do Slack.",
+     "justification": "O agente abre um pull request para revisão após corrigir o bug, aplicando PR e revisão da prancha 02.",
+     "position": 4
+    },
+    {
+     "name": "OpenReview",
+     "url": "https://github.com/vercel-labs/openreview",
+     "utility": "Alta",
+     "stars": 1724,
+     "forks": 127,
+     "tags": [
+      "Self-Hosted #8"
+     ],
+     "summary": "Ferramenta self-hosted de revisão de código por IA, do Vercel Labs, para equipes que não querem enviar o código-fonte a servidores de terceiros.",
+     "justification": "Instala-se como aplicativo do GitHub e revisa pull requests automaticamente, commitando correções no branch: cobre PR e revisão por diff da prancha 02.",
+     "position": 5
+    },
+    {
+     "name": "eve-software-factory-template",
+     "url": "https://github.com/vercel-labs/eve-software-factory-template",
+     "utility": "Alta",
+     "stars": 1213,
+     "forks": 88,
+     "tags": [
+      "Today #45"
+     ],
+     "summary": "Template para uma fábrica autônoma de software.",
+     "justification": "Issue rotulada dispara estações de agentes que entregam um pull request em rascunho para merge: cobre issue, PR e merge da prancha 02.",
+     "position": 6
+    },
+    {
+     "name": "pullboard",
+     "url": "https://github.com/pullboard-dev/pullboard",
+     "utility": "Alta",
+     "stars": 857,
+     "forks": 98,
+     "tags": [
+      "Today #54"
+     ],
+     "summary": "Mantém uma equipe de agentes de código trabalhando a partir dos requisitos que você aprovou, com worktrees Git separadas para não editarem por cima uns dos outros.",
+     "justification": "O fluxo termina em submissão com revisão do commit exato contra requisitos aprovados, aplicando pull request e revisão por diff da prancha 02.",
+     "position": 7
+    },
+    {
+     "name": "factory",
+     "url": "https://github.com/addyosmani/factory",
+     "utility": "Alta",
+     "stars": 440,
+     "forks": 32,
+     "tags": [
+      "Weekly #46"
+     ],
+     "summary": "O Factory instala um ciclo repetível de entrega de software num repositório GitHub sem adicionar um orquestrador próprio.",
+     "justification": "Issues disparam o trabalho e o resultado vira pull request em rascunho com merge humano: cobre issue, PR e merge da prancha 02.",
+     "position": 8
+    },
+    {
+     "name": "devbox",
+     "url": "https://github.com/rudderlabs/devbox",
+     "utility": "Alta",
+     "stars": 347,
+     "forks": 25,
+     "tags": [
+      "Weekly #56"
+     ],
+     "summary": "O devbox é o agente de codificação de código aberto da RudderStack, para rodar na própria nuvem do usuário.",
+     "justification": "Abre pull request em rascunho e recebe comentários de revisão, cobrindo o fluxo central de colaboração no GitHub.",
+     "position": 9
+    },
+    {
+     "name": "Finn-loop",
+     "url": "https://github.com/finna/Finn-loop",
+     "utility": "Alta",
+     "stars": 327,
+     "forks": 60,
+     "tags": [
+      "Weekly #41"
+     ],
+     "summary": "O Finn-loop é um fluxo de três skills que transforma Linear e GitHub em uma pequena fábrica de software com Claude Code, sem deixar os agentes mesclarem o próprio trabalho.",
+     "justification": "Transforma Linear e GitHub numa fábrica com Claude Code: assume issues aprovadas, abre pull requests e revisa cada PR contra critérios de aceitação, com merge final humano: cobre issue, PR, revisão e merge da prancha 02.",
+     "position": 10
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "CI/CD no GitHub",
+   "concepts": "GitHub Actions: workflow em YAML, job, runner, step, artefato, deploy, environment, entrega contínua vs implantação contínua.",
+   "markings": 39,
+   "counts": {
+    "Alta": 4,
+    "Média": 22,
+    "Baixa": 13
+   },
+   "top10": [
+    {
+     "name": "mobile-agent-testers",
+     "url": "https://github.com/pierridotite/mobile-agent-testers",
+     "utility": "Alta",
+     "stars": 3961,
+     "forks": 455,
+     "tags": [
+      "Today #61",
+      "Monthly #13"
+     ],
+     "summary": "Template de GitHub que roda agentes Claude Code em simuladores iOS e Android dentro do GitHub Actions.",
+     "justification": "Template que roda agentes de teste em simuladores iOS e Android dentro do GitHub Actions, aplicando workflow, job e runner da prancha 03.",
+     "position": 1
+    },
+    {
+     "name": "Pipedash",
+     "url": "https://github.com/hcavarsan/pipedash",
+     "utility": "Alta",
+     "stars": 1122,
+     "forks": 74,
+     "tags": [
+      "Today #5"
+     ],
+     "summary": "O Pipedash é um painel desktop que reúne pipelines de CI/CD de serviços como GitHub Actions, Buildkite e Jenkins num só lugar.",
+     "justification": "Reúne pipelines de CI/CD e permite disparar builds, repetir jobs e cancelar pipelines travados: cobre pipeline, job e build da prancha 03.",
+     "position": 2
+    },
+    {
+     "name": "runner-up",
+     "url": "https://github.com/kunchenguid/runner-up",
+     "utility": "Alta",
+     "stars": 389,
+     "forks": 34,
+     "tags": [
+      "Today #58"
+     ],
+     "summary": "Executa jobs do GitHub Actions nas próprias máquinas, com um contêiner ou VM novo para cada job, escrito em Go.",
+     "justification": "Executa jobs do GitHub Actions em runners próprios com contêiner ou VM nova por job, aplicando runner, job e entrega contínua da prancha 03.",
+     "position": 3
+    },
+    {
+     "name": "jactionlint",
+     "url": "https://github.com/jdx/jactionlint",
+     "utility": "Alta",
+     "stars": 376,
+     "forks": 13,
+     "tags": [
+      "Today #53"
+     ],
+     "summary": "Verifica workflows do GitHub Actions antes que um workflow quebrado ou arriscado chegue ao CI.",
+     "justification": "Valida workflows YAML do GitHub Actions antes do CI, cobrindo job, step, permissões e pin de actions da prancha 03.",
+     "position": 4
+    },
+    {
+     "name": "Vouch",
+     "url": "https://github.com/mitchellh/vouch",
+     "utility": "Média",
+     "stars": 5214,
+     "forks": 92,
+     "tags": [
+      "Monthly #5"
+     ],
+     "summary": "GitHub Action que protege repositórios contra spam de pull requests de baixa qualidade gerados por IA: só usuários humanos 'vouched' (aprovados) podem contribuir, e PRs abertos por…",
+     "justification": "GitHub Action que protege repositórios fechando PRs de contas não aprovadas, aplicando workflow e checks da prancha 03.",
+     "position": 5
+    },
+    {
+     "name": "tstack",
+     "url": "https://github.com/t3dotgg/tstack",
+     "utility": "Média",
+     "stars": 4578,
+     "forks": 379,
+     "tags": [
+      "Today #56",
+      "Monthly #12"
+     ],
+     "summary": "Coleção do Theo com as skills de agente que ele usa todo dia no Claude Code e Codex, limpas para qualquer um usar.",
+     "justification": "Acompanha o CI do PR até o merge, aplicando checks e entrega contínua da prancha 03.",
+     "position": 6
+    },
+    {
+     "name": "golive-skill",
+     "url": "https://github.com/mikehasa/golive-skill",
+     "utility": "Média",
+     "stars": 1662,
+     "forks": 97,
+     "tags": [
+      "Today #51"
+     ],
+     "summary": "O GoLive é uma skill de agente para Codex e Claude Code que leva o aplicativo que seu agente acabou de construir para a produção nas suas próprias contas.",
+     "justification": "Leva o aplicativo construído pelo agente para a produção com plano de hospedagem aprovado, aplicando deploy da prancha 03.",
+     "position": 7
+    },
+    {
+     "name": "SlopMonster",
+     "url": "https://github.com/ItsssssJack/SlopMonster",
+     "utility": "Média",
+     "stars": 1377,
+     "forks": 141,
+     "tags": [
+      "Today #48"
+     ],
+     "summary": "O SlopMonster trata textos estranhos gerados por IA como um problema de qualidade de código.",
+     "justification": "Checagem no GitHub Actions que pode bloquear textos fracos antes da publicação, aplicando workflow e checks de CI da prancha 03.",
+     "position": 8
+    },
+    {
+     "name": "pullboard",
+     "url": "https://github.com/pullboard-dev/pullboard",
+     "utility": "Média",
+     "stars": 857,
+     "forks": 98,
+     "tags": [
+      "Today #54"
+     ],
+     "summary": "Mantém uma equipe de agentes de código trabalhando a partir dos requisitos que você aprovou, com worktrees Git separadas para não editarem por cima uns dos outros.",
+     "justification": "As tarefas passam por um portão de testes antes da submissão, aplicando checks e validação de CI da prancha 03.",
+     "position": 9
+    },
+    {
+     "name": "KATAKATE",
+     "url": "https://github.com/Katakate/k7",
+     "utility": "Média",
+     "stars": 824,
+     "forks": 26,
+     "tags": [
+      "Today #3"
+     ],
+     "summary": "O KATAKATE propõe sandboxes em máquinas virtuais seguras e auto-hospedadas para executar código não confiável em escala, com acesso por CLI, API ou SDK em Python.",
+     "justification": "Sandboxes em VM com Firecracker e Kubernetes citadas para runners de CI/CD reforçados: complementa o conceito de runner da prancha 03.",
+     "position": 10
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "title": "Docker e Docker Desktop",
+   "concepts": "Dockerfile, build, imagem, contêiner, registry, camada gravável vs volume, Compose, Docker Desktop vs Engine em servidor.",
+   "markings": 120,
+   "counts": {
+    "Alta": 15,
+    "Média": 28,
+    "Baixa": 77
+   },
+   "top10": [
+    {
+     "name": "dockge",
+     "url": "https://github.com/louislam/dockge",
+     "utility": "Alta",
+     "stars": 24978,
+     "forks": 878,
+     "tags": [
+      "Self-Hosted #16"
+     ],
+     "summary": "Transforma stacks de Docker Compose em um painel auto-hospedado focado, sem se apropriar dos arquivos do usuário.",
+     "justification": "Transforma stacks de Docker Compose num painel auto-hospedado, com edição de compose.yaml no navegador e gestão de stacks em vários hosts: cobre Compose, conceito central da prancha 04.",
+     "position": 1
+    },
+    {
+     "name": "kiri",
+     "url": "https://github.com/libracoder/kiri",
+     "utility": "Alta",
+     "stars": 16596,
+     "forks": 822,
+     "tags": [
+      "Today #58",
+      "Monthly #13"
+     ],
+     "summary": "Runtime leve de contêineres para Mac, Windows e Linux, que funciona com os comandos e imagens existentes do Docker.",
+     "justification": "Runtime compatível com comandos e imagens do Docker, com contêineres, imagens e volumes, cobrindo o núcleo da prancha 04.",
+     "position": 2
+    },
+    {
+     "name": "arcane",
+     "url": "https://github.com/getarcaneapp/arcane",
+     "utility": "Alta",
+     "stars": 10942,
+     "forks": 528,
+     "tags": [
+      "Self-Hosted #4"
+     ],
+     "summary": "Plataforma moderna de gerenciamento de Docker com interface web intuitiva, para administrar contêineres sem viver no terminal.",
+     "justification": "Administra contêineres, imagens, redes e volumes com monitoramento em tempo real: cobre contêiner, imagem, rede e volume da prancha 04.",
+     "position": 3
+    },
+    {
+     "name": "Dockhand",
+     "url": "https://github.com/Finsys/dockhand",
+     "utility": "Alta",
+     "stars": 7338,
+     "forks": 333,
+     "tags": [
+      "Self-Hosted #16"
+     ],
+     "summary": "Dá ao Docker um painel de controle limpo para contêineres, stacks de Compose e vários hosts.",
+     "justification": "Dá ao Docker um painel de controle para contêineres, stacks de Compose e vários hosts, com edição visual de Compose, logs, shell e verificação de imagens: cobre contêiner, Compose e imagem, conceitos centrais da prancha 04.",
+     "position": 4
+    },
+    {
+     "name": "Dockpeek",
+     "url": "https://github.com/dockpeek/dockpeek",
+     "utility": "Alta",
+     "stars": 2127,
+     "forks": 111,
+     "tags": [
+      "Self-Hosted #1"
+     ],
+     "summary": "Dashboard Docker auto-hospedado focado no que mais importa: simplicidade e velocidade.",
+     "justification": "Dashboard Docker auto-hospedado com visão de contêineres, portas e imagens e atualização de imagens pela interface: cobre contêiner e imagem da prancha 04.",
+     "position": 5
+    },
+    {
+     "name": "DockTail",
+     "url": "https://github.com/marvinvr/docktail",
+     "utility": "Alta",
+     "stars": 1628,
+     "forks": 54,
+     "tags": [
+      "Today #10"
+     ],
+     "summary": "O DockTail expõe contêineres Docker como serviços do Tailscale com configuração quase zero.",
+     "justification": "Descobre contêineres Docker automaticamente e gerencia seu ciclo de exposição: contêineres da prancha 04 como tema central.",
+     "position": 6
+    },
+    {
+     "name": "sencho",
+     "url": "https://github.com/Studio-Saelix/sencho",
+     "utility": "Alta",
+     "stars": 505,
+     "forks": 22,
+     "tags": [
+      "Self-Hosted #14",
+      "Self-Hosted #13"
+     ],
+     "summary": "Gerencia uma frota inteira de hosts Docker sem exigir aprender Kubernetes primeiro.",
+     "justification": "Gerencia uma frota inteira de hosts Docker sem exigir Kubernetes, com API autenticada por nó e políticas de auto-cura que reiniciam ou revertem uma stack quebrada: cobre hosts e stacks Docker, conceitos centrais da prancha 04.",
+     "position": 7
+    },
+    {
+     "name": "kern",
+     "url": "https://github.com/getkern/kern",
+     "utility": "Alta",
+     "stars": 500,
+     "forks": 15,
+     "tags": [
+      "Weekly #46"
+     ],
+     "summary": "O Kern inicia um contêiner OCI real em cerca de 3,5 milissegundos a partir de um binário estático de 1,52 megabyte, sem root, sem daemon e sem nada rodando em repouso.",
+     "justification": "Inicia contêiner OCI real sem root nem daemon, com perfis de recursos: cobre contêiner da prancha 04.",
+     "position": 8
+    },
+    {
+     "name": "gvx",
+     "url": "https://github.com/gfire-sigs/gvx",
+     "utility": "Alta",
+     "stars": 266,
+     "forks": 23,
+     "tags": [
+      "Today #64"
+     ],
+     "summary": "Runtime de contêineres Linux e ELF64 que roda cargas Linux no macOS, Windows, Linux e Android sem máquina virtual persistente nem daemon em background.",
+     "justification": "Runtime de contêineres Linux que roda cargas Linux sem VM persistente nem daemon, executa Docker Engine, clusters k3s e NGINX: cobre contêiner e o ecossistema Docker da prancha 04.",
+     "position": 9
+    },
+    {
+     "name": "dd",
+     "url": "https://github.com/husklet/husklet",
+     "utility": "Alta",
+     "stars": 245,
+     "forks": 6,
+     "tags": [
+      "Weekly #38"
+     ],
+     "summary": "Rodar Docker no Mac significa uma VM Linux consumindo gigabytes de RAM e drenando a bateria mesmo sem nada rodando.",
+     "justification": "Executa contêineres Linux leves traduzindo chamadas de sistema, sem VM, expondo API compatível com Docker: cobre contêiner e o ecossistema Docker da prancha 04.",
+     "position": 10
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "title": "SSH e Tailscale",
+   "concepts": "Rede privada (tailnet, WireGuard), chave de usuário vs chave de host, OpenSSH vs Tailscale SSH, acesso remoto seguro.",
+   "markings": 70,
+   "counts": {
+    "Alta": 24,
+    "Média": 23,
+    "Baixa": 23
+   },
+   "top10": [
+    {
+     "name": "Pangolin",
+     "url": "https://github.com/fosrl/pangolin",
+     "utility": "Alta",
+     "stars": 24184,
+     "forks": 897,
+     "tags": [
+      "Self-Hosted #4"
+     ],
+     "summary": "Plataforma de acesso remoto zero-trust com reconhecimento de identidade, construída sobre WireGuard.",
+     "justification": "Acesso remoto zero-trust construído sobre WireGuard, combinando VPN e proxy reverso sem IPs públicos nem portas abertas: cobre rede privada e acesso remoto seguro da prancha 05.",
+     "position": 1
+    },
+    {
+     "name": "Gluetun",
+     "url": "https://github.com/passteque/gluetun",
+     "utility": "Alta",
+     "stars": 16363,
+     "forks": 666,
+     "tags": [
+      "Self-Hosted #13"
+     ],
+     "summary": "Cliente VPN leve em um contêiner Docker fino, com suporte a dezenas de provedores via OpenVPN ou WireGuard, kill switch embutido, DNS over TLS e servidores proxy.",
+     "justification": "Cliente VPN leve em contêiner Docker com OpenVPN ou WireGuard e kill switch, forçando o tráfego dos outros contêineres pelo túnel: cobre VPN da prancha 05.",
+     "position": 2
+    },
+    {
+     "name": "Termix",
+     "url": "https://github.com/Termix-SSH/Termix",
+     "utility": "Alta",
+     "stars": 16220,
+     "forks": 788,
+     "tags": [
+      "Self-Hosted #20",
+      "Self-Hosted #12",
+      "Self-Hosted #1"
+     ],
+     "summary": "Centraliza conexões de servidor, credenciais e ferramentas de gerenciamento num espaço de trabalho auto-hospedado.",
+     "justification": "Centraliza conexões de servidor e abre sessões SSH em abas de tela dividida, com transferência de arquivos entre servidores: cobre acesso remoto por SSH, conceito central da prancha 05.",
+     "position": 3
+    },
+    {
+     "name": "XPipe",
+     "url": "https://github.com/xpipe-io/xpipe",
+     "utility": "Alta",
+     "stars": 14682,
+     "forks": 577,
+     "tags": [
+      "Self-Hosted #6"
+     ],
+     "summary": "Hub de conexão que liga o desktop local a toda a frota de servidores, sem instalar nada no lado remoto.",
+     "justification": "Liga o desktop local à frota de servidores aproveitando as configurações de SSH, com navegação de arquivos remotos e chaves seguras: cobre SSH e acesso remoto da prancha 05.",
+     "position": 4
+    },
+    {
+     "name": "warpgate",
+     "url": "https://github.com/warp-tech/warpgate",
+     "utility": "Alta",
+     "stars": 8442,
+     "forks": 469,
+     "tags": [
+      "Self-Hosted #17"
+     ],
+     "summary": "Bastião auto-hospedado que coloca controles de acesso precisos na frente de SSH, aplicações web, Kubernetes, bancos de dados, RDP e VNC, sem obrigar os usuários a usar um cliente próprio.",
+     "justification": "Bastião auto-hospedado que coloca controles de acesso precisos na frente de SSH, com cada sessão gravada e auditável em nível de comando: cobre acesso remoto por SSH, conceito central da prancha 05.",
+     "position": 5
+    },
+    {
+     "name": "Octelium",
+     "url": "https://github.com/octelium/octelium",
+     "utility": "Alta",
+     "stars": 4239,
+     "forks": 163,
+     "tags": [
+      "Self-Hosted #7"
+     ],
+     "summary": "Plataforma unificada de acesso seguro self-hosted sobre Kubernetes, reunindo VPN de acesso remoto, ZTNA, gateway de API, gateway de IA e gateway MCP em uma só.",
+     "justification": "Reúne VPN de acesso remoto, ZTNA e gateways numa só plataforma com túneis WireGuard e QUIC: cobre rede privada e acesso remoto seguro da prancha 05.",
+     "position": 6
+    },
+    {
+     "name": "motty",
+     "url": "https://github.com/t8y2/motty",
+     "utility": "Alta",
+     "stars": 3903,
+     "forks": 352,
+     "tags": [
+      "Weekly #56"
+     ],
+     "summary": "O motty reúne as ferramentas de servidor remoto num único aplicativo desktop nativo, sem precisar pular entre clientes separados.",
+     "justification": "Reúne terminais SSH, SFTP e redirecionamento de portas num só aplicativo, cobrindo conceitos centrais de SSH.",
+     "position": 7
+    },
+    {
+     "name": "DockTail",
+     "url": "https://github.com/marvinvr/docktail",
+     "utility": "Alta",
+     "stars": 1628,
+     "forks": 54,
+     "tags": [
+      "Today #10"
+     ],
+     "summary": "O DockTail expõe contêineres Docker como serviços do Tailscale com configuração quase zero.",
+     "justification": "Anuncia os contêineres como serviços do Tailscale na rede privada: tailnet da prancha 05 como tema central.",
+     "position": 8
+    },
+    {
+     "name": "newt",
+     "url": "https://github.com/fosrl/newt",
+     "utility": "Alta",
+     "stars": 929,
+     "forks": 99,
+     "tags": [
+      "Self-Hosted #10"
+     ],
+     "summary": "Cliente de túnel WireGuard em espaço de usuário e proxy TCP/UDP em Go, conector de borda do ecossistema Pangolin.",
+     "justification": "Cliente de túnel WireGuard que conecta serviços da LAN ao servidor Pangolin sem abrir portas: cobre túnel WireGuard e acesso remoto da prancha 05.",
+     "position": 9
+    },
+    {
+     "name": "nylon",
+     "url": "https://github.com/encodeous/nylon",
+     "utility": "Alta",
+     "stars": 542,
+     "forks": 27,
+     "tags": [
+      "Self-Hosted #15",
+      "Self-Hosted #13"
+     ],
+     "summary": "Malha WireGuard auto-regenerativa que mantém o tráfego fluindo quando links falham, sem depender de um servidor central de coordenação.",
+     "justification": "Malha WireGuard auto-regenerativa que mantém o tráfego fluindo quando links falham, sem servidor central, com clientes WireGuard comuns entrando pela gateway: cobre rede privada WireGuard, conceito central da prancha 05.",
+     "position": 10
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "title": "VPS na Hostinger",
+   "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
+   "markings": 513,
+   "counts": {
+    "Alta": 9,
+    "Média": 252,
+    "Baixa": 252
+   },
+   "top10": [
+    {
+     "name": "Sidekick",
+     "url": "https://github.com/MightyMoud/sidekick",
+     "utility": "Alta",
+     "stars": 7596,
+     "forks": 177,
+     "tags": [
+      "Self-Hosted #5"
+     ],
+     "summary": "Plataforma de deploy no estilo fly.io, mas rodando no próprio VPS: do servidor vazio à produção em minutos.",
+     "justification": "Do servidor vazio à produção no próprio VPS, instalando Docker, SSL e segredos: cobre provisionamento e autogerenciamento de VPS da prancha 06.",
+     "position": 1
+    },
+    {
+     "name": "vito",
+     "url": "https://github.com/vitodeploy/vito",
+     "utility": "Alta",
+     "stars": 3285,
+     "forks": 428,
+     "tags": [
+      "Self-Hosted #6"
+     ],
+     "summary": "Aplicativo web auto-hospedado para gerenciar servidores e implantar aplicações PHP (como Laravel) sem complicação.",
+     "justification": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06.",
+     "position": 2
+    },
+    {
+     "name": "panel",
+     "url": "https://github.com/serveroshq/panel",
+     "utility": "Alta",
+     "stars": 1371,
+     "forks": 139,
+     "tags": [
+      "Weekly #59"
+     ],
+     "summary": "O panel é um painel web para gerenciar servidores Linux em diferentes provedores de hospedagem.",
+     "justification": "Gerencia servidores Linux em provedores com deploy, domínios, HTTPS, uso de recursos, backups e logs: painel de VPS da prancha 06.",
+     "position": 3
+    },
+    {
+     "name": "AgentVerse-OS",
+     "url": "https://github.com/agentverse-os/AgentVerse-OS",
+     "utility": "Alta",
+     "stars": 1371,
+     "forks": 66,
+     "tags": [
+      "Weekly #49"
+     ],
+     "summary": "Transforma um servidor Ubuntu em nuvem própria, acessível de qualquer navegador.",
+     "justification": "Transforma um servidor Ubuntu em nuvem própria acessível do navegador: cobre servidor próprio/VPS da prancha 06.",
+     "position": 4
+    },
+    {
+     "name": "laranode",
+     "url": "https://github.com/crivion/laranode",
+     "utility": "Alta",
+     "stars": 651,
+     "forks": 62,
+     "tags": [
+      "Self-Hosted #19"
+     ],
+     "summary": "Para quem tem um VPS e queria um painel de controle: alternativa gratuita e auto-hospedada a cPanel e Plesk.",
+     "justification": "Alternativa gratuita e auto-hospedada a cPanel e Plesk para quem tem um VPS: cria sites, gerencia MySQL e PHP, certificados Let's Encrypt, uso do servidor, firewall e backups agendados — cobre os conceitos centrais de VPS autogerenciada da prancha 06.",
+     "position": 5
+    },
+    {
+     "name": "shipyard",
+     "url": "https://github.com/cosscom/shipyard",
+     "utility": "Alta",
+     "stars": 335,
+     "forks": 36,
+     "tags": [
+      "Weekly #52"
+     ],
+     "summary": "Permite rodar agentes de código num VPS ou desktop reserva enquanto você trabalha com eles a partir do laptop.",
+     "justification": "Roda agentes num VPS ou desktop reserva que continua trabalhando com o laptop fechado, cobrindo o uso central de VPS da prancha 06.",
+     "position": 6
+    },
+    {
+     "name": "Stormkit",
+     "url": "https://github.com/stormkit-io/stormkit-io",
+     "utility": "Alta",
+     "stars": 271,
+     "forks": 18,
+     "tags": [
+      "Today #6"
+     ],
+     "summary": "O Stormkit é uma plataforma auto-hospedável para publicar aplicações web modernas, buscando a experiência automatizada de serviços como Vercel e Netlify sem abrir mão do controle da…",
+     "justification": "Plataforma auto-hospedável para publicar aplicações web mantendo o controle da infraestrutura e dos próprios servidores, com ambientes e domínios personalizados: cobre auto-hospedagem e domínio da prancha 06.",
+     "position": 7
+    },
+    {
+     "name": "Jabali",
+     "url": "https://github.com/shukiv/jabali-panel",
+     "utility": "Alta",
+     "stars": 147,
+     "forks": 39,
+     "tags": [
+      "Self-Hosted #14",
+      "Self-Hosted #11"
+     ],
+     "summary": "Alternativa self-hosted ao cPanel que trata o banco de dados como a única fonte de verdade, não uma pilha de arquivos de configuração que sai de sincronia.",
+     "justification": "Painel de controle de hospedagem web com domínios, DNS, SSL, WordPress, bancos, e-mail, backups e Fail2ban: cobre hospedagem autogerenciada como o hPanel da prancha 06.",
+     "position": 8
+    },
+    {
+     "name": "Fractera",
+     "url": "https://github.com/Fractera/web4-node-starter-kit",
+     "utility": "Alta",
+     "stars": 69,
+     "forks": 13,
+     "tags": [
+      "Self-Hosted #16"
+     ],
+     "summary": "Combina provisionamento de VPS com um workspace de navegador para vários agentes de codificação.",
+     "justification": "Combina provisionamento de VPS com workspace de navegador para agentes: dado um servidor Ubuntu 24.04, configura Nginx, HTTPS, autenticação e armazenamento — cobre provisionamento e configuração de VPS, conceitos centrais da prancha 06.",
+     "position": 9
+    },
+    {
+     "name": "Twenty",
+     "url": "https://github.com/twentyhq/twenty",
+     "utility": "Média",
+     "stars": 62067,
+     "forks": 10363,
+     "tags": [
+      "Self-Hosted #11"
+     ],
+     "summary": "Twenty é um CRM de código aberto criado para acabar com a dependência do Salesforce.",
+     "justification": "CRM de código aberto que pode ser auto-hospedado em Docker: auto-hospedagem central da prancha 06.",
+     "position": 10
+    }
+   ]
+  }
+ ]
+}

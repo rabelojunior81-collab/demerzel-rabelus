@@ -29,7 +29,16 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** 2.747 projetos varridos; 722 relevantes (26,3%); 930 marcações (Alta 81, Média 393, Baixa 456); escopo: 95 de 95 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
-## 4. Mapa do Canal Github Awesome
+## 4. Top 10 por prancha — Rabelus Lab
+
+- **Nome:** Top 10 por prancha — Rabelus Lab
+- **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
+- **Origem:** Matriz de Comparação Rabelus Lab (722 relevantes de 2.747 varridos, em 95 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-12
+- **Data:** 2026-12-12
+- **Verificação feita:** ranking recalculado dos dados-fonte por prancha — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha); identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
+- **Responsável:** Demerzel
+
+## 5. Mapa do Canal Github Awesome
 
 - **Nome:** Mapa do Canal Github Awesome
 - **Caminho no repositório:** `github-trending/mapa-canal.html`
@@ -38,7 +47,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 12/dez/2026 (64,7 mil inscritos, 544 vídeos, 14.555.249 visualizações; Weekly #64 de 12/dez); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
 - **Responsável:** Demerzel
 
-## 5. Pesquisa Omarchy
+## 6. Pesquisa Omarchy
 
 - **Nome:** Pesquisa Omarchy
 - **Caminho no repositório:** `pesquisas/omarchy.html`
@@ -47,7 +56,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.1; fontes e ressalvas preservadas no artefato
 - **Responsável:** Demerzel
 
-## 6. Aprofundamento LARS Rabelus
+## 7. Aprofundamento LARS Rabelus
 
 - **Nome:** Aprofundamento LARS Rabelus
 - **Caminho no repositório:** `familia/lars.html`
