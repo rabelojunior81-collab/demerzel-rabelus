@@ -1,0 +1,2044 @@
+{
+ "episodes": [
+  {
+   "episode": 3,
+   "series": "Today",
+   "title": "GitHub Trending Today #3: KATAKATE, superseedr, Embody 3D, FinePDFs, kwami, tt-rss, DevStrip, fnox",
+   "youtube_url": "https://www.youtube.com/watch?v=2tgqzZvmbak",
+   "video_id": "2tgqzZvmbak",
+   "published": "2025-10-22",
+   "duration": "11:46",
+   "summary_pt": "O episódio #3 reúne 19 projetos, com peso grande de dados e IA: o conjunto de movimento humano Embody 3D, o pipeline de PDFs FinePDFs, o benchmark de edição de imagens PICABench e ferramentas de OCR e de curadoria visual como LightlyStudio. Na infraestrutura aparecem sandboxes em VM com o KATAKATE, gestão de segredos com o fnox e inteligência de ameaças com o OpenThreat. Completam a lista utilidades para desenvolvedores e uso pessoal, do cliente BitTorrent superseedr e do leitor tt-rss ao DevStrip, ao Domoscope e a componentes de interface como adabraka-ui e AnimatedGlassTabs.",
+   "page_url": "https://githubawesome.com/github-trending-today-3-katakate-superseedr-embody-3d-finepdfs-kwami-tt-rss-devstrip-fnox/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "KATAKATE",
+     "timestamp": "00:19",
+     "github_url": "https://github.com/katakate/k7",
+     "summary_pt": "O KATAKATE propõe sandboxes em máquinas virtuais seguras e auto-hospedadas para executar código não confiável em escala, com acesso por CLI, API ou SDK em Python. Segundo o vídeo, ele se apoia em isolamento de VM com Firecracker e Kubernetes para criar e orquestrar ambientes leves. Os usos citados incluem agentes de IA, configurações serverless próprias, runners de CI/CD reforçados e camadas de execução ligadas a blockchain.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Katakotti' e termo 'Kada' na pilha de isolamento é incerto; trecho termina vazando para a chamada do projeto seguinte."
+    },
+    {
+     "n": 2,
+     "name": "superseedr",
+     "timestamp": "00:52",
+     "github_url": "https://github.com/jagalite/superseedr",
+     "summary_pt": "O superseedr é um cliente BitTorrent completo que roda no terminal e foi escrito em Rust, ainda em alfa avançado segundo o vídeo. Ele reúne recursos esperados de um cliente sério, como trackers, DHT, PEX, links magnet e seleção de peças mais raras primeiro. A interface de terminal mostra em tempo real estatísticas de pares, gráficos de rede e progresso, com persistência, limites de velocidade configuráveis e histórico de rede.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Super Cedar' na transcrição automática; estado 'alfa avançado' é afirmação do vídeo."
+    },
+    {
+     "n": 3,
+     "name": "Embody 3D",
+     "timestamp": "01:29",
+     "github_url": "https://github.com/facebookresearch/embody-3d",
+     "summary_pt": "O Embody 3D é apresentado como um grande conjunto multimodal de movimento humano lançado por um laboratório de avatares da Meta. Segundo o vídeo, são mais de 500 horas de movimento 3D de 439 participantes, somando dezenas de milhões de quadros, com gestos, caminhada, interações entre pessoas e conversas emocionais. A proposta combina rastreamento corporal e das mãos, anotações em texto e áudio sincronizado para pesquisa em IA, realidade aumentada e virtual.",
+     "verify": true,
+     "verify_note": "'CODC Avatars Lab' deturpado na transcrição; números do conjunto são do autor do vídeo, sem verificação independente."
+    },
+    {
+     "n": 4,
+     "name": "FinePDFs",
+     "timestamp": "02:09",
+     "github_url": "https://github.com/huggingface/finepdfs",
+     "summary_pt": "O FinePDFs reúne o pipeline completo para extrair, aplicar OCR, limpar, deduplicar e classificar texto de milhões de PDFs. Segundo o vídeo, o esforço liberou mais de 3 trilhões de tokens de 475 milhões de documentos em mais de 700 idiomas. O conjunto resultante é comparado a corpora web de ponta e, ainda segundo o autor, melhora o desempenho quando combinado a dados HTML.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Find PDFs'; números de tokens, documentos e idiomas e a comparação de desempenho são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 5,
+     "name": "kwami",
+     "timestamp": "02:45",
+     "github_url": "https://github.com/alexcolls/kwami",
+     "summary_pt": "O kwami é uma biblioteca para dar corpo visual a assistentes e chatbots, com um avatar 3D reativo que se deforma em tempo real. Ele reage a som e à interação do usuário e se integra a modelos de linguagem, síntese de voz e reconhecimento de fala. O vídeo destaca skins baseadas em shaders, visualização de áudio em tempo real e renderização via WebGL.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Wami/Kwaami' na transcrição automática."
+    },
+    {
+     "n": 6,
+     "name": "tt-rss",
+     "timestamp": "03:18",
+     "github_url": "https://github.com/tt-rss/tt-rss",
+     "summary_pt": "O tt-rss, ou Tiny Tiny RSS, é um leitor de feeds RSS auto-hospedado que ganhou um fork para continuar após o encerramento do projeto original, previsto segundo o vídeo para o fim de 2025. Ele oferece organização em pastas, deduplicação de artigos, incorporação de conteúdo completo, reprodução de podcasts e API JSON. O fork, liderado por um contribuidor antigo, promete manter atualizações, suporte a Docker e compatibilidade com plug-ins.",
+     "verify": true,
+     "verify_note": "Encerramento do projeto original no fim de 2025 e continuidade do fork são afirmações do vídeo, a confirmar no repositório."
+    },
+    {
+     "n": 7,
+     "name": "LightlyStudio",
+     "timestamp": "04:01",
+     "github_url": "https://github.com/lightly-ai/lightly-studio",
+     "summary_pt": "O LightlyStudio é uma plataforma aberta de dados voltada a fluxos de visão computacional e aprendizado multimodal, reunindo curadoria, anotação e gestão de embeddings. Reconstruído em Rust, ele oferece busca rápida, filtragem guiada por IA e suporte nativo a imagens, texto e dados 3D. A ideia é funcionar como centro de controle visual dos conjuntos de dados."
+    },
+    {
+     "n": 8,
+     "name": "DevStrip",
+     "timestamp": "04:35",
+     "github_url": "https://github.com/ruzhila/devstrip",
+     "summary_pt": "O DevStrip é um utilitário de linha de comando em Rust para desenvolvedores no macOS recuperarem espaço em disco. Ele varre o sistema em busca de produtos de build antigos e caches por linguagem, como dados derivados do Xcode, caches do Homebrew, node_modules e builds de Python. Depois de relatar quanto espaço pode ser liberado, permite apagar os itens com um único comando."
+    },
+    {
+     "n": 9,
+     "name": "Domoscope",
+     "timestamp": "05:07",
+     "github_url": "https://github.com/rastaweb/domoscope",
+     "summary_pt": "O Domoscope é uma ferramenta de diff de HTML em TypeScript que compara versões entendendo a estrutura do DOM, em vez de tratar tudo como texto. Ele casa elementos entre versões e mostra mudanças de atributos e conteúdo de forma estruturada. Os usos sugeridos incluem CMSs, interfaces de controle de versão, editores colaborativos e testes de regressão visual."
+    },
+    {
+     "n": 10,
+     "name": "fnox",
+     "timestamp": "05:39",
+     "github_url": "https://github.com/jdx/fnox",
+     "summary_pt": "O fnox unifica o armazenamento, a criptografia e o acesso a segredos em ambientes locais, no Git e em nuvens, a partir de uma única interface. Segundo o vídeo, os segredos podem viver criptografados no Git ou em serviços como AWS, Azure, GCP e Vault, acessíveis por um comando ou automaticamente ao entrar no diretório do projeto. Há suporte a criptografia com age e integração com gerenciadores de senhas e o chaveiro do sistema.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Fenox/FFNOX' e 'one password'/'Bit Warden' deturpados; integrações citadas são do vídeo."
+    },
+    {
+     "n": 11,
+     "name": "deepseek_ocr_app",
+     "timestamp": "06:15",
+     "github_url": "https://github.com/rdumasia303/deepseek_ocr_app",
+     "summary_pt": "O deepseek_ocr_app é um aplicativo web em React e FastAPI que expõe o DeepSeek OCR em quatro modos: OCR puro, descrição de imagem, busca visual de termos e modo livre guiado por prompt. A interface usa efeito de vidro, envio por arrastar e soltar e visualização de caixas delimitadoras em tempo real. É apresentado como um app rápido de montar para experimentar o modelo."
+    },
+    {
+     "n": 12,
+     "name": "chunk-data",
+     "timestamp": "06:45",
+     "github_url": "https://github.com/sindresorhus/chunk-data",
+     "summary_pt": "O chunk-data é um utilitário pequeno que divide buffers, iteráveis e streams em pedaços consistentes e manejáveis. Isso evita que uploads HTTP pulem de 0% a 100% sem progresso intermediário, pois os dados deixam de ir num bloco único. Segundo o vídeo, o uso de visões sem cópia via subarray torna a divisão muito rápida.",
+     "verify": true,
+     "verify_note": "Afirmação de desempenho (centenas de megabytes em menos de um milissegundo) é do autor, sem verificação independente; omitida do resumo."
+    },
+    {
+     "n": 13,
+     "name": "AutoPage",
+     "timestamp": "07:21",
+     "github_url": "https://github.com/autolab-sai-sjtu/autopage",
+     "summary_pt": "O AutoPage transforma artigos acadêmicos em páginas web interativas por meio de um pipeline multiagente com verificação e retorno humano opcional. Em vez de PDFs estáticos ou design manual, a proposta é gerar uma página de projeto pronta para publicação em colaboração entre pessoas e IA. Segundo o vídeo, o processo levaria menos de 15 minutos e custaria menos de dez centavos de dólar.",
+     "verify": true,
+     "verify_note": "Custo e tempo são afirmações do autor; a atribuição a um laboratório da Meta no vídeo conflita com a organização do repositório e precisa de confirmação no README."
+    },
+    {
+     "n": 14,
+     "name": "PICABench",
+     "timestamp": "08:02",
+     "github_url": "https://github.com/andrew0613/picabench",
+     "summary_pt": "O PICABench questiona o quanto editores de imagem por IA estão longe do realismo físico, indo além de edições superficiais. Segundo o vídeo, o arcabouço combina um benchmark de edições conscientes de física em oito leis fundamentais, uma métrica de avaliação com verificação por perguntas ancoradas em regiões rotuladas e um grande conjunto sintético derivado de vídeos. O objetivo é treinar e medir modelos com maior consistência física.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Pikbench'; nomes dos componentes ('Pika evil', 'PIA 100K') são incertos na transcrição e os detalhes são do vídeo."
+    },
+    {
+     "n": 15,
+     "name": "chatting-agent",
+     "timestamp": "08:40",
+     "github_url": "https://github.com/ikemo-io/chatting-agent",
+     "summary_pt": "O chatting-agent é um aplicativo em Streamlit para assistir a dois modelos locais conversando ao vivo, sem intervenção humana. Dá para escolher o par de modelos, iniciar e parar a conversa e acompanhar o diálogo em tempo real. Ao final, a conversa pode ser salva em Markdown para análise ou compartilhamento.",
+     "verify": true,
+     "verify_note": "'Alama' interpretado como Ollama e nome 'Autopilot chatting agents' incerto na transcrição."
+    },
+    {
+     "n": 16,
+     "name": "AutoSteer",
+     "timestamp": "09:16",
+     "github_url": "https://github.com/notch-ai/autosteer",
+     "summary_pt": "O AutoSteer é um aplicativo desktop em Electron para gerenciar vários espaços de trabalho de agentes de código sem perder contexto, rodando em macOS, Linux e Windows via WSL. A arquitetura centrada em worktrees mantém cada projeto isolado, com seus arquivos, contexto e histórico de conversa. As sessões persistem ao fechar o app, incluindo mensagens e estatísticas de tokens.",
+     "verify": true,
+     "verify_note": "'cla code' e 'workree' interpretados como Claude Code e worktree; plataformas e recursos são afirmações do vídeo."
+    },
+    {
+     "n": 17,
+     "name": "adabraka-ui",
+     "timestamp": "09:56",
+     "github_url": "https://github.com/augani/adabraka-ui",
+     "summary_pt": "O adabraka-ui é uma biblioteca de interface acelerada por GPU, escrita em Rust para o framework de UI do editor Zed, inspirada no shadcn. Segundo o vídeo, traz mais de 70 componentes acessíveis e prontos para produção, sistema de temas com tokens semânticos de cor e utilidades de layout responsivo. Inclui ainda tipografia integrada e um componente de editor de código com destaque de sintaxe e navegação por teclado.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Adabra UI', 'Z editor'/'GPUi' e 'Shadcen' deturpados; contagem de componentes é do autor."
+    },
+    {
+     "n": 18,
+     "name": "AnimatedGlassTabs",
+     "timestamp": "10:34",
+     "github_url": "https://github.com/kai7win/animatedglasstabs",
+     "summary_pt": "O AnimatedGlassTabs é um componente em SwiftUI que leva o efeito de vidro líquido às abas de aplicativos iOS, mirando o iOS 26 em diante segundo o vídeo. Os ícones animam com escala, rotação e brilho a cada toque, usando apenas APIs nativas do SwiftUI, sem dependências externas. Cores, animações e layout são personalizáveis."
+    },
+    {
+     "n": 19,
+     "name": "OpenThreat",
+     "timestamp": "11:07",
+     "github_url": "https://github.com/hoodinformatik/openthreat",
+     "summary_pt": "O OpenThreat é uma plataforma aberta de inteligência de ameaças que agrega dados de vulnerabilidades num painel único e acionável. Segundo o vídeo, são mais de 300 mil CVEs de fontes confiáveis, com acompanhamento de vulnerabilidades exploradas ativamente, resumos gerados por modelo de linguagem e pontuação que combina exploração, CVSS e recência. Também oferece busca, endpoints de API REST e feeds RSS para monitoramento.",
+     "verify": true,
+     "verify_note": "Fontes ouvidas como 'SISA' e 'BSIERT bund', deturpadas; contagens de CVEs e endpoints são afirmações do autor, sem verificação independente."
+    }
+   ]
+  },
+  {
+   "episode": 4,
+   "series": "Today",
+   "title": "GitHub Trending Today #4: OpenMemory, AI-Trader, Tiny8, React Grab, Kimi CLI, MiniMax-M2, Dexbotic",
+   "youtube_url": "https://www.youtube.com/watch?v=hRYfx26lpKI",
+   "video_id": "hRYfx26lpKI",
+   "published": "2025-10-27",
+   "duration": "12:37",
+   "summary_pt": "O episódio #4 traz 20 projetos, muitos centrados em agentes e modelos: memória persistente com o OpenMemory, agentes negociando no AI-Trader, o Kimi CLI no terminal, o MiniMax-M2 e o LongCat-Video. Há conjuntos de dados e pesquisa, como o Pico-Banana-400K e o Dexbotic, e ferramentas práticas como React Grab, XCodeReviewer, keypal e toon. Completam a lista itens mais leves e pessoais, do GreenWall e do brainrot.nvim ao protetor de tela ao vivo para macOS e ao Dropp.",
+   "page_url": "https://githubawesome.com/github-trending-today-4-openmemory-ai-trader-tiny8-react-grab-kimi-cli-minimax-m2-dexbotic/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "OpenMemory",
+     "timestamp": "00:21",
+     "github_url": "https://github.com/caviraoss/openmemory",
+     "summary_pt": "O OpenMemory é um motor aberto que dá memória persistente a modelos de linguagem, para lembrar dados do usuário, emoções e contexto ao longo do tempo. Ele é auto-hospedado, sem depender de framework, e pensado para quem quer controle e transparência sem APIs de nuvem. O diferencial citado é a decomposição hierárquica da memória, com um nó canônico por lembrança e um grafo inspirado em biologia ligando tudo."
+    },
+    {
+     "n": 2,
+     "name": "AI-Trader",
+     "timestamp": "00:54",
+     "github_url": "https://github.com/hkuds/ai-trader",
+     "summary_pt": "O AI-Trader é uma arena aberta em que cinco modelos de IA negociam de forma autônoma para ver quem se sai melhor no mercado. Segundo o vídeo, cada agente começa com 10 mil dólares e atua sobre o Nasdaq-100, pesquisando notícias, analisando dados e comprando e vendendo por meio de ferramentas MCP. A plataforma registra movimentos, lucros e perdas em tempo real e os registros das operações.",
+     "verify": true,
+     "verify_note": "Modelos ouvidos como 'GPC Claude Quen', deturpados; valor inicial, índice e formato são afirmações do vídeo, sem verificação independente."
+    },
+    {
+     "n": 3,
+     "name": "DeekSeek-OCR---Dockerized-API",
+     "timestamp": "01:32",
+     "github_url": "https://github.com/bogdanovich77/deekseek-ocr---dockerized-api",
+     "summary_pt": "Este projeto empacota o modelo de OCR do DeepSeek numa API dockerizada para rodar localmente e converter PDFs em Markdown estruturado, incluindo imagens. Além da conversão, ele preserva layout e formatação, extrai elementos visuais e aceita processamento guiado por prompt. Segundo o vídeo, é preciso uma GPU com pelo menos 12 GB de VRAM para processar pastas inteiras em lote.",
+     "verify": true,
+     "verify_note": "Nome do repositório grafado 'DeekSeek' e 'DeepSseek' deturpado na transcrição; requisito de VRAM é afirmação do autor."
+    },
+    {
+     "n": 4,
+     "name": "Tiny8",
+     "timestamp": "02:09",
+     "github_url": "https://github.com/sql-hkr/tiny8",
+     "summary_pt": "O Tiny8 é um kit leve para explorar como uma CPU funciona, cobrindo modelos de memória, assembly e estruturas de dados num ambiente pequeno e sem dependências. Ele permite montar, executar e visualizar experimentos em segundos, direto no terminal. É voltado a estudantes, educadores e curiosos sobre registradores, memória e instruções."
+    },
+    {
+     "n": 5,
+     "name": "React Grab",
+     "timestamp": "02:44",
+     "github_url": "https://github.com/aidenybai/react-grab",
+     "summary_pt": "O React Grab permite selecionar um elemento da interface React e entregá-lo como contexto ao assistente de código por IA. A ideia é contornar o fato de ferramentas como Cursor e Claude Code não enxergarem o que está renderizado na página: com um atalho e um clique, o agente sabe exatamente de qual componente se fala. Segundo o vídeo, basta uma única tag de script, sem configuração pesada.",
+     "verify": true,
+     "verify_note": "'clawed code' interpretado como Claude Code; atalho citado na transcrição ('command C') é incerto."
+    },
+    {
+     "n": 6,
+     "name": "MacOS Live Screensaver",
+     "timestamp": "03:20",
+     "github_url": "https://github.com/hauxir/macos-live-screensaver",
+     "summary_pt": "O MacOS Live Screensaver transforma transmissões ao vivo em protetor de tela ou tela de bloqueio no macOS, de paisagens e vida selvagem a praças movimentadas e notícias. Ele aceita lives do YouTube e streams HLS diretos, é escrito em Swift e se configura nas preferências do sistema. A proposta é manter a tela em repouso com imagens em movimento contínuo.",
+     "verify": true,
+     "verify_note": "'Numib Desert' interpretado com cautela como deserto do Namibe; exemplos de transmissões são do vídeo."
+    },
+    {
+     "n": 7,
+     "name": "Kimi CLI",
+     "timestamp": "03:54",
+     "github_url": "https://github.com/moonshotai/kimi-cli",
+     "summary_pt": "O Kimi CLI, da Moonshot AI, mistura agente de código, shell e assistente de IA num único ambiente de terminal. Segundo o vídeo, dá para alternar entre modo shell e modo IA com um atalho, rodar comandos e escrever código sem sair do terminal, com suporte a ACP, uso como backend de IA em editores como o Zed e compatibilidade com MCP. Ele é escrito em Python, ao contrário de muitos agentes de terminal em TypeScript.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Kimmy CLI' e 'Z plugins' é interpretação incerta; recursos e atalho são afirmações do vídeo."
+    },
+    {
+     "n": 8,
+     "name": "Pico-Banana-400K",
+     "timestamp": "04:33",
+     "github_url": "https://github.com/apple/pico-banana-400k",
+     "summary_pt": "O Pico-Banana-400K é um grande conjunto de dados para edição de imagens guiada por texto, voltado a pesquisadores de IA. Segundo o vídeo, são cerca de 400 mil trios com imagem original, instrução de edição e resultado editado, verificados com ajuda de um modelo do Google. O material cobre 35 operações de edição em oito categorias semânticas, de ajustes de cor a mudanças de cena e de pessoas.",
+     "verify": true,
+     "verify_note": "Contagens de trios, operações e categorias e a verificação citada são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 9,
+     "name": "XCodeReviewer",
+     "timestamp": "05:12",
+     "github_url": "https://github.com/lintsinghua/xcodereviewer",
+     "summary_pt": "O XCodeReviewer é uma plataforma de revisão de código com IA que promete ir além da análise estática de sintaxe. Segundo o vídeo, ela examina intenção, lógica, segurança, desempenho e manutenibilidade, explicando o que está errado, por que importa e como corrigir, com exemplos de código. Suportaria mais de dez plataformas de modelos de linguagem, com troca fácil e opção de modelos locais por privacidade.",
+     "verify": true,
+     "verify_note": "Trecho começa truncado ('takes code review'); número de plataformas suportadas e alcance da análise são afirmações do autor."
+    },
+    {
+     "n": 10,
+     "name": "GreenWall",
+     "timestamp": "05:52",
+     "github_url": "https://github.com/zmrlft/greenwall",
+     "summary_pt": "O GreenWall transforma o gráfico de contribuições do GitHub em arte em pixels, desenhando logotipos, memes ou iniciais na grade de atividade. Ele gera um repositório Git cujos commits são programados para formar o padrão desejado no perfil. Segundo o vídeo, o repositório pode ficar privado e, ainda assim, a atividade conta para o gráfico."
+    },
+    {
+     "n": 11,
+     "name": "MiniMax-M2",
+     "timestamp": "06:29",
+     "github_url": "https://github.com/minimax-ai/minimax-m2",
+     "summary_pt": "O MiniMax-M2 é um modelo de mistura de especialistas voltado a código e fluxos agênticos. Segundo o vídeo, são 230 bilhões de parâmetros no total, com apenas 10 bilhões ativos por vez, buscando raciocínio e código de alto nível com menor latência e custo. O autor cita um ranking em que ele lideraria entre modelos abertos em inteligência geral e código, e destaca edições em vários arquivos e ciclos de corrigir e testar.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Miniax'; parâmetros e liderança em ranking são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 12,
+     "name": "brainrot.nvim",
+     "timestamp": "07:12",
+     "github_url": "https://github.com/sahaj-b/brainrot.nvim",
+     "summary_pt": "O brainrot.nvim é um plug-in de Neovim assumidamente caótico que reage aos erros do código com sons e memes. Ao surgir um erro novo, toca um efeito sonoro; ao corrigir tudo, aparecem música, tela escurecida e uma imagem de meme, apenas no modo normal para não atrapalhar a digitação. Segundo o vídeo, um modo ligado ao LSP acompanha erros em todo o espaço de trabalho.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'brain.nv, Envim' e termos como 'Vine boom' e 'LSP wide mode' são incertos na transcrição."
+    },
+    {
+     "n": 13,
+     "name": "keypal",
+     "timestamp": "07:52",
+     "github_url": "https://github.com/izadoesdev/keypal",
+     "summary_pt": "O keypal é uma biblioteca em TypeScript para gerenciar chaves de API com segurança, usando hashes SHA-256 e SHA-512, sais opcionais e comparações em tempo constante. Ele detecta chaves em cabeçalhos comuns, oferece cache em memória ou Redis e adaptadores de armazenamento, incluindo Drizzle ORM. Também permite escopos, ativar e desativar chaves, rotacioná-las e registrar mudanças numa trilha de auditoria.",
+     "verify": true,
+     "verify_note": "'Reddus' interpretado como Redis, 'drizzle OM' como Drizzle ORM e 'XAPI key' como cabeçalho X-API-Key."
+    },
+    {
+     "n": 14,
+     "name": "ai-agents-from-scratch",
+     "timestamp": "08:27",
+     "github_url": "https://github.com/pguso/ai-agents-from-scratch",
+     "summary_pt": "O ai-agents-from-scratch ensina a construir agentes de IA desde os princípios, sem frameworks, usando Node.js e modelos locais. O percurso vai de carregar um modelo local a raciocínio, resolução de problemas, chamada de funções e memória, até o laço completo de raciocinar, agir e observar. Cada pasta de exemplo funciona como uma mini-aula, com código comentado e diagramas simples.",
+     "verify": true,
+     "verify_note": "'no JS' interpretado como Node.js e 'React loop' como laço ReAct; interpretação a confirmar no README."
+    },
+    {
+     "n": 15,
+     "name": "toon",
+     "timestamp": "09:00",
+     "github_url": "https://github.com/johannschopplich/toon",
+     "summary_pt": "O toon, sigla para uma notação de objetos orientada a tokens, é um formato compacto e legível pensado para janelas de contexto de modelos de linguagem. Ele mistura a indentação do YAML com tabelas no estilo CSV para dados uniformes, cortando chaves e aspas que gastam tokens. Segundo o vídeo, codificar o JSON nesse formato economizaria de 30% a 60% dos tokens.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Tune'; economia de tokens é afirmação do autor, sem verificação independente."
+    },
+    {
+     "n": 16,
+     "name": "Car Counter",
+     "timestamp": "09:32",
+     "github_url": "https://github.com/serialdotai/car-counter",
+     "summary_pt": "O Car Counter transforma uma câmera de trânsito num monitor inteligente, detectando, rastreando e contando carros em tempo real. Escrito em Python, ele usa YOLOv8 e rastreamento SORT para seguir cada veículo e somar passagens por linhas predefinidas. A saída inclui sobreposição visual com contagens, estatísticas por direção e caixas de rastreamento ao vivo."
+    },
+    {
+     "n": 17,
+     "name": "Dexbotic",
+     "timestamp": "10:11",
+     "github_url": "https://github.com/dexmal/dexbotic",
+     "summary_pt": "O Dexbotic é uma plataforma unificada de pesquisa em inteligência incorporada e agentes VLA, reunindo várias políticas conhecidas num mesmo ambiente modular. Ele mira tarefas de manipulação, navegação e controle de corpo inteiro, facilitando reproduzir, testar e estender métodos recentes. Segundo o vídeo, já traz modelos de fundação pré-treinados para algumas políticas e funciona em simuladores.",
+     "verify": true,
+     "verify_note": "'Dexotic', 'PIZero' e 'Cogax' são incertos na transcrição; trecho termina com marca de música, possivelmente truncado."
+    },
+    {
+     "n": 18,
+     "name": "nicebucket",
+     "timestamp": "10:48",
+     "github_url": "https://github.com/nicebucket-org/nicebucket",
+     "summary_pt": "O nicebucket é um gerenciador de arquivos S3 com interface desktop, para não depender do console ou da CLI da AWS em tarefas simples. Ele navega por armazenamentos compatíveis com S3, envia e baixa arquivos, cria e apaga pastas, move itens e pré-visualiza conteúdo sem baixar. As credenciais ficam guardadas no chaveiro do sistema, segundo o vídeo.",
+     "verify": true,
+     "verify_note": "'Tori' interpretado como Tauri e 'AWSS3' deturpado na transcrição."
+    },
+    {
+     "n": 19,
+     "name": "Dropp",
+     "timestamp": "11:20",
+     "github_url": "https://github.com/spacefarers/dropp",
+     "summary_pt": "O Dropp é uma zona de soltar arquivos multiplataforma: arrasta-se o arquivo para uma prateleira no macOS, sincroniza-se com a nuvem e ele fica acessível no Android e em outros aparelhos. O projeto é aberto, tem painel flutuante nativo no macOS e aplicativo Android completo. Segundo o vídeo, basta entrar uma vez para acessar de qualquer lugar.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Drop'; serviço de nuvem usado na sincronização não é especificado no trecho."
+    },
+    {
+     "n": 20,
+     "name": "LongCat-Video",
+     "timestamp": "11:56",
+     "github_url": "https://github.com/meituan-longcat/longcat-video",
+     "summary_pt": "O LongCat-Video é um modelo de geração de vídeo que reúne texto para vídeo, imagem para vídeo e continuação de vídeos num único arcabouço. Segundo o vídeo, ele produz sequências de minutos sem deriva de cor ou perda de qualidade, com vídeos em 720p a 30 quadros por segundo gerados em poucos minutos. As técnicas citadas envolvem geração espaço-temporal e atenção esparsa em blocos.",
+     "verify": true,
+     "verify_note": "Nome truncado no início do trecho ('Long video'); tamanho do modelo, duração e desempenho são afirmações do autor, sem verificação independente."
+    }
+   ]
+  },
+  {
+   "episode": 5,
+   "series": "Today",
+   "title": "GitHub Trending Today #5: Pipedash, spoilerjs, e2ecp, Markdrop, linux-wasm, Cheat Sheet, Kimi Linear",
+   "youtube_url": "https://www.youtube.com/watch?v=v0DqrkkW13w",
+   "video_id": "v0DqrkkW13w",
+   "published": "2025-11-03",
+   "duration": "12:29",
+   "summary_pt": "O episódio #5 reúne 21 projetos, do painel de CI/CD Pipedash e do editor Markdrop a experimentos como o linux-wasm, que roda Linux no navegador, e o nokode, servidor web sem código de aplicação. Em IA aparecem a arquitetura Kimi Linear, a compressão visual de contexto do Glyph, o modelo de imagem FIBO e agentes como Letta Code e OpenEnv. Completam a lista utilidades variadas, como e2ecp, Ratifact, Suica Viewer, ferramentas para Bitcoin em Python e componentes para Flutter e SwiftUI.",
+   "page_url": "",
+   "projects": [
+    {
+     "n": 1,
+     "name": "Pipedash",
+     "timestamp": "00:26",
+     "github_url": "https://github.com/hcavarsan/pipedash",
+     "summary_pt": "O Pipedash é um painel desktop que reúne pipelines de CI/CD de serviços como GitHub Actions, Buildkite e Jenkins num só lugar. Tudo roda localmente, sem telemetria nem intermediário na nuvem, segundo o vídeo. Dá para disparar builds, repetir jobs, cancelar pipelines travados e ver histórico, commits e tempos de execução num único aplicativo.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Pipe Dream' na transcrição automática."
+    },
+    {
+     "n": 2,
+     "name": "spoilerjs",
+     "timestamp": "00:59",
+     "github_url": "https://github.com/shajidhasan/spoilerjs",
+     "summary_pt": "O spoilerjs é um componente web pequeno que reproduz na página o efeito de spoiler do Telegram, escondendo texto até o toque revelar. A revelação usa animação de partículas, sem dependências, e funciona em React, Vue, Svelte ou JavaScript puro. Cores, partículas e animações são personalizáveis, com preocupação de acessibilidade segundo o vídeo."
+    },
+    {
+     "n": 3,
+     "name": "e2ecp",
+     "timestamp": "01:33",
+     "github_url": "https://github.com/schollz/e2ecp",
+     "summary_pt": "O e2ecp transfere arquivos entre máquinas de forma ponto a ponto, pela web, pela CLI ou por ambas, sem contas nem armazenamento em servidor. Segundo o vídeo, a transferência é criptografada de ponta a ponta, com troca de chaves P-256 e AES-GCM, e o relay nunca vê o conteúdo. Ele é pensado para redes reais, incluindo Wi-Fi ruim e internet pública instável.",
+     "verify": true,
+     "verify_note": "Detalhes criptográficos e a garantia sobre o relay são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 4,
+     "name": "Markdrop",
+     "timestamp": "02:06",
+     "github_url": "https://github.com/rakheomar/markdrop",
+     "summary_pt": "O Markdrop é um editor visual de Markdown para quem quer READMEs e documentação bonitos sem lutar com a sintaxe o tempo todo. Ele combina edição por arrastar e soltar, prévia em tempo real e alternância entre blocos visuais, Markdown cru e visualização. Suporta títulos, listas, tabelas, blocos de código, selos e imagens, com sincronização entre aparelhos e uso offline como PWA."
+    },
+    {
+     "n": 5,
+     "name": "linux-wasm",
+     "timestamp": "02:46",
+     "github_url": "https://github.com/joelseverin/linux-wasm",
+     "summary_pt": "O linux-wasm é um experimento que compila uma pilha Linux completa para WebAssembly, para dar boot num shell dentro da aba do navegador. Ele costura LLVM, kernel Linux modificado, musl libc, BusyBox, um initramfs mínimo e um pequeno runtime em JavaScript. Os scripts de build rodam no hospedeiro ou em contêineres Docker com dependências isoladas."
+    },
+    {
+     "n": 6,
+     "name": "Cheat Sheet",
+     "timestamp": "03:18",
+     "github_url": "https://github.com/michaelmagan/cheatsheet",
+     "summary_pt": "O Cheat Sheet é uma alternativa aberta e guiada por IA às planilhas do Google, construída com Tambo AI segundo o vídeo. Em vez de fórmulas e cliques, descreve-se em linguagem natural o que fazer: destacar células, transformar dados, gerar tabelas, limpar e montar gráficos. Ele também aceita imagens como contexto para as tarefas.",
+     "verify": true,
+     "verify_note": "'Tambo AI' e o alcance da automação são afirmações do vídeo, a confirmar no README."
+    },
+    {
+     "n": 7,
+     "name": "Kimi Linear",
+     "timestamp": "03:51",
+     "github_url": "https://github.com/moonshotai/kimi-linear",
+     "summary_pt": "O Kimi Linear é uma arquitetura de atenção linear pensada para contextos de milhões de tokens sem perder desempenho. No centro está uma atenção delta com portas mais refinadas sobre a memória de estado finito, combinando camadas lineares e atenção global numa proporção de 3 para 1, segundo o vídeo. O autor afirma caches KV até 75% menores e decodificação até seis vezes mais rápida.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Kimmy Linear'; ganhos de cache e velocidade são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 8,
+     "name": "Glyph",
+     "timestamp": "04:24",
+     "github_url": "https://github.com/thu-coai/glyph",
+     "summary_pt": "O Glyph ataca o limite de contexto longo renderizando texto como imagens e processando-as com modelos de visão e linguagem. Essa compressão visual transforma o problema em tarefa multimodal, reduzindo memória e custo de computação segundo o vídeo. O autor afirma compressão forte de tokens e inferência mais rápida, mantendo resultados competitivos em benchmarks de contexto longo mesmo com entradas de 128 mil tokens.",
+     "verify": true,
+     "verify_note": "Benchmark ouvido como 'MCR' é incerto; compressão, velocidade e resultados são afirmações do autor."
+    },
+    {
+     "n": 9,
+     "name": "wireframe-ui",
+     "timestamp": "05:02",
+     "github_url": "https://github.com/aguiarsc/wireframe-ui",
+     "summary_pt": "O wireframe-ui permite desenhar mockups direto no código, pulando a ferramenta de design e suas exportações. A ideia é prototipar layouts, testar fluxos e iterar rápido dentro do próprio IDE e da base de código. É voltado a quem quer transformar ideias em interfaces funcionais sem sair do ambiente de desenvolvimento."
+    },
+    {
+     "n": 10,
+     "name": "FIBO",
+     "timestamp": "05:37",
+     "github_url": "https://github.com/bria-ai/fibo",
+     "summary_pt": "O FIBO é um modelo de texto para imagem nativo em JSON, voltado a fluxos profissionais que pedem precisão em vez de só imaginação. Segundo o vídeo, ele é treinado com legendas estruturadas longas e dá controle fino sobre iluminação, composição, cor e câmera. Cada atributo é separado dos demais, para ajustar um elemento sem quebrar a cena.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Febo' e trecho truncado ('rather'); tamanho das legendas é afirmação do autor."
+    },
+    {
+     "n": 11,
+     "name": "Ratifact",
+     "timestamp": "06:07",
+     "github_url": "https://github.com/adolfousier/ratifact",
+     "summary_pt": "O Ratifact é um aplicativo de terminal, feito com Ratatui, que monitora saídas de build de linguagens como Rust, Python e Go. Ele mostra tamanhos, datas de modificação e tipos numa tabela limpa, sem sair do terminal. Também permite apagar artefatos seletivamente, definir regras automáticas de limpeza e disparar rebuilds da própria interface, em Linux, macOS e Windows."
+    },
+    {
+     "n": 12,
+     "name": "Letta Code",
+     "timestamp": "06:44",
+     "github_url": "https://github.com/letta-ai/letta-code",
+     "summary_pt": "O Letta Code é um agente de código com estado, que aprende com a experiência e melhora com o uso, segundo o vídeo. Ele funciona como uma CLI para a API de agentes da Letta, conectando qualquer agente ao ambiente local de desenvolvimento. Assim dá para rodar scripts, depurar código e interagir com projetos direto do terminal.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'LedaCode' e 'Leda agent' na transcrição automática."
+    },
+    {
+     "n": 13,
+     "name": "OpenEnv",
+     "timestamp": "07:18",
+     "github_url": "https://github.com/meta-pytorch/openenv",
+     "summary_pt": "O OpenEnv é um arcabouço para ambientes de aprendizado por reforço no pós-treinamento de agentes, com API no estilo do Gymnasium: passo, reinício e estado. Para quem cria ambientes, ele simplifica construir espaços ricos, isolados e seguros, implantáveis via HTTP ou empacotados com Docker. A proposta é facilitar criar, distribuir e integrar ambientes, frameworks e ferramentas."
+    },
+    {
+     "n": 14,
+     "name": "Born React Native Godot",
+     "timestamp": "07:48",
+     "github_url": "https://github.com/borndotcom/react-native-godot",
+     "summary_pt": "O Born React Native Godot embute o motor de jogos Godot dentro de um aplicativo React Native. O Godot roda numa thread separada, para o app principal não travar, e instâncias podem ser iniciadas, pausadas ou trocadas em tempo de execução. Objetos, sinais e métodos do Godot são controláveis de JavaScript ou TypeScript, com a janela do jogo na mesma tela ou separada."
+    },
+    {
+     "n": 15,
+     "name": "Vyuh Node Flow",
+     "timestamp": "08:22",
+     "github_url": "https://github.com/vyuh-tech/vyuh_node_flow",
+     "summary_pt": "O Vyuh Node Flow é um editor de nós interativo para Flutter, inspirado no React Flow e pensado para continuar fluido mesmo com grafos complexos. Ele oferece arrastar e soltar, temas personalizados, vários formatos de porta e estilos de conexão, além de notas adesivas, grupos e marcadores. Conta ainda com minimapa, atalhos de teclado, serialização em JSON e layout automático.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'View Node Flow' na transcrição automática."
+    },
+    {
+     "n": 16,
+     "name": "Claude Code Infrastructure Showcase",
+     "timestamp": "09:00",
+     "github_url": "https://github.com/diet103/claude-code-infrastructure-showcase",
+     "summary_pt": "O Claude Code Infrastructure Showcase é uma biblioteca de referência, não um aplicativo, com padrões para montar sistemas escaláveis e mantíveis com o Claude Code. Segundo o vídeo, o material vem de seis meses de iteração real e cobre ativação automática de skills, design modular com divulgação progressiva, agentes especializados e documentação que sobrevive a reinícios de contexto. Tudo vem com exemplos trabalhados num domínio genérico de blog.",
+     "verify": true,
+     "verify_note": "Origem do material e a regra das 500 linhas são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 17,
+     "name": "nokode",
+     "timestamp": "09:35",
+     "github_url": "https://github.com/samrolken/nokode",
+     "summary_pt": "O nokode é um experimento de servidor web sem código de aplicação: sem rotas, controladores ou lógica de negócio escritos à mão. Tudo é movido por um modelo de linguagem com três ferramentas, um banco de dados, um gerador de respostas web e um atualizador de memória, e o teste é um gerenciador de contatos com formulários, listas e persistência. O vídeo reconhece que hoje é lento, bagunçado e caro, mas trata o funcionamento como prova de conceito.",
+     "verify": true,
+     "verify_note": "Nome apresentado como 'No Code' na transcrição; alcance da prova de conceito é avaliação do autor."
+    },
+    {
+     "n": 18,
+     "name": "Suica Viewer",
+     "timestamp": "10:12",
+     "github_url": "https://github.com/soltia48/suica-viewer",
+     "summary_pt": "O Suica Viewer lê dados detalhados de cartões de transporte japoneses baseados em FeliCa, como Suica e Pasmo. Ele extrai informações de emissão, saldo, histórico de transações, detalhes do passe e registros de estações. Traz uma CLI para usuários avançados e uma interface gráfica em Tkinter, com abas de visão geral, histórico de catracas e filtros de viagens."
+    },
+    {
+     "n": 19,
+     "name": "Python Bitcoin Utils",
+     "timestamp": "10:46",
+     "github_url": "https://github.com/kirodaki/btc-python-utils",
+     "summary_pt": "O Python Bitcoin Utils é uma biblioteca em Python para entender o Bitcoin por dentro, gerenciando chaves e endereços e montando transações, incluindo SegWit e Taproot. Ele também trabalha com scripts completos e blocos crus. É voltado a desenvolvedores que querem experimentar o protocolo em baixo nível com código legível e extensível."
+    },
+    {
+     "n": 20,
+     "name": "PhantomTask",
+     "timestamp": "11:22",
+     "github_url": "https://github.com/blwasp/phantomtask",
+     "summary_pt": "O PhantomTask é um utilitário de linha de comando para Windows que gerencia tarefas agendadas com controle por sessão e privilégios elevados. Usando a API do Agendador de Tarefas, ele cria tarefas em sessões específicas de usuário, lista sessões ativas e executa comandos na hora ou agendados. Suporta autenticação por token interativo ou senha, execução oculta e privilégios máximos."
+    },
+    {
+     "n": 21,
+     "name": "Conditionals",
+     "timestamp": "11:52",
+     "github_url": "https://github.com/aeastr/conditionals",
+     "summary_pt": "O Conditionals é um pacote leve em SwiftUI que limpa as verificações de versão do sistema operacional e os modificadores condicionais nas views. Em vez de checagens aninhadas, ele oferece uma API fluente e encadeável para aplicar modificadores conforme disponibilidade do sistema, checagens de compilação ou regras estáticas de estilo. É pensado para quem mira várias plataformas da Apple mantendo o código legível.",
+     "verify": true,
+     "verify_note": "Trecho termina com marca de música da chamada seguinte; resumida só a parte do projeto."
+    }
+   ]
+  },
+  {
+   "episode": 6,
+   "series": "Today",
+   "title": "GitHub Trending Today #6: pg_lake, Lightning-LM, Plezy, PDF to Markdown, TheWhisper, SmartResume",
+   "youtube_url": "https://www.youtube.com/watch?v=FEalEoDoYMc",
+   "video_id": "FEalEoDoYMc",
+   "published": "2025-11-06",
+   "duration": "12:08",
+   "summary_pt": "O episódio #6 mistura dados, segurança e ferramentas de desenvolvedor: o pg_lake leva o PostgreSQL ao lakehouse, o Absurd faz execução durável só com Postgres e o Stormkit oferece publicação auto-hospedada no estilo Vercel. Na segurança, o KeyLeak Detector caça segredos vazados em sites e o ShareHound mapeia permissões de compartilhamentos para o BloodHound. Há ainda IA aplicada em várias frentes, como o TheWhisper para fala, o SmartResume para currículos, o unblink para câmeras e o nano-PEARL para inferência rápida de LLMs. Completam a lista utilidades como o cliente Plex Plezy, o conversor de PDF para Markdown, o Smart Excalidraw, o mcporter para MCP e um rastreador de tempo de terminal.",
+   "page_url": "",
+   "projects": [
+    {
+     "n": 1,
+     "name": "pg_lake",
+     "timestamp": "00:25",
+     "github_url": "https://github.com/snowflake-labs/pg_lake",
+     "summary_pt": "O pg_lake é uma extensão que leva o PostgreSQL para o terreno dos lakehouses, permitindo consultar tabelas Iceberg e arquivos Parquet, CSV, JSON e geoespaciais direto do banco, com garantias transacionais. Segundo o vídeo, dá para criar e alterar tabelas Iceberg, exportar resultados de volta ao S3 e misturar tabelas locais com dados externos do lago numa mesma consulta SQL. A proposta é dispensar contornos e trabalhar só com SQL.",
+     "verify": true,
+     "verify_note": "Trecho 'first schemas from raw data files' é incerto na transcrição automática (possivelmente inferência de esquemas); resumo omite esse detalhe."
+    },
+    {
+     "n": 2,
+     "name": "Lightning-LM",
+     "timestamp": "00:56",
+     "github_url": "https://github.com/gaoxiang12/lightning-lm",
+     "summary_pt": "O Lightning-LM é um sistema de SLAM LiDAR 3D com localização, voltado a aplicações autônomas em tempo real. Ele combina mapeamento a laser e fusão LiDAR-inercial rápida, com fechamento de laço em tempo real e localização 3D de alta precisão. Também oferece conversão opcional para mapa de grade 2D, mirando robôs que precisam mapear o ambiente e navegar ao mesmo tempo.",
+     "verify": true,
+     "verify_note": "Nome do front-end deturpado na transcrição ('AA faster Leo'); resumo não afirma qual é o componente."
+    },
+    {
+     "n": 3,
+     "name": "Plezy",
+     "timestamp": "01:24",
+     "github_url": "https://github.com/edde746/plezy",
+     "summary_pt": "O Plezy é um cliente Plex multiplataforma feito em Flutter, pensado para dar uma experiência rápida e consistente à biblioteca de mídia no desktop e no celular. Ele traz login seguro no Plex, descoberta automática de servidores e sessões persistentes, para voltar direto ao conteúdo. A navegação cobre bibliotecas, destaques, busca geral e temporadas e episódios.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Plezier' na transcrição automática."
+    },
+    {
+     "n": 4,
+     "name": "Absurd",
+     "timestamp": "01:55",
+     "github_url": "https://github.com/earendil-works/absurd",
+     "summary_pt": "O Absurd propõe fluxos de execução durável construídos só sobre o PostgreSQL, sem camada de orquestração, fila externa ou frota de serviços. A ideia é testar até onde dá para ir com infraestrutura mínima: agendamento, novas tentativas e estado durável num sistema quase tão simples de usar quanto uma fila. Na execução durável, cada passo do processo fica registrado e pode ser retomado após uma falha."
+    },
+    {
+     "n": 5,
+     "name": "PDF to Markdown",
+     "timestamp": "02:27",
+     "github_url": "https://github.com/m1ck4/pdf_to_md",
+     "summary_pt": "O PDF to Markdown é uma ferramenta gráfica de arquivo único que converte PDFs bagunçados em Markdown limpo e estruturado, pensado para o Obsidian e outros aplicativos de notas. Em vez de só extrair texto, ele reconstrói parágrafos, corrige hifenização, detecta títulos por fontes e padrões de caixa alta e junta linhas órfãs curtas. As imagens também são tratadas: exportadas para pastas organizadas, convertidas para PNG e referenciadas por caminhos relativos."
+    },
+    {
+     "n": 6,
+     "name": "TheWhisper",
+     "timestamp": "03:00",
+     "github_url": "https://github.com/thestageai/thewhisper",
+     "summary_pt": "O TheWhisper é um framework de fala para texto e texto para fala voltado a desempenho e implantação multiplataforma, com inferência em streaming. Segundo o vídeo, ele usa motores Core ML otimizados no macOS e inferência em GPU de alto desempenho, chegando a 220 tokens por segundo numa NVIDIA L40S. A promessa é rodar na nuvem, em GPU própria ou em Apple Silicon com baixo consumo, mantendo latência baixa e precisão alta.",
+     "verify": true,
+     "verify_note": "Números de desempenho e consumo (220 tokens/s, 2 watts) são do autor do vídeo, sem verificação independente; 'the Stage AI' é interpretação incerta do nome citado."
+    },
+    {
+     "n": 7,
+     "name": "SmartResume",
+     "timestamp": "03:33",
+     "github_url": "https://github.com/alibaba/smartresume",
+     "summary_pt": "O SmartResume é um sistema de leitura de currículos sensível ao layout, feito para dar estrutura a CVs sem formato definido. Ele ingere PDFs, imagens e formatos de escritório usando OCR, detecção de layout e leitura de metadados para reconstruir a ordem de leitura e extrair texto limpo e consistente. Depois, com LLMs otimizados para eficiência, transforma o conteúdo em campos estruturados, como dados pessoais, formação e experiência profissional, com foco em escala no mundo real."
+    },
+    {
+     "n": 8,
+     "name": "KeyLeak Detector",
+     "timestamp": "04:06",
+     "github_url": "https://github.com/amal-david/keyleak-detector",
+     "summary_pt": "O KeyLeak Detector é um scanner de segurança web que procura chaves de API, tokens, senhas e outros vazamentos sensíveis escondidos em sites antes que atacantes os encontrem. Ele leva a capacidade de detecção de segredos do GitLeaks para o navegador, carregando e estendendo os padrões com regras próprias otimizadas para varredura em tempo de execução. Inspeciona páginas, cabeçalhos de resposta e configurações de segurança, sinalizando vazamentos em tempo real e classificando-os por gravidade numa interface simples."
+    },
+    {
+     "n": 9,
+     "name": "ShareHound",
+     "timestamp": "04:40",
+     "github_url": "https://github.com/p0dalirius/sharehound",
+     "summary_pt": "O ShareHound é uma ferramenta em Python que mapeia direitos de acesso a compartilhamentos de rede e exporta o resultado no formato de grafo aberto do BloodHound, dando uma visão visual das permissões do domínio. A descoberta é multithread, com busca em largura, para varrer redes grandes identificando compartilhamentos, permissões e caminhos de acesso. Um sistema de regras chamado ShareQL permite definir padrões personalizados de controle de acesso conforme o ambiente ou o modelo de ameaça."
+    },
+    {
+     "n": 10,
+     "name": "unblink",
+     "timestamp": "05:16",
+     "github_url": "https://github.com/tri2820/unblink",
+     "summary_pt": "O unblink é um sistema de monitoramento por câmeras com IA que analisa transmissões de vídeo ao vivo em tempo real. Ele combina detecção de objetos de alto desempenho com um modelo visual pequeno para entender o contexto da cena, e não apenas enxergar elementos isolados. Aceita várias fontes, como RTSP e MJPEG, reunidas num painel multivisão com indicadores de status, e permite fazer perguntas sobre as câmeras em linguagem natural.",
+     "verify": true,
+     "verify_note": "Nomes dos modelos deturpados na transcrição ('DeFine', 'small VLM 2'); resumo não afirma quais são."
+    },
+    {
+     "n": 11,
+     "name": "tailwindcss-fade",
+     "timestamp": "05:48",
+     "github_url": "https://github.com/malerba118/tailwindcss-fade",
+     "summary_pt": "O tailwindcss-fade é um plugin pequeno do Tailwind que oferece utilitários de esmaecimento de bordas baseados em máscaras CSS. Serve para suavizar conteúdo que transborda, criar esmaecimentos ao passar o mouse e montar efeitos elegantes de revelação na rolagem. Com uma classe simples e uma API rica, dá para controlar quais bordas esmaecem, a intensidade, a rotação da máscara e até animar as mudanças, usando tokens do Tailwind ou valores arbitrários; é leve, nativo do Tailwind e licenciado em MIT."
+    },
+    {
+     "n": 12,
+     "name": "Smart Excalidraw",
+     "timestamp": "06:19",
+     "github_url": "https://github.com/liujuntao123/smart-excalidraw-next",
+     "summary_pt": "O Smart Excalidraw é uma ferramenta com IA que cria gráficos e diagramas profissionais a partir de descrições em linguagem natural. Ele interpreta o pedido em texto e o transforma em diagramas limpos e bem estruturados, de fluxogramas e mapas mentais a diagramas ER e de arquitetura. Um algoritmo de otimização de setas ajusta os pontos de conexão automaticamente, evitando cruzamentos e layouts emaranhados."
+    },
+    {
+     "n": 13,
+     "name": "tunes",
+     "timestamp": "06:53",
+     "github_url": "https://github.com/sqrew/tunes",
+     "summary_pt": "O tunes é uma biblioteca em Rust para composição musical, síntese e geração de som, voltada a desenvolvedores que querem controle total do áudio sem dependências externas. Com ela, dá para compor música algorítmica, desenhar paisagens sonoras generativas ou criar áudio dinâmico para jogos por uma API fluente que mistura teoria musical e programação. Cobre escalas, acordes e progressões, síntese FM e granular e efeitos como delay, reverb e distorção."
+    },
+    {
+     "n": 14,
+     "name": "Stormkit",
+     "timestamp": "07:26",
+     "github_url": "https://github.com/stormkit-io/stormkit-io",
+     "summary_pt": "O Stormkit é uma plataforma auto-hospedável para publicar aplicações web modernas, buscando a experiência automatizada de serviços como Vercel e Netlify sem abrir mão do controle da infraestrutura. Traz CI/CD embutido, gestão de ambientes e suporte a domínios personalizados, com publicação a partir de um push no Git para projetos como React e Svelte. Há edição em nuvem e edição auto-hospedada, esta voltada a organizações que mantêm os próprios servidores.",
+     "verify": true,
+     "verify_note": "Frase final do trecho está truncada na transcrição; sentido completado com cautela."
+    },
+    {
+     "n": 15,
+     "name": "nano-PEARL",
+     "timestamp": "07:59",
+     "github_url": "https://github.com/smart-lty/nano-pearl",
+     "summary_pt": "O nano-PEARL é um motor de decodificação especulativa para inferência de LLMs em um único nó com várias GPUs. Em vez do arranjo tradicional, ele separa os modelos rascunho e alvo em grupos distintos de GPU, para rodar em paralelo de verdade e aproveitar melhor o hardware. Segundo o vídeo, recursos como verificação em tempo real, cache de prefixo KV, CUDA graphs, atenção paginada e flash e paralelismo de tensores elevam bastante a vazão sem perder qualidade de saída.",
+     "verify": true,
+     "verify_note": "Ganho de vazão descrito como 'massive' é afirmação do autor, sem números nem verificação independente."
+    },
+    {
+     "n": 16,
+     "name": "minimal.nvim",
+     "timestamp": "08:32",
+     "github_url": "https://github.com/hashino/minimal.nvim",
+     "summary_pt": "O minimal.nvim é uma configuração de Neovim em Lua, pensada como modelo, referência ou ponto de partida para montar o próprio ambiente. Não é uma distribuição de plugins, mas uma base para personalizar o editor, oferecida em três sabores: um completo, com busca fuzzy, diagnósticos LSP, completações, destaque de sintaxe e plugins de conveniência; um leve, com os recursos centrais; e um mínimo, só com o essencial.",
+     "verify": true,
+     "verify_note": "Descrição do sabor mínimo está truncada no trecho ('absolute bare minimum')."
+    },
+    {
+     "n": 17,
+     "name": "ApologyHub",
+     "timestamp": "09:03",
+     "github_url": "https://github.com/arsya371/apologyhub",
+     "summary_pt": "O ApologyHub é uma plataforma anônima de pedidos de desculpa feita com Next.js, onde qualquer pessoa pode enviar, navegar e compartilhar desculpas sem se identificar. A exploração usa busca e filtros, e a administração conta com painel com métricas, moderação e gestão de conteúdo. Entre as proteções citadas estão Cloudflare Turnstile contra bots, lista de IPs permitidos, filtro de palavrões e registros de atividade em tempo real.",
+     "verify": true,
+     "verify_note": "Trecho termina com lista incompleta de recursos de segurança; resumido só o que foi citado."
+    },
+    {
+     "n": 18,
+     "name": "Lazy_Bird",
+     "timestamp": "09:35",
+     "github_url": "https://github.com/yusufkaraaslan/lazy-bird",
+     "summary_pt": "O Lazy_Bird é um sistema de automação progressiva que deixa o Claude Code trabalhar de forma autônoma nos projetos do usuário, seja engine de jogo, back-end ou front-end. Segundo o vídeo, ele economizaria de 20 a 100 horas por mês ao assumir tarefas repetitivas de desenvolvimento, com suporte a mais de 15 frameworks, de Unity, Django e FastAPI a React e Rust. O fluxo é orientado a issues, com Git seguro, execução em contêineres e testes automatizados, e aceita executores de teste personalizados.",
+     "verify": true,
+     "verify_note": "'Cloud Code' interpretado como Claude Code; economia de horas e contagem de frameworks são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 19,
+     "name": "Rogvibe",
+     "timestamp": "10:09",
+     "github_url": "https://github.com/yihong0618/rogvibe",
+     "summary_pt": "O Rogvibe é uma roda de sorteio no terminal, feita com Textual, em clima de fliperama: aperta-se espaço, a roda gira e o acaso escolhe o vencedor. Escrito em Python e licenciado em MIT, ele transforma o terminal num seletor aleatório em estilo roguelike. A proposta é servir para sorteios, escolha de equipes ou só diversão com a turma do código."
+    },
+    {
+     "n": 20,
+     "name": "mcporter",
+     "timestamp": "10:33",
+     "github_url": "https://github.com/steipete/mcporter",
+     "summary_pt": "O mcporter é um runtime em TypeScript e gerador de CLI para MCP, pensado para agentes, CLIs e ferramentas de desenvolvimento falarem a mesma língua. Ele permite executar servidores MCP como funções simples de TypeScript ou empacotá-los como CLIs completas. Com comandos sem configuração, API de runtime componível, OAuth embutido e configuração estruturada, a ideia é facilitar conectar, testar e automatizar entre ambientes."
+    },
+    {
+     "n": 21,
+     "name": "ContextFlow",
+     "timestamp": "10:58",
+     "github_url": "https://github.com/paulrayner/contextflow",
+     "summary_pt": "O ContextFlow é um mapeador visual de contextos de DDD que ajuda equipes a enxergar a arquitetura real do sistema, e não a versão dos slides. Ele oferece duas visões sincronizadas: a de fluxo, que mostra como valor e dados atravessam o pipeline, e a estratégica, que posiciona cada componente na curva de evolução de Wardley, da gênese à commodity. A proposta é confrontar os diagramas com o que de fato roda em produção."
+    },
+    {
+     "n": 22,
+     "name": "WorkTimer TUI",
+     "timestamp": "11:31",
+     "github_url": "https://github.com/kamyil/work-tuimer",
+     "summary_pt": "O WorkTimer TUI é um rastreador de tempo em Rust feito inteiramente para a linha de comando, para quem vive no terminal e quer gerenciar o tempo sem sair do shell. Ele permite navegar pelos registros com teclas no estilo vi, editar tarefas no próprio lugar e pular entre dias e meses com atalhos intuitivos. Detecção automática de pausas, desfazer e refazer, armazenamento persistente em JSON e salvamento automático completam o conjunto."
+    }
+   ]
+  },
+  {
+   "episode": 7,
+   "series": "Today",
+   "title": "GitHub Trending Today #7: ESPectre, Myna, Mydia, Omnilingual ASR, Davia, triforce.nvim, dashwise",
+   "youtube_url": "https://www.youtube.com/watch?v=QKJL691qsEs",
+   "video_id": "QKJL691qsEs",
+   "published": "2025-11-11",
+   "duration": "12:19",
+   "summary_pt": "O episódio #7 vai do hardware à pesquisa em IA: o ESPectre detecta movimento por Wi-Fi sem câmeras, enquanto o Omnilingual ASR promete reconhecimento de fala em mais de 1.600 idiomas e projetos como Thinking with Video, PE-Field e V-Thinker exploram novas formas de raciocínio e representação. Para desenvolvedores, há o git-rewrite-commits, o Davia para documentação que se mantém sozinha, o Unity Agent Client, o CodeVisualizer e o nanotrace para kernels de GPU. No uso pessoal e auto-hospedado, aparecem o Mydia para mídia, o dashwise para homelab e o Markdown Task Manager. Completam a lista a fonte Myna, o triforce.nvim em clima de RPG, o Face Looker e componentes como o Livewire Async Select.",
+   "page_url": "",
+   "projects": [
+    {
+     "n": 1,
+     "name": "ESPectre",
+     "timestamp": "00:24",
+     "github_url": "https://github.com/francescopace/espectre",
+     "summary_pt": "O ESPectre detecta movimento usando ondas de Wi-Fi, sem câmeras nem microfones. Segundo o vídeo, ele roda numa placa ESP32-S3 simples, custa cerca de 10 euros e se integra ao Home Assistant ou via MQTT. Sem modelos de IA, usa matemática e análise de sinal sobre os dados do canal Wi-Fi para perceber movimento em tempo real, inclusive através de paredes, preservando a privacidade e sem exigir vestíveis ou treinamento.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'e Specter'; custo aproximado e funcionamento através de paredes são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 2,
+     "name": "Myna",
+     "timestamp": "00:55",
+     "github_url": "https://github.com/sayyadirfanali/myna",
+     "summary_pt": "O Myna é uma fonte monoespaçada feita por desenvolvedores para desenvolvedores, com foco nos símbolos do código. A ideia é acabar com a confusão entre caracteres parecidos, como o algarismo um, a letra ele e a barra vertical, e fazer setas parecerem setas de verdade. Operadores, sigilos e pontuação ganham desenho próprio, num projeto minimalista que busca harmonia com o ritmo do código real.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Mina' na transcrição automática."
+    },
+    {
+     "n": 3,
+     "name": "Mydia",
+     "timestamp": "01:25",
+     "github_url": "https://github.com/getmydia/mydia",
+     "summary_pt": "O Mydia é um companheiro pessoal de mídia auto-hospedado, construído com Phoenix LiveView, no espírito de um painel próprio estilo Netflix sob controle do usuário. Ele acompanha, organiza e monitora séries e filmes com metadados ricos buscados automaticamente no TMDB e no TVDB. Também se conecta a clientes como qBittorrent, Transmission ou Usenet para encontrar, baixar e gerenciar o conteúdo, com pontuação inteligente, busca e tarefas em segundo plano.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Mydea' na transcrição automática."
+    },
+    {
+     "n": 4,
+     "name": "git-rewrite-commits",
+     "timestamp": "01:58",
+     "github_url": "https://github.com/f/git-rewrite-commits",
+     "summary_pt": "O git-rewrite-commits é um reescritor de mensagens de commit com IA que limpa o histórico inteiro do Git usando GPT. Com um único comando, ele transforma registros vagos, do tipo 'corrige umas coisas', em commits convencionais bem escritos e compreensíveis. É pensado para antes de abrir o código de um projeto ou mesclar uma branch grande, com modelos personalizáveis, escolha do modelo de IA, prévia em modo seco e backups para manter o repositório seguro."
+    },
+    {
+     "n": 5,
+     "name": "Omnilingual ASR",
+     "timestamp": "02:29",
+     "github_url": "https://github.com/facebookresearch/omnilingual-asr",
+     "summary_pt": "O Omnilingual ASR é um sistema aberto de reconhecimento de fala multilíngue que, segundo o vídeo, entende mais de 1.600 idiomas. Criado pela equipe FAIR da Meta, ele incluiria centenas de línguas nunca antes atendidas por tecnologia de fala. Com aprendizado zero-shot e um modelo Omnilingual wav2vec 2.0 de até 7 bilhões de parâmetros, aprenderia novos idiomas com poucos exemplos, sem exigir grandes conjuntos de dados nem especialização profunda.",
+     "verify": true,
+     "verify_note": "Números (mais de 1.600 idiomas, 7 bilhões de parâmetros) e a afirmação de ser o primeiro a cobrir centenas de línguas são do autor, sem verificação independente."
+    },
+    {
+     "n": 6,
+     "name": "Davia",
+     "timestamp": "03:03",
+     "github_url": "https://github.com/davialabs/davia",
+     "summary_pt": "O Davia é um motor de documentação que se mantém sozinho para bases de código locais. Em vez de depender da equipe atualizar wikis e documentos na mão, ele roda em segundo plano recolhendo novidades do Slack, do GitHub e do espaço de trabalho, e gera documentação interna interativa que evolui junto com o código. Dá para visualizar a base de código, editar os documentos na IDE e atualizar páginas apenas descrevendo o que se quer."
+    },
+    {
+     "n": 7,
+     "name": "Thinking with Video",
+     "timestamp": "03:35",
+     "github_url": "https://github.com/tongjingqi/thinking-with-video",
+     "summary_pt": "O Thinking with Video propõe trocar a cadeia de pensamento textual por um 'vídeo de pensamento', em que a IA raciocina de forma dinâmica gerando vídeo. Em vez de texto ou imagens estáticas, o modelo usaria movimento, sequência e imaginação para visualizar o raciocínio, de um jeito mais próximo do pensar humano. A equipe também criou o VideoThinkBench, apresentado como o primeiro benchmark para testar raciocínio em modelos de vídeo, com quebra-cabeças visuais, problemas de matemática e desafios multimodais.",
+     "verify": true,
+     "verify_note": "Afirmação de primeiro benchmark do tipo é do autor do vídeo, sem verificação independente."
+    },
+    {
+     "n": 8,
+     "name": "Unity Agent Client",
+     "timestamp": "04:05",
+     "github_url": "https://github.com/nuskey8/unityagentclient",
+     "summary_pt": "O Unity Agent Client é uma ponte entre o editor da Unity e agentes de codificação com IA, construída sobre o Agent Client Protocol. A extensão aberta permite conectar ferramentas como Gemini CLI e Claude Code direto na Unity, com acesso aos assets, ao contexto e ao estado do editor, para a IA entender e modificar a cena. Ao contrário do sistema de IA pago da própria Unity, ele é agnóstico de provedor, sem amarra à nuvem da Unity, segundo o vídeo.",
+     "verify": true,
+     "verify_note": "Afirmações sobre o sistema pago da Unity e ausência de tokens e limites são do autor, sem verificação independente."
+    },
+    {
+     "n": 9,
+     "name": "triforce.nvim",
+     "timestamp": "04:39",
+     "github_url": "https://github.com/gisketch/triforce.nvim",
+     "summary_pt": "O triforce.nvim é um plugin que transforma sessões de código num RPG dentro do Neovim, com XP, níveis, conquistas e uma interface caprichada. Cada linha digitada rende XP, marcos desbloqueiam insígnias e as sequências de dias são acompanhadas num mapa de calor de atividade no estilo do GitHub. A ideia não é só diversão: é manter motivação, foco e constância, sobretudo para quem tem dificuldade de entrar no ritmo."
+    },
+    {
+     "n": 10,
+     "name": "readwren",
+     "timestamp": "05:07",
+     "github_url": "https://github.com/muratcankoylan/readwren",
+     "summary_pt": "O readwren é um agente de entrevista literária com IA que aprende o gosto de leitura do usuário, construído com LangGraph, LangChain e modelos de raciocínio citados no vídeo. Em vez de só perguntar de quais livros a pessoa gosta, ele investiga mais fundo, mapeando assinatura de estilo, desejos narrativos e sinais sutis como ritmo e riqueza de vocabulário. O resultado é um perfil de leitura estruturado e legível por máquina, que qualquer LLM pode usar para escrever histórias ajustadas ao gosto pessoal.",
+     "verify": true,
+     "verify_note": "Nome ouvido apenas como 'Ren' e modelo citado como 'Kimiko thinking models', interpretação incerta; trecho tem frase fragmentada na transcrição."
+    },
+    {
+     "n": 11,
+     "name": "deepseek-ocr.rs",
+     "timestamp": "05:39",
+     "github_url": "https://github.com/timmyovo/deepseek-ocr.rs",
+     "summary_pt": "O deepseek-ocr.rs é uma implementação em Rust da pilha de inferência do DeepSeek-OCR. Ele reúne uma CLI para tarefas em lote e um servidor compatível com a API da OpenAI, permitindo montar pipelines completos de compreensão de documentos rodando localmente. Tudo é Rust puro, com Candle e Rocket, sem dependência de Python, otimizado para Apple Silicon e com download automático dos pesos do Hugging Face.",
+     "verify": true,
+     "verify_note": "Afirmações de desempenho ('instant cold starts', performance) são do autor, sem verificação independente."
+    },
+    {
+     "n": 12,
+     "name": "Markdown Task Manager",
+     "timestamp": "06:11",
+     "github_url": "https://github.com/ioniks/markdowntaskmanager",
+     "summary_pt": "O Markdown Task Manager é um sistema Kanban completo que roda sobre arquivos Markdown locais, direto no navegador. É um único arquivo HTML, sem instalação, servidor ou banco de dados: basta abrir o taskmanager.html, conectar a pasta e os arquivos viram um quadro Kanban interativo. Ele permite criar tarefas com prioridades, tags, categorias e responsáveis, arquivar concluídas num archive.md, restaurar tarefas antigas e buscar em todos os projetos, lembrando os últimos 10 projetos automaticamente."
+    },
+    {
+     "n": 13,
+     "name": "CodeVisualizer",
+     "timestamp": "06:45",
+     "github_url": "https://github.com/ducphamngoc08/codevisualizer",
+     "summary_pt": "O CodeVisualizer é uma extensão do VS Code que transforma código-fonte em visualizações interativas. Ele trabalha em dois modos: fluxogramas, que mostram a lógica, os laços e as decisões de qualquer função em sete linguagens, de Python a Rust; e grafos de dependência, que exibem como cada módulo se conecta, com relações coloridas e organização por pastas. Serve para explorar um projeto novo, depurar uma função complicada ou mapear a arquitetura."
+    },
+    {
+     "n": 14,
+     "name": "Face Looker",
+     "timestamp": "07:18",
+     "github_url": "https://github.com/kylan02/face_looker",
+     "summary_pt": "O Face Looker usa IA para dar vida a retratos: gera uma grade de imagens do rosto olhando em direções diferentes e as transforma num componente React interativo que segue o cursor do usuário em tempo real. Dá para enviar qualquer foto e deixar o modelo no Replicate fazer o trabalho, ou usar o script em Python para controle total. A proposta serve para portfólios pessoais, avatares com IA ou cabeçalhos de site mais vivos."
+    },
+    {
+     "n": 15,
+     "name": "expo-apple-maps-bottom-sheet",
+     "timestamp": "07:52",
+     "github_url": "https://github.com/rit3zh/expo-apple-maps-sheet",
+     "summary_pt": "O expo-apple-maps-bottom-sheet é um componente React Native que reproduz a experiência da folha inferior do Apple Maps em outros aplicativos. Feito em TypeScript e totalmente compatível com Expo, ele oferece gestos nativos e animações suaves, funcionando de imediato no iOS. A proposta é dar a projetos React Native o mesmo acabamento visual familiar do Apple Maps, sem configuração extra.",
+     "verify": true,
+     "verify_note": "Biblioteca de animação citada como 'TrueSheet' na transcrição; nome não confirmado no trecho."
+    },
+    {
+     "n": 16,
+     "name": "dashwise",
+     "timestamp": "08:20",
+     "github_url": "https://github.com/andreasmolnardev/dashwise-next",
+     "summary_pt": "O dashwise é um painel auto-hospedado para homelab que reúne links, mecanismos de busca, papéis de parede e integrações num só lugar, com interface limpa e personalizável. A autenticação embutida suporta SSO via OIDC, e uma busca no estilo Spotlight encontra links e integrações na hora. Ele também monitora os links importantes, permite personalizar os widgets de relance e gerenciar papéis de parede por usuário.",
+     "verify": true,
+     "verify_note": "Termo 'glanceables' na transcrição é incerto; interpretado como widgets de relance."
+    },
+    {
+     "n": 17,
+     "name": "PE-Field",
+     "timestamp": "08:49",
+     "github_url": "https://github.com/mtlab/pe-field",
+     "summary_pt": "O PE-Field estende as codificações posicionais 2D tradicionais para um campo 3D estruturado, com codificações hierárquicas e sensíveis à profundidade para controle espacial fino. Integrado ao modelo citado no vídeo, ele permitiria raciocinar sobre geometria direto no espaço 3D. Segundo o autor, isso rende resultados de ponta em síntese de novas vistas a partir de uma única imagem e em edição espacial controlável de imagens.",
+     "verify": true,
+     "verify_note": "Nome do modelo de integração deturpado como 'Deeds' na transcrição; desempenho 'state-of-the-art' é afirmação do autor, sem verificação independente."
+    },
+    {
+     "n": 18,
+     "name": "Faithful Contouring",
+     "timestamp": "09:16",
+     "github_url": "https://github.com/luo-yihao/faithc",
+     "summary_pt": "O Faithful Contouring é um método de representação de malhas 3D quase sem perdas, que pula a conversão tradicional para campos de distância e a extração de isossuperfícies. O pipeline acelerado por CUDA transforma qualquer malha em tokens de contorno fiéis, uma representação compacta por voxel com âncoras primais e duais e conectividade direcional. Segundo o vídeo, isso preserva bordas afiadas e estruturas internas mesmo em malhas complexas ou não variadas.",
+     "verify": true,
+     "verify_note": "Caracterização 'near-lossless' e preservação de estruturas são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 19,
+     "name": "V-Thinker",
+     "timestamp": "09:44",
+     "github_url": "https://github.com/we-math/v-thinker",
+     "summary_pt": "O V-Thinker é um assistente de raciocínio multimodal de uso geral que pensa de forma interativa com imagens. Diferente dos modelos de visão e linguagem tradicionais, ele interage ativamente com o conteúdo visual, editando, anotando e transformando imagens para simplificar tarefas complexas de raciocínio. Com um paradigma de síntese de dados guiado por conhecimento, ele transforma modelos de solucionadores passivos em criadores ativos de dados de raciocínio multimodal de alta qualidade."
+    },
+    {
+     "n": 20,
+     "name": "Tokenizer Visualizer",
+     "timestamp": "10:13",
+     "github_url": "https://github.com/rom1504/tokenizer-ui",
+     "summary_pt": "O Tokenizer Visualizer mostra como tokenizadores quebram textos e imagens, visualizando os tokens em tempo real com cores conforme o ID de cada um. Dá para passar o mouse sobre os tokens para ver seus IDs, acompanhar contagens de tokens e caracteres e enxergar até caracteres especiais, como espaços, tabulações e quebras de linha. É voltado a desenvolvedores e pesquisadores que querem ver como modelos de visão e linguagem enxergam o conteúdo.",
+     "verify": true,
+     "verify_note": "Modelo citado como 'Gwen' na transcrição, interpretado com cautela como Qwen."
+    },
+    {
+     "n": 21,
+     "name": "Epoch",
+     "timestamp": "10:44",
+     "github_url": "https://github.com/itzcrazykns/epoch",
+     "summary_pt": "O Epoch é uma interface visual para LLMs que transforma conversas de texto tradicionais em experiências interativas orientadas a componentes. Em vez de respostas estáticas, ele renderiza elementos clicáveis, formulários dinâmicos, gráficos ao vivo e componentes de interface exploráveis, gerados pelo próprio modelo. Cada interação atualiza o contexto da conversa, tornando a IA com estado e interativa, com mais de 25 componentes de interface, streaming em tempo real e renderização recursiva, segundo o vídeo.",
+     "verify": true,
+     "verify_note": "Trecho termina truncado após listar recursos; contagem de componentes é número do autor."
+    },
+    {
+     "n": 22,
+     "name": "Livewire Async Select",
+     "timestamp": "11:14",
+     "github_url": "https://github.com/drpshtiwan/livewire-async-select",
+     "summary_pt": "O Livewire Async Select é uma alternativa leve ao Select2 para o Laravel Livewire, movida a Alpine.js. O componente carrega opções de forma assíncrona a partir de qualquer endpoint de API, com busca embutida e debounce para filtrar sem travar. A seleção múltipla aparece como chips ou tags elegantes, com estilo em Tailwind CSS, slots personalizáveis e ligação bidirecional via wire:model.",
+     "verify": true,
+     "verify_note": "'Select two' interpretado como Select2 e 'wire model' como wire:model."
+    },
+    {
+     "n": 23,
+     "name": "nanotrace",
+     "timestamp": "11:43",
+     "github_url": "https://github.com/aikitoria/nanotrace",
+     "summary_pt": "O nanotrace é uma ferramenta de rastreamento detalhado de kernels de GPU, para mergulhar em traces do Nsight Systems e ver exatamente o que kernels de pipeline fazem. Segundo o vídeo, ele captura tempos com resolução de 32 nanossegundos direto do relógio global da GPU, combinando uma biblioteca de instrumentação CUDA com um visualizador WebGPU. A promessa é inspecionar traces enormes, com mais de 10 milhões de eventos a 60 FPS, com zoom independente nos eixos e seleção de intervalos de tempo.",
+     "verify": true,
+     "verify_note": "Números de resolução, eventos e FPS são do autor do vídeo, sem verificação independente."
+    }
+   ]
+  },
+  {
+   "episode": 8,
+   "series": "Today",
+   "title": "GitHub Trending Today #8: TONL, tiny-diffusion, Trimmy, Chirp, IsoBridge, Sound Monitor, Camp",
+   "youtube_url": "https://www.youtube.com/watch?v=RcMECaHflCY",
+   "video_id": "RcMECaHflCY",
+   "published": "2025-11-17",
+   "duration": "12:07",
+   "summary_pt": "O episódio #8 mistura eficiência para modelos de linguagem, utilidades de desktop e ferramentas de infraestrutura. Abre com o formato TONL e o modelo tiny-diffusion, passa por ditado local no Windows, mensageria financeira ISO 8583, monitoramento de ruído e marketing por e-mail auto-hospedado. Na segunda metade predominam servidores MCP, CRM, configuração visual do Traefik, busca semântica em documentos e segurança no Microsoft Entra. Fecha com agente autoevolutivo, chunking para RAG, controles de vídeo arrastáveis e o utilitário bem-humorado Thanos.",
+   "page_url": "https://githubawesome.com/github-trending-today-8-tonl-tiny-diffusion-trimmy-chirp-isobridge-sound-monitor-camp/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "TONL",
+     "timestamp": "00:24",
+     "github_url": "https://github.com/tonl-dev/tonl",
+     "summary_pt": "O TONL é um formato de serialização pensado para reduzir o volume de dados enviado a modelos de linguagem, mantendo o conteúdo legível por pessoas em vez de recorrer a um formato binário. Segundo o vídeo, a economia frente ao JSON ficaria entre metade e três quintos do tamanho, com reflexo direto no custo de tokens. Além do formato, o projeto reuniria consulta no estilo JSONPath, operações de alteração, índices e compactação de booleanos, em TypeScript puro e sem dependências.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Tonell'/'Tunnel' e 'bree indexes' provavelmente B-tree; redução de 50–60% e tamanho de 10 KB são afirmações do autor. Vazamento da chamada do tiny-diffusion no fim do trecho."
+    },
+    {
+     "n": 2,
+     "name": "tiny-diffusion",
+     "timestamp": "00:57",
+     "github_url": "https://github.com/nathan-barry/tiny-diffusion",
+     "summary_pt": "O tiny-diffusion experimenta gerar texto por difusão no nível de caracteres, em vez da geração autorregressiva tradicional. O projeto parte de uma implementação modificada no estilo nanoGPT e, segundo o vídeo, tem pouco mais de dez milhões de parâmetros. Essa escala pequena é apresentada como vantagem para estudar a técnica e rodar experimentos num laptop comum, sem exigir GPU potente.",
+     "verify": true,
+     "verify_note": "'nanohat GPT' interpretado como nanoGPT; contagem de parâmetros e facilidade de execução são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 3,
+     "name": "Trimmy",
+     "timestamp": "01:29",
+     "github_url": "https://github.com/steipete/trimmy",
+     "summary_pt": "O Trimmy é um pequeno aplicativo de barra de menus para macOS voltado a um incômodo cotidiano: comandos de shell copiados de documentação ou chats que quebram ao colar no terminal. Ele achata trechos de várias linhas num único comando executável. Opções adicionais permitiriam preservar linhas em branco intencionais e remover caracteres decorativos de prompts.",
+     "verify": true,
+     "verify_note": "Trecho truncado no fim; 'chatg' provavelmente ChatGPT. Lista completa de opções não aparece no trecho."
+    },
+    {
+     "n": 4,
+     "name": "Chirp",
+     "timestamp": "01:59",
+     "github_url": "https://github.com/whamp/chirp",
+     "summary_pt": "O Chirp oferece ditado por voz totalmente local no Windows, pensado inclusive para ambientes corporativos restritos onde serviços em nuvem não são opção. Ele usa o modelo Parakeet v3 para transcrição multilíngue rodando só na CPU. Segundo o vídeo, a qualidade se aproximaria da do Whisper Large v3 com velocidade muito maior, dispensando GPU.",
+     "verify": true,
+     "verify_note": "'Parakeet V3 ST' truncado (provavelmente STT); números '4.1 versus 5.05' sem métrica nomeada e '17x mais rápido' são afirmações do autor."
+    },
+    {
+     "n": 5,
+     "name": "IsoBridge",
+     "timestamp": "02:34",
+     "github_url": "https://github.com/gabyslaw/isobridge",
+     "summary_pt": "O IsoBridge trata do ISO 8583, formato antigo ainda central em transações de maquininhas, caixas eletrônicos e switches bancários, onde cada fornecedor usa seu próprio dialeto. Construído em .NET, ele interpreta mensagens binárias, monta mensagens a partir de JSON e encaminha transações. O registro completo de cada operação, com rastreabilidade, é destacado como parte da proposta.",
+     "verify": true,
+     "verify_note": "Versão '.NET 6' ouvida de forma fragmentada na transcrição; confirmar no README. 'audibility' interpretado como auditabilidade."
+    },
+    {
+     "n": 6,
+     "name": "Sound Monitor",
+     "timestamp": "03:11",
+     "github_url": "https://github.com/drewthomasson/sound-monitor",
+     "summary_pt": "O Sound Monitor foi feito para documentar poluição sonora com evidências utilizáveis, por exemplo numa reclamação a órgãos municipais. Ele grava continuamente a partir de um microfone escolhido, acompanha o nível de ruído em tempo real e registra automaticamente os picos acima de um limiar definido. Há atenção especial a frequências graves, associadas ao ronco de carros e escapamentos modificados.",
+     "verify": true,
+     "verify_note": "'decel levels' interpretado como níveis em decibéis; faixa de 20–200 Hz é afirmação do autor."
+    },
+    {
+     "n": 7,
+     "name": "Camp",
+     "timestamp": "03:48",
+     "github_url": "https://github.com/codersgyan/camp",
+     "summary_pt": "O Camp é uma plataforma de marketing por e-mail auto-hospedada, apresentada como alternativa enxuta a serviços comerciais como o Mailchimp. Escrita em Go, ela cobre envio de campanhas, gestão e segmentação de contatos e métricas de abertura e cliques. Modelos reutilizáveis de e-mail completam o fluxo, mantendo os dados da audiência sob controle do próprio operador."
+    },
+    {
+     "n": 8,
+     "name": "HOPX MCP Server",
+     "timestamp": "04:20",
+     "github_url": "https://github.com/hopx-ai/mcp",
+     "summary_pt": "O HOPX MCP Server expõe, via Model Context Protocol, um ambiente isolado na nuvem para assistentes de IA executarem código de verdade sem tocar na máquina local. Ele rodaria Python, JavaScript, Bash e Go, já com bibliotecas de ciência de dados instaladas. Comandos de sistema, manipulação de arquivos e processos em segundo plano também fariam parte do escopo.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Hopex' e 'mapplotib' interpretado como Matplotlib; isolamento e segurança são afirmações do autor."
+    },
+    {
+     "n": 9,
+     "name": "Horilla",
+     "timestamp": "04:51",
+     "github_url": "https://github.com/horilla-opensource/horilla-crm",
+     "summary_pt": "O Horilla é um CRM de código aberto voltado a organizações que precisam de automação comercial sem a complexidade de sistemas corporativos pesados. Ele reúne gestão de contas e contatos com permissões por papel. No lado de vendas, oferece funil com leads e oportunidades, estágios personalizáveis, previsões e alertas para negócios de alto valor.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Herilla'; trecho termina cortado em 'high-val opportunities', sem completar as funcionalidades."
+    },
+    {
+     "n": 10,
+     "name": "Traefikr",
+     "timestamp": "05:20",
+     "github_url": "https://github.com/allfro/traefikr",
+     "summary_pt": "O Traefikr propõe administrar configurações do Traefik por uma interface web guiada, em vez de editar YAML manualmente. Roteadores, serviços e middlewares são ajustados em campos com validação em tempo real. A ideia é evitar erros de indentação, campos faltantes e falhas misteriosas de configuração.",
+     "verify": true,
+     "verify_note": "Nomes deturpados na transcrição: 'Traficker'/'Treyficker' = Traefikr e 'Trafic' = Traefik."
+    },
+    {
+     "n": 11,
+     "name": "MCP Code Execution Server",
+     "timestamp": "05:51",
+     "github_url": "https://github.com/elusznik/mcp-server-code-execution-mode",
+     "summary_pt": "Este servidor MCP ataca o inchaço de contexto que surge ao conectar muitos servidores MCP a um assistente: cada um injeta seus esquemas de ferramentas no prompt. Segundo o vídeo, dezenas de servidores poderiam consumir dezenas de milhares de tokens antes mesmo da pergunta do usuário. O projeto se apresenta como resposta a esse custo e a essa lentidão em escala.",
+     "verify": true,
+     "verify_note": "Trecho termina antes de explicar o mecanismo da solução; estimativa de 30 mil tokens é ilustração do autor."
+    },
+    {
+     "n": 12,
+     "name": "CliWaifuTamagotchi",
+     "timestamp": "06:27",
+     "github_url": "https://github.com/henrylom/cliwaifutamagotchi",
+     "summary_pt": "O CliWaifuTamagotchi coloca um avatar em arte ASCII dentro do terminal, como um bichinho virtual de companhia para quem programa. Dá para vestir o personagem, mudar expressões e cores e deixar tudo salvo na configuração. A navegação usa teclas no estilo Vim e há um modo de fundo para ele apenas acompanhar a sessão.",
+     "verify": true,
+     "verify_note": "'Kauawaii' = kawaii, 'Cly' = CLI e 'ASKY' = ASCII na transcrição automática."
+    },
+    {
+     "n": 13,
+     "name": "falcraft",
+     "timestamp": "06:58",
+     "github_url": "https://github.com/blendi-remade/falcraft",
+     "summary_pt": "O falcraft é um mod para Minecraft, na plataforma Fabric, que leva geração de estruturas 3D e remixagem de texturas por IA para dentro do jogo. A partir de um comando em texto, ele criaria construções como castelos e torres, e permitiria redesenhar blocos apontados pelo jogador. As texturas seriam aplicadas na hora, sem reiniciar, com o trabalho pesado em segundo plano para não travar a partida.",
+     "verify": true,
+     "verify_note": "Afirmações de instantaneidade e ausência de lag são do autor, sem verificação independente."
+    },
+    {
+     "n": 14,
+     "name": "FLAMEHAVEN FileSearch",
+     "timestamp": "07:29",
+     "github_url": "https://github.com/flamehaven01/flamehaven-filesearch",
+     "summary_pt": "O FLAMEHAVEN FileSearch promete tornar uma coleção de documentos pesquisável por significado, com perguntas em linguagem natural ligadas às fontes originais. Ele aceitaria formatos como PDF e DOCX e dispensaria infraestrutura complexa ou nuvem. SDK em Python, API REST, interface Swagger e implantação via Docker completam o pacote descrito.",
+     "verify": true,
+     "verify_note": "Prazos ('menos de 5 minutos'), limite de 50 MB e prontidão para produção são afirmações do autor."
+    },
+    {
+     "n": 15,
+     "name": "EntraMFACheck",
+     "timestamp": "07:59",
+     "github_url": "https://github.com/alexlinov/entramfacheck",
+     "summary_pt": "O EntraMFACheck é uma ferramenta de auditoria que procura recursos do Microsoft Entra ID (antigo Azure AD) que ainda emitem tokens sem exigir autenticação multifator. Ele tenta logins pelo fluxo ROPC em dezenas de recursos da nuvem Microsoft e sinaliza em cores onde o MFA não foi imposto. O vídeo ressalta que o uso deve ser apenas em testes autorizados.",
+     "verify": true,
+     "verify_note": "Nome e sigla deturpados: 'Enter MFAT check' = EntraMFACheck e 'ROC' interpretado como ROPC; confirmar fluxo e escopo no README."
+    },
+    {
+     "n": 16,
+     "name": "Meridian",
+     "timestamp": "08:33",
+     "github_url": "https://github.com/markmdev/meridian",
+     "summary_pt": "O Meridian é uma configuração pronta para o Claude Code que busca tornar o desenvolvimento assistido por IA mais previsível, sem comandos novos nem chaves de API. A instalação se resumiria a copiar pastas e tornar scripts executáveis dentro do repositório. Por trás, ele preservaria contexto, faria valer regras do projeto e organizaria tarefas e memória.",
+     "verify": true,
+     "verify_note": "'cloud code'/'clawed' interpretados como Claude Code/Claude; 'zero config' e determinismo são afirmações do autor."
+    },
+    {
+     "n": 17,
+     "name": "kernagent",
+     "timestamp": "09:03",
+     "github_url": "https://github.com/karib0u/kernagent",
+     "summary_pt": "O kernagent aproxima engenharia reversa de uma conversa: ele gera um retrato portátil de um binário e deixa um modelo de linguagem responder perguntas com base em evidências como funções, strings, referências cruzadas e código descompilado. Pode rodar em Docker, em pipelines de CI ou localmente, com resultados repetíveis e auditáveis. Segundo o vídeo, funciona com diferentes provedores de LLM.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Kernigent' e 'gooies' = GUIs; compatibilidade ampla com LLMs é afirmação do autor."
+    },
+    {
+     "n": 18,
+     "name": "Schengen Visa",
+     "timestamp": "09:34",
+     "github_url": "https://github.com/ibidi/schengen-visa",
+     "summary_pt": "A biblioteca Schengen Visa, em TypeScript, centraliza a consulta de disponibilidade de agendamentos de visto Schengen em vários países europeus. Numa única chamada, ela reuniria contatos de embaixadas, requisitos e listas de documentos. Cache em memória e estatísticas de uso são citados como recursos para acompanhar desempenho e taxas de sucesso.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Shenhen'; 18 países e queda de latência de 300 ms para 0,03 ms são afirmações do autor sem verificação."
+    },
+    {
+     "n": 19,
+     "name": "AgentEvolver",
+     "timestamp": "10:05",
+     "github_url": "https://github.com/modelscope/agentevolver",
+     "summary_pt": "O AgentEvolver é um sistema de agente que aprende por conta própria, sem depender de conjuntos de dados montados manualmente. Ele cria as próprias tarefas explorando o ambiente, reaproveita experiências passadas para navegar melhor e atribui crédito às ações que realmente importaram. O vídeo apresenta esse ciclo em três etapas: autoquestionamento, autonavegação e autoatribuição.",
+     "verify": true,
+     "verify_note": "Termos 'self-questing/self-navigating/self-attributing' podem ser nomenclatura do artigo/projeto; eficácia é afirmação do autor."
+    },
+    {
+     "n": 20,
+     "name": "rag-chunk",
+     "timestamp": "10:36",
+     "github_url": "https://github.com/messkan/rag-chunk",
+     "summary_pt": "O rag-chunk é uma CLI em Python para preparar arquivos Markdown para sistemas de busca com geração aumentada (RAG). Ele oferece estratégias diferentes de divisão do texto — tamanho fixo, janela deslizante e por parágrafos — para comparar qual funciona melhor. Também avalia a recuperação usando arquivos JSON de teste, permitindo medir o resultado em vez de chutar."
+    },
+    {
+     "n": 21,
+     "name": "Draggable Video Controls",
+     "timestamp": "11:05",
+     "github_url": "https://github.com/mahdidavoodi7/draggable-video-control",
+     "summary_pt": "Draggable Video Controls é uma interface de vídeo em React Native cujo botão de reproduzir pode ser arrastado pela tela. Ao mover o botão, os controles de avançar e voltar aparecem ao redor dele, com gestos e animações elásticas rodando na thread de interface. O visual segue um estilo vítreo inspirado no iOS, com vídeo em tela cheia no iOS e no Android.",
+     "verify": true,
+     "verify_note": "Fluidez de '60 quadros por segundo' é afirmação do autor; nome do repositório usa singular 'control' embora o título do projeto esteja no plural."
+    },
+    {
+     "n": 22,
+     "name": "Thanos",
+     "timestamp": "11:37",
+     "github_url": "https://github.com/soldatov-ss/thanos",
+     "summary_pt": "O Thanos é um utilitário de linha de comando bem-humorado que apaga exatamente metade dos arquivos de uma pasta, escolhidos ao acaso, como o estalo do personagem. Antes de apagar, ele pede confirmação ou permite uma simulação para ver o que sumiria. Há suporte a subpastas e uma interface colorida com emojis.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Hanos' na transcrição automática."
+    }
+   ]
+  },
+  {
+   "episode": 9,
+   "series": "Today",
+   "title": "GitHub Trending Today #9: 23 Open Source Projects You Can’t Miss",
+   "youtube_url": "https://www.youtube.com/watch?v=qEJAUw1INl8",
+   "video_id": "qEJAUw1INl8",
+   "published": "2025-11-18",
+   "duration": "11:42",
+   "summary_pt": "O episódio #9 reúne 23 projetos, com forte presença de agentes e modelos: leitura de EPUB ao lado de um LLM, chamadas de ferramentas via código, memória persistente, um modelo pequeno de raciocínio e um servidor MCP em C++. Ao lado disso há infraestrutura para laboratório doméstico, diagnóstico aberto de eletrodomésticos, robôs humanoides controlados por texto e bibliotecas de baixo nível em Go, Rust e Zig. Completam a lista utilidades de terminal, diário privado auto-hospedado, ciência de proteínas e interfaces SwiftUI.",
+   "page_url": "",
+   "projects": [
+    {
+     "n": 1,
+     "name": "reader 3",
+     "timestamp": "00:23",
+     "github_url": "https://github.com/karpathy/reader3",
+     "summary_pt": "O reader 3 é um leitor de EPUB auto-hospedado feito para ler livros junto com um modelo de linguagem, capítulo a capítulo. Ele facilita copiar trechos e discuti-los com o modelo, por exemplo a partir de clássicos do Projeto Gutenberg. O próprio criador o descreve, segundo o vídeo, como uma ferramenta pequena e experimental, feita para inspirar.",
+     "verify": true,
+     "verify_note": "'90% vibecoded' e caráter 'take it as is' são caracterizações do criador citadas pelo vídeo."
+    },
+    {
+     "n": 2,
+     "name": "FreeMDU",
+     "timestamp": "00:53",
+     "github_url": "https://github.com/medusalix/freemdu",
+     "summary_pt": "O FreeMDU abre o diagnóstico de eletrodomésticos Miele, que desde os anos 1990 usam uma interface óptica infravermelha oculta. Antes, acessá-la exigia adaptador proprietário caro e software fechado, restrito a técnicos certificados. O projeto oferece hardware, firmware e software abertos para qualquer pessoa se comunicar com esses aparelhos.",
+     "verify": true,
+     "verify_note": "Marca ouvida como 'Mle' e interpretada como Miele; histórico desde os anos 1990 é afirmação do autor."
+    },
+    {
+     "n": 3,
+     "name": "Code-Mode",
+     "timestamp": "01:23",
+     "github_url": "https://github.com/universal-tool-calling-protocol/code-mode",
+     "summary_pt": "O Code-Mode troca chamadas de ferramentas tradicionais por execução de código: em vez de orquestrar muitas chamadas, o agente recebe uma única ferramenta capaz de rodar TypeScript já conectado a todo o seu conjunto de ferramentas. A aposta é aproveitar que modelos escrevem código melhor do que montam sequências complexas de chamadas. O vídeo cita benchmarks independentes com economia anual expressiva.",
+     "verify": true,
+     "verify_note": "Economia de 'mais de US$ 9.500 por ano' atribuída a benchmarks não identificados no trecho; sem verificação independente."
+    },
+    {
+     "n": 4,
+     "name": "install-nothing",
+     "timestamp": "01:55",
+     "github_url": "https://github.com/buyukakyuz/install-nothing",
+     "summary_pt": "O install-nothing é um programinha de terminal em Rust que finge instalar coisas: barras de progresso, registros falsos e listas de pacotes inventadas, sem alterar nada no sistema. É uma brincadeira para demos e para confundir colegas. A licença é descrita como extremamente permissiva."
+    },
+    {
+     "n": 5,
+     "name": "Journiv",
+     "timestamp": "02:26",
+     "github_url": "https://github.com/journiv/journiv-app",
+     "summary_pt": "O Journiv é um aplicativo de diário privado e auto-hospedado para registrar pensamentos, humor e memórias com organização. Ele acompanha o humor ao longo do tempo, oferece entradas guiadas por sugestões, envio de mídia e análises sobre os registros. A busca avançada e a interface limpa completam a proposta.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Jurnive'/'Jourive' na transcrição automática."
+    },
+    {
+     "n": 6,
+     "name": "Claudix",
+     "timestamp": "02:55",
+     "github_url": "https://github.com/haleclipse/claudix",
+     "summary_pt": "O Claudix é uma extensão do VS Code que leva o Claude Code para dentro do editor, com conversa integrada. Por ela, dá para falar com o modelo, rodar comandos, rever o histórico e deixar o assistente entender e modificar a base de código. Há suporte a vários modelos Claude, respostas em fluxo contínuo e controle de permissões das ferramentas.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Claudex'; 'full power of Claude code' é caracterização do autor."
+    },
+    {
+     "n": 7,
+     "name": "Furgit",
+     "timestamp": "03:25",
+     "github_url": "https://github.com/runxiyu/furgit",
+     "summary_pt": "O Furgit é uma biblioteca Git rápida escrita em Go, ainda em estágio inicial, pensada não para substituir a CLI do Git, mas para servir de base a forges, integrações de IDE e ferramentas próprias. Ela não depende de nada além da biblioteca padrão do Go e suporta os hashes SHA-1 e SHA-256. Técnicas como E/S mapeada em memória e cópia zero são citadas em busca de desempenho.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Fergit' e 'Shaw' interpretado como SHA; ganhos de velocidade são afirmações do autor."
+    },
+    {
+     "n": 8,
+     "name": "oracle",
+     "timestamp": "03:54",
+     "github_url": "https://github.com/steipete/oracle",
+     "summary_pt": "O oracle é uma CLI para delegar as perguntas mais difíceis de um agente a um modelo mais potente, montando o pacote certo de contexto e arquivos. Ele cuida de reunir o prompt, anexar os arquivos e registrar a sessão, devolvendo uma resposta focada. O vídeo menciona o uso com modelos GPT recentes como destino dessas consultas.",
+     "verify": true,
+     "verify_note": "Modelos citados ('GPT 5.1'/'GPT5 Pro') e qualidade 'assustadoramente boa' são afirmações do autor; confirmar versões no README."
+    },
+    {
+     "n": 9,
+     "name": "Talos Proxmox GitOps",
+     "timestamp": "04:25",
+     "github_url": "https://github.com/jamilshaikh07/talos-proxmox-gitops",
+     "summary_pt": "O Talos Proxmox GitOps é um roteiro completo de infraestrutura como código para montar um cluster Kubernetes de laboratório doméstico com automação de ponta a ponta. Ele combina Proxmox, Talos Linux e Argo CD num pipeline que sobe o cluster de forma imutável e com alta disponibilidade. Armazenamento persistente via NFS e limpeza automática em caso de falha no provisionamento também são citados.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Talis'; topologia (1 controle + 2 trabalhadores) e 'single-click' são afirmações do autor."
+    },
+    {
+     "n": 10,
+     "name": "TextOp",
+     "timestamp": "04:56",
+     "github_url": "https://github.com/telehuman/textop",
+     "summary_pt": "O TextOp é um arcabouço para comandar robôs humanoides em tempo real apenas com texto. A partir de um comando digitado, o robô executaria movimentos de corpo inteiro, de gestos simples a sequências complexas, sem roteiros pré-gravados. O projeto cobriria todo o caminho, da construção do conjunto de dados e treinamento do modelo até a implantação em robôs reais.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Texttop'; capacidades em robôs reais são afirmações do autor sem verificação."
+    },
+    {
+     "n": 11,
+     "name": "Memlayer",
+     "timestamp": "05:22",
+     "github_url": "https://github.com/divagr18/memlayer",
+     "summary_pt": "O Memlayer promete dar memória persistente a qualquer modelo de linguagem com pouca configuração, lembrando contexto entre conversas e extraindo conhecimento estruturado. Segundo o vídeo, tudo roda localmente e as buscas leves seriam muito rápidas. Ele funcionaria com provedores variados, incluindo modelos locais via Ollama.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Memayer' e 'Alama' = Ollama; '100 ms' e 'zero configuração' são afirmações do autor."
+    },
+    {
+     "n": 12,
+     "name": "CodexBar",
+     "timestamp": "05:53",
+     "github_url": "https://github.com/steipete/codexbar",
+     "summary_pt": "O CodexBar é um aplicativo de barra de menus para macOS que mantém o consumo de tokens do Codex sempre visível, sem ícone no Dock. Ele mostra as janelas de uso de cinco horas e semanal, com horários de reinício, lendo registros locais de sessão. Para acompanhar créditos pagos, é possível entrar uma vez numa janela embutida, com controle para sair e limpar cookies.",
+     "verify": true,
+     "verify_note": "'codeex'/'Chad GPT' interpretados como Codex/ChatGPT na transcrição automática."
+    },
+    {
+     "n": 13,
+     "name": "DockrTUI",
+     "timestamp": "06:23",
+     "github_url": "https://github.com/luuna-jd/dockrtui",
+     "summary_pt": "O DockrTUI é um painel de terminal, dirigido pelo teclado, para administrar o Docker a partir de uma única tela. Contêineres, imagens, redes, volumes e projetos Compose ficam acessíveis com poucos atalhos para iniciar, parar, inspecionar e limpar. Busca com filtros e um shell embutido nos contêineres, com autocompletar e histórico, completam o conjunto.",
+     "verify": true,
+     "verify_note": "Nomes deturpados: 'Docker2' = DockrTUI e 'Ratatouille' interpretado como Ratatui."
+    },
+    {
+     "n": 14,
+     "name": "pocketeer",
+     "timestamp": "06:53",
+     "github_url": "https://github.com/cch1999/pocketeer",
+     "summary_pt": "O pocketeer encontra bolsões e cavidades em estruturas de proteínas, regiões onde moléculas podem se ligar, usando um método baseado em teselação de Delaunay. Escrito em Python, ele pode ser usado como biblioteca ou pela linha de comando. A integração com arrays de átomos do Biotite é destacada para encaixar em fluxos de trabalho existentes.",
+     "verify": true,
+     "verify_note": "'alphasphere' e 'Delona tessellation' interpretados com cautela (provavelmente alpha-sphere/Delaunay); 'atom works' incerto. Comparação com fpocket é do autor."
+    },
+    {
+     "n": 15,
+     "name": "RecForge",
+     "timestamp": "07:21",
+     "github_url": "https://github.com/zerolovesea/reclib",
+     "summary_pt": "O RecForge é um arcabouço de sistemas de recomendação sobre PyTorch, cobrindo modelagem, treinamento e avaliação num ambiente modular. Ele apoiaria cenários múltiplos, recuperação de candidatos, aprendizado multitarefa e até modelos generativos de recomendação. A proposta é atender tanto pesquisa quanto equipes de engenharia.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Recorge'; modelos 'tiger' e 'HSTU' citados sem contexto e 'production-ready' é afirmação do autor."
+    },
+    {
+     "n": 16,
+     "name": "FlowFeat",
+     "timestamp": "07:46",
+     "github_url": "https://github.com/tum-vision/flowfeat",
+     "summary_pt": "O FlowFeat produz representações densas, pixel a pixel, de perfis de movimento em vídeo, destilando redes de fluxo óptico em características reutilizáveis para várias tarefas. Objetos dinâmicos se destacariam com precisão espacial e consistência temporal. Segundo o vídeo, as representações escalam bem com a resolução, servindo a vídeo de alta resolução e análise de movimento complexa.",
+     "verify": true,
+     "verify_note": "Qualidade e escalabilidade são afirmações do autor/artigo, sem verificação independente."
+    },
+    {
+     "n": 17,
+     "name": "strace-macos",
+     "timestamp": "08:14",
+     "github_url": "https://github.com/mic92/strace-macos",
+     "summary_pt": "O strace-macos traz para o macOS um rastreador de chamadas de sistema, ainda em beta, construído sobre a API do depurador LLDB. Ele é apresentado como alternativa em Python ao dtruss, sem exigir desativar a proteção de integridade do sistema (SIP). Serve a depuração e monitoramento de desempenho de forma mais segura e prática.",
+     "verify": true,
+     "verify_note": "'DRUS' interpretado como dtruss e 'system called Tracer' como system call tracer; estado beta conforme o vídeo."
+    },
+    {
+     "n": 18,
+     "name": "VibeThinker",
+     "timestamp": "08:43",
+     "github_url": "https://github.com/weiboai/vibethinker",
+     "summary_pt": "O VibeThinker é um modelo denso pequeno, de cerca de um bilhão e meio de parâmetros, voltado a raciocínio. Segundo o vídeo, um método de pós-treinamento chamado princípio 'spectrum-to-signal' faria seu desempenho rivalizar com modelos bem maiores, inclusive fechados. Eficiência e custo baixo são apresentados como parte do apelo.",
+     "verify": true,
+     "verify_note": "Superioridade sobre 'Magistral Medium' (ouvido 'magestral'), Claude Opus 4 e equivalência ao GPT-OSS 20B são afirmações do autor sem verificação; nome do método pode estar deturpado."
+    },
+    {
+     "n": 19,
+     "name": "channels-console",
+     "timestamp": "09:13",
+     "github_url": "https://github.com/pawurb/channels-console",
+     "summary_pt": "O channels-console é uma ferramenta em Rust que mostra, em tempo real, o que acontece nos canais de mensagens de um programa. Ele expõe fluxo, profundidade de fila, atrasos, vazão e uso de memória por canal. A ideia é diagnosticar gargalos e problemas de comunicação sem pesar no processo observado.",
+     "verify": true,
+     "verify_note": "'Q depth'/'Q capacity' interpretados como profundidade/capacidade de fila; baixo overhead é afirmação do autor."
+    },
+    {
+     "n": 20,
+     "name": "HPCrypt",
+     "timestamp": "09:42",
+     "github_url": "https://github.com/seceq/hpcrypt",
+     "summary_pt": "O HPCrypt é uma biblioteca de criptografia moderna e de alto desempenho para Rust, com foco em segurança e facilidade de uso. Segundo o vídeo, ela não usa código unsafe, mantém segurança de memória e é compatível com ambientes sem biblioteca padrão, como embarcados. Conformidade com padrões também é citada.",
+     "verify": true,
+     "verify_note": "'NOstead' interpretado como no_std e 'HPC' como HPCrypt; 'zero unsafe' e conformidade são afirmações do autor."
+    },
+    {
+     "n": 21,
+     "name": "zigbook",
+     "timestamp": "10:11",
+     "github_url": "https://github.com/zigbook/zigbook",
+     "summary_pt": "O zigbook é um guia da linguagem Zig orientado a projetos, em vez de um manual tradicional. Ele conduz o leitor dos fundamentos à programação de sistemas avançada em dezenas de capítulos. Cada conceito é reforçado com a construção de um projeto prático, alternando teoria e mão na massa.",
+     "verify": true,
+     "verify_note": "'Zigg' = Zig na transcrição; 'mais de 60 capítulos' é afirmação do autor."
+    },
+    {
+     "n": 22,
+     "name": "SettingsKit",
+     "timestamp": "10:42",
+     "github_url": "https://github.com/aeastr/settingskit",
+     "summary_pt": "O SettingsKit é um arcabouço declarativo em SwiftUI para construir telas de ajustes com aparência nativa no iOS e no macOS. A hierarquia de configurações é definida com blocos componíveis no estilo SwiftUI. Navegação, busca e diferentes formas de apresentação viriam prontas, sem trabalho extra."
+    },
+    {
+     "n": 23,
+     "name": "fastmcpp",
+     "timestamp": "11:11",
+     "github_url": "https://github.com/0xeb/fastmcpp",
+     "summary_pt": "O fastmcpp implementa o Model Context Protocol em C++, como porte nativo da biblioteca FastMCP do Python. Ele manteria as funções centrais do MCP com o desempenho do C++ e poucas dependências. Transportes por entrada/saída padrão e WebSocket, validação de esquemas JSON e middleware para tratar requisições e respostas são citados.",
+     "verify": true,
+     "verify_note": "Siglas deturpadas: 'FastMPP' = FastMCP e 'ST.IO' interpretado como stdio; desempenho é afirmação do autor."
+    }
+   ]
+  },
+  {
+   "episode": 10,
+   "series": "Today",
+   "title": "GitHub Trending Today #10: moss, LLM Council, mgrep, JiT, Gausian, PeekX, NanoBanana Studio, RoMa",
+   "youtube_url": "https://www.youtube.com/watch?v=m7ZuxZhgncA",
+   "video_id": "m7ZuxZhgncA",
+   "published": "2025-11-23",
+   "duration": "11:09",
+   "summary_pt": "O episódio #10 abre com um kernel compatível com Linux escrito em Rust e segue com um conselho de modelos de linguagem, busca semântica na linha de comando e modelagem generativa que prevê imagens limpas. Há editores de vídeo e imagem guiados por IA, utilidades para macOS, um clone do iOS em SwiftUI e síntese de voz em fluxo contínuo. Na reta final aparecem busca semântica local de código, extração de sistemas de design, um jogo de arquitetura em nuvem, TLS pós-quântico e um modelo de física.",
+   "page_url": "https://githubawesome.com/github-trending-today-10-moss-llm-council-mgrep-jit-gausian-peekx-nanobanana-studio-roma/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "moss",
+     "timestamp": "00:12",
+     "github_url": "https://github.com/hexagonal-sun/moss",
+     "summary_pt": "O moss é um kernel compatível com Linux escrito em Rust, com trechos de assembly AArch64 nas partes de baixo nível. Seu traço distintivo é usar async/await do Rust dentro do próprio kernel, tornando as chamadas de sistema assíncronas. Segundo o vídeo, pontos de espera verificados pelo compilador eliminariam classes inteiras de deadlocks clássicos de kernel.",
+     "verify": true,
+     "verify_note": "'Arch 64' interpretado como AArch64; eliminação de deadlocks é afirmação do autor sem verificação independente."
+    },
+    {
+     "n": 2,
+     "name": "LLM Council",
+     "timestamp": "00:41",
+     "github_url": "https://github.com/karpathy/llm-council",
+     "summary_pt": "O LLM Council transforma vários modelos de linguagem num painel: a mesma pergunta vai a todos ao mesmo tempo, cada um responde, depois eles criticam e classificam as respostas uns dos outros. Um modelo designado como presidente reúne tudo numa resposta final refinada. O acesso aos modelos é feito via OpenRouter, numa experiência comparada a um debate de IA no navegador.",
+     "verify": true,
+     "verify_note": "'Open Router' = OpenRouter; qualidade da resposta final é caracterização do autor."
+    },
+    {
+     "n": 3,
+     "name": "mgrep",
+     "timestamp": "01:10",
+     "github_url": "https://github.com/mixedbread-ai/mgrep",
+     "summary_pt": "O mgrep leva busca semântica à linha de comando: em vez de casar texto exato, ele entende o sentido do que se procura, em vários idiomas e tipos de conteúdo. Dá para pesquisar código, imagens e PDFs em linguagem natural, sem montar expressões regulares nem depender de nomes bem escolhidos por quem escreveu o código. Áudio e vídeo são citados como próximos passos.",
+     "verify": true,
+     "verify_note": "'GP' interpretado como grep e 'Rayax' como regex; suporte futuro a áudio/vídeo é promessa citada pelo vídeo."
+    },
+    {
+     "n": 4,
+     "name": "JiT",
+     "timestamp": "01:36",
+     "github_url": "https://github.com/lth14/jit",
+     "summary_pt": "O JiT, de Just Image Transformer, revisita a modelagem generativa de imagens: em vez de prever ruído, como os modelos de difusão atuais, ele prevê diretamente a imagem limpa. O projeto traz a ideia original, feita em JAX para TPU, para PyTorch e GPU. Isso tornaria a abordagem mais acessível a pesquisadores e praticantes.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Jet'/'Jeet'; expansão 'just image transformer' e origem JAX/TPU conforme o vídeo, a confirmar no README."
+    },
+    {
+     "n": 5,
+     "name": "Gausian Native Editor",
+     "timestamp": "02:05",
+     "github_url": "https://github.com/gausian-ai/gausian_native_editor",
+     "summary_pt": "O Gausian Native Editor é um editor de vídeo local em Rust pensado para produção assistida por IA, com renderização acelerada por GPU e decodificação por hardware. A prévia responsiva tornaria navegar e editar na linha do tempo quase imediato. Ferramentas de timeline, painel de recursos e persistência do projeto em SQLite completam o descrito.",
+     "verify": true,
+     "verify_note": "Nome do projeto grafado 'Gausian' (com um s) no título/repositório; 'wgpu' ouvido como 'WGPU'. Fluidez é afirmação do autor."
+    },
+    {
+     "n": 6,
+     "name": "PeekX",
+     "timestamp": "02:34",
+     "github_url": "https://github.com/altic-dev/peekx",
+     "summary_pt": "O PeekX é uma extensão de Quick Look para macOS que mostra o conteúdo de pastas direto no Finder. Ao selecionar uma pasta e apertar espaço, abre um painel nativo com total de arquivos, estatísticas de tamanho e distribuição por tipo de arquivo. Uma visão da estrutura da pasta também é exibida.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'PX' na transcrição automática."
+    },
+    {
+     "n": 7,
+     "name": "dz6",
+     "timestamp": "03:03",
+     "github_url": "https://github.com/mentebinaria/dz6",
+     "summary_pt": "O dz6 é um editor hexadecimal rápido, no estilo Vim, para quem vive no terminal e precisa mexer em arquivos de baixo nível, inclusive grandes. Ele oferece edição tanto em hexadecimal quanto em ASCII, aproveitando a memória muscular do Vim. Filtro de strings com expressões regulares e busca por texto ou por padrões brutos de bytes completam o conjunto.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'DZZ6'; 'asy' = ASCII e 'bite' = byte na transcrição."
+    },
+    {
+     "n": 8,
+     "name": "NanoBanana Studio",
+     "timestamp": "03:32",
+     "github_url": "https://github.com/amrrs/fal-nanobanana-studio",
+     "summary_pt": "O NanoBanana Studio é um editor de imagens guiado por IA, apoiado na API Nano Banana do Google, apresentado como alternativa leve ao Photoshop. Em vez de camadas e painéis de ajuste, o usuário descreve em linguagem natural o que quer: remover objetos, mudar a iluminação ou ajustar o estilo. A edição acontece a partir desses comandos em texto."
+    },
+    {
+     "n": 9,
+     "name": "ExcaliDash",
+     "timestamp": "03:57",
+     "github_url": "https://github.com/zimengxiong/excalidash",
+     "summary_pt": "O ExcaliDash é um painel auto-hospedado para organizar desenhos do Excalidraw, com colaboração em tempo real. Ele guarda os desenhos de forma persistente, pesquisável e organizada num só lugar. Coleções com arrastar e soltar ajudam a reencontrar esboços antigos sem vasculhar arquivos.",
+     "verify": true,
+     "verify_note": "Nomes ouvidos como 'Excaladash'/'Excaladraw' na transcrição automática."
+    },
+    {
+     "n": 10,
+     "name": "RoMa v2",
+     "timestamp": "04:28",
+     "github_url": "https://github.com/parskatt/romav2",
+     "summary_pt": "O RoMa v2 é um modelo de correspondência densa de características entre imagens, tarefa de encontrar correspondências entre duas vistas de uma mesma cena tridimensional. Isso é base para reconstrução 3D, realidade aumentada e robótica. Segundo o vídeo, a nova versão lida melhor com cenários reais difíceis, onde métodos anteriores costumam falhar.",
+     "verify": true,
+     "verify_note": "Superioridade em cenários difíceis é afirmação do autor sem verificação independente."
+    },
+    {
+     "n": 11,
+     "name": "DockTail",
+     "timestamp": "04:53",
+     "github_url": "https://github.com/marvinvr/docktail",
+     "summary_pt": "O DockTail expõe contêineres Docker como serviços do Tailscale com configuração quase zero. Ele descobre os contêineres automaticamente e os anuncia na rede, para que serviços se comuniquem com segurança. Quando um contêiner para, a configuração do serviço correspondente é removida, sem deixar entradas penduradas."
+    },
+    {
+     "n": 12,
+     "name": "Claude Agent Desktop",
+     "timestamp": "05:21",
+     "github_url": "https://github.com/pheuter/claude-agent-desktop",
+     "summary_pt": "O Claude Agent Desktop leva o SDK de agentes da Anthropic a um aplicativo de desktop utilizável sem programar. Em vez de montar ambientes com Node.js, Python e terminal, o usuário encontra os runtimes já embutidos. A proposta é permitir agentes que executam código, gerenciam arquivos e fazem fluxos complexos sem instalação técnica prévia.",
+     "verify": true,
+     "verify_note": "Nome ouvido também como 'Cloud Agent Desktop'; trecho termina antes de detalhar recursos. 'Zero technical setup' é afirmação do autor."
+    },
+    {
+     "n": 13,
+     "name": "IoTHackBot",
+     "timestamp": "05:46",
+     "github_url": "https://github.com/brownfinesecurity/iothackbot",
+     "summary_pt": "O IoTHackBot é um kit de testes de segurança para dispositivos IoT que combina ferramentas tradicionais de pentest com fluxos assistidos por IA baseados em skills do Claude Code. Ele mira câmeras IP e sistemas embarcados, com descoberta de rede e testes específicos por dispositivo. Análise de firmware e arquivos e interação em nível de hardware também são citadas.",
+     "verify": true,
+     "verify_note": "'clawed code' interpretado como Claude Code; escopo das ferramentas é afirmação do autor."
+    },
+    {
+     "n": 14,
+     "name": "iOS Clone SwiftUI",
+     "timestamp": "06:14",
+     "github_url": "https://github.com/pallavag/ios-clone-swiftui",
+     "summary_pt": "Este projeto recria o iOS e seus aplicativos nativos inteiramente em SwiftUI, com código gerado, segundo o vídeo, pelo Gemini 3 Pro. Entram na lista aplicativos como Tempo, Fotos, Relógio, Notas, Calculadora, Ajustes, Mail, App Store, Telefone, Safari, Câmera e Música. Cada interface buscaria reproduzir fielmente a original.",
+     "verify": true,
+     "verify_note": "Versão 'Gemini 3.0 Pro' e fidelidade 'igual ao iOS real' são afirmações do autor; confirmar no README."
+    },
+    {
+     "n": 15,
+     "name": "Dia2",
+     "timestamp": "06:40",
+     "github_url": "https://github.com/nari-labs/dia2",
+     "summary_pt": "O Dia2, da Nari Labs, é um modelo de síntese de voz para diálogo que gera fala em fluxo contínuo, sem esperar o texto inteiro. Ele começa a produzir áudio a partir das primeiras palavras, o que torna a conversa mais responsiva. Também aceitaria condicionamento por áudio, para interações mais naturais.",
+     "verify": true,
+     "verify_note": "Naturalidade e tempo real são afirmações do autor sem verificação independente."
+    },
+    {
+     "n": 16,
+     "name": "Scroll",
+     "timestamp": "07:04",
+     "github_url": "https://github.com/asker-kurtelli/scroll",
+     "summary_pt": "O Scroll é uma extensão do Chrome para navegar em conversas longas com modelos de linguagem sem rolar sem fim. Ele adiciona uma barra lateral com sumário automático montado a partir dos prompts e títulos da conversa. Dá para saltar direto a qualquer turno e buscar ou filtrar o que se procura.",
+     "verify": true,
+     "verify_note": "'20inut chat' interpretado como conversa de 20 minutos; plataformas citadas conforme o vídeo."
+    },
+    {
+     "n": 17,
+     "name": "AdaptiveDimensions",
+     "timestamp": "07:34",
+     "github_url": "https://github.com/aeastr/adaptivedimensions",
+     "summary_pt": "O AdaptiveDimensions é um pequeno kit em SwiftUI que faz o layout acompanhar o tamanho de texto do sistema. Em vez de medidas fixas, molduras, espaçamentos e raios de canto escalam proporcionalmente conforme o Dynamic Type. Assim, as proporções e o equilíbrio visual se mantêm em todos os tamanhos de fonte.",
+     "verify": true,
+     "verify_note": "'corner radi' interpretado como corner radii (raios de canto)."
+    },
+    {
+     "n": 18,
+     "name": "Imagemage",
+     "timestamp": "08:01",
+     "github_url": "https://github.com/quinnypig/imagemage",
+     "summary_pt": "O Imagemage é uma CLI enxuta para as APIs de imagem do Gemini, do Google, em contraste com o volume de dependências da solução oficial. É um único binário em Go que faz uma coisa só: conversar com os modelos de imagem do Gemini. Sem telemetria misteriosa nem rituais de instalação, ele já entregaria geração de imagem de alta qualidade.",
+     "verify": true,
+     "verify_note": "'Gemini 3 Pro' e ausência de telemetria são afirmações do autor; confirmar modelo suportado no README."
+    },
+    {
+     "n": 19,
+     "name": "Onlymaps",
+     "timestamp": "08:28",
+     "github_url": "https://github.com/manoss96/onlymaps",
+     "summary_pt": "O Onlymaps é uma microbiblioteca em Python para quem quer escrever SQL puro sem o peso de um ORM. Ela mapeia os resultados automaticamente para objetos Python tipados e validados com Pydantic. A API é descrita como mínima e intuitiva, com execução síncrona e assíncrona.",
+     "verify": true,
+     "verify_note": "Termos deturpados: 'microo' (micro-ORM?), 'OM' = ORM e 'Pyantic' = Pydantic; interpretar com cautela."
+    },
+    {
+     "n": 20,
+     "name": "osgrep",
+     "timestamp": "08:55",
+     "github_url": "https://github.com/ryandonofrio3/osgrep",
+     "summary_pt": "O osgrep faz busca em código por linguagem natural, no espírito do grep, mas por significado: pede-se onde está a lógica de autenticação ou a validação de pagamentos e ele encontra o trecho mesmo sem as palavras exatas. Tudo roda localmente, com Transformers.js, para o código não sair da máquina. O resumo ignora a frase final do trecho, que já chama o projeto seguinte.",
+     "verify": true,
+     "verify_note": "Vazamento no fim do trecho: 'Imagine you could' inicia a chamada do Dembrandt. Nome ouvido também como 'OSRP'; 'O logic' provavelmente 'auth logic'."
+    },
+    {
+     "n": 21,
+     "name": "Dembrandt",
+     "timestamp": "09:23",
+     "github_url": "https://github.com/thevangelist/dembrandt",
+     "summary_pt": "O Dembrandt aponta uma CLI para qualquer site e extrai seu sistema de design: cores, tipografia e até o logotipo. Construído sobre o Playwright, com evasão de detecção de robôs, ele renderiza a página de verdade em vez de apenas raspar o CSS. O resultado são os tokens reais sobre os quais a marca é construída.",
+     "verify": true,
+     "verify_note": "Trecho começa no meio da frase de transição do projeto anterior; 'Playright' = Playwright. Eficácia da evasão é afirmação do autor."
+    },
+    {
+     "n": 22,
+     "name": "Server Survival",
+     "timestamp": "09:53",
+     "github_url": "https://github.com/pshenok/server-survival",
+     "summary_pt": "Server Survival é um jogo de simulação 3D em que o jogador é um arquiteto de nuvem defendendo uma infraestrutura viva. É preciso subir servidores, balanceadores de carga e grupos de autoescalonamento, otimizar bancos de dados e resistir a ondas de ataques DDoS. Tudo isso mantendo o orçamento sob controle enquanto o tráfego cresce."
+    },
+    {
+     "n": 23,
+     "name": "hptls",
+     "timestamp": "10:18",
+     "github_url": "https://github.com/seceq/hptls",
+     "summary_pt": "O hptls é uma biblioteca TLS 1.3 de alto desempenho em Rust, com criptografia pós-quântica e componentes validados segundo o padrão FIPS, segundo o vídeo. Ela é apresentada como uma pilha TLS com segurança de memória e cópia zero. O público-alvo são ambientes de produção que exigem velocidade e resiliência criptográfica de longo prazo.",
+     "verify": true,
+     "verify_note": "Validação FIPS, pós-quântico e desempenho são afirmações do autor sem verificação independente."
+    },
+    {
+     "n": 24,
+     "name": "Walrus",
+     "timestamp": "10:40",
+     "github_url": "https://github.com/polymathicai/walrus",
+     "summary_pt": "O Walrus é um modelo de física treinado, segundo o vídeo, em muitos cenários físicos diferentes, cobrindo dezenas de variáveis em duas e três dimensões. Ele lidaria com fenômenos que fluem, giram, comprimem ou se movem como física de verdade. Em vez de só simular, faria previsões longas e estáveis, com computação adaptativa para não divergir como outros modelos.",
+     "verify": true,
+     "verify_note": "Números (19 cenários, 63 variáveis) e estabilidade de longo prazo são afirmações do autor sem verificação."
+    }
+   ]
+  },
+  {
+   "episode": 11,
+   "series": "Today",
+   "title": "GitHub Trending Today #11: SyncKit, RepoMind, Vex, runprompt, Markdown Viewer, beads_viewer, Pulse",
+   "youtube_url": "https://www.youtube.com/watch?v=wu3522-is9w",
+   "video_id": "wu3522-is9w",
+   "published": "2025-11-29",
+   "duration": "10:24",
+   "summary_pt": "O Today #11 mistura infraestrutura e ferramentas de terminal com uma leva forte de IA aplicada. Na abertura aparecem sincronização em tempo real com o SyncKit, conversa com repositórios no RepoMind e visualizadores no terminal como Vex e beads_viewer, ao lado de utilidades como runprompt e Markdown Viewer. A parte de IA inclui transformar artigos em quadrinhos, extrair conteúdo de páginas, animação de imagem, previsão espacial para direção autônoma e colaboração entre agentes no espaço latente. Fecham a lista hardware aberto para Nintendo DS, plataforma de ML, encurtador de links com estatísticas, comandos para agentes, um honeypot de DNS e suavização de geometrias.",
+   "page_url": "https://githubawesome.com/github-trending-today-11-synckit-repomind-vex-runprompt-markdown-viewer-beads_viewer-pulse/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "SyncKit",
+     "timestamp": "00:15",
+     "github_url": "https://github.com/dancode-188/synckit",
+     "summary_pt": "O SyncKit é um motor de sincronização para aplicações colaborativas em tempo real, apresentado como alternativa a construir a sincronização do zero ou depender de ferramentas caras e complexas. Segundo o vídeo, poucas linhas de código bastariam para obter sincronização pronta para produção, funcionamento offline e atualizações ao vivo. O autor também destaca um pacote bem pequeno, de 59 KB segundo ele.",
+     "verify": true,
+     "verify_note": "Nome ouvido também como 'Synkit'; 'três linhas de código' e o tamanho de 59 KB são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 2,
+     "name": "RepoMind",
+     "timestamp": "00:43",
+     "github_url": "https://github.com/403errors/repomind",
+     "summary_pt": "O RepoMind propõe conversar com repositórios públicos ou perfis do GitHub em vez de vasculhar o código manualmente. A plataforma, descrita como agêntica e movida a IA, dispensaria clonagem, permissões e configuração: bastaria colar a URL e começar a perguntar. O vídeo a apresenta como forma direta de explorar projetos desconhecidos.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Repind' no início; a sigla 'CAG' da transcrição não é explicada e sua interpretação é incerta."
+    },
+    {
+     "n": 3,
+     "name": "Vex",
+     "timestamp": "01:06",
+     "github_url": "https://github.com/codeone45/vex-tui",
+     "summary_pt": "O Vex leva planilhas Excel e arquivos CSV para o terminal, com ênfase no visual e em vários temas de cores. A navegação usa teclas no estilo Vim e setas, com busca global e troca rápida entre planilhas. Também permite copiar células, exportar para CSV ou JSON e alternar a exibição de fórmulas sem sair do terminal.",
+     "verify": true,
+     "verify_note": "Temas deturpados na transcrição ('Cat Pooin', 'Tokyo Knight', 'Groove Box'), interpretados com cautela como Catppuccin, Tokyo Night e Gruvbox."
+    },
+    {
+     "n": 4,
+     "name": "runprompt",
+     "timestamp": "01:29",
+     "github_url": "https://github.com/chr15m/runprompt",
+     "summary_pt": "O runprompt executa arquivos .prompt, modelos executáveis que juntam o texto do prompt, a configuração do modelo e metadados num só arquivo. É um único script em Python pensado para uso sem fricção, sem instalação nem ambientes virtuais. A ideia é colocá-lo no projeto e rodar os prompts diretamente.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Runrompt'; 'virtual M's' interpretado como ambientes virtuais (venvs)."
+    },
+    {
+     "n": 5,
+     "name": "Markdown Viewer",
+     "timestamp": "01:53",
+     "github_url": "https://github.com/xicilion/markdown-viewer-extension",
+     "summary_pt": "O Markdown Viewer converte textos em Markdown para documentos Word prontos para publicação, atacando a formatação manual de fórmulas, diagramas e tabelas. Segundo o vídeo, a conversão é feita com um clique, localmente e sem custo. É voltado a quem escreve em Markdown mas precisa entregar Word bem formatado.",
+     "verify": true,
+     "verify_note": "Trecho termina vazando para a chamada do beads_viewer; resumida só a parte do projeto. 'Um clique, local e grátis' é afirmação do autor."
+    },
+    {
+     "n": 6,
+     "name": "beads_viewer",
+     "timestamp": "02:18",
+     "github_url": "https://github.com/dicklesworthstone/beads_viewer",
+     "summary_pt": "O beads_viewer, ou BV, é uma interface de terminal orientada por teclado para o rastreador de issues beads. Em vez de painéis web lentos, oferece navegação offline e imediata por milhares de issues, com teclas familiares no estilo Vim. O foco declarado é manter atenção, velocidade e clareza no terminal.",
+     "verify": true,
+     "verify_note": "Trecho começa truncado, já no meio da descrição, após vazamento no trecho anterior; 'milhares de issues' e a rapidez são afirmações do autor."
+    },
+    {
+     "n": 7,
+     "name": "Doraemon Paper Comicizer",
+     "timestamp": "02:44",
+     "github_url": "https://github.com/redreamality/paper-comicizer",
+     "summary_pt": "O Doraemon Paper Comicizer transforma artigos acadêmicos densos em quadrinhos no estilo do Doraemon, usando, segundo o vídeo, o Gemini 3 Pro. Ao enviar o PDF, as páginas surgem em tempo real num visualizador de quadrinhos com prévia em tamanho cheio, miniaturas e navegação suave. A proposta é tornar leitura técnica pesada mais acessível e visual.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Doromon'/'Doramon'; o uso do Gemini 3 Pro é afirmação do autor, sem verificação independente."
+    },
+    {
+     "n": 8,
+     "name": "Pulse",
+     "timestamp": "03:09",
+     "github_url": "https://github.com/ds-horizon/pulse",
+     "summary_pt": "O Pulse é uma plataforma de experiência digital para acompanhar em tempo real como usuários interagem com um produto. Voltado a aplicações grandes e arquiteturas de microsserviços voltadas ao cliente, ele funde análise comportamental e de negócio num único painel ao vivo. A promessa é trocar achismo por visibilidade precisa do uso.",
+     "verify": true,
+     "verify_note": "Trecho termina truncado no meio da frase ('not just what users are doing'); resumida só a parte completa."
+    },
+    {
+     "n": 9,
+     "name": "Claude Usage Tracker",
+     "timestamp": "03:35",
+     "github_url": "https://github.com/masorange/claudeusagetracker",
+     "summary_pt": "O Claude Usage Tracker é um aplicativo nativo da barra de menus do macOS para acompanhar em tempo real o uso da API do Claude Code. Ele ajuda a controlar custos de IA entre projetos, com atualizações silenciosas, notas de versão em um clique e exportação em CSV. Também oferece preços configuráveis por modelo e suporte a vários idiomas e moedas.",
+     "verify": true,
+     "verify_note": "Trecho termina vazando para a chamada do iMontage; resumida só a parte do projeto."
+    },
+    {
+     "n": 10,
+     "name": "iMontage",
+     "timestamp": "03:59",
+     "github_url": "https://github.com/kr1sjfu/imontage",
+     "summary_pt": "O iMontage trata várias imagens como um universo visual único e coerente, dando a imagens separadas uma noção de movimento parecida com a de vídeo. Assim, combinações de figuras e saídas com múltiplas imagens manteriam consistência e fluidez entre si. O vídeo o apresenta para composições complexas guiadas por instruções detalhadas.",
+     "verify": true,
+     "verify_note": "Trecho começa no meio da chamada vinda do projeto anterior; nome ouvido como 'eye montage'/'I montage'."
+    },
+    {
+     "n": 11,
+     "name": "MinerU-HTML",
+     "timestamp": "04:23",
+     "github_url": "https://github.com/opendatalab/mineru-html",
+     "summary_pt": "O MinerU-HTML usa modelos de linguagem grandes para extrair o conteúdo principal de páginas HTML, separando o texto útil de anúncios, barras de navegação e conteúdo lateral. O resultado prometido é um corpo HTML limpo e estruturado. Segundo o vídeo, isso serve a agentes de pesquisa profunda, aplicações de RAG e geração de conjuntos de dados de treino.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Minor UHTML' na transcrição automática."
+    },
+    {
+     "n": 12,
+     "name": "Web3 Decoder",
+     "timestamp": "04:47",
+     "github_url": "https://github.com/classicshi/web3-decoder",
+     "summary_pt": "O Web3 Decoder é uma extensão do Burp Suite para analisar chamadas de blockchain em Ethereum e redes compatíveis como Polygon, Arbitrum e BSC. Ele decodifica chamadas eth_call e transações brutas via JSON-RPC, incluindo funções internas. A ideia é enxergar exatamente o que acontece por baixo das chamadas durante a análise.",
+     "verify": true,
+     "verify_note": "Transcrição deturpou termos interpretados com cautela: 'Arbitum' = Arbitrum e 'fend' possivelmente parte de eth_send; a lista exata de chamadas decodificadas é incerta."
+    },
+    {
+     "n": 13,
+     "name": "podcast-server",
+     "timestamp": "05:09",
+     "github_url": "https://github.com/hemant6488/podcast-server",
+     "summary_pt": "O podcast-server remove anúncios de episódios de podcast de forma auto-hospedada e para uso pessoal. Ele transcreve o áudio com Whisper, usa o Claude para identificar os trechos de anúncio e corta o áudio com FFmpeg mantendo a sincronia. Os episódios são servidos por um feed RSS modificado, compatível com qualquer aplicativo de podcast."
+    },
+    {
+     "n": 14,
+     "name": "Voxel4D",
+     "timestamp": "05:32",
+     "github_url": "https://github.com/rtennety/voxel4d",
+     "summary_pt": "O Voxel4D é um framework de previsão e planejamento espacial 4D centrado em visão, voltado à direção autônoma. Segundo o vídeo, foi feito para funcionar de forma confiável em chuva, neve e à noite, em cenários reais de condução. As previsões 4D de alta fidelidade visam uma direção autônoma mais segura e inteligente.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Voxal 4D'; trecho final é truncado e confuso, e a robustez em qualquer condição é afirmação do autor sem verificação."
+    },
+    {
+     "n": 15,
+     "name": "LatentMAS",
+     "timestamp": "05:56",
+     "github_url": "https://github.com/gen-verse/latentmas",
+     "summary_pt": "O LatentMAS é um framework de raciocínio multiagente que desloca a colaboração entre agentes do texto para o espaço latente do modelo. Em vez de longos rastros de raciocínio, os agentes compartilham pensamentos latentes por uma memória de trabalho, o que, segundo o vídeo, economiza tokens. Ele dispensa treino para alinhamento e funcionaria com qualquer modelo do Hugging Face, com backends de VLM opcionais.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'latent mass'; rapidez, economia de tokens e compatibilidade ampla são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 16,
+     "name": "DSpico Hardware",
+     "timestamp": "06:20",
+     "github_url": "https://github.com/lnh-team/dspico-hardware",
+     "summary_pt": "O DSpico Hardware é um cartucho flash de Nintendo DS totalmente aberto: placa, carcaça, adesivos e até a arte da caixa são públicos, para montar em casa ou mandar fabricar. Segundo o vídeo, usa um microcontrolador RP2040, memória flash de 16 megabits, slot microSD, alimentação dupla e dois LEDs. É hardware aberto pensado para quem quer construir o próprio cartucho.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Despico'; especificações (RP2040, 16 megabits, alimentação dupla) são do autor, sem verificação independente."
+    },
+    {
+     "n": 17,
+     "name": "FastRL",
+     "timestamp": "06:43",
+     "github_url": "https://github.com/mit-han-lab/fastrl",
+     "summary_pt": "O FastRL é um framework de aprendizado por reforço de alta eficiência para modelos de linguagem, focado no gargalo das trajetórias longas de rollout. Ele usa decodificação especulativa adaptativa que, segundo o vídeo, mantém cada rollout matematicamente sem perdas. Um motor adaptativo ajusta as estratégias e o treino do modelo rascunho busca não desperdiçar ciclos de GPU.",
+     "verify": true,
+     "verify_note": "Eficiência e a garantia de rollout 'sem perdas' são afirmações do autor, sem verificação independente."
+    },
+    {
+     "n": 18,
+     "name": "SteadyDancer",
+     "timestamp": "07:06",
+     "github_url": "https://github.com/mcg-nju/steadydancer",
+     "summary_pt": "O SteadyDancer anima imagens de pessoas preservando o primeiro quadro enquanto gera movimento suave e coerente. Diferente de métodos antigos de referência para vídeo, que perderiam identidade ou criariam artefatos, sua abordagem de imagem para vídeo busca movimento harmonizado com controle preciso. Para isso usa um mecanismo de reconciliação de condições que equilibra fidelidade e movimento."
+    },
+    {
+     "n": 19,
+     "name": "Go Memory Layout Visualizer",
+     "timestamp": "07:31",
+     "github_url": "https://github.com/1rhino2/go-memory-visualizer",
+     "summary_pt": "O Go Memory Layout Visualizer é uma extensão do VS Code que mostra em tempo real bytes, alinhamento e linhas de cache de structs em Go. Ele expõe desperdício com padding, deslocamentos de campos e structs aninhadas, permitindo otimizar com um clique. Segundo o vídeo, a redução de memória pode chegar a 30%, com ganho de cache sem mudar a lógica.",
+     "verify": true,
+     "verify_note": "'bite' interpretado como byte e 'strrus' como structs; a redução de até 30% é número do autor, sem verificação independente."
+    },
+    {
+     "n": 20,
+     "name": "Darwin",
+     "timestamp": "07:53",
+     "github_url": "https://github.com/ds-horizon/darwin",
+     "summary_pt": "O Darwin é apresentado como plataforma de ML de nível empresarial que cobre treino distribuído, engenharia de features, rastreamento de experimentos e serviço de modelos em tempo real. Escala com Kubernetes e Ray e busca otimizar custos com autoscaling e instâncias spot. Com desenho voltado a SDK, promete colocar modelos em produção em minutos, não dias."
+    },
+    {
+     "n": 21,
+     "name": "Urlvy",
+     "timestamp": "08:19",
+     "github_url": "https://github.com/hoangsonww/urlvy-url-shortener-app",
+     "summary_pt": "O Urlvy é um encurtador de links com slugs personalizados e de marca, resumos gerados por IA e acompanhamento de cliques ao vivo. Mostra origem do tráfego e dispositivos mais usados e traz um chatbot de estatísticas para perguntar, por exemplo, por que os cliques subiram ontem. Links podem expirar automaticamente ou ser pausados, tudo num painel único.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Orvi' e o chatbot como 'Earl Statsbot'; o nome exato do bot é incerto na transcrição."
+    },
+    {
+     "n": 22,
+     "name": "Sip",
+     "timestamp": "08:42",
+     "github_url": "https://github.com/bgibson72/start-page-v3",
+     "summary_pt": "O Sip é uma página de nova aba calma e acolhedora, com temas Catppuccin em variantes escuras e claras e efeitos de vidro com brilhos ambientes. Permite buscar rapidamente no Google, GitHub ou YouTube, ver o clima e saudações dinâmicas. Também exibe uma citação inspiradora aleatória a cada abertura.",
+     "verify": true,
+     "verify_note": "'cat puchin' interpretado como Catppuccin; nomes exatos dos temas são incertos na transcrição."
+    },
+    {
+     "n": 23,
+     "name": "Agent Commands",
+     "timestamp": "09:07",
+     "github_url": "https://github.com/mitsuhiko/agent-commands",
+     "summary_pt": "O Agent Commands reúne comandos e habilidades prontos para o Claude, de comandos globais reutilizáveis entre projetos a outros ajustados a tarefas específicas. Habilidades para Puppeteer e tmux permitiriam ao agente navegar na web e controlar o terminal. Segundo o vídeo, isso é feito dirigindo navegador e CLI com teclas e saída raspada.",
+     "verify": true,
+     "verify_note": "'T-Mux' interpretado como tmux; a transcrição diz apenas 'Claude', sem deixar claro se é o Claude Code."
+    },
+    {
+     "n": 24,
+     "name": "dns-honeypot",
+     "timestamp": "09:32",
+     "github_url": "https://github.com/tg12/dns-honeypot",
+     "summary_pt": "O dns-honeypot sobe um resolvedor DNS num IP limpo e não divulgado, sem responder nem armar truques, apenas registrando tudo que a internet manda para ele. A pilha citada inclui Unbound, Loki, Prometheus e Grafana para observar consultas ao vivo. Dá para acompanhar principais clientes, domínios populares e picos de tráfego em tempo real.",
+     "verify": true,
+     "verify_note": "'Graphana' interpretado como Grafana e 'Trey' é incerto — pode ser outra ferramenta da pilha, não identificada com segurança."
+    },
+    {
+     "n": 25,
+     "name": "Smoothify",
+     "timestamp": "09:55",
+     "github_url": "https://github.com/dpird-dma/smoothify",
+     "summary_pt": "O Smoothify é um pacote Python que suaviza geometrias vetoriais ásperas vindas de dados raster, gerando formas limpas e agradáveis. Usa uma versão otimizada do algoritmo de corte de cantos de Chaikin, preservando forma e área originais. Segundo o vídeo, lida com todos os tipos de geometria, inclusive com buracos, e com conjuntos grandes via multiprocessamento.",
+     "verify": true,
+     "verify_note": "'Chakens' interpretado como Chaikin; preservação de forma/área e desempenho são afirmações do autor."
+    }
+   ]
+  },
+  {
+   "episode": 12,
+   "series": "Today",
+   "title": "GitHub Trending Today #12: data-peek, Nano PDF Editor, OpenAdServer, gmail-cleaner, MCPorter, numr",
+   "youtube_url": "https://www.youtube.com/watch?v=2Kh8_NT44m4",
+   "video_id": "2Kh8_NT44m4",
+   "published": "2025-12-01",
+   "duration": "11:33",
+   "summary_pt": "O Today #12 abre com ferramentas práticas — cliente de banco de dados, prompts para o Nano Banana Pro, edição de PDF por linguagem natural, servidor de anúncios e limpeza do Gmail — e segue com utilidades de terminal e rede. A IA domina o meio do episódio: cientista de dados agêntico, personas sintéticas do GitHub, assistente Jarvis local, o modelo Fara-7B da Microsoft para uso de computador e pesquisa autônoma. Há ainda inferência descentralizada com o COCOON, agente de codificação remoto e geração de imagens. Fecham a lista dashboard modular, visualizador de design de sistemas, arquitetura de pagamentos em tempo real, correção de pixel art, plataforma de implantação e RAG local auto-hospedado.",
+   "page_url": "https://githubawesome.com/github-trending-today-12-data-peek-nano-pdf-editor-openadserver-gmail-cleaner-mcporter-hacxgpt/",
+   "projects": [
+    {
+     "n": 1,
+     "name": "data-peek",
+     "timestamp": "00:13",
+     "github_url": "https://github.com/rohithgilla12/data-peek",
+     "summary_pt": "O data-peek é um cliente desktop minimalista para PostgreSQL, MySQL e SQL Server, feito para abrir rápido e sem a complexidade de ferramentas pesadas. Traz editor de consultas baseado no Monaco, com autocompletar, várias abas e edição inline dos dados. A proposta é consultar e ajustar dados sem abrir interfaces gráficas pesadas.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Data Peak' e 'Postgra SQL'/'gooies' deturpados; abrir 'em menos de dois segundos' é afirmação do autor."
+    },
+    {
+     "n": 2,
+     "name": "Awesome Nano Banana Pro Prompts",
+     "timestamp": "00:37",
+     "github_url": "https://github.com/youmind-openlab/awesome-nano-banana-pro-prompts",
+     "summary_pt": "O Awesome Nano Banana Pro Prompts reúne, segundo o vídeo, mais de 500 prompts selecionados à mão para o modelo Nano Banana Pro, do Google. A coleção traz prompts multilíngues, exemplos com imagens e uma galeria de prévia imediata para ver o resultado antes de usar. A ideia é economizar horas de tentativa e erro na geração de visuais.",
+     "verify": true,
+     "verify_note": "Quantidade de prompts é do autor, sem verificação; trecho termina vazando para a chamada do Nano PDF Editor."
+    },
+    {
+     "n": 3,
+     "name": "Nano PDF Editor",
+     "timestamp": "01:04",
+     "github_url": "https://github.com/gavrielc/nano-pdf",
+     "summary_pt": "O Nano PDF Editor é uma ferramenta de linha de comando para editar slides em PDF com instruções em linguagem natural, usando o Nano Banana Pro. Dá para atualizar um gráfico com dados novos, trocar um gráfico de pizza por barras ou gerar slides novos no estilo da apresentação. Segundo o vídeo, a camada de texto do PDF é preservada por um processo de OCR.",
+     "verify": true,
+     "verify_note": "Trecho começa truncado, vindo do vazamento anterior; o termo 'OCR rehydration' é incerto e a preservação da camada de texto é afirmação do autor."
+    },
+    {
+     "n": 4,
+     "name": "OpenAdServer",
+     "timestamp": "01:32",
+     "github_url": "https://github.com/seanzhang414/openadserver",
+     "summary_pt": "O OpenAdServer é uma plataforma de veiculação de anúncios pronta para produção, com predição de CTR por aprendizado de máquina embutida. Suporta formatos de banners a vídeo, segmentação inteligente e ritmo de orçamento, com latências de veiculação e inferência de poucos milissegundos, segundo o vídeo. No lado de ML, cita DeepFM, regressão logística e máquinas de fatoração.",
+     "verify": true,
+     "verify_note": "Latências abaixo de 10 ms e inferência abaixo de 5 ms são números do autor, sem verificação independente."
+    },
+    {
+     "n": 5,
+     "name": "gmail-cleaner",
+     "timestamp": "01:57",
+     "github_url": "https://github.com/gururagavendra/gmail-cleaner",
+     "summary_pt": "O gmail-cleaner é um aplicativo web gratuito e voltado à privacidade para limpar o Gmail, rodando localmente na máquina do usuário. Com poucos cliques, cancela inscrições de newsletters em massa, apaga e-mails por remetente ou marca milhares de não lidos como lidos. A proposta é retomar o controle da caixa de entrada sem entregar os dados a terceiros."
+    },
+    {
+     "n": 6,
+     "name": "MCPorter",
+     "timestamp": "02:25",
+     "github_url": "https://github.com/steipete/mcporter",
+     "summary_pt": "O MCPorter é um kit de ferramentas para quem constrói sobre o Model Context Protocol, o MCP da Anthropic. Ele permite chamar servidores MCP a partir do TypeScript como APIs tipadas simples ou transformar definições MCP em CLIs prontas com um comando. A promessa é eliminar código repetitivo, escavação de esquemas e pesadelos de configuração.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'MCorter' no início do trecho."
+    },
+    {
+     "n": 7,
+     "name": "Network Monitor",
+     "timestamp": "02:52",
+     "github_url": "https://github.com/grigio/network-monitor",
+     "summary_pt": "O Network Monitor é um visualizador de conexões de rede em tempo real feito com Rust e GTK4 para o desktop GNOME. Mostra as conexões ativas com taxas de upload e download ao vivo. Cada conexão é ligada ao nome do processo e ao seu identificador, para ver qual aplicativo fala com qual host.",
+     "verify": true,
+     "verify_note": "Trecho termina truncado em 'P', interpretado com cautela como PID do processo."
+    },
+    {
+     "n": 8,
+     "name": "numr",
+     "timestamp": "03:23",
+     "github_url": "https://github.com/nasedkinpv/numr",
+     "summary_pt": "O numr é uma calculadora em modo texto com interface no estilo Vim, inspirada no Numi, que entende expressões em linguagem natural como porcentagens, conversão de moeda e soma de tempos. Permite definir variáveis, como uma taxa, e reutilizá-las nos cálculos. Também faz conversões de unidades de comprimento, peso e tempo, entre outras.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Numer'; 'TYI' interpretado como TUI, 'Numei' como Numi e '30 men' como 30 minutos."
+    },
+    {
+     "n": 9,
+     "name": "Agentic Data Scientist",
+     "timestamp": "03:49",
+     "github_url": "https://github.com/k-dense-ai/agentic-data-scientist",
+     "summary_pt": "O Agentic Data Scientist leva inteligência multiagente a fluxos complexos de ciência de dados, com agentes autônomos que planejam, executam, validam e se adaptam. Construído sobre o kit de desenvolvimento de agentes do Google e o SDK de agentes do Claude, separa planejamento de execução. Ele valida continuamente o trabalho contra critérios de sucesso e se autocorrige conforme o progresso."
+    },
+    {
+     "n": 10,
+     "name": "Fabricate",
+     "timestamp": "04:17",
+     "github_url": "https://github.com/dabit3/fabricate",
+     "summary_pt": "O Fabricate é uma ferramenta experimental de pesquisa que gera personas inteiras do GitHub do zero usando IA. Ele cria vários repositórios com código de aparência realista e históricos de commits convincentes, de utilidades pequenas a aplicações com vários módulos. A atividade é espalhada por linguagens diferentes para imitar a variedade orgânica de um desenvolvedor real."
+    },
+    {
+     "n": 11,
+     "name": "SentinelNav",
+     "timestamp": "04:46",
+     "github_url": "https://github.com/smolfiddle/sentinelnav",
+     "summary_pt": "O SentinelNav é uma ferramenta Python sem dependências para visualização e perícia de binários, voltada a arquivos brutos e imagens de disco. Ele transforma os dados num mapa espectral interativo para revelar padrões escondidos. Combina um backend com multiprocessamento para varredura rápida e um frontend web local para exploração, inspeção hexadecimal e identificação de arquitetura."
+    },
+    {
+     "n": 12,
+     "name": "Jarvis AI Agent",
+     "timestamp": "05:12",
+     "github_url": "https://github.com/xthebuilder/jrvs",
+     "summary_pt": "O Jarvis AI Agent é um assistente que combina modelos de linguagem rodando via Ollama com RAG para interações cientes de contexto. Usa busca vetorial FAISS com embeddings BERT para recuperar contexto e permite trocar de modelo do Ollama dinamicamente, sem reiniciar. Também raspa e indexa conteúdo da web automaticamente com Beautiful Soup.",
+     "verify": true,
+     "verify_note": "'Olama'/'Alama' interpretados como Ollama e 'fice' como FAISS na transcrição automática."
+    },
+    {
+     "n": 13,
+     "name": "Fara-7B",
+     "timestamp": "05:39",
+     "github_url": "https://github.com/microsoft/fara",
+     "summary_pt": "O Fara-7B é um modelo de linguagem pequeno e agêntico da Microsoft, com sete bilhões de parâmetros, feito especificamente para uso de computador. Segundo o vídeo, compete em eficiência com sistemas agênticos bem maiores e mais pesados. Ele interage diretamente com interfaces, percebendo páginas e clicando, rolando e digitando em coordenadas previstas, sem árvores de acessibilidade.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Farra 7b'; competir com sistemas maiores é afirmação do autor, sem verificação independente."
+    },
+    {
+     "n": 14,
+     "name": "OnlyFans Scraper",
+     "timestamp": "06:08",
+     "github_url": "https://github.com/kr4ude/onlyfans-scraper",
+     "summary_pt": "O OnlyFans Scraper é uma ferramenta de linha de comando para baixar mídia, gerenciar curtidas e organizar conteúdo de criadores do OnlyFans. Ele cuida de downloads, curtir e descurtir publicações e dos metadados, como títulos, descrições, datas, tags e autores. Também permite configurar a organização dos arquivos para manter tudo arrumado."
+    },
+    {
+     "n": 15,
+     "name": "Z-Image-Turbo",
+     "timestamp": "06:32",
+     "github_url": "https://github.com/aaryan-kapoor/z-image-turbo",
+     "summary_pt": "O Z-Image-Turbo é uma interface web para o modelo de geração de imagens a partir de texto de mesmo nome, com seis bilhões de parâmetros segundo o vídeo. Traz interface escura com efeito de vidro, controles intuitivos e predefinições de proporção e resolução, de 480p a 1080p. Há ajustes finos de dimensões e semente, com acompanhamento do progresso em tempo real.",
+     "verify": true,
+     "verify_note": "Nome do laboratório ouvido como 'Tongi MAI', interpretação incerta; tamanho do modelo e rapidez são afirmações do autor."
+    },
+    {
+     "n": 16,
+     "name": "AiTranslator",
+     "timestamp": "07:02",
+     "github_url": "https://github.com/xpoury4/aitranslator-extension",
+     "summary_pt": "O AiTranslator é uma extensão de navegador que traduz na hora qualquer texto da web usando IA: basta selecionar o trecho e escolher o provedor entre OpenAI, Claude e Gemini. A interface tem estilo neumórfico com animações suaves e suporte a vários idiomas, como inglês, espanhol, francês, alemão e japonês. A tradução pode ser copiada com um clique.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'I translator' e 'pneumorphic' interpretado como neumórfico."
+    },
+    {
+     "n": 17,
+     "name": "AI Researcher",
+     "timestamp": "07:29",
+     "github_url": "https://github.com/mshumer/autonomous-researcher",
+     "summary_pt": "O AI Researcher é um sistema autônomo que funciona como uma equipe de pesquisa: recebe um objetivo, quebra em experimentos e distribui tarefas a agentes especializados. Ele pode subir sandboxes com GPU para rodar modelos, inferência ou simulações, enquanto cada agente coleta dados e avalia resultados. Um orquestrador decide encerrar ou rodar mais experimentos e compila tudo num relatório final.",
+     "verify": true,
+     "verify_note": "Trecho termina truncado em 'compiled into a coherent'; o formato final do relatório não é ouvido por completo."
+    },
+    {
+     "n": 18,
+     "name": "COCOON",
+     "timestamp": "07:59",
+     "github_url": "https://github.com/telegrammessenger/cocoon",
+     "summary_pt": "O COCOON, sigla de Confidential Compute Open Network, é uma plataforma descentralizada de inferência de IA construída sobre a rede TON. Os modelos rodam em ambientes de execução confiáveis, com computação segura e privada e incentivos aos contribuintes. Donos de GPU podem ganhar criptomoeda TON servindo modelos, enquanto desenvolvedores obtêm computação verificável de baixo custo e usuários finais mantêm privacidade.",
+     "verify": true,
+     "verify_note": "'Ton' interpretado como a rede/criptomoeda TON; ganhos e baixo custo são afirmações do autor, sem verificação."
+    },
+    {
+     "n": 19,
+     "name": "Dynamous Remote Coding Agent",
+     "timestamp": "08:26",
+     "github_url": "https://github.com/coleam00/remote-agentic-coding-system",
+     "summary_pt": "O Dynamous Remote Coding Agent permite comandar assistentes de codificação por IA remotamente, por plataformas como Telegram e GitHub. Suporta Claude Code, Codex ou ambos, com sessões persistentes que sobrevivem a reinícios de contêiner. Dá para clonar e trabalhar em qualquer repositório do GitHub, em tempo real ou em lote, sem perder o contexto.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Dynamus' e 'Codeex' interpretado como Codex."
+    },
+    {
+     "n": 20,
+     "name": "Hestia",
+     "timestamp": "08:54",
+     "github_url": "https://github.com/mult1v4c/hestia-core",
+     "summary_pt": "O Hestia é um dashboard modular em grade feito só com HTML e JavaScript, sem backend complexo, para rodar direto no navegador. Oferece temas profundos com paletas base16 como Dracula, Nord e Monokai. Dá para ajustar tamanhos de espaçamento, raios de canto, fontes e sombras, e salvar predefinições próprias na interface.",
+     "verify": true,
+     "verify_note": "Termos deturpados na transcrição ('pallets', 'corner radi'), interpretados como paletas e raios de canto."
+    },
+    {
+     "n": 21,
+     "name": "System Design Visualizer",
+     "timestamp": "09:22",
+     "github_url": "https://github.com/mallahyari/system-design-visualizer",
+     "summary_pt": "O System Design Visualizer transforma diagramas estáticos de design de sistemas em visualizações interativas exploráveis, usando IA. Ao enviar um diagrama, de blueprints de arquitetura a fluxogramas, ele gera diagramas Mermaid editáveis automaticamente. Esses diagramas viram grafos interativos em React Flow para navegar pela estrutura do sistema.",
+     "verify": true,
+     "verify_note": "Trecho tem frase final truncada/confusa na transcrição; a conversão Mermaid para React Flow é descrita de forma resumida pelo autor."
+    },
+    {
+     "n": 22,
+     "name": "Real-Time Payment Architecture & Orchestration",
+     "timestamp": "09:49",
+     "github_url": "https://github.com/rahulautade2288/real-time-payment-architecture-orchestration",
+     "summary_pt": "O Real-Time Payment Architecture & Orchestration é um framework modular alinhado a padrões para construir sistemas modernos de pagamento instantâneo. O repositório traz uma arquitetura de referência e implementação de orquestração ponta a ponta de transferências de crédito. Inclui modelos de dados nativos do padrão ISO citado e módulos plugáveis de validação, enriquecimento, roteamento e avaliação de fraude.",
+     "verify": true,
+     "verify_note": "Transcrição diz 'ISO 2022', provavelmente deturpação de ISO 20022; não afirmado como fato sem checar o README."
+    },
+    {
+     "n": 23,
+     "name": "Sprite Fusion Pixel Snapper",
+     "timestamp": "10:15",
+     "github_url": "https://github.com/hugo-dz/spritefusion-pixel-snapper",
+     "summary_pt": "O Sprite Fusion Pixel Snapper encaixa pixels numa grade perfeita, corrigindo pixel art bagunçada ou inconsistente, especialmente a gerada por IA. Modelos de imagem costumam produzir pixels desalinhados, de tamanhos variados ou fora da paleta, causando deriva na arte. A ferramenta promete resolução de grade consistente que acompanha a escala do projeto.",
+     "verify": true,
+     "verify_note": "'pallet' interpretado como paleta; trecho final é truncado e repetitivo na transcrição."
+    },
+    {
+     "n": 24,
+     "name": "Odin",
+     "timestamp": "10:41",
+     "github_url": "https://github.com/ds-horizon/odin",
+     "summary_pt": "O Odin é uma plataforma de implantação pronta para produção feita para acabar com os problemas de ambientes compartilhados, onde equipes gastam mais tempo depurando configurações quebradas do que construindo. Com ele, define-se o software uma vez e implanta-se em qualquer lugar, a qualquer hora. As definições são blueprints simples em JSON, chamados de definições de serviço.",
+     "verify": true,
+     "verify_note": "Trecho termina truncado logo após apresentar as definições de serviço; detalhes seguintes não são ouvidos."
+    },
+    {
+     "n": 25,
+     "name": "LocalRAG",
+     "timestamp": "11:04",
+     "github_url": "https://github.com/2dogsandanerd/knowledge-base-self-hosting-kit",
+     "summary_pt": "O LocalRAG é um sistema de RAG auto-hospedado para código e documentação, montado com Docker e pronto sem configuração. Segundo o vídeo, os dados ficam totalmente locais e privados, sem sair da máquina. Suporta ingestão em lote de vários arquivos, estratégias de divisão diferentes para código e prosa, detecção automática de tipos e evita duplicatas.",
+     "verify": true,
+     "verify_note": "Nome ouvido como 'Local Rag' e 'pros' interpretado como prosa; '100% local' é afirmação do autor. Trecho termina com marcador de música."
+    }
+   ]
+  }
+ ]
+}
