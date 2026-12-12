@@ -15,18 +15,18 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — 85 episódios: Today #1–#2 e #43–#64 (24), Weekly #38–#64 (27), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy
+- **Origem:** vídeos e descrições do canal Github Awesome — 95 episódios: Today #1–#12 e #43–#64 (34), Weekly #38–#64 (27), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy
 - **Data:** 2026-12-04 a 2026-12-12
-- **Verificação feita:** 85 episódios, 2.789 aparições, 2.542 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data); layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 95 episódios, 3.013 aparições, 2.747 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data); layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 64 de 85 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
-- **Data:** 2026-12-04 a 2026-12-10
-- **Verificação feita:** 1.913 projetos varridos; 594 relevantes (31,1%); 751 marcações (Alta 59, Média 320, Baixa 372); escopo: 64 de 85 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** 95 de 95 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Data:** 2026-12-04 a 2026-12-12
+- **Verificação feita:** 2.747 projetos varridos; 722 relevantes (26,3%); 930 marcações (Alta 81, Média 393, Baixa 456); escopo: 95 de 95 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Mapa do Canal Github Awesome

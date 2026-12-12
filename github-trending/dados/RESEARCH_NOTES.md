@@ -334,3 +334,28 @@ diri, mydb→wodenbase), 32 mantidos com nota atualizada. Restam 516
 "A verificar"; selos "Verificado" 535→547. Relatório em
 `data/work/verify-48h-20261211-REPORT.md`. Próxima verificação: baixar
 sequencial/lento (1–2 workers, com pausas) para não repetir o 429.
+
+## Dia 7 (12/dez/2026): Today #3–#12
+
+10 vídeos, 224 projetos (formato antigo: 19–25 por episódio), 205 novos
+únicos, 18 repetições com episódios já presentes (17 com a Monthly #1/#2,
+que recapitula out–nov/2025; journiv chega à 3ª aparição), 1 repetição
+interna (mcporter, Today #6 × #12), 171 itens "A verificar" (fila 542 →
+713). Wikipedia após o dia 7: 95 episódios, 2.747 projetos únicos, 3.013
+aparições, 254 repetições (242 com 2, 12 com 3, nenhum com 4+). Detalhes em
+`data/work/day7-REPORT.md`; dados em `episodes-today-3-12.json`.
+
+Ressalvas: Today #5, #6, #7 e #9 não têm post no githubawesome.com (fora da
+tag da série; só vídeo) — `page_url` vazio, sem slug inventado; localizados
+pela busca do YouTube. Transcrições todas via `youtube_transcript_api`
+sequencial, sem bloqueio.
+
+**Enriquecimento no mesmo dia (regra viva nº 9):** metadados dos 205 novos
+únicos via rota sem aprovação por repositório, em 4 frentes: 149 ok, 24
+indisponíveis, 32 não coletados — a frente 3 atingiu o rate limit do GitHub
+e parou (parada dura); os 32 entraram como `unavailable` com nota explícita,
+a recoletar. Snapshot `repo-metadata.json` 2026-12-12: 2.747 repos (2.636
+ok, 111 indisponíveis, 141 renomeados), integridade 1:1 verificada.
+
+**Próximo dia (13/dez, dia 8): Today #13–#22.** #13 também não aparece na
+tag do site — localizar pelo YouTube.
