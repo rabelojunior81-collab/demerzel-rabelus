@@ -1,0 +1,310 @@
+{
+ "episode": 64,
+ "series": "Weekly",
+ "title": "GitHub Trending Weekly #64: tear, liquid-glass, anneal, quant-trading-math, PixelPerch,  ohmyGO",
+ "youtube_url": "https://www.youtube.com/watch?v=oGUWnkaTMX4",
+ "video_id": "oGUWnkaTMX4",
+ "page_url": "https://githubawesome.com/github-trending-weekly-64/",
+ "published": "2026-12-12",
+ "duration": "15:06",
+ "summary_pt": "O Weekly #64 reúne 35 projetos em alta no GitHub, com forte presença de ferramentas para agentes de IA — skills, plugins e utilitários de terminal — e de experimentos visuais em 3D que transformam imagens e pinturas em cenas exploráveis no navegador. Há também infraestrutura séria: simulação determinística para caçar bugs de concorrência, verificação formal de Rust, geocodificação auto-hospedada e um modelo de fundação da Meta para registros cerebrais. Entre os destaques estão tear, liquid-glass, anneal, quant-trading-math, PixelPerch e ohmyGO, além de curiosidades como hologramas gravados em Blu-ray comum e a Constituição da Índia codificada em Lean 4.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "tear",
+   "timestamp": "00:10",
+   "github_url": "https://github.com/anomalyco/tear",
+   "summary_pt": "O tear é uma ferramenta em Rust voltada a simulação determinística e testes baseados em modelo para revelar falhas de concorrência, estado e protocolo em software real. Segundo o vídeo, ele executa ações em muitas ordens diferentes sobre o código de verdade, assumindo papéis como rede, relógio e escalonador. A cada passo, invariantes são conferidas para detectar quando o comportamento sai do esperado. Quando algo falha, o caso é reduzido a uma sequência mínima acompanhada de um token de replay que, segundo o vídeo, reproduz o problema exatamente.",
+   "verify": true,
+   "verify_note": "A transcrição chama o projeto de “Tail”, divergindo do nome tear do repositório; confirmar o nome e o funcionamento do token de replay no README."
+  },
+  {
+   "n": 2,
+   "name": "liquid-glass",
+   "timestamp": "00:36",
+   "github_url": "https://github.com/bilalgursen/liquid-glass",
+   "summary_pt": "O liquid-glass reúne componentes React com visual de vidro fosco e refração renderizados via WebGL2. Segundo o vídeo, são cerca de 20 peças, cada uma nomeada por um comportamento, como botão, abas, diálogo e interruptor. A base citada é React 19 com Tailwind CSS 4. A instalação pode ser feita pela CLI do shadcn ou copiando a pasta para o projeto, e um comando de skills prepara o uso com assistentes de código por IA.",
+   "verify": true,
+   "verify_note": "Confirmar no README a quantidade aproximada de componentes e as versões citadas de React e Tailwind CSS."
+  },
+  {
+   "n": 3,
+   "name": "anneal",
+   "timestamp": "01:01",
+   "github_url": "https://github.com/google/anneal",
+   "summary_pt": "O anneal é apresentado como um kit do Google para verificação formal de programas em Rust, voltado a erros que o compilador comum não detecta, sobretudo em código unsafe. Nele, o desenvolvedor informa o programa, descreve o comportamento esperado e fornece provas matemáticas conferidas de forma independente, segundo o vídeo, pelo Lean 4. Ao final, a ferramenta gera um relatório legível. Esse relatório separa propriedades verificadas, premissas assumidas e verificações que falharam.",
+   "verify": true,
+   "verify_note": "A transcrição chama o projeto de “Aeneas”, divergindo do nome anneal do repositório; confirmar o nome oficial e o papel do Lean 4 no README."
+  },
+  {
+   "n": 4,
+   "name": "quant-trading-math",
+   "timestamp": "01:27",
+   "github_url": "https://github.com/51bodila/quant-trading-math",
+   "summary_pt": "O quant-trading-math é uma biblioteca gratuita em Python para aprender a matemática por trás das finanças quantitativas. Segundo o vídeo, o conteúdo se organiza em 10 níveis e 50 fórmulas, cobrindo de probabilidade e estatística até cálculo estocástico, derivativos e risco de portfólio. Cada fórmula traz explicação em linguagem simples, exemplo resolvido, pergunta de entrevista e uma função testada usando apenas NumPy e SciPy. Uma skill de agente pode atuar como tutora ao longo do estudo.",
+   "verify": true,
+   "verify_note": "Confirmar no README os números citados pelo vídeo: 10 níveis e 50 fórmulas."
+  },
+  {
+   "n": 5,
+   "name": "PixelPerch",
+   "timestamp": "01:53",
+   "github_url": "https://github.com/Rover1218/PixelPerch",
+   "summary_pt": "O PixelPerch é um aplicativo gratuito para Windows 11, escrito em Rust, que adiciona ao topo da tela uma pílula no estilo dynamic island. Ele também oferece um dock de vidro opcional que pode substituir a barra de tarefas. A pílula concentra controles de música com letras sincronizadas, busca, lembretes de calendário, notas, prateleira de arquivos, capturas de tela e histórico da área de transferência. O app ainda mede o tempo de tela por aplicativo, dado que, segundo o autor, nunca sai do PC do usuário.",
+   "verify": true,
+   "verify_note": "Confirmar no README a afirmação de privacidade do autor de que o tempo de tela por aplicativo nunca sai do PC."
+  },
+  {
+   "n": 6,
+   "name": "universal-brain",
+   "timestamp": "02:19",
+   "github_url": "https://github.com/facebookresearch/universal-brain",
+   "summary_pt": "O universal-brain é um modelo de fundação da Meta pensado para registros cerebrais de várias modalidades em um único modelo. Segundo o vídeo, ele cobre EEG, MEG, EEG intracraniano, fMRI e fNIRS, com uma camada de entrada separada para cada tipo de dispositivo. Os registros são cortados em tokens, e o pré-treino combinou reconstruir sinais cerebrais mascarados com prever o texto, a fala, as imagens ou o vídeo que a pessoa consumiu. Segundo o vídeo, foram lançados quatro tamanhos, chegando a 85 milhões de parâmetros.",
+   "verify": true,
+   "verify_note": "Confirmar no README as modalidades suportadas, os quatro tamanhos lançados e o teto de 85 milhões de parâmetros; o trecho da transcrição começa truncado."
+  },
+  {
+   "n": 7,
+   "name": "freedns",
+   "timestamp": "02:44",
+   "github_url": "https://github.com/freedns-my/freedns",
+   "summary_pt": "O freedns é o código aberto por trás do freedns.my, um registro de domínios gratuito em que, segundo o vídeo, o nome solicitado entra no ar imediatamente e os registros DNS são gerenciados por um console. A implementação é PHP 8.2 puro sobre MySQL ou MariaDB, sem framework, sem etapa de build e sem JavaScript nas páginas públicas. O sistema inclui back office para o operador, tokens de API e DNS dinâmico. Também traz login com dois fatores, denúncia de abuso e códigos de convite opcionais.",
+   "verify": true,
+   "verify_note": "Confirmar no README as condições do registro gratuito e a afirmação de que o nome entra no ar imediatamente."
+  },
+  {
+   "n": 8,
+   "name": "cpp-3d-styles",
+   "timestamp": "03:10",
+   "github_url": "https://github.com/petergpt/cpp-3d-styles",
+   "summary_pt": "O cpp-3d-styles é uma biblioteca de estilos de animação em que cada estilo vem acompanhado de um filme curto, de uma receita do visual e do código C++ que o renderizou. Segundo o vídeo, são 630 estilos, cada um com um filme de 6 segundos. O fluxo sugerido é entregar a um agente de código o link do repositório e uma história, para ele propor estilos, adaptar o C++ à cena, renderizar os quadros e devolver um MP4 com código editável. Os estilos podem ser explorados em um visualizador online ou baixados como pacote de skill para o agente.",
+   "verify": true,
+   "verify_note": "Confirmar no README a quantidade de 630 estilos e a duração de 6 segundos dos filmes de exemplo."
+  },
+  {
+   "n": 9,
+   "name": "ACE-Music-V1-Flash",
+   "timestamp": "03:36",
+   "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "summary_pt": "O ACE-Music-V1-Flash é um modelo aberto de geração de música feito para rodar na máquina do próprio usuário. Segundo o vídeo, ele parte do Qwen 3.5 2B retrabalhado como um transformer em laço, cujas camadas do meio rodam duas vezes por token. O modelo escreve um plano, uma partitura opcional em notação ABC e depois os tokens musicais que um modelo de difusão transforma em áudio, transmitindo a música enquanto ela é escrita. Segundo a equipe, o primeiro áudio sai em 4,4 segundos em uma RTX 5090.",
+   "verify": true,
+   "verify_note": "A transcrição grafa “Quen 3.5 2B”; confirmar no README o modelo-base Qwen, a arquitetura descrita e o tempo de 4,4 segundos em RTX 5090 reportado pela equipe."
+  },
+  {
+   "n": 10,
+   "name": "lumo-code",
+   "timestamp": "04:03",
+   "github_url": "https://github.com/ProtonLumo/lumo-code",
+   "summary_pt": "O lumo-code é o agente de código de terminal da Proton, com foco em privacidade, capaz de ler código, editar arquivos e executar comandos com controles de permissão. Segundo o vídeo, o modo de privacidade mascara informações sensíveis antes de enviar as requisições aos servidores de inferência. O usuário pode revisar as alterações nos arquivos e deixar comentários linha a linha. A atividade da sessão pode ser conferida por registros assinados criptograficamente.",
+   "verify": true,
+   "verify_note": "Confirmar no README como funcionam o mascaramento de informações sensíveis e os registros de sessão assinados criptograficamente."
+  },
+  {
+   "n": 11,
+   "name": "atlas",
+   "timestamp": "04:26",
+   "github_url": "https://github.com/papapitufo/atlas",
+   "summary_pt": "O atlas é um plugin para o Claude Code que transforma a base de código em um diagrama interativo de caixas aninhadas, nas quais dá para mergulhar nível a nível. Segundo o vídeo, o Claude agrupa o código pelo que ele faz, e um script em Node acrescenta imports reais, tabelas de banco de dados, serviços externos e os últimos 100 commits, gerando uma única página HTML. A página mostra uma linha do tempo de commits e marca cada turno do Claude que alterou código. Também é possível perguntar ao Claude sobre qualquer caixa do diagrama.",
+   "verify": true,
+   "verify_note": "Confirmar no README o recorte dos últimos 100 commits e como os turnos do Claude que alteraram código são marcados."
+  },
+  {
+   "n": 12,
+   "name": "sketch-svg-match",
+   "timestamp": "04:52",
+   "github_url": "https://github.com/antfu/sketch-svg-match",
+   "summary_pt": "O sketch-svg-match é um motor sem dependências para casar esboços à mão livre ou SVGs com bibliotecas de ícones. Como traz o próprio rasterizador de SVG em TypeScript puro, segundo o vídeo ele roda em navegadores, web workers e Node.js sem APIs de canvas ou DOM. Os ícones são compilados em um índice binário compacto chamado SKM1. O casamento usa contornos, com invariância opcional a espelhamento ou rotação de 90 graus.",
+   "verify": true,
+   "verify_note": "Confirmar no README o nome e o formato do índice binário SKM1 e as invariâncias opcionais de espelhamento e rotação."
+  },
+  {
+   "n": 13,
+   "name": "ohmyGO",
+   "timestamp": "05:16",
+   "github_url": "https://github.com/boracomet/ohmyGO",
+   "summary_pt": "O ohmyGO reúne uma skill para agente de código e ferramentas de linha de comando voltadas ao desenvolvimento em Go. Segundo o vídeo, ele examina o código-fonte com 18 regras baseadas na árvore sintática, procurando problemas como erros ignorados, vazamentos de goroutines, cópias inseguras de mutex e dependências não autorizadas. Também cuida de caches de build e executa formatação, lint, detecção de condições de corrida e checagem de vulnerabilidades. Um hook do Claude Code pode impedir o agente de encerrar a tarefa quando alguma verificação falha.",
+   "verify": true,
+   "verify_note": "Confirmar no README o número de regras (18) e a lista de problemas detectados."
+  },
+  {
+   "n": 14,
+   "name": "playbanana3",
+   "timestamp": "05:43",
+   "github_url": "https://github.com/xikhar/playbanana3",
+   "summary_pt": "O playbanana3 transforma uma imagem acompanhada do seu mapa de profundidade em uma cena 3D interativa que roda direto no navegador. Segundo o vídeo, a partir de mapas gerados pelo Nano Banana 3, ele reconstrói superfícies, calcula sombras e simula colisões entre objetos. Dá para mover fontes de luz, arremessar bolas de basquete que ricocheteiam nas paredes ou explorar o ambiente com uma lanterna. A geometria reconstruída também pode ser exportada em GLB para edição posterior no Blender.",
+   "verify": true,
+   "verify_note": "Confirmar no README o nome e o papel do modelo citado como Nano Banana 3 na geração dos mapas."
+  },
+  {
+   "n": 15,
+   "name": "tachyon",
+   "timestamp": "06:11",
+   "github_url": "https://github.com/marselnenaj/tachyon",
+   "summary_pt": "O tachyon é um motor de geocodificação auto-hospedado, escrito em Rust, que usa dados do OpenStreetMap. Ele oferece autocompletar de endereços, busca tolerante a erros de digitação e geocodificação reversa. O índice geográfico de cada país fica em um arquivo mapeado em memória, dispensando um banco de dados ou motor de busca separado. Segundo o desenvolvedor, o sistema alcança 3.250 requisições por segundo com 8 GB de RAM.",
+   "verify": true,
+   "verify_note": "Verificar no README o desempenho alegado (3.250 req/s com 8 GB de RAM) e as condições do teste."
+  },
+  {
+   "n": 16,
+   "name": "holodisc",
+   "timestamp": "06:36",
+   "github_url": "https://github.com/blosmo/holodisc",
+   "summary_pt": "Segundo o autor, o holodisc grava hologramas 3D em arco-íris em discos Blu-ray virgens usando um gravador USB comum, visíveis sob um único LED branco. A técnica varia o comprimento das marcas ao longo de cada trilha para ajustar uma rede de difração, de modo que a luz branca se separe em cores e a profundidade de múltiplas vistas seja mapeada na espiral do disco, gerando paralaxe. O projeto vem como um estúdio nativo para macOS, com pré-visualização em Metal, acompanhado de um codificador de linha de comando em Node.",
+   "verify": true,
+   "verify_note": "Confirmar no README a alegação central do autor (hologramas 3D em Blu-ray comum) e os requisitos de hardware e sistema."
+  },
+  {
+   "n": 17,
+   "name": "ontology-anything",
+   "timestamp": "07:04",
+   "github_url": "https://github.com/gogoymh/ontology-anything",
+   "summary_pt": "O ontology-anything converte documentos, planilhas, imagens, áudio e vídeo em grafos de conhecimento estruturados. O esquema pode ser definido pelo próprio usuário ou gerado automaticamente por IA. Cada entidade e relação extraída mantém uma referência à origem — página do documento, célula da planilha ou marca de tempo da mídia. Afirmações sem suporte são sinalizadas em vez de aceitas silenciosamente."
+  },
+  {
+   "n": 18,
+   "name": "inference-optimization",
+   "timestamp": "07:27",
+   "github_url": "https://github.com/lxe/inference-optimization",
+   "summary_pt": "O inference-optimization é uma base de conhecimento pesquisável sobre como fazer modelos de linguagem grandes rodarem mais rápido e com mais eficiência. Ele reúne técnicas vindas de artigos de pesquisa, motores de inferência e experimentos de benchmark, cobrindo quantização, kernels de GPU, cache e decodificação especulativa. Cada entrada documenta detalhes de implementação, desempenho medido, compensações envolvidas e as referências originais."
+  },
+  {
+   "n": 19,
+   "name": "true-story-video",
+   "timestamp": "07:52",
+   "github_url": "https://github.com/EH-bitcoin/true-story-video",
+   "summary_pt": "O true-story-video é uma skill de agente para transformar fontes primárias, como registros de museus, em documentários curtos. Ele estrutura uma pergunta de abertura em torno de um detalhe visual que o espectador pode inspecionar e entrega um MP4 reproduzível junto de um zip de produção editável, com camadas de som e linhas do tempo. Um script local em Python com FFmpeg confere as exportações contra um contrato em JSON e extrai quadros de revisão."
+  },
+  {
+   "n": 20,
+   "name": "motionscript",
+   "timestamp": "08:16",
+   "github_url": "https://github.com/egoist/motionscript",
+   "summary_pt": "O motionscript é uma CLI em Go, distribuída como binário único, que renderiza vídeos a partir de código em JavaScript, TypeScript ou JSX. Com helpers de layout, animação e assets, o vídeo pode ser exportado para MP4, MOV ou WebM, além de imagens fixas e sequências de quadros, ou aberto em pré-visualização ao vivo com hot reload. Segundo o vídeo, há suporte a shaders, gradientes, animação de caminhos SVG, molas e som sintetizado. A renderização usa Metal, Direct3D ou Vulkan, com alternativa em CPU."
+  },
+  {
+   "n": 21,
+   "name": "tensorfold-iphone",
+   "timestamp": "08:43",
+   "github_url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "summary_pt": "O tensorfold-iphone é um aplicativo de conversa por voz e texto que funciona offline no iPhone, sem servidor. Segundo o vídeo, ele roda no aparelho um modelo mixture-of-experts de 35 bilhões de parâmetros, com um motor em Metal que transmite da memória flash apenas os especialistas ativos para um cache, mantendo o pico de memória em torno de 4 GB. O reconhecimento de fala e as respostas usam os frameworks locais da Apple. O app começa a falar enquanto o modelo ainda está gerando a resposta.",
+   "verify": true,
+   "verify_note": "A transcrição chama o projeto de 'TensorFlow for iPhone', divergindo do nome do repositório; confirmar no README o modelo usado (35 bilhões de parâmetros) e o pico de memória alegado (~4 GB)."
+  },
+  {
+   "n": 22,
+   "name": "terrabanana",
+   "timestamp": "09:09",
+   "github_url": "https://github.com/xikhar/terrabanana",
+   "summary_pt": "O terrabanana transforma uma pintura plana colorida em terreno 3D explorável. O usuário pinta um esboço de rocha, neve, floresta e água e, segundo o vídeo, quatro chamadas ao NanoBanana 3 convertem esse desenho em uma imagem em estilo satélite vista de cima, acompanhada de mapas de profundidade, normais e máscara de água. Um web worker reconstrói a altura, aplica erosão e sombreia o terreno com seis materiais em Three.js. Mapas de altura, máscaras ou uma malha GLB podem ser exportados direto do navegador.",
+   "verify": true,
+   "verify_note": "Trecho confuso na transcrição ('through Fow' e '3JS'); confirmar no README o serviço usado nas chamadas ao NanoBanana 3 e a biblioteca 3D empregada."
+  },
+  {
+   "n": 23,
+   "name": "open-scenes",
+   "timestamp": "09:36",
+   "github_url": "https://github.com/egeozin/open-scenes",
+   "summary_pt": "O open-scenes converte uma única imagem em um ambiente 3D interativo usando WebGPU. Ele preserva a imagem original enquanto reconstrói profundidade, geometria e iluminação atrás dela. Segundo o vídeo, é possível ajustar luzes individuais, dirigir veículos por poças e pilotar drones cujo deslocamento de ar move fisicamente as plantas ao redor. O motor também simula chuva, neve, fumaça e reflexos em tempo real."
+  },
+  {
+   "n": 24,
+   "name": "open-recursion",
+   "timestamp": "10:01",
+   "github_url": "https://github.com/DeepNeuron/open-recursion",
+   "summary_pt": "O open-recursion é uma iniciativa aberta de pesquisa sobre inteligência recursiva e colaboração entre humanos e IA, ainda em fase de documentação e governança. Segundo o vídeo, o repositório reúne um rascunho de constituição, regras de governança, uma hipótese registrada, uma objeção aberta e pastas para pré-registros e resultados negativos. Um validador em Python confere esses registros.",
+   "verify": true,
+   "verify_note": "Trecho truncado na transcrição (falta o verbo na descrição do repositório); confirmar no README o conteúdo atual e a fase do projeto."
+  },
+  {
+   "n": 25,
+   "name": "GeoMeshy",
+   "timestamp": "10:22",
+   "github_url": "https://github.com/LucasLuchetta/GeoMeshy",
+   "summary_pt": "O GeoMeshy é um método acompanhado de um motor em Python para que agentes de programação construam modelos 3D descritos como código. Cada modelo vive em um arquivo Python e um único comando de build o renderiza a partir de vistas fixas, executa medições e exporta o resultado em GLB, OBJ ou STL. Com esse retorno visual e mensurável, o agente pode criticar a própria renderização e corrigir o modelo em ciclos sucessivos. Segundo o vídeo, cada parte recebe um nome, a saída é reproduzível e tudo roda em CPU comum, sem GPU nem chaves de API.",
+   "verify": true,
+   "verify_note": "Confirmar no README o nome exato do projeto (a transcrição ouve algo como 'Geomesh') e o sentido do trecho confuso sobre a saída ser 'seated and reproducible'."
+  },
+  {
+   "n": 26,
+   "name": "icon-design",
+   "timestamp": "10:46",
+   "github_url": "https://github.com/Jaksenc/icon-design",
+   "summary_pt": "O icon-design é uma skill de agente voltada ao cuidado dos ícones de um produto, pensada para ferramentas de programação assistida por IA. Antes de propor qualquer desenho, ela examina o pacote de ícones, o componente wrapper e os SVGs vizinhos que o aplicativo já usa, para manter coerência com conjuntos como Lucide, Heroicons, Phosphor ou um conjunto próprio. Com isso, pode corrigir um ícone isolado, auditar uma pasta inteira ou desenhar um conjunto novo. Uma ferramenta em Python incluída no projeto gera uma página de galeria com um alternador de desfoque para comparar os ícones lado a lado.",
+   "verify": true,
+   "verify_note": "Confirmar no README quais agentes são suportados: a transcrição cita Claude, um nome duvidoso ('Codec', possivelmente Codex) e Cursor."
+  },
+  {
+   "n": 27,
+   "name": "leanvidhan",
+   "timestamp": "11:14",
+   "github_url": "https://github.com/Kuberwastaken/leanvidhan",
+   "summary_pt": "O leanvidhan codifica a Constituição da Índia em Lean 4 para que seu conteúdo possa ser conferido por computador. Segundo o vídeo, o projeto abrange todas as 106 emendas e mais de 2.600 regras, reproduzindo o histórico completo de alterações para reconstruir o texto vigente e checando cada citação contra a fonte. Também é possível testar projetos de lei propostos contra um conjunto de verificações, inclusive no navegador. O autor afirma ter encontrado 2.328 referências jurídicas desatualizadas ou quebradas e ressalva que o trabalho não constitui aconselhamento jurídico.",
+   "verify": true,
+   "verify_note": "Verificar no README os números citados (106 emendas, mais de 2.600 regras e 2.328 referências problemáticas), que são afirmações do autor sem checagem independente."
+  },
+  {
+   "n": 28,
+   "name": "winkfold",
+   "timestamp": "11:43",
+   "github_url": "https://github.com/AdityaKodez/winkfold",
+   "summary_pt": "O winkfold é uma biblioteca de código aberto de avatares SVG animados e interativos, apresentada como substituta sem dependências dos avatares estáticos gerados automaticamente. A partir de um nome de usuário, e-mail ou identificador, ele devolve sempre o mesmo personagem e a mesma cor, escolhidos de forma determinística. Segundo o vídeo, são 86 personagens distribuídos em quatro pacotes. Os avatares podem acompanhar o cursor com os olhos, inclinar o rosto e reagir a cliques, respeitando a preferência de movimento reduzido.",
+   "verify": true,
+   "verify_note": "Confirmar no README a contagem de 86 personagens em quatro pacotes e a referência ao projeto de avatares que ele pretende substituir."
+  },
+  {
+   "n": 29,
+   "name": "segsmith",
+   "timestamp": "12:08",
+   "github_url": "https://github.com/savefimvasil/segsmith",
+   "summary_pt": "O segsmith rotula automaticamente pastas inteiras de imagens a partir de prompts de texto simples, sem enviar nada para a nuvem. Segundo o vídeo, um modelo de segmentação identifica os objetos enquanto outro confere as categorias suportadas e marca os pixels em conflito como incertos. Uma interface local de revisão coloca na frente as imagens de menor confiança, para que os erros sejam corrigidos antes do treinamento. A proposta é preparar conjuntos de dados de segmentação com processamento inteiramente local.",
+   "verify": true,
+   "verify_note": "Confirmar no README os modelos usados: a transcrição cita 'Sam 3' e um nome garbled ('one former', possivelmente OneFormer) para a conferência de categorias."
+  },
+  {
+   "n": 30,
+   "name": "aperture",
+   "timestamp": "12:31",
+   "github_url": "https://github.com/therandomsecurityguy/aperture",
+   "summary_pt": "O aperture é uma ferramenta de observabilidade de segurança que mostra o que os agentes de IA de uma organização estão fazendo. Um pequeno sensor em Go instalado em cada máquina localiza agentes, servidores MCP, credenciais e hooks, e envia os dados selados para um servidor em TypeScript com painel de acompanhamento. A ferramenta pontua riscos, sinaliza segredos e prompts e pode reter, bloquear ou encerrar um agente. Segundo o vídeo, porém, a aplicação dessas medidas é opcional e o sistema começa apenas observando."
+  },
+  {
+   "n": 31,
+   "name": "NeDO-Web-Sim",
+   "timestamp": "12:56",
+   "github_url": "https://github.com/scottstts/NeDO-Web-Sim",
+   "summary_pt": "O NeDO-Web-Sim leva simulação física neural para dentro de projetos Three.js usando WebGPU. Ele trata em conjunto tecido que estica, objetos macios que se deformam, corpos rígidos que colidem e articulações em movimento. O usuário pode agarrar objetos, aplicar forças externas e ajustar propriedades dos materiais de forma interativa. Segundo o vídeo, os cálculos de física rodam na GPU e os resultados passam diretamente ao renderizador.",
+   "verify": true,
+   "verify_note": "Confirmar no README o nome e o significado da sigla NeDO (a transcrição ouve algo como 'Nenydeo') e o alcance da simulação física neural descrita."
+  },
+  {
+   "n": 32,
+   "name": "canvi",
+   "timestamp": "13:22",
+   "github_url": "https://github.com/sybil-solutions/canvi",
+   "summary_pt": "O canvi é um canvas auto-hospedado para a rede Tailscale em que agentes de IA publicam páginas, relatórios, apresentações, documentos, planilhas e quadros brancos a partir da linha de comando. Quem está na Tailnet pode ver, comentar e editar esse material, e os comentários retornam diretamente à sessão do agente que publicou a página. Segundo o vídeo, trata-se de um único binário em Go, sem dependências. A identidade dos usuários vem do próprio Tailscale, sem contas separadas."
+  },
+  {
+   "n": 33,
+   "name": "claude-exit",
+   "timestamp": "13:48",
+   "github_url": "https://github.com/0xSero/claude-exit",
+   "summary_pt": "O claude-exit é um conjunto leve de ferramentas em bash para fazer backup do Claude Code antes de desinstalá-lo. Ele reúne histórico de conversas, configurações de projetos, skills, plugins e ajustes da conta em um arquivo com carimbo de data e hora. Antes de remover qualquer coisa, verifica a integridade do backup e permite pré-visualizar quais arquivos serão apagados. Também oferece suporte a criptografia com GPG e a backups remotos."
+  },
+  {
+   "n": 34,
+   "name": "underlay",
+   "timestamp": "14:11",
+   "github_url": "https://github.com/seg6/underlay",
+   "summary_pt": "O underlay roda um desktop Arch Linux completo em Macs com Apple Silicon mantendo o macOS ativo por baixo. Segundo o vídeo, ele usa virtualização por hardware e aceleração de GPU para entregar gráficos na resolução nativa a até 120 hertz, com suporte a Vulkan e OpenGL. É possível alternar entre os sistemas com um atalho de teclado e compartilhar arquivos e área de transferência. Também dá para executar comandos Linux diretamente do terminal do Mac.",
+   "verify": true,
+   "verify_note": "Verificar no README a afirmação de até 120 hertz em resolução nativa e as condições de suporte a Vulkan e OpenGL, que são alegações do vídeo sem checagem."
+  },
+  {
+   "n": 35,
+   "name": "family-locator",
+   "timestamp": "14:39",
+   "github_url": "https://github.com/hurrell87/family-locator",
+   "summary_pt": "O family-locator traz o compartilhamento de localização familiar, baseado em consentimento, para dentro do Home Assistant, sem exigir uma assinatura separada. Ele se conecta a iPhone e Android por meio do OwnTracks e exibe localizações ao vivo, histórico de trajetos, velocidades de condução e nível de bateria dos telefones. É possível configurar avisos de chegada e saída e ajustar quem pode ver o quê. Segundo o vídeo, também há check-ins de segurança após paradas repentinas."
+  }
+ ]
+}
