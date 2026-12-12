@@ -162,3 +162,11 @@ Base original: `episodes-43-63.json` (21 episódios Today #43 a #63, 732 apariç
 - Lote B: os dois `jev-review` do #50 — só o de NiazMorshed2007 entrou (envia diff focado).
 - Lote C: box (#53, sandbox ≠ Docker), TwinDesk (#55 e #57), ElyOffice (#55).
 - Lote D: terminal-mac, wrapvm, agent-desktop-fleet, signet, vsrustium.
+## Atualização 48h (2026-12-12)
+
+- Escopo: os 31 episódios ainda fora da matriz — Weekly #45–#54 (dia 5, 10/dez), Weekly #55–#62 + Today #1–#2 (dia 6, 11/dez), Weekly #64 (12/dez) e Today #3–#12 (dia 7, 12/dez). O Weekly #45–#54 entrou na Wikipedia na tarde de 10/dez, depois do merge da manhã, e ficou fora da janela estrita de 48h; foi incluído agora para a matriz não ficar com lacuna permanente.
+- Projetos novos únicos varridos: 834 (312 + 282 + 35 + 205, deduplicados por URL normalizada contra os 1.913 já varridos e entre si). Classificação em 6 lotes pelo mesmo método (só `summary_pt` e nome, mesmo rigor).
+- Resultado: 128 relevantes novos, 179 marcações. Matriz agora: 95 episódios varridos, 2.747 projetos únicos, 722 relevantes (26,3%), 930 marcações (Alta 81 · Média 393 · Baixa 456), 190 multi-board. Cobertura por prancha: 06 VPS/auto-hospedagem 513 · 04 Docker 120 · 01 Git 113 · 02 GitHub 75 · 05 SSH/Tailscale 70 · 03 CI/CD 39.
+- Novas Alta (22 marcações): 01 dgit, mergeon, git-rewrite-commits, Furgit; 02 factory, pr-lens, open-code-review, devbox; 03 Pipedash (a 4ª Alta da prancha mais escassa); 04 kern, BlockGate, DockrTUI, DockTail; 05 Tailtab, motty, headless, canvi, DockTail; 06 AgentVerse-OS, shipyard, panel, Stormkit.
+- Top picks: prancha 02 — entram factory e devbox (3 pranchas), saem oss-pr-reviewer e tstack; prancha 03 — Pipedash entra como 4º top pick; prancha 06 — entram panel, AgentVerse-OS e Stormkit (3 pranchas), saem Jabali, Fractera e laranode; pranchas 01, 04 e 05 mantêm o top 5 (notas atualizadas com as Alta fora por limite).
+- 86 notas limítrofes dos 6 lotes registradas na execução (exclusões por menção incidental, sandbox ≠ Docker, virtualização genérica ≠ VPS, auto-hospedagem não afirmada no resumo).
