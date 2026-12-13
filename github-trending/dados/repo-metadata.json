@@ -1,11 +1,11 @@
 {
- "snapshot_date": "2026-12-12",
- "generated_at": "2026-12-12T13:49:37.614939-03:00",
+ "snapshot_date": "2026-12-13",
+ "generated_at": "2026-12-13T13:40:32.612726-03:00",
  "source": "GitHub search_repositories + get_file_contents (lookup direto p/ renomeados)",
  "counts": {
-  "total": 2747,
+  "total": 3009,
   "ok": 2636,
-  "unavailable": 111,
+  "unavailable": 373,
   "renamed": 141
  },
  "repos": {
@@ -47963,6 +47963,1054 @@
    "fork": false,
    "archived": false,
    "default_branch": "main"
+  },
+  "https://github.com/0x77dev/pdf-sign": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/0xmassi/stik_app": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/0xsline/storygen-atelier": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/1jehuang/mermaid-rs-renderer": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/1rgs/nanocode": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/2ykwang/mac-cleanup-go": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/5ocworkshop/bgraph": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/66hex/frame": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/aagentah/nw_wrld": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/adithya-s-k/manim_skill": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/adubovskoy/dimandocs": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/adversis/tailsnitch": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/agaragou/lockscreen-calendar-shortcut": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/agavra/tuicr": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/aim-intelligence/video2robot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/aiming-lab/simplemem": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/akinloluwami/envii": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/alexcding/gemini-desktop-mac": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/alihaskar/pycharting": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/alorak/csvx": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/amery2010/peinture": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ami3466/tomcp": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/answerdotai/clipmd": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/antirez/flux2.c": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/antonpk1/excalidraw-mcp-app": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/asimovinc/asimov-v0": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/assetnote/react2shell-scanner": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/awrped/ferrite-json": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/badrisnarayanan/antigravity-claude-proxy": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/bakelens/crust": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/bayramannakov/claude-reflect": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/bc-dunia/qwen3-tts-studio": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/bhavnicksm/pbnj": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/blader/napkin": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/bluewave-labs/systempulse": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/brokermr810/quantdinger": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/btseytlin/hr-breaker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/buildermethods/design-os": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/builtbybel/winslop": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cachebag/payme": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/chaosprint/hindsight": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/chrisgreg/fyi": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/clawdbot/clawdbot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/claytonfarr/ralph-playbook": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cloudai-x/threejs-skills": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cocojojo5213/dev-janitor": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/corbindavenport/just-the-browser": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cordum-io/cordum": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cursor/agent-trace": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/cvlab-kaist/videomama": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dadbodgeoff/drift": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/daijinhai/termclean": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dangjin/pdf2video": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/danielroe/npmx.dev": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dannote/figma-use": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dayflow-js/blossomcolorpicker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/db-121143/img2xml": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dbreunig/whenwords": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dduldduck/pingora-proxy-manager": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dengo07/textual-sticky-notes-tui": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dennis960/backapp": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dennisklappe/cloudmeet": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dimillian/codexmonitor": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dmcke5/hapticpad": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dodoapps/dodotidy": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dom0/qs-hyprview": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dosaygo-studio/hackerbook": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dotstartech/wall-panel": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/dsebastien/obsidian-life-tracker-base-view": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/duy-phamduc68/trafficlab-3d": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/earendil-works/gondolin": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ehsanghaffar/einui": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/eljojo/rememory": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/elliotttate/coverflowfinder": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/emerysilb/immibridge": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/emiliioaguirre/youtube-live-tts": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/enoch85/bazarr-jellyfin": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ethanalgox/llm-tradebot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/eval-exec/neomacs": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/f1shy-dev/distracted": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/facebookresearch/spider": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/farinchan/chatery_whatsapp": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/farukalpay/neurocore": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/fast-editor/lynkr": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/francium-tech/scanify": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/fspecii/heartmula-studio": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/gavrielc/nanoclaw": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/genoshide/mention-network-bot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/glittercowboy/get-shit-done": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/gustavosett/windows-11-clipboard-history-for-linux": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/handfish/talos-pilot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/hardikpandya/stop-slop": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/harryr/z80ai": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/hipcityreg/situation-monitor": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/hoantrbl/seetrek": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/husamql3/db-studio": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/iad1tya/net-bar": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/iam-veeramalla/a-to-z-of-networking": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ikwerre-dev/emojidb": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/iliya-developer/vortexl2": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/imxv/pretty-mermaid-skills": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/intelligencedev/promptforge": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jamiepine/voicebox": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jason-uxui/project-dashboard": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jeantimex/webgpu-water": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jingkaihe/matchlock": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jlia0/tinyclaw": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/joelhooks/pdf-brain": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jpomykala/notchprompter": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/jvdillon/netv": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/k1low/git-wt": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/karpathy/rustbpe": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kartiklabhshetwar/better-shot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kasznar/geometric-constraint-solver": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kavehtehrani/cloudflare-speed-cli": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kenryu42/claude-code-safety-net": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kristeltech/make_me_a_meme": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kriuchkov/tock": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kruszoneq/macusb": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ksanjeev284/reddit-universal-scraper": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/kubeden/clopus-watcher": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/l1ad/claude-task-viewer": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lance0/ttl": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/layercodedev/sled": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/leereilly/gh-yule-log": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/leonvanzyl/autocoder": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/letieu/jira.nvim": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/libpdf-js/core": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/llmsresearch/paperbanana": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/localgpt-app/localgpt": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/louisho5/picobot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lukehinds/nono": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lwj2015/lightron": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lyehe/porterminal": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lynaghk/vibe": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/lzjever/routilux": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/maxhastings/llm-madness": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/medunes/go-kata": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/meituan-longcat/longcat-image": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/meleantonio/chernycode": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/meltylabs/chorus": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/memovai/mimiclaw": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/meodai/dittotones": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mikker/steve": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/minimaxir/ballin": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/minimaxir/miditui": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mitjafelicijan/xdgctl": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mitsuhiko/gh-issue-sync": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/moayuisuda/two-moons": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/momciloo/fun-with-clip-path": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mprajyothreddy/brainkernel": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mrdoob/three-quake": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/muratcankoylan/the-rosetta-prompt": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/mvanhorn/last30days-skill": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nearcyan/vibecraft": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/needle-tools/md-browse": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nerd-lang/nerd-lang-core": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nicklashansen/dreamer4": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nirabyte/todo": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/noobygains/claude-pulse": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/notanyoneme/proxychecker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nrslib/takt": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/numman-ali/cc-mirror": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/nvidia/personaplex": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/onikan27/claude-code-monitor": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/op7418/codepilot": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/openclaw/clawhub": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/openinary/openinary": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/openmoss/mova": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/openprose/prose": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pankajtanwarbanna/stfu": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pedramamini/maestro": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pewejekubam/contextengine": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/philschmid/mcp-cli": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pinchen147/pageflow": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pinperepette/macpersistencechecker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/pixperk/porthat": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/plummerssoftwarellc/retropad": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/popovicu/ultimate-linux": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ppetrichor/worldcanvas": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/privatenumber/poof": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/qwenlm/qwen-image-layered": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rackulalives/rackula": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ralliesai/tenk": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ranvirrox/ekakey-autocorrect-globally": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ratava/lumina-energy-card": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rayasabari/joko-ui": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rbadillap/pastecn": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rberg27/doom-coding": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rcarmo/photosexport": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/remorses/critique": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/roasbeef/obsidian-claude-code": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/robbyant/lingbot-vla": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/robzolkos/shout": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rohunvora/x-research-skill": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/rokpiy/auto-commenter": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ruiningli/particulate": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/samuel-vitorino/sopro": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/samwho/llmwalk": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/santofer/obsync": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/scipenai/tylax": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/senyo888/humidity-intelligence": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/shanselman/cert-inspector": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/shanselman/maximizetovirtualdesktop": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/shanselman/toasty": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/sharp-ml/sharp-ml": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/showlab/showui-aloha": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/simonw/justjshtml": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/skyhook-io/radar": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/soorajts2001/gazetteer": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/spinualexandru/hyprsnow": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/sseanliu/visionclaw": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/stallion77repoofficial/metalgoose": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/steipete/clawdis": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/steipete/imsg": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/sterlingchin/marvin-template": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/stonerl/thaw": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/stong/gradscii-art": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/strongdm/attractor": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/stukennedy/irgo": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/suvink/cut-it-out": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tasselx/keyden": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tddworks/claudebar": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/technomancer702/nodecast-tv": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tercumantanumut/seline": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/th0rgal/open-ralph-wiggum": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/the-vibe-company/claude-code-controller": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/theagentcontextlab/onecontext": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/thomas-mauran/chess-tui": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/thomaskolmans/rsvp-reading": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ti-03/remainders": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tianchangnorth/pocket-mocker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tjnull/ludus-fastmcp": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tkattkat/open-claude": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tldev/posturr": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tobi/audioprioritybar": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tobi/qmd": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tobi/try-cli": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tombcato/smart-ticker": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/tonisives/ovim": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/torvalds/hunspellcolorize": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/trycua/launchpad": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/turisc/diapasonix": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/vercel-labs/add-skill": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/vishkx/gitstory": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/vivienhenz24/fuzzy-canary": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/voron69-bit/stepifi": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/vulcanwm/saasheaven": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/waynesutton/markdown-site": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/wesm/msgvault": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/whoisyurii/checkmygit": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/wlswo/xray": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/workany-ai/workany": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/wzzheng/dvgt": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/xullexer/pydns-scanner": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ygwyg/mahoraga": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ygwyg/system": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/yifanzhang-pro/deep-delta-learning": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/ysharma3501/luxtts": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/yuzu-hub/appscreen": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/zai-org/glm-ocr": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
+  },
+  "https://github.com/zuckermanai/zuckerman": {
+   "status": "unavailable",
+   "note": "Coleta de metadados não realizada em 2026-12-13 (dia 8 da ingestão): rate limit do GitHub já na recoleta dos 32 interrompidos do dia 7, parada dura sem retry; a recoletar. Sem dados inventados."
   }
  }
 }

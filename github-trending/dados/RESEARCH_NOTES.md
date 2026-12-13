@@ -359,3 +359,32 @@ ok, 111 indisponíveis, 141 renomeados), integridade 1:1 verificada.
 
 **Próximo dia (13/dez, dia 8): Today #13–#22.** #13 também não aparece na
 tag do site — localizar pelo YouTube.
+
+## Dia 8 (13/dez/2026): Today #13–#22
+
+10 vídeos, 294 projetos (27–32 por episódio), 262 novos únicos, 32
+repetições com episódios já presentes (29 com a Monthly #3–#5, que
+recapitula dez/2025–fev/2026; mapcn e nanobot chegam à 3ª aparição),
+nenhuma interna, 248 itens "A verificar" (fila 713 → 961). Wikipedia após
+o dia 8: 105 episódios, 3.009 projetos únicos, 3.307 aparições, 284
+repetições (270 com 2, 14 com 3, nenhum com 4+). Detalhes em
+`data/work/day8-REPORT.md`; dados em `episodes-today-13-22.json`.
+
+Ressalvas: `youtube_transcript_api` bloqueou o IP (RequestBlocked) em 8
+dos 10 vídeos — só #18 e #21 por essa rota; os outros 8 usaram legendas
+automáticas do yt-dlp em json3 (fallback do dia 6). Today #13 fora da tag
+do site, mas com página pelo link curto da descrição; Today #14 com slug
+longo, 9 URLs truncadas na descrição (completas da página do episódio,
+prefixo conferido) e duração `null` (yt-dlp não devolveu; última legenda
+em 703 s).
+
+**Enriquecimento bloqueado por rate limit:** a recoleta dos 32 metadados
+interrompidos do dia 7 bateu rate limit do GitHub já no primeiro item
+(ibidi/schengen-visa) — parada dura, 0/32 recoletadas, 32 restantes; os
+262 novos do dia 8 também não foram coletados e entraram como
+`unavailable` com nota explícita, a recoletar. Snapshot
+`repo-metadata.json` 2026-12-13: 3.009 repos (2.636 ok, 373 indisponíveis
+— 294 a recoletar —, 141 renomeados), integridade 1:1 verificada.
+
+**Próximo dia (14/dez, dia 9): Today #23–#32**, com recoleta dos 294
+metadados antes do enriquecimento do lote.
