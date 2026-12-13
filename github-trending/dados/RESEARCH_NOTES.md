@@ -388,3 +388,20 @@ interrompidos do dia 7 bateu rate limit do GitHub já no primeiro item
 
 **Próximo dia (14/dez, dia 9): Today #23–#32**, com recoleta dos 294
 metadados antes do enriquecimento do lote.
+
+## Verificação 48h — segunda execução, triagem B+A (13/dez/2026, 15:00)
+
+Trava anti-sobreposição: ingestão do dia 8 terminou 15:14:59; fila levantada
+15:15 com 961 itens (956 repos únicos). Recoleta dos 253 sem metadados por
+coleta interrompida (sequencial, lotes pequenos): 214 ok, 39 indisponíveis de
+verdade, nenhum rate limit; snapshot 3.009 repos (2.850 ok, 159 indisponíveis,
+130 renomeados), 41 fora da fila seguem a recoletar. Triagem B+A: **Grupo I
+452** (identidade confirmada, sem selo nesta rodada, aguardando decisão do
+Pai sobre o critério) e **Grupo II 509**. Grupo II, mais antigos primeiro,
+README.md sequencial sem rate limit: 126 itens decididos (66 confirmados, 47
+corrigidos pelo README, 4 mantidos, 9 indisponíveis; coop-anything selado nas
+2 aparições com 1 download). Selos 547 → 660; fila 961 → 848 (I 452 + II 396:
+57 já checados antes, 13 mantidos hoje, 326 não tentados). Ritmo: ingestão
+acrescentou 445 itens desde 11/dez contra 113 selos — fila cresce ~4x mais
+rápido que a verificação sela. Relatório em
+`data/work/verify-48h-20261213-REPORT.md`.

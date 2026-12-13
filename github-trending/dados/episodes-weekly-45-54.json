@@ -17,8 +17,7 @@
      "timestamp": "00:10",
      "github_url": "https://github.com/zeronsh/comet",
      "summary_pt": "O Comet — que, segundo o autor do vídeo, passou a se chamar Zeron — é uma camada de controle local para agentes de codificação como Claude Code, Codex, Cursor, Grok, Hermes e Pi. Cada dispositivo roda seu próprio motor e guarda as sessões localmente, dispensando conta ou conexão na instalação. A sincronização opcional permite iniciar um agente numa máquina e supervisioná-lo de outra, e o instalador para Linux cria um daemon em segundo plano que persiste após reinicializações.",
-     "verify": true,
-     "verify_note": "Novo nome 'Zeron' e demais afirmações são do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 68931d498dd8ce7d5e827eb77a20078946fb200d): o README já se intitula '# Zeron' e descreve 'Control your coding agents (Claude Code, Codex, Cursor' incluindo Grok, Hermes e Pi na lista, localmente por padrão com sincronização opcional; confirma 'No account or network connection is needed; sessions stay on your device', 'start an agent on one device and follow or drive it from another' e o instalador Linux que inicia 'the engine as a background service that survives reboots'. O nome antigo Comet não é mencionado no README."
     },
     {
      "n": 2,
@@ -79,8 +78,7 @@
      "timestamp": "03:28",
      "github_url": "https://github.com/cristianolivera1/aura",
      "summary_pt": "O Aura é uma galeria com mais de 200 gradientes de fundo construídos empilhando camadas desfocadas com modos de mesclagem CSS, o que os faz parecer luz em vez de faixas de cor. O personalizador permite adicionar, reordenar e remesclar camadas no navegador, com desfazer e uma camada de grão. Dá para exportar como CSS, Tailwind, variáveis CSS ou CSS-in-JS, ou baixar o resultado como PNG ou SVG, e é um app Next.js que roda localmente.",
-     "verify": true,
-     "verify_note": "'Mais de 200 gradientes' é número do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 8797b86586c95ca915b339e67dae5384d57ccefa): o número consta literalmente em '200+ layered, atmospheric gradients built from soft blend modes'; o README também confirma o personalizador no navegador ('add/remove/reorder layers', 'Grain overlay', 'Undo/redo') e a exportação em 'CSS', 'Tailwind', 'CSS Variables' ou 'CSS-in-JS', com download em 'PNG' ou 'SVG'."
     },
     {
      "n": 10,
@@ -143,8 +141,7 @@
      "timestamp": "06:48",
      "github_url": "https://github.com/sigmanticai/apex-inference-chip",
      "summary_pt": "O Apex é uma camada de decodificador Transformer em RTL rodando o Qwen 2.5-0.5B em FPGA. A aposta arquitetural é colocar o codec do cache KV dentro do caminho de dados, comprimindo chaves e valores à medida que são produzidos, em vez de quantizá-los em software depois. Cada bloco é exato em bits contra um modelo de referência em NumPy, e cada número é rotulado como medido ou projetado, com vazão medida de 0,56 token por segundo.",
-     "verify": true,
-     "verify_note": "Números (0,56 token/s, Qwen 2.5-0.5B) são do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 8c3b620590791b9bd9a28360ddf45abbc460c067): o autor relata o modelo como 'Qwen2.5-0.5B' demonstrado em FPGA e a vazão como 'Measured throughput, harness-printed on silicon: 0.56 tok/s' na imagem mais rápida registrada (A0, 62,5 MHz; método do autor, não reproduzido aqui); confirma ainda 'every number in this repo is labeled as what it is: measured or projected', os blocos 'bit-exact' contra a referência executável em NumPy e o codec KV 'in the same datapath'."
     },
     {
      "n": 18,
@@ -160,9 +157,8 @@
      "name": "desktop-fly",
      "timestamp": "07:40",
      "github_url": "https://github.com/denissergeevitch/desktop-fly",
-     "summary_pt": "O Desktop Fly coloca uma mosca-das-frutas na área de trabalho, e quando ela foge do cursor isso não é roteirizado: a aproximação do cursor vira entrada para 314 neurônios reais LC4 e LPLC2 do conectoma FlyWire, e ela só decola quando a fibra gigante realmente dispara por suas sinapses reais. São 668 neurônios e 19 mil conexões a 1 kHz, as bordas da janela viram bordas de apoio e um Mac quente deixa a mosca mais rápida.",
-     "verify": true,
-     "verify_note": "Números de neurônios, conexões e frequência são do autor do vídeo, sem verificação independente."
+     "summary_pt": "O Desktop Fly coloca uma mosca-das-frutas na área de trabalho, e quando ela foge do cursor isso não é roteirizado: a aproximação do cursor aciona a via de 314 neurônios LC4 e LPLC2 do conectoma FlyWire, e um disparo simulado da fibra gigante pede a decolagem. O circuito FlyWire tem 668 neurônios e 18.968 linhas de conexão reais a 1 kHz, as bordas superiores das janelas viram bordas de apoio e um Mac quente deixa a mosca mais rápida.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 7d9410b34a125258a5d57091d4095312033b66ac): os números conferem — 'LC4 (104) + LPLC2 (210)' somam 314, e o circuito é 'A 668-neuron female FlyWire circuit with 18,968 real connection rows' rodando 'as a 1 kHz' —, mas o README diverge do verbete no disparo: 'The escape trigger uses simulated Giant Fiber spikes' e 'a GF spike requests takeoff', ou seja, disparo simulado, não disparo real por sinapses reais; corrigido também '19 mil conexões' para o valor exato 18.968. Confirmam-se 'window top edges are ledges' e 'a hot Mac is a faster fly'."
     },
     {
      "n": 20,
@@ -171,7 +167,7 @@
      "github_url": "https://github.com/niclasvestlund-yt/vibepulse",
      "summary_pt": "O VibePulse é um painel ESP32 de US$ 30 para a prateleira que mostra cota, taxa de consumo e quais agentes estão trabalhando no Claude Code e no Codex. O ponto é o alerta: quando um agente trava numa pergunta, a tela inteira vira essa pergunta, identificada por projeto, para não se perder 20 minutos com um prompt não visto. Com a ponte opcional, um toque responde, e o serviço para Mac usa só a biblioteca padrão, sem nada sair da rede local.",
      "verify": true,
-     "verify_note": "Preço de US$ 30 e demais números são do autor do vídeo, sem verificação independente."
+     "verify_note": "O README confirma o painel de cota do Claude Code e do Codex com taxa de consumo e agentes ativos, o alerta NEEDS YOU em que 'the whole screen turns into the alert' nomeando o projeto, a espera de 'twenty minutes', o toque para responder com a ponte opcional ('a tap answers it') e o serviço em 'pure Python stdlib' na rede local; porém o preço de US$ 30 do painel não consta no README, que não traz preço da placa, e não há número do autor para corrigir — afirmação mantida sem selo (verificado em 2026-12-13)."
     },
     {
      "n": 21,
@@ -179,8 +175,7 @@
      "timestamp": "08:35",
      "github_url": "https://github.com/kronop/vibe-aso",
      "summary_pt": "O Vibe ASO é uma skill para o Claude Code que leva um app iOS de pronto para enviar a uma listagem na App Store localizada em até 50 idiomas, usando a própria chave do App Store Connect. Cada escrita na API é verificada com uma releitura, e o que a API não consegue definir vira uma lista manual explícita, em vez de uma lacuna silenciosa. As traduções passam por detectores de desvio de especificadores de formato e contaminação de escrita.",
-     "verify": true,
-     "verify_note": "'Até 50 idiomas' é número do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA f6865a2a65f647a35ed64ea743d462541d2a2521): o número consta literalmente em 'Store metadata in up to 50 locales'; o README confirma ainda 'you bring your own App Store Connect API key', 'Every API write is verified with a GET', a lista manual explícita do que a API não define ('explicit manual-steps list instead of a silent gap') e os detectores de 'format-specifier drift' e 'script contamination'."
     },
     {
      "n": 22,
@@ -210,7 +205,7 @@
      "github_url": "https://github.com/bawadou/ai-data-extractor",
      "summary_pt": "O ai-data-extractor extrai o próprio histórico de conversas de 10 ferramentas de codificação e o normaliza em um único formato JSONL, do Claude Code e do Cursor até o Cline e o Aider. Usa apenas a biblioteca padrão do Python e resolve sozinho as convenções de cada sistema operacional. O Aider é o caso interessante, pois não tem banco de dados, apenas uma transcrição em markdown em cada pasta de projeto, e o autor recomenda varrer a saída em busca de segredos antes de treinar com ela.",
      "verify": true,
-     "verify_note": "'10 ferramentas' é número do autor do vídeo, sem verificação independente."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: extração do histórico de conversas de 10 ferramentas de codificação normalizado em JSONL."
     },
     {
      "n": 26,
@@ -282,7 +277,7 @@
      "github_url": "https://github.com/robertgolds1/gradient",
      "summary_pt": "O Gradient treina agentes de pesquisa com aprendizado por reforço, mantendo todo o ciclo aberto para inspeção. Um agente busca num espaço de trabalho sintético de uma empresa, cita evidências e registra cada chamada de ferramenta, e o Gradient pontua correção, qualidade das citações e eficiência. Depois, usa o OpenPipe ART com GRPO para treinar um adaptador e compará-lo com o modelo base em tarefas reservadas.",
      "verify": true,
-     "verify_note": "Trecho deturpado pelo ASR ('openpipe art', provavelmente OpenPipe ART)."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: trecho deturpado pelo ASR ('openpipe art', provavelmente OpenPipe ART com GRPO)."
     },
     {
      "n": 3,
@@ -314,9 +309,8 @@
      "name": "learn",
      "timestamp": "02:17",
      "github_url": "https://github.com/amosblomqvist/learn",
-     "summary_pt": "O Learn é a própria configuração do autor para aprender com IA, publicada como está a partir do vídeo dele sobre o tema. O repositório é um diretório de configuração que se clona como configuração do projeto; uma skill de ensino guarda a filosofia e uma skill de visualização só adiciona um diagrama quando a imagem é mais clara, com subagentes separados para pesquisa e para criar SVG e Mermaid. O autor diz que foi escrito para um único aprendiz, ele mesmo, e não há arquivo de licença.",
-     "verify": true,
-     "verify_note": "Trecho deturpado pelo ASR ('api directory'); ausência de licença é afirmação do autor."
+     "summary_pt": "O Learn é a própria configuração do autor para aprender com IA, publicada como está a partir do vídeo dele sobre o tema. O repositório é um diretório .pi que se clona como .pi na raiz do projeto de aprendizagem; uma skill de ensino guarda a filosofia e uma skill de visualização só adiciona um diagrama quando a imagem é mais clara, com subagentes separados para pesquisa e para criar SVG e Mermaid. O autor diz que foi escrito para um único aprendiz, ele mesmo.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA b4ca769efb49e9c9f9911a48361daa95c216f6bb): o trecho deturpado é '.pi', não 'api': 'This repo is a `.pi` directory' e a instalação é clonar como '.pi' na raiz do projeto; confirma 'skills/teach/', 'skills/visualize/' ('when an idea is clearer as a picture'), os subagentes 'researcher', 'svg-maker' e 'mermaid-maker' e 'written for one learner (me)'. O README não menciona licença, o que não prova ausência de arquivo de licença no repositório, por isso essa afirmação foi retirada do verbete."
     },
     {
      "n": 7,
@@ -359,9 +353,8 @@
      "name": "CarWatch",
      "timestamp": "04:28",
      "github_url": "https://github.com/thinkoffapp/carwatch",
-     "summary_pt": "O CarWatch coloca um Raspberry Pi 5 no carro rodando um modelo local de 35 bilhões de parâmetros a cerca de 3,5 tokens por segundo, respondendo a partir do próprio manual do proprietário, de 745 páginas, com citações de página e recusando o que o manual não cobre. A voz roda no Pi, sem palavra de ativação, e o raro é a tabela de status: 'provado' significa que funcionou no carro real, e o leitor OBD está marcado como não verificado contra o veículo real.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Caratch'; números (35 bilhões de parâmetros, 3,5 tokens/s, 745 páginas) são do autor, sem verificação independente."
+     "summary_pt": "O CarWatch coloca um Raspberry Pi 5 no carro rodando um modelo local de 35 bilhões de parâmetros a cerca de 3,5 tokens por segundo, respondendo a partir do próprio manual do proprietário, de 489 páginas, com citações de página e recusando o que o manual não cobre. A voz roda no Pi, sem palavra de ativação, e o raro é a tabela de status: 'provado' significa que funcionou no carro real, e a leitura OBD está marcada como 'provado', com leituras ao vivo do carro real diariamente.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 0b4d099b4f40ee8a9ef2ee86d0a3bb8394c9f8dc): o nome é 'CarWatch' e conferem 'A Raspberry Pi 5 rides in the car, runs a 35B-parameter model locally' e '3.5 tok/s generation' (medição do autor no Pi 5, não reproduzida aqui), mas o manual diverge: o README diz 'own 489-page owner's manual' com citações de página, não 745 páginas; diverge também o OBD, hoje 'proven — live readings from the real car daily', não mais não verificado. Confirmam-se 'No wake word ceremony' e a política de que 'proven' só vale após funcionar no carro real."
     },
     {
      "n": 12,
@@ -369,8 +362,7 @@
      "timestamp": "04:56",
      "github_url": "https://github.com/taruntomar122/better-voice",
      "summary_pt": "O Better Voice é um ditado para macOS que leva a tela junto: segure Option e fale, e enquanto grava, circule qualquer coisa na tela com o ponteiro. Um rastro azul acompanha e cada círculo captura a tela, e a transcrição chega ao campo de texto com essas capturas logo depois. A transcrição roda localmente com o Parakeet, com um modelo de gramática opcional de 36 megabytes que volta para a transcrição bruta se falhar.",
-     "verify": true,
-     "verify_note": "'36 megabytes' é número do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 1855374e1b1477c712f9400cc3d958d87c7c4d77): o número consta em 'Its quantized ONNX weights and tokenizer are about 36 MB', do modelo opcional de gramática que roda localmente; o README confirma segurar '⌥' para nota rápida, o 'blue trail' ao circular na tela com captura a cada círculo, a transcrição local com o modelo Parakeet e a volta à transcrição bruta em falha ('BetterVoice keeps the raw transcript')."
     },
     {
      "n": 13,
@@ -388,7 +380,7 @@
      "github_url": "https://github.com/proliferate-ai/proliferate",
      "summary_pt": "O Proliferate executa agentes de codificação por meio de seus próprios harnesses nativos, em vez de reimplementá-los. Cada tarefa ganha sua própria worktree git, isolando branch, terminal, conversa e estado de revisão, os agentes delegam a subagentes e recolhem os resultados, e MCPs, skills e ferramentas personalizadas são configurados uma vez e compartilhados por todos os agentes.",
      "verify": true,
-     "verify_note": "Trecho deturpado pelo ASR ('clawed codecs')."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: trecho deturpado pelo ASR ('clawed codecs') na descrição dos harnesses nativos dos agentes."
     },
     {
      "n": 15,
@@ -404,9 +396,8 @@
      "name": "kern",
      "timestamp": "06:37",
      "github_url": "https://github.com/getkern/kern",
-     "summary_pt": "O Kern inicia um contêiner OCI real em cerca de 3,5 milissegundos a partir de um binário estático de 1,52 megabyte, sem root, sem daemon e sem nada rodando em repouso. Toda a sua árvore de dependências em Rust é a libc, os manifestos JSON e OCI são analisados à mão e o download fica por conta do curl e do tar já presentes na máquina. Perfis de recursos para CPU, memória, disco e dispositivos são declarados uma vez em um TOML e anexados por nome.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Karna'; números (3,5 ms, 1,52 MB) são do autor, sem verificação independente."
+     "summary_pt": "O Kern inicia um contêiner OCI real em 3,6 milissegundos, segundo a medição do autor com a imagem já local e rede desligada, a partir de um único binário estático, sem root, sem daemon e sem nada rodando em repouso. O runtime é próprio, para qualquer imagem OCI, e não exige Docker nem Podman instalados. A configuração é documentada no esquema do kern.toml, e perfis de segurança podem ser aplicados por nome na linha de comando.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 67882dddd7c4b69e9077140d134242023487c0c7): o nome é 'kern' e o número do autor diverge do verbete: '3.6 ms to start the box', medido pelo autor na mesma máquina, com a imagem já local e '--network none' (o NAT padrão soma cerca de 11 ms; método do autor, não reproduzido aqui), não 3,5 ms. Confirmam-se 'one static binary', 'no daemon', 'root is never required' e '0 RAM at rest'; já o binário de 1,52 MB, a árvore de dependências só com libc, a análise manual de JSON/OCI, o download via curl/tar e os perfis de recursos em TOML não constam no README e foram retirados do verbete, que passou a citar o esquema do 'kern.toml' e o perfil de segurança por nome."
     },
     {
      "n": 17,
@@ -520,8 +511,7 @@
      "timestamp": "11:55",
      "github_url": "https://github.com/zorost/ai-engineering-lab",
      "summary_pt": "O AI Engineering Lab é um curso gratuito e autodidata de 24 semanas que vai do básico de Python a sistemas de IA implantados. Em vez de demos desconectadas, cada semana estende a mesma empresa fictícia de frete, transformando seus dados em modelos, sistemas de recuperação, agentes e pipelines em nuvem. Notebooks executáveis acompanham cada tema e, a partir da terceira semana, todo artefato precisa de uma métrica e uma nota de erro.",
-     "verify": true,
-     "verify_note": "'24 semanas' é número do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 5e4a132944e735884a82a2e15094f22e6052f907): o curso é descrito como 'a free AI engineering course' e 'self-paced training program' que leva 'from Python to production-grade AI systems in 24 weeks'; o caso contínuo é 'One continuous fictional freight case study, all 24 weeks' e 'From Week 3 on, nothing is finished until it carries a metric and an error note'. Os números são afirmação do autor no README, sem reprodução independente."
     },
     {
      "n": 30,
@@ -572,8 +562,7 @@
      "timestamp": "14:26",
      "github_url": "https://github.com/oboroge0/hayamimi",
      "summary_pt": "O Hayamimi faz fala para texto numa CPU, sem GPU e sem nada enviado para a nuvem. Seu truque é recusar um único modelo para tudo: ele detecta o idioma de cada fala nos primeiros segundos e roteia para um especialista — um modelo japonês, um chinês, um inglês — com um fallback de 1.600 idiomas atrás deles, todos quantizados e rodando por meio do Sherpa-ONNX.",
-     "verify": true,
-     "verify_note": "Início do trecho truncado (continuação do projeto anterior); '1.600 idiomas' é número do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA c043bdcbb0606f9fc4281893fbc9e79774773d13): 'Real-time, multilingual speech-to-text on CPU only', 'no GPU, no cloud API'; roteia 'each utterance to whichever specialist model is best for its language', com 'ja/zh/ko/yue/en+24 EU languages' dedicados e 'everything else (~1600 languages) falls back to Meta's Omnilingual ASR', modelos 'quantized (INT8) ONNX models via sherpa-onnx'. O '~1600' é número aproximado do autor."
     }
    ]
   },
@@ -609,9 +598,8 @@
      "name": "slotstream",
      "timestamp": "01:04",
      "github_url": "https://github.com/carloslfu/slotstream",
-     "summary_pt": "Slotstream permite rodar um modelo de 125 bilhões de parâmetros em um Mac sem RAM suficiente para carregá-lo, transmitindo os 104 GB de pesos a partir do SSD. Ele fala a API do Ollama, encaixando-se em configurações existentes, e usa cache de prefixo para acelerar respostas de acompanhamento. Segundo a equipe, em um Mac M5 Pro com 48 GB, a decodificação chega a cerca de 12 tokens por segundo, com piso de 16 GB de RAM.",
-     "verify": true,
-     "verify_note": "Modelo ouvido como 'Quen 3.8 flash' e API como 'Olama'; números de desempenho (12 tokens/s) são do autor do vídeo, não verificados de forma independente."
+     "summary_pt": "Slotstream permite rodar um modelo de 125 bilhões de parâmetros em um Mac sem RAM suficiente para carregá-lo, transmitindo especialistas de um modelo de 105 GB a partir do SSD. Ele fala a API do Ollama, encaixando-se em configurações existentes, e mantém pesos compartilhados na RAM, com cache dos especialistas lidos do SSD. Segundo a equipe, em um Mac M5 Pro com 48 GB, testes de desenvolvimento mediram 20,91 a 23,69 tokens por segundo em três cargas (medianas de três execuções, orçamento de 33 GB), com piso de 16 GB de RAM.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 3ffe9a1c19b3b6e0c61dd5e2c8814b21634ede1f): divergências: o README diz 'Run a 105 GB AI model', não 104 GB, e 'streams experts from SSD and caches them in RAM', sem mencionar cache de prefixo; o modelo é 'Qwen3.8-Flash-Next', 'a 125-billion-parameter open model', com APIs 'Ollama-, OpenAI- and Anthropic-compatible' e mínimo de 'at least 16 GB of memory'. A velocidade do autor não é ~12 tok/s: 'measured 20.91–23.69 tok/s' em '48 GB M5 Pro', com a ressalva de que são medianas de testes de desenvolvimento e 'do not measure current CLI defaults or sustained speed'. Corrigidos tamanho, cache e velocidade."
     },
     {
      "n": 4,
@@ -643,9 +631,8 @@
      "name": "LightNav-0",
      "timestamp": "02:49",
      "github_url": "https://github.com/lightorigins/lightnav-0",
-     "summary_pt": "LightNav-0 é um modelo de navegação que funciona com uma única câmera RGB, sem sensor de profundidade, odometria ou visão panorâmica. O mesmo checkpoint comanda humanoide, quadrúpede, robô com rodas ou drone, sem ajuste fino. Ele raciocina apontando: uma saída indica para onde é viável ir e outra onde está o alvo. Os autores relatam 68,5% de sucesso em VLN-CE, 79,5% em navegação por objeto e mais de 91% ao seguir um único alvo.",
-     "verify": true,
-     "verify_note": "Trecho truncado: termina em 'Abyssal is an', vazando para o projeto seguinte; percentuais de sucesso são dos autores, não verificados de forma independente."
+     "summary_pt": "LightNav-0 é um modelo de navegação que funciona com uma única câmera RGB, sem sensor de profundidade, odometria ou visão panorâmica. O mesmo checkpoint comanda humanoide, quadrúpede, robô com rodas ou drone, sem ajuste fino. Ele raciocina apontando: uma saída indica para onde é viável ir e outra onde está o alvo. Os autores relatam 68,5% de sucesso em VLN-CE, até 77,2% nos cenários ObjectNav da tabela (HM3D v2) e 91,7% ao seguir um único alvo (STT).",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA f541d70508b62b87bb49820089e94ab3276d137d): confirmados 'single forward RGB stream — no depth, odometry or panoramic rig', 'One shared checkpoint, no per-benchmark fine-tuning', o apontamento duplo ('an affordance point' e 'an object point') e 68,5 em R2R SR no VLN-CE; porém 79,5% em navegação por objeto não consta — a tabela ObjectNav traz 53,3/74,5/77,2/55,3/54,6/47,0 conforme o cenário — e o seguimento de alvo único é 91,7 (STT SR). Corrigidos os dois percentuais para os números dos autores nas tabelas."
     },
     {
      "n": 8,
@@ -653,8 +640,7 @@
      "timestamp": "03:19",
      "github_url": "https://github.com/token-gremlin/natural-disasters",
      "summary_pt": "Natural-disasters é um simulador de oceano e clima que roda em uma aba do navegador, sem texturas, malhas ou HDRI. Tudo é gerado por matemática em tempo de execução. Ele renderiza um dia claro ou um furacão, com olho e parede do olho, além de trombas d'água, ondas gigantes e relâmpagos volumétricos com geometria ramificada. O motor tem cerca de 400 KB de JavaScript e GLSL e, segundo os autores, atinge 108 quadros por segundo em tempo claro e 72 na tempestade em uma GTX 1650.",
-     "verify": true,
-     "verify_note": "Início truncado: o trecho começa no meio da frase, pois o início vazou para o projeto anterior; números de desempenho são dos autores, não verificados de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA cdcda3e8b1cea1dbcb341491cfe786650aa814f6): 'runs in a browser tab', 'no textures, meshes, HDRIs or sound files', 'about 400 KB of JavaScript and GLSL'; desempenho medido pelos autores 'on an NVIDIA GeForce GTX 1650 at 1600 × 900, preset high, adaptive scaling off': 'Clear day | 9.3 ms | 108' FPS e 'Violent storm | 13.8 ms | 72' FPS. Números do autor, sem reprodução independente."
     },
     {
      "n": 9,
@@ -716,8 +702,7 @@
      "timestamp": "06:23",
      "github_url": "https://github.com/ryze-ai-adgent/open-seo-mcp-skills",
      "summary_pt": "Open-seo-mcp-skills dá ao Claude oito skills de SEO: auditorias, pesquisa de palavras-chave, acompanhamento de ranking, lacunas de concorrentes, backlinks, briefings de conteúdo e mais. Ele dispensa pagar cerca de US$ 120 por mês por dados estimados em ferramentas como Semrush ou Ahrefs. Conecta-se ao Search Console, ao GA4 e ao Google Ads, devolvendo os dados reais de ranking do usuário. Há até uma skill que mede o tráfego vindo de ChatGPT e Perplexity.",
-     "verify": true,
-     "verify_note": "Serviço ouvido como 'G4' na transcrição; provável GA4; preço de US$ 120/mês é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 061ba912fc6617fa8c7c5eb2f2acda9863b55f78): a tabela 'The skills' lista oito skills (seo-audit, keyword-research, rank-tracking, competitor-gap, backlink-check, ai-visibility, content-brief, seo-vs-ads); a comparação traz Semrush/Ahrefs a '$120+/mo' com tráfego 'estimated' contra 'your real GA4'; fontes: 'Rankings use position and click data from Google Search Console', 'Traffic comes from GA4, including referrals from ChatGPT, Perplexity' e 'Search volume comes from Google Ads Keyword Planner'. Preço é afirmação do autor."
     },
     {
      "n": 16,
@@ -725,8 +710,7 @@
      "timestamp": "06:51",
      "github_url": "https://github.com/profullstack/hqtui",
      "summary_pt": "Hqtui constrói dashboards de terminal no nível do btop com uma única importação, recusando os atalhos usuais. Nada de ncurses, DOM de navegador, React, complemento nativo ou acesso à rede. Ele renderiza com sequências ANSI brutas a 30 quadros por segundo, 15 por SSH. Em uma grade de 160 por 50, os autores medem 0,068 milissegundos para um quadro sem alterações e 1,4 milissegundos para um redesenho completo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'HQA', 'endcurses' e 'ANIE' na transcrição; provável hqtui, ncurses e ANSI; números de latência são dos autores, não verificados de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 56470532195b102817e294b2a31b551b5bed3800): 'btop-grade dashboards with a one-import API', 'No ncurses. No browser DOM. No React. No native addon. No network access', renderização 'ANSI/VT sequences', '30fps adaptive rendering (15 over SSH)'; benchmark dos autores em '160x50 (8,000 cells)': 'renderer.frame.unchanged 0.068ms' e 'renderer.frame.100pct 1.409ms'. Números do autor, sem reprodução independente."
     },
     {
      "n": 17,
@@ -760,9 +744,8 @@
      "name": "vol-rs",
      "timestamp": "08:40",
      "github_url": "https://github.com/daffainfo/vol-rs",
-     "summary_pt": "Vol-rs reescreve o Volatility 3 em Rust, e não é um porte parcial. Todos os 197 plugins estão presentes, com saída idêntica até o byte. A diferença está na velocidade: detectar threads suspeitas no Windows cai de 281 para 47 segundos, e uma varredura no Linux vai de 3.130 para 68 segundos. Ele traz descompressão de símbolos, correspondência YARA e desmontagem x86, sem nada externo para instalar.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase, vazando do projeto anterior; 'cerca de 600 vezes mais rápido' é inconsistente com 281s para 47s (cerca de 6x) e os tempos são dos autores, não verificados de forma independente."
+     "summary_pt": "Vol-rs reescreve o Volatility 3 em Rust, e não é um porte parcial: as páginas de ajuda dos 197 plugins são idênticas às do Python e, nas capturas comparadas pelos autores, a maioria dos plugins executados produziu saída idêntica. A diferença está na velocidade: nas tabelas dos autores, detectar threads suspeitas no Windows cai de 488 para 0,621 segundos, e uma varredura de sockets no Linux vai de 2.030 para 6,36 segundos. Ele traz descompressão de símbolos, correspondência YARA e desmontagem via capstone compilado, sem nada externo para instalar.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA b86005528bf144a82ea8baf5a1b45907d8f104a5): divergências: os tempos 281→47s e 3.130→68s não constam; as tabelas dos autores trazem 'windows.suspicious_threads.SuspiciousThreads | 0.621 s | 488 s | x786' e 'linux.sockstat.Sockstat | 6.36 s | 2030 s | x319'. Também 'saída idêntica' para todos é mais forte que o README: 'Plugin help pages | 197 of 197 identical', mas nas capturas os idênticos foram 105/113, 61/69, 112/114, 113/114 e 60/60. Confirmados porte do Volatility 3, YARA e componentes embutidos ('Symbol decompression, RC4, DES, AES, YARA matching... are all built in'). Resumo corrigido para os números e o alcance do autor."
     },
     {
      "n": 21,
@@ -785,18 +768,16 @@
      "name": "loadersz-core",
      "timestamp": "10:02",
      "github_url": "https://github.com/lumberjacque/loadersz-core",
-     "summary_pt": "Loadersz-core oferece 150 animações de carregamento diferentes, chamadas de estados de movimento como trabalhando, resolvendo, correndo e imaginando, todas renderizadas em canvas puro, sem filtros SVG. Basta importar o estado usado, com 2,5 a 3,1 kilobytes após gzip e tree-shaking, em vez da biblioteca inteira. O núcleo é agnóstico a frameworks, mas traz adaptadores tipados para React, Vue e Svelte.",
-     "verify": true,
-     "verify_note": "Início truncado: o trecho começa no meio da frase, pois o início vazou para o projeto anterior; 'spelt' provavelmente é Svelte; números de tamanho são dos autores, não verificados de forma independente."
+     "summary_pt": "Loadersz-core oferece 160 animações de carregamento diferentes, chamadas de estados de movimento como trabalhando, resolvendo, correndo e imaginando, todas renderizadas em canvas puro, sem filtros SVG. Basta importar o estado usado, com 2,5 a 3,1 kilobytes após gzip e tree-shaking, em vez da biblioteca inteira. O núcleo é agnóstico a frameworks, mas traz adaptadores tipados para React, Vue e Svelte.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 51564bffb34d5d8be89b3c26002220f43f0c7f42): divergência de contagem: o README diz '160 motion states', não 150; confirma 'One fixed state is 2.5–3.1 kB gzipped', canvas sem filtros SVG ('no React, SVG filters, or runtime dependencies' no núcleo) e adaptadores React, Vue e Svelte ('loadersz/react', 'loadersz/vue', 'loadersz/svelte'). Corrigido 150 para 160."
     },
     {
      "n": 24,
      "name": "h3-storyboard-skill",
      "timestamp": "10:27",
      "github_url": "https://github.com/phileiny/h3-storyboard-skill",
-     "summary_pt": "H3-storyboard-skill é uma skill que corrige um bug do MiniMax H3: encher um plano de muitos momentos emocionais faz a animação facial ser descartada em favor de um quadro congelado. O criador mediu o problema: um plano de 7 segundos com nove momentos voltou com 42 dB PSNR, congelado, mas dividir esses momentos em três planos de 2 a 3 segundos reduziu para 22 a 23 dB, e o rosto se move. Ela foi construída a partir de saídas testadas do H3, não da documentação.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Miniax H3' e métrica como '42 bpsnr' na transcrição; números de PSNR são do autor, não verificados de forma independente, e a leitura dos valores está confusa."
+     "summary_pt": "H3-storyboard-skill é uma skill que corrige um bug do MiniMax H3: encher um plano de muitos momentos emocionais faz a animação facial ser descartada em favor de um quadro congelado. O criador mediu o problema: um plano de 7 segundos com nove momentos voltou com 37 a 42 dB PSNR, com o rosto sem se mover, mas dividir esses momentos em três planos de 2 a 3 segundos reduziu para 22 a 23 dB, e o rosto se move. Ela foi construída a partir de saídas testadas do H3, não da documentação.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 1bc3aa5f1e7d7a70e654cdcc0636784c85cd8940): o README confirma MiniMax H3 e 'Every rule comes from real output rather than from reading docs', mas a faixa medida é '37–42 dB' para 'one 7 s close-up holding 9 beats' com 'face never moved', não 42 dB pontual; 'three 2–3 s shots' deram '22–23 dB' e '42 dB is effectively a frozen frame'. Corrigido para a faixa do autor."
     },
     {
      "n": 25,
@@ -813,8 +794,7 @@
      "timestamp": "11:19",
      "github_url": "https://github.com/agricidaniel/keywordpro",
      "summary_pt": "Keywordpro é uma ferramenta de pesquisa de palavras-chave que roda na máquina do usuário, usando os próprios dados e credenciais de SEO, em vez de uma assinatura mensal de SaaS. Um relatório guiado reúne até 19 chamadas de API — volume, CPC, dificuldade, intenção, tendências, concorrentes de SERP — e mostra o custo antes de gastar o dinheiro. Depois de pronto, o relatório fica salvo localmente, então reabri-lo não custa nada.",
-     "verify": true,
-     "verify_note": "Modelo ouvido como 'SAS' na transcrição; provável SaaS; número de 19 chamadas de API é do autor, não verificado de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 8210dd57418072030c4f305fc2bf0a54140dd8cc): 'standalone, local keyword research console', 'no signup, billing layer, or hosted account system'; 'Runs a guided, market-aware report with up to 19 calls covering volume, CPC, difficulty, intent, trends, SERP competitors', 'Displays the estimated cost before a paid run begins' e 'Saves completed reports locally so reopening a report makes no paid API call'. O número de 19 chamadas é do autor."
     },
     {
      "n": 27,
@@ -850,16 +830,15 @@
      "github_url": "https://github.com/rokbenko/quackd",
      "summary_pt": "Quackd permite dizer a um pequeno robô pato o que fazer em linguagem simples, e um LLM escolhe entre 13 movimentos predefinidos. Andar, chutar, sentar, grasnar — não comandos de motor. O equilíbrio roda no loop embarcado do robô a 50 hertz, com uma pilha de segurança de listas de permissão, confirmações e interruptores de desligamento. O teste de encontrar e chutar precisou de três a oito decisões e de 1 a 2 segundos, com 10 acertos em 10 execuções.",
      "verify": true,
-     "verify_note": "Início truncado: o trecho começa no meio da frase, pois o início vazou para o projeto anterior; números do teste (13 movimentos, 1-2 s, 10/10) são dos autores, não verificados de forma independente."
+     "verify_note": "O README atual (projeto Roboglot) confirma o robô pato Microduck que 'already knows how to walk, turn, kick, scoop something off the floor, look around and quack, at 50 Hz on its own hardware', a tarefa 'find-and-kick' e a pilha de segurança ('allowlists, confirmation gates and budgets', kill switch); mas não constam os 13 movimentos predefinidos (a tabela lista 8 verbos do Microduck, além dos verbos centrais) nem o teste de encontrar e chutar com três a oito decisões, 1 a 2 segundos e 10 acertos em 10 execuções — e o README afirma que só um robô rodou em hardware real (o braço SO-101), com o pato apenas em mock. Sem número do autor comparável para corrigir o teste, mantém-se o verbete como está (verificado em 2026-12-13)."
     },
     {
      "n": 31,
      "name": "cdaf",
      "timestamp": "13:18",
      "github_url": "https://github.com/uditakhourii/cdaf",
-     "summary_pt": "Cdaf armazena uma descrição em texto simples ao lado de um arquivo de vídeo, para que agentes parem de reanalisar a mesma filmagem do zero todas as vezes. Ela é verificada por hash, SHA-256 mais tamanho em bytes, então um arquivo lateral desatualizado é recusado em vez de servir informação errada silenciosamente. No benchmark dos autores, as respostas com o arquivo lateral acertaram 20 de 20, contra 19 de 20 na análise direta, usando 303 tokens em vez de 3.660 — cerca de um décimo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Cedaf' e hash como 'shot 256' na transcrição; números do benchmark (20/20, 303 vs 3.660 tokens) são dos autores, não verificados de forma independente."
+     "summary_pt": "Cdaf armazena uma descrição em texto simples ao lado de um arquivo de vídeo, para que agentes parem de reanalisar a mesma filmagem do zero todas as vezes. Ela é verificada por hash, SHA-256 mais tamanho em bytes, então um arquivo lateral desatualizado é recusado em vez de servir informação errada silenciosamente. No benchmark dos autores, as respostas com o arquivo lateral acertaram 20 de 20, contra 19 de 20 na análise direta, usando 303 tokens em vez de 3.066 — cerca de um décimo.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 4f969ddcc09db924fe672938755de68b9badb3a8): confirmados o sidecar em texto, 'SHA-256 and byte size of the exact video described' e o benchmark dos autores '20/20 vs 19/20' com 303 tokens; porém o valor da análise direta é 3.066, não 3.660: '10.1× fewer prompt tokens per question (303 vs 3,066)' e tabela 'Direct video | 19/20 (95%) | 3,066'. Corrigido 3.660 para 3.066."
     },
     {
      "n": 32,
@@ -904,9 +883,8 @@
      "name": "pr-lens",
      "timestamp": "00:11",
      "github_url": "https://github.com/coldteadotai/pr-lens",
-     "summary_pt": "PR Lens resolve o problema de revisar um PR cheio de mudanças geradas por IA, em que é preciso rolar o diff tentando reconstruir o que mudou. Ele insere no pull request um diagrama animado, um de arquitetura e outro de fluxo de dados, com cores verde para novo, âmbar para alterado e vermelho para excluído. Escala até monorepos, com seis pistas e 37 nós nos testes dos autores. Pode rodar como aplicativo do GitHub, sem chave de API, ou como CLI com prévia local.",
-     "verify": true,
-     "verify_note": "Termo ouvido como 'monor repo' na transcrição; números (seis pistas, 37 nós) são dos autores, não verificados de forma independente."
+     "summary_pt": "PR Lens resolve o problema de revisar um PR cheio de mudanças geradas por IA, em que é preciso rolar o diff tentando reconstruir o que mudou. Ele insere no pull request um diagrama animado, um de arquitetura e outro de fluxo de dados, com cores verde para novo, âmbar para alterado e vermelho para excluído. Escala até monorepos: o diagrama de exemplo dos autores tem seis pistas e 37 cartões. Pode rodar como aplicativo do GitHub, sem chave de modelo própria, ou como CLI com prévia local.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA cacee6f4f1d1a39dd1c529d07a29acecf0a1de20): o termo é 'monorepo' ('From one card to a whole monorepo') e as cores constam ('green is new, amber is changed, and red is removed'), mas o exemplo dos autores não fala em 37 nós nem em testes: o texto alternativo diz 'A monorepo diagram with six lanes, 37 cards and 49 connecting lines' — são 37 cartões. A chave dispensada no aplicativo do GitHub é a de modelo ('It does not need a model key from me'). Corrigido no verbete."
     },
     {
      "n": 2,
@@ -914,8 +892,7 @@
      "timestamp": "00:38",
      "github_url": "https://github.com/noskillish/bankmcp",
      "summary_pt": "BankMCP permite que o assistente de IA veja a conta bancária em modo somente leitura, para responder perguntas como o que foi gasto com mercado em agosto. Ele usa o PSD2, padrão de open banking que cobre mais de 2.700 bancos europeus. O acesso é aprovado no site do próprio banco e as credenciais nunca passam por esse servidor. Ele não armazena saldos nem transações, apenas consentimentos e IDs de conta.",
-     "verify": true,
-     "verify_note": "Número de mais de 2.700 bancos é afirmação do autor do vídeo, não verificada de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 145e72b49766cda341dc7e77d11bfe9c818c0677): o número consta literalmente — o Enable Banking 'wraps 2,700+ European banks in one PSD2 API'; o acesso é 'Read-only, no payments', o login é no site do próprio banco ('you log in at your bank's own site', sem ver as credenciais) e o servidor 'does not store balances or transactions', guardando apenas 'the bank consents and your account ids'. Número e método são dos autores."
     },
     {
      "n": 3,
@@ -957,8 +934,7 @@
      "timestamp": "02:44",
      "github_url": "https://github.com/okf-memory/okf-agent-memory",
      "summary_pt": "OKF-agent-memory dispensa o banco de dados vetorial: armazena a memória do agente como Markdown simples com front matter YAML dentro da pasta de conhecimento do repositório. Assim, cada fato fica a um diff de git de distância de auditoria ou reversão. A busca roda com indexação local BM25 e os mantenedores relatam latência abaixo de 300 microssegundos, sem custo de embeddings. Ele impõe o hábito de buscar antes de escrever, para que os agentes parem de reinventar os mesmos conceitos.",
-     "verify": true,
-     "verify_note": "Latência abaixo de 300 microssegundos é afirmação dos mantenedores, não verificada de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 8c2d9b63a774a6c199b14f1a2ce99a04e9b70499): a latência consta como afirmação dos mantenedores — 'Blazing Fast Performance (<300µs Search, ~4ms Graph Validation)' e, na tabela, 'Concept Search Latency' de '< 300 µs (Microseconds, In-Memory BM25)'; a indexação local BM25 'eliminates recurring vector embedding API costs' e o princípio é o 'Search-Before-Write Principle'. Número dos mantenedores, não reproduzido de forma independente."
     },
     {
      "n": 8,
@@ -1024,7 +1000,7 @@
      "github_url": "https://github.com/jnz/inslib",
      "summary_pt": "INSLIB funde IMU com GPS, barômetro e magnetômetro em uma única solução de navegação escrita em C11 puro, sem dependências, cabendo em um microcontrolador. Ele usa um filtro U-D para estabilidade, mantém a altitude durante uma falha de GPS pelo barômetro e nunca aloca nem usa recursão, sendo seguro para um loop de controle real. Aceita correções Galileo HAS ou u-blox SPART e os mantenedores relatam precisão de poucos centímetros, ainda melhor com RTK.",
      "verify": true,
-     "verify_note": "Termos ouvidos como 'UDU common filter' e 'Feed Galileo has or Ublock Spartan' na transcrição; precisão de poucos centímetros é dos mantenedores, não verificada de forma independente."
+     "verify_note": "Sem README.md acessível na raiz em 2026-12-13; mantido 'A verificar', sem dados inventados. Afirmação pendente: termos ouvidos como 'UDU common filter' e 'Feed Galileo has or Ublock Spartan' na transcrição (filtro U-D, Galileo HAS e u-blox SPART no verbete) e precisão de poucos centímetros relatada pelos mantenedores, ainda melhor com RTK."
     },
     {
      "n": 16,
@@ -1077,17 +1053,15 @@
      "timestamp": "08:52",
      "github_url": "https://github.com/jarvis322/macos-sysdata",
      "summary_pt": "Macos-sysdata vai atrás do balde de dados do sistema que o macOS nunca deixa o usuário ver de fato. Ele varre cerca de 180 itens — runtimes de simulador, caches do Xcode, volumes do Docker e snapshots antigos do Time Machine — e marca cada um como seguro, revisar ou manual. Exclusões revisáveis vão primeiro para a lixeira, com 30 dias para mudar de ideia. O mantenedor diz que encerrar simuladores iniciados ao desligar reduziu o próprio tempo de desmontagem de 33 segundos para menos de seis.",
-     "verify": true,
-     "verify_note": "Início truncado/confuso ('CIS data goes after...'); números (180 itens, 33s para menos de 6s) são do mantenedor, não verificados de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA b636533d8afd46ac511b3ed9757f4231bfdc28b2): 'A scan finds around 180 items across nineteen groups', com selos 'Safe', 'Review' e 'Manual'; 'Review items go to the Trash, so a wrong click can be undone for 30 days'; e o desligamento mais rápido consta medido pelo mantenedor num MacBook Air com três simuladores iniciados — 'userspace teardown went from 33,074 ms to 5,842 ms'. Números do mantenedor, não reproduzidos de forma independente."
     },
     {
      "n": 22,
      "name": "dream-loop",
      "timestamp": "09:20",
      "github_url": "https://github.com/achimala/dream-loop",
-     "summary_pt": "Dream-loop é uma skill de agente que constrói em direção a uma imagem, em vez de uma especificação. Ela gera uma captura-alvo, constrói a cena em Three.js e entrega o resultado a um subagente crítico, que compara com o alvo e devolve observações, repetindo até ficar satisfeito. Há suporte opcional ao Blender para modelagem 3D personalizada. A demonstração, uma construção de fantasia isométrica chamada Vesper, levou cerca de uma hora para ser feita com GPT-5 Astra.",
-     "verify": true,
-     "verify_note": "Termos ouvidos como 'critic sub aent' e modelo como 'GPT6 Astra' na transcrição; tempo de cerca de uma hora é do autor, não verificado de forma independente."
+     "summary_pt": "Dream-loop é uma skill de agente que constrói em direção a uma imagem, em vez de uma especificação. Ela gera uma captura-alvo, constrói a cena e entrega o resultado a um crítico de IA separado, que compara com o alvo e devolve observações, repetindo até ficar satisfeito. Há suporte opcional ao Blender para modelagem 3D personalizada. A demonstração, uma construção de fantasia isométrica chamada Vesper, em Three.js no navegador, foi feita com GPT-6 Astra sob o limite de uma hora do prompt.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 324c9a24be4fcb269fabb5d1e04c2deda6a58901): o modelo é o GPT-6 Astra, não GPT-5 — 'At the moment this is only tested with GPT-6 Astra in Codex' e 'GPT-6 Astra on high effort in Codex'; o crítico é 'A separate AI critic' (subagentes são 'optional but strongly preferred'); e a uma hora é o limite do prompt da demonstração ('Time limit of 1 hour'), não uma duração relatada da construção Vesper ('Vesper demo: an isometric fantasy scene'), feita em Three.js no navegador segundo o próprio prompt. Corrigido no verbete."
     },
     {
      "n": 23,
@@ -1119,9 +1093,8 @@
      "name": "astra-advisor",
      "timestamp": "11:09",
      "github_url": "https://github.com/dannymac180/astra-advisor",
-     "summary_pt": "Astra-advisor deixa o GPT-5 Astra agir como um tech lead, em vez de apenas um programador. Ele planeja o trabalho, decide qual dos três modelos de subagente precisa de fato executá-lo — Saul, Terra ou Luna — e não funde nada até que um revisor novo aprove. Cada delegação mostra suas configurações reais de execução e custo, além de uma comparação de preço por token, mostrando quanto aquela mesma tarefa custaria em outro modelo.",
-     "verify": true,
-     "verify_note": "Trecho começa sem sujeito ('lets GPT6 Astra act...'), possivelmente truncado no início; nomes dos subagentes (Saul, Terra, Luna) não verificados de forma independente."
+     "summary_pt": "Astra-advisor deixa o GPT-6 Astra agir como um tech lead, em vez de apenas um programador. Ele planeja o trabalho, decide qual dos três modelos de subagente precisa de fato executá-lo — Sol, Terra ou Luna — e não aceita nada até que um revisor novo aprove. Cada delegação mostra suas configurações reais de execução e custo, além de uma comparação de preço por token, mostrando quanto aquela mesma carga de tokens custaria se precificada inteiramente no Astra.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 28257d0cf0b1c47033d2278f3330bf4f756c7d98): o modelo é o GPT-6 Astra ('GPT-6 Astra plans the work, chooses useful bounded delegation dynamically, and owns verification and acceptance') e os três modelos de subagente são 'gpt-5.6-sol', 'gpt-5.6-terra' e 'gpt-5.6-luna' — Sol, não Saul; a aceitação só vem após o revisor novo devolver 'ship' ('Astra accepts the work only after the reviewer returns ship'); e a comparação de custo é a mesma carga de tokens precificada inteiramente no Astra ('compares that same token workload repriced entirely at Astra'), uma 'same-token API price comparison'. Corrigido no verbete."
     },
     {
      "n": 27,
@@ -1170,8 +1143,7 @@
      "timestamp": "13:46",
      "github_url": "https://github.com/wieslawsoltes/gridline",
      "summary_pt": "Gridline é um aplicativo completo de planilhas construído em HTML, CSS e JavaScript puros, sem frameworks, sem CDN e sem nada rodando no servidor. O motor de fórmulas tem seu próprio tokenizador e parser, com 83 funções, lida com referências entre planilhas e renderiza a grade por WebGPU, com fallback em canvas 2D. Abre CSV, lê parcialmente XLSX e seu próprio formato JSON .gridline, com salvamento automático local no navegador.",
-     "verify": true,
-     "verify_note": "Número de 83 funções é afirmação do autor, não verificada de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA ed019c742e2bed5deeecc5a965daae5a11d6bec0): o número consta literalmente — '83 registered function names; safe tokenizer and Pratt parser', com 'cross-sheet references'; a grade tem 'a WebGPU rendering backend, a Canvas2D fallback'; abre 'Native .gridline JSON; CSV/TSV import' e 'a documented XLSX subset'; e há 'local autosave' no perfil do navegador, tudo 'built with plain HTML, CSS, and JavaScript', sem framework nem CDN. Número do autor."
     },
     {
      "n": 33,
@@ -1179,8 +1151,7 @@
      "timestamp": "14:14",
      "github_url": "https://github.com/deepseek-ai/deepselect",
      "summary_pt": "DeepSelect substitui o TopK padrão do PyTorch por um kernel CUDA personalizado, feito para a atenção esparsa e a amostragem do DeepSeek. Segundo a equipe, ele é de duas a 20 vezes mais rápido que a versão original, dependendo do cenário. É ajustado para dois casos específicos, um caminho de indexação Lightning em BF16 e um caminho de amostragem em float32, e lida com valores de top-K de até 4.096, em lotes e vocabulários de tamanhos variados.",
-     "verify": true,
-     "verify_note": "Termos ouvidos como 'DeepSseek's', 'BFlat 16' e 'top K values up to 4,96' na transcrição; provável DeepSeek, BF16 e 4.096; ganho de 2 a 20x é da equipe, não verificado de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 1cb541141aec6fcc2eaea06686d17e23564a8c3b): o ganho consta como afirmação da equipe — 'achieves 2 ~ 20x speedup compared to vanilla torch.topk', medido pelo benchmark do próprio repositório ('Measured with the benchmark in tests/test.py'); os dois casos são o 'Lightning Indexer Scenario' em 'torch.bfloat16' e o 'Sampling Scenario' em 'torch.float32', ambos com 'topk' que 'must be ≤ 4096'. Número e método são da equipe, não reproduzidos de forma independente."
     },
     {
      "n": 34,
@@ -1249,8 +1220,7 @@
      "timestamp": "01:53",
      "github_url": "https://github.com/vinnylarouge/jevlike",
      "summary_pt": "Responde perguntas de múltipla escolha sem gerar texto: pontua todas as opções em uma única passagem, usando vetores de consulta e atenção, e devolve as probabilidades diretamente. Evita gerar a resposta em texto para depois extraí-la por parsing. Segundo o autor, é cerca de 100 vezes mais rápido que um decodificador pequeno para oito opções.",
-     "verify": true,
-     "verify_note": "ASR ouviu 'Jevlicki' em vez de Jevlike; 'cerca de 100x mais rápido' é afirmação do autor, não verificada."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 44480ee1d40e9e1d969c70fe985c2b22be8eaaea): o nome é Jevlike e o ganho consta como afirmação do autor — 'At eight options, one pass was about 100 times faster than a small decoder forced to write 400 tokens', com a ressalva do próprio README de que 'The speed comparison used a small local decoder rather than a large commercial model'; cada opção vira um vetor de consulta ('Each option becomes a query vector') e o resultado é uma probabilidade por opção em uma única passagem. Número do autor, não reproduzido de forma independente."
     },
     {
      "n": 6,
@@ -1326,18 +1296,16 @@
      "name": "AuK",
      "timestamp": "06:13",
      "github_url": "https://github.com/tencent-hunyuan/auk",
-     "summary_pt": "Modelo de 1,5 bilhão de parâmetros que gera e edita fala por instruções em linguagem natural. Sintetiza fala a partir de uma voz de referência, reescreve conteúdo falado, ajusta emoção e ritmo, remove ruído e separa falantes. Uma variante rápida troca parte da qualidade por inferência em quatro passos, enquanto o modelo base oferece mais controle.",
-     "verify": true,
-     "verify_note": "Trecho 'A flash' é ambíguo na transcrição (possível variante rápida do modelo)."
+     "summary_pt": "Modelo de 1,5 bilhão de parâmetros que gera e edita fala por instruções em linguagem natural. Sintetiza fala a partir de uma voz de referência, reescreve conteúdo falado, ajusta emoção e ritmo, remove ruído e separa falantes. A variante AuK-Flash, destilada, faz inferência rápida em quatro passos, enquanto o modelo base é voltado à geração de alta qualidade.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 6a05b1840c257d321980ed03b4712c3b1e86df84): o trecho ambíguo é a variante AuK-Flash — 'AuK has two variants': o base é 'Base model for high-quality generation' e o 'AuK-Flash' é 'Distilled model for fast 4-step inference'; o README não diz que o base oferece mais controle nem que a variante troca qualidade, então o verbete foi ajustado ao literal. Confirmam-se ainda '1.5B foundation model for speech generation and editing' e a interface única de instruções em linguagem natural. Corrigido no verbete."
     },
     {
      "n": 16,
      "name": "window-sweaters",
      "timestamp": "06:36",
      "github_url": "https://github.com/saragordic/window-sweaters",
-     "summary_pt": "App de barra de menu do macOS que envolve as janelas ativas em bordas de tricô. Permite mudar padrão, tamanho do ponto, largura e cor, e 37 apps suportados ganham desenhos próprios escolhidos à mão. Apps desconhecidos recebem uma cor consistente derivada do nome. Usa APIs privadas do macOS e não é notarizado, então exige confirmar um aviso de segurança.",
-     "verify": true,
-     "verify_note": "ASR deturpou 'buy app mode'; '37 apps' é afirmação do autor, não verificada."
+     "summary_pt": "App de barra de menu do macOS que envolve as janelas ativas em bordas de tricô. Permite mudar padrão, tamanho do ponto, largura e cor, e 37 apps suportados ganham desenhos próprios escolhidos à mão. Apps sem suéter próprio reaproveitam as cores do próprio ícone, com uma cor estável derivada do nome quando o ícone não tem cor aproveitável. Usa APIs privadas do macOS e não é notarizado, então exige confirmar um aviso de segurança.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA ed6093a353a16bd10da2b0bab2fef00fb0a538a9): o número consta — 'Custom sweaters for 37 apps, and counting!', com cores 'picked by hand'; mas os apps sem suéter próprio não recebem simplesmente uma cor derivada do nome: 'Other apps borrow colours from their own icons, softened into yarn' e só 'If an icon has no usable colour, the app keeps a stable colour chosen from its name'. Constam ainda as 'private macOS window APIs' e que o app 'isn't notarized by Apple yet'. Corrigido no verbete."
     },
     {
      "n": 17,
@@ -1346,7 +1314,7 @@
      "github_url": "https://github.com/letorig/video-generator-client",
      "summary_pt": "Unifica quatro grandes APIs de geração de vídeo atrás de uma única interface assíncrona, para trocar de provedor mudando uma string em vez da integração. Oferece texto para vídeo, imagem para vídeo, CLI e interface web sem build de Node.",
      "verify": true,
-     "verify_note": "Nomes dos quatro provedores deturpados pelo ASR ('sea dance, clinging, miniaxes, Hyuo, and Juan')."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: nomes dos quatro provedores de geração de vídeo deturpados pelo ASR ('sea dance, clinging, miniaxes, Hyuo, and Juan'), sem confirmação de quais APIs são unificadas atrás da interface assíncrona única."
     },
     {
      "n": 18,
@@ -1354,8 +1322,7 @@
      "timestamp": "07:24",
      "github_url": "https://github.com/made-in-basement/ember",
      "summary_pt": "Um sistema operacional inteiro escrito em assembly para rodar jogos antigos de DOS em hardware moderno. O kernel tem 46 KB de NASM escrito à mão, com bootloader, sistema de arquivos e placa de som Sound Blaster virtual próprios. Roda executáveis reais de DOS, incluindo Doom e Hexen, além de um desktop gráfico com gerenciador de arquivos e processador de texto.",
-     "verify": true,
-     "verify_note": "Nomes deturpados ('Hexon', 'UFIO Dell', 'bootloadader'); números de tamanho (46 KB, 735 KB) não verificados."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA a0bbbf0625d222d30be050498b00559ac826314e): kernel '16-bit kernel in NASM assembly (`src/`, about 46 KB)' e desktop 'one 32-bit program: `EMBER.N32`, about 735 KB'; 'DOS/4GW games such as Doom and Hexen' com Sound Blaster virtual ('A Sound Blaster that is not there'); desktop com 'Files: a file manager' e 'Write: a word processor'. Nomes corretos: Hexen (não 'Hexon')."
     },
     {
      "n": 19,
@@ -1551,17 +1518,15 @@
      "timestamp": "02:42",
      "github_url": "https://github.com/mizorewww/laya-mlx",
      "summary_pt": "Resolve pequenas decisões que não precisam de resposta de chatbot: recebe uma mensagem de suporte e departamentos candidatos e devolve as probabilidades de cada escolha sem gerar texto. Este port em MLX roda localmente no Apple Silicon, sem PyTorch nem API de nuvem. Segundo os mantenedores, a mediana é de 13,4 ms para uma decisão curta em inglês num M3 Max.",
-     "verify": true,
-     "verify_note": "ASR ouviu 'Lya' em vez de laya; '13,4 ms' é dado do mantenedor, não verificado."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA c605eeaa65e69c138c61fa67a3b25220ec5cf5dc): nome é Laya ('# Laya-MLX'); '**13.4 ms** median for a short English decision' em '(M3 Max, FP16)', tabela 'One short question, P50 / P95 | **13.42 / 13.92 ms**'; roda 'without PyTorch, Transformers or a cloud API', nativo no Apple Silicon, sem gerar tokens ('It generates no tokens'). Número do mantenedor, método dele."
     },
     {
      "n": 8,
      "name": "mini-AGI",
      "timestamp": "03:06",
      "github_url": "https://github.com/volotat/mini-agi",
-     "summary_pt": "Modelo de linguagem em nível de byte que você treina do zero numa GPU de 8 GB. Lê bytes crus sem tokenizador e carrega seus especialistas do disco 32 por vez. Continua aprendendo com novos dados, e o autor relata 99,84% de retenção do que foi aprendido antes. O autor o chama de modelo de brinquedo apesar do nome; o aprendizado contínuo num GPU de laptop é a parte interessante.",
-     "verify": true,
-     "verify_note": "'99,84% de retenção' é afirmação do autor, não verificada."
+     "summary_pt": "Modelo de linguagem em nível de byte que você treina do zero numa GPU de 8 GB. Lê bytes crus sem tokenizador e carrega seus especialistas do disco 32 por vez. Continua aprendendo com novos dados, e o autor relata 97,30% de retenção no teste de pior caso de leitura maciça de um domínio novo (100,13% no regime entrelaçado que o sistema usa). O autor o chama de modelo de brinquedo apesar do nome; o aprendizado contínuo num GPU de laptop é a parte interessante.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA c8dd2bfd8dbe8f3b23b232ec1998d152bf1e2bdf): os 99,84% de retenção não constam. A tabela do autor ('retained vs chance') traz '97.30%' na configuração usada ('swapping, trunk at 0.1x - what the run uses') no teste de pior caso de leitura maciça de um domínio novo, e '100.13%' no regime entrelaçado ('interleaved: PG19 added as a 9th lane'), que o autor diz descrever o sistema real ('the last row here is the one that describes the actual system'). Verbete corrigido com os números e o método do autor."
     },
     {
      "n": 9,
@@ -1569,17 +1534,15 @@
      "timestamp": "03:33",
      "github_url": "https://github.com/mizorewww/laya-coreml",
      "summary_pt": "Leva as decisões tipadas do Laya ao Neural Engine da Apple. Recebe uma pergunta curta e devolve probabilidades de escolhas ou pontuações, sem gerar parágrafos. Segundo o mantenedor, a mediana é de 4,98 ms para uma decisão multilíngue num M3 Max, com melhora de 2,78 vezes na energia por decisão em relação ao MLX compilado.",
-     "verify": true,
-     "verify_note": "ASR ouviu 'Lya' em vez de laya; números (4,98 ms; 2,78x) são dados do mantenedor, não verificados."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 6527ac3f3e0b22503f583cd57cfbd2630ce51169): nome é Laya; '**4.98 ms** median for one short multilingual decision on the M3 Max Neural Engine, using **2.78× less system energy** than compiled MLX'; tabela confirma 'P50 / P95 | ... | **4.98 / 5.31 ms**' e 'Speed / energy vs MLX | 1× / 1× | **1.39× / 2.78×**'. Números do mantenedor, método dele (energia estimada por sensores SMC)."
     },
     {
      "n": 10,
      "name": "nimble",
      "timestamp": "03:57",
      "github_url": "https://github.com/bespokelabsai/nimble",
-     "summary_pt": "Fine-tune do Qwen 3.5 de 2 a 9B que responde perguntas tipadas sobre texto sem gerar texto de raciocínio. Você entrega um esquema de campos de múltipla escolha ou sim/não e ele pontua só as respostas candidatas, devolvendo JSON com a probabilidade de cada opção. No conjunto de 324 exemplos de teste, a equipe relata 90,12% de concordância, contra 66,36% do modelo base.",
-     "verify": true,
-     "verify_note": "Números (90,12% vs 66,36%; 324 exemplos) são dados da equipe, não verificados."
+     "summary_pt": "Fine-tune do Qwen3.5-9B que responde perguntas tipadas sobre texto sem gerar texto de raciocínio. Você entrega um esquema de campos de múltipla escolha ou sim/não e ele pontua só as respostas candidatas, devolvendo a probabilidade de cada opção. No conjunto de 324 exemplos de teste, a equipe relata 90,12% de concordância, contra 66,36% do modelo base.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 94027f12543e0a81a9d3e95ea836b191c22e6074): os números constam — 'Evaluation on 324 held-out examples', '| **Bespoke-Nimble-9B** | **292/324** | **90.12%** |' contra '| Qwen3.5-9B | 215/324 | 66.36% |'. Divergências corrigidas: o fine-tune é do Qwen3.5-9B ('Training fine-tunes Qwen3.5-9B with LoRA'), não 'de 2 a 9B'; e não devolve JSON ('there is no generated JSON to parse'), devolve a probabilidade de cada resposta permitida. Números da equipe, método dela (rótulos de referência sintéticos)."
     },
     {
      "n": 11,
@@ -1656,8 +1619,7 @@
      "timestamp": "08:19",
      "github_url": "https://github.com/fluidinference/fluiduse",
      "summary_pt": "Usa um modelo de IA surpreendentemente pequeno para uma tarefa familiar: preencher formulários. No Mac, lê campos num app real ou no navegador, combina com os dados que você fornece e digita as respostas. As decisões rodam no dispositivo, e o repositório relata cerca de 1 milissegundo por campo. O que exige julgamento — redações, uploads e clicar em enviar — fica com você.",
-     "verify": true,
-     "verify_note": "'1 ms por campo' é dado do repositório, não verificado."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 5908d600b5a935f87608a7552c3d12e25a0b066a): 'About 1 ms per decision on the Neural Engine, nothing leaves the machine' — uma decisão por campo no laço de preenchimento; lê formulário em app Mac ou navegador pela Accessibility API e digita a resposta; 'uploads and essays are left to the person. Submit is never clicked unless enabled.' Número do repositório, método dele."
     },
     {
      "n": 21,
@@ -1706,8 +1668,7 @@
      "timestamp": "10:48",
      "github_url": "https://github.com/haplollc/thinkingorbs",
      "summary_pt": "Port em SwiftUI dos Thinking Orbs, indicadores animados de carregamento para interfaces de IA. Com uma linha, como um orb de 'buscando', você ganha uma esfera 3D pontilhada para aquele estado do agente, com nove opções. Eles pausam fora da tela e respeitam movimento reduzido. O port foi conferido contra o motor TypeScript original em 725.149 quadros.",
-     "verify": true,
-     "verify_note": "'725.149 quadros' é número do autor, não verificado; nome do autor original possivelmente deturpado."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 37b657f94711ad634bbd6dfa44a1ca4c750475a7): 'streams 725,149 frames (213 million dots) into the Swift engine on an iPhone simulator. Every frame matches'; 'nine hand-tuned designs' em SwiftUI, 'Every orb pauses itself offscreen' e 'respects Reduce Motion'. Autor original: 'the original engine are thinking-orbs by Jakub Antalik'. Número do autor, método dele (sweep diferencial contra o motor TypeScript original)."
     },
     {
      "n": 27,
@@ -1715,8 +1676,7 @@
      "timestamp": "11:13",
      "github_url": "https://github.com/moritzkremb/jev-voice-browser",
      "summary_pt": "Permite controlar uma janela do Chromium falando, e muitas vezes ele age antes de você terminar a frase. Transcrições parciais vão para o Jev com cerca de uma dúzia de perguntas tipadas, e ele escolhe a intenção e o alvo em vez de gerar texto. Assim, URLs e termos de busca chegam literais. Diga 'não, o outro' e ele se corrige. O autor relata cerca de 300 milissegundos da última palavra até a decisão.",
-     "verify": true,
-     "verify_note": "'300 ms' é dado do autor, não verificado."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA d7c25bf23b7e55cee078a07466a77104e40bb307): 'last-word→decision ≈ 300 ms including the 200 ms debounce' (latência do Jev 'p50 ≈ 300 ms'); controla 'headed Chromium window' por voz, transcrições parciais com 'ONE Jev request: 9–11 questions' tipadas, URLs e buscas copiadas literais ('copied verbatim') e correção 'no, the other one'. Número do autor, método dele."
     },
     {
      "n": 28,
@@ -1731,8 +1691,7 @@
      "timestamp": "12:10",
      "github_url": "https://github.com/receptron/laya",
      "summary_pt": "Pacote que roda o modelo de decisão do Laya a partir de Node.js e TypeScript, sem Python nem PyTorch. Usa o ONNX Runtime e, segundo o autor, os resultados batem com a referência em Python até a quarta casa decimal. Você passa um estado, como um ticket ou e-mail, com perguntas tipadas e recebe probabilidades por opção, uma pontuação de rubric ou um sim/não calibrado.",
-     "verify": true,
-     "verify_note": "ASR ouviu 'Convey's' (provável referência ao modelo Laya); 'quatro casas decimais' é afirmação do autor."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA beedbf199ebb775bc856f37300b8b9fca5079591): modelo é o Laya da Convai Innovations ('System 1 decision model by Convai Innovations — from Node.js / TypeScript', explica o 'Convey's' do ASR); roda com ONNX Runtime, 'PyTorch and Python are not needed at runtime', e 'matches the Python implementation to four decimal places'. Afirmação do autor, método dele."
     },
     {
      "n": 30,
@@ -1755,9 +1714,8 @@
      "name": "ddc",
      "timestamp": "13:26",
      "github_url": "https://github.com/ejfkdev/ddc",
-     "summary_pt": "Descompilador Android escrito em Rust, mirando o trabalho do JADX. O autor relata um APK de 226 MB descompilado em 5 segundos e diz que todos os 909.689 arquivos de saída de sete APKs reais passam limpos no javac. Nem sempre é preciso descompilar tudo: mais de 20 subcomandos respondem perguntas como strings, referências cruzadas e hierarquias de classes em milissegundos.",
-     "verify": true,
-     "verify_note": "Números (226 MB, 5 s, 909.689 arquivos) são dados do autor, não verificados."
+     "summary_pt": "Descompilador Android escrito em Rust, mirando o trabalho do JADX. O autor relata um APK de 226 MB descompilado em cerca de 19 segundos (9,7 segundos no modo --fast) e diz que, no corpus de validação de 39 APKs reais, 4.102.811 de 4.102.812 arquivos de saída passam limpos no gate de parse do javac. Nem sempre é preciso descompilar tudo: 15 subcomandos respondem perguntas como strings, referências cruzadas e hierarquias de classes em milissegundos.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA c1ab86602d9489daa2c8c3925736591d991b45ca): divergências nos três números. O APK de 226 MB (weibo) descompila em '~19s (**~9.7s** with `--fast`)' (tabela: '19.10s' / '9.73s'), não em 5 s. Os 909.689 arquivos de sete APKs não constam; o README traz o corpus de validação de 39 APKs em '**4,102,811 / 4,102,812** files parsing clean' no gate de parse do javac. E são '15 subcommands', não mais de 20. Verbete corrigido com os números e o método do autor (build release, Apple Silicon)."
     },
     {
      "n": 33,
@@ -1849,7 +1807,7 @@
      "github_url": "https://github.com/lockedinlabs-ai/agent-console",
      "summary_pt": "Painel local que mostra o que as suas sessões de Claude Code e Codex realmente custam. Divide os tokens em leituras de cache, escritas de cache, saída e entrada sem cache, e mostra consumo em tokens por minuto e dólares por hora. Uma equipe pode apontar várias máquinas para um hub auto-hospedado, e só IDs de modelo, contagens de tokens e hashes saem de cada máquina, enquanto prompts e caminhos de arquivos ficam no lugar.",
      "verify": true,
-     "verify_note": "ASR ouviu 'clawed code and codec' (Claude Code e Codex)."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: ASR ouviu 'clawed code and codec' (Claude Code e Codex) — nomes não confirmados no README, pois o repositório lockedinlabs-ai/agent-console retornou 404."
     },
     {
      "n": 7,
@@ -1990,8 +1948,7 @@
      "timestamp": "08:57",
      "github_url": "https://github.com/naiveai-labs/naive-n0.5-flash",
      "summary_pt": "Modelo aberto construído para código e pesquisa de IA. Tem 309 bilhões de parâmetros, mas ativa cerca de 15,5 bilhões por vez, e seu design de atenção esparsa suporta uma janela nativa de contexto de um milhão de tokens. Pesos e código de inferência são lançados sob MIT. Rodá-lo por conta própria exige hardware sério: só os pesos FP8 ocupam cerca de 315 GB de memória de GPU.",
-     "verify": true,
-     "verify_note": "Números (309B, 15,5B, 1M de tokens, 315 GB) são dados do autor, não verificados."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA a8002d676ddd4da0e677c2deb1025c622c462c68): '**309B MoE model with 15.5B active parameters**', 'native 1M-token context window' via atenção esparsa (SWA + DeepSeek Sparse Attention), 'Model weights and inference code are released under the MIT license' e 'The model weights occupy approximately 315 GB' em FP8. Números do autor, método dele."
     },
     {
      "n": 23,
@@ -2068,7 +2025,7 @@
      "github_url": "https://github.com/fulldiagnose/antigravity-fixer",
      "summary_pt": "CLI que diagnostica por que você não consegue entrar no Antigravity, o IDE de assistência de código com Gemini do Google. Verifica os culpados habituais — verificação de idade incompleta, verificação de telefone travada, cache de credenciais desatualizado e permissões OAuth desconectadas — e depois limpa os tokens expirados e guia um novo login. Nunca guarda sua senha e só toca em credenciais locais e nas páginas do próprio Google.",
      "verify": true,
-     "verify_note": "ASR ouviu 'anti-gravity' e 'OOTH' (Antigravity, OAuth)."
+     "verify_note": "Repositório indisponível em 2026-12-13 (404 na API do GitHub); mantido 'A verificar', sem dados inventados. Afirmação pendente: ASR ouviu 'anti-gravity' e 'OOTH' (Antigravity, OAuth) — nomes não confirmados no README, pois o repositório fulldiagnose/antigravity-fixer retornou 404."
     },
     {
      "n": 32,
@@ -2163,9 +2120,8 @@
      "name": "math",
      "timestamp": "02:19",
      "github_url": "https://github.com/openai/math",
-     "summary_pt": "Abre uma janela para como um modelo interno da OpenAI abordou problemas abertos de pesquisa. O repositório reúne manuscritos matemáticos com artigos, materiais de apoio e algumas provas verificadas por máquina em Lean, além de resumos curtos do raciocínio do modelo para resultados selecionados. São artefatos de pesquisa em diferentes estágios de verificação.",
-     "verify": true,
-     "verify_note": "Números (722 manuscritos, 372 famílias) são do autor do vídeo, não verificados de forma independente."
+     "summary_pt": "Abre uma janela para como um modelo interno da OpenAI abordou problemas abertos de pesquisa. O repositório reúne 748 manuscritos matemáticos organizados em 379 famílias, com artigos, materiais de apoio e algumas provas verificadas por máquina em Lean, além de resumos curtos do raciocínio do modelo para resultados selecionados. São artefatos de pesquisa em diferentes estágios de verificação.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 31e8183f53a829f316a5f6e2881c8c12b3e92c3b): os números do vídeo (722 manuscritos, 372 famílias) divergem do catálogo atual do README — 'The current catalogue contains 748 manuscripts organized into 379 families' —, por isso o verbete foi atualizado para 748/379; confirma 'mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model', 'results at different stages of verification', 'Not all have accompanying Lean formalizations' e 'abridged summaries of the model's reasoning'."
     },
     {
      "n": 7,
@@ -2180,8 +2136,7 @@
      "timestamp": "03:12",
      "github_url": "https://github.com/flashml-org/freevideo",
      "summary_pt": "Leva a geração local de vídeo por IA a computadores sem GPUs enormes, rodando o Minimax H3 via ComfyUI e distribuindo o trabalho entre VRAM, RAM e disco. Aceita prompt ou referências visuais, permite escolher o nível de qualidade e conferir uma prévia rápida antes do render final. Suporta Windows e Linux, com prévia para Mac.",
-     "verify": true,
-     "verify_note": "Mínimo de 8 GB de VRAM informado pelo autor do vídeo, não verificado de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 48bab0bef38c192ee327f0a5721fa2b3f71e491a): o mínimo consta literalmente — 'FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM' e 'enabling inference with as little as 8 GB of VRAM and 16 GB of RAM'; confirma 'It coordinates VRAM, system memory and disk', 'runs as a ComfyUI plugin, with launchers for Windows, macOS and Linux', 'Apple silicon Macs run a preview' e a prévia em 'two-pass sampling'."
     },
     {
      "n": 9,
@@ -2207,8 +2162,7 @@
      "timestamp": "04:27",
      "github_url": "https://github.com/pingdotgg/ts-rust",
      "summary_pt": "Port em Rust do novo compilador TypeScript em Go — um experimento funcional, com ajuda de agentes de código para portar compilador, checador de tipos e servidor de linguagem, distribuído como pacote NPM. O autor relata checagens de tipo mais rápidas que a versão em Go em seus benchmarks. Ainda é uma versão inicial, com problemas conhecidos de compatibilidade, então vale testar antes de confiar.",
-     "verify": true,
-     "verify_note": "Afirmação de checagens de tipo mais rápidas que a versão em Go vem de benchmarks do próprio autor, não verificados de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 28dc1da7760d60201513c1aa52105e7b593733be): o benchmark do autor consta no README (números e método dele, não reproduzidos aqui): 'Faster. On 60 open-source projects, type checking takes about half of Go's time (geometric mean)' e 'tsc-rs 0.6.0 is 2.10× faster than tsc 7 across these apps (geometric mean)'; confirma 'direct port of Microsoft's native TypeScript compiler, which is written in Go', 'port the TypeScript compiler, checker and lsp to Rust', 'npm install -D tsc-rs', 'This is an early release' e 'See Known problems'."
     },
     {
      "n": 12,
@@ -2223,8 +2177,7 @@
      "timestamp": "05:17",
      "github_url": "https://github.com/spearmintai/mintocode",
      "summary_pt": "Ajuda agentes de código a responder perguntas sobre um repositório sem reler arquivos inteiros toda vez: primeiro constrói notas em texto puro sobre o código, suas funções e conexões, e a cada pergunta traz as notas relevantes e as linhas atuais do código. Funciona com Claude Code, Codex e outros agentes. Seu próprio benchmark indica uso bem menor de tokens em respostas únicas, com alguma perda de qualidade.",
-     "verify": true,
-     "verify_note": "Benchmark de menor uso de tokens é do próprio autor; trecho final vaza para o projeto seguinte ('Sloop turns the M Wav FM 1 into a groove')."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA c1f16911df29e7d6467c29ef1ac3e7989fc8c2d6): o benchmark do autor consta no README (números e método dele, não reproduzidos aqui): '10× fewer tokens per answer', '~7,300 tokens per answer' contra '~78k tokens exploring a repo', com método 'Benchmark: SWE-QA, 48 human-grounded questions about flask' e a ressalva 'one-call answers score lower than a full agent session'; confirma 'Claude Code, Codex, or any MCP agent', notas em 'plain text you commit' e código 'as live source (read from disk, never stale)'. O trecho vazado do projeto seguinte não consta do README."
     },
     {
      "n": 14,
@@ -2248,8 +2201,7 @@
      "timestamp": "06:34",
      "github_url": "https://github.com/henryfud/werm",
      "summary_pt": "Constrói uma rede neural minúscula a partir do diagrama de fiação publicado de um verme de 302 neurônios. Dá para simular um toque no nariz ou na cauda e observar a atividade se espalhar pela rede. Há ainda uma ponte experimental com modelos de linguagem locais, em que o estado do verme ajusta configurações e tom das respostas. As respostas neurais foram testadas contra fiações aleatórias.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Worm'; número de 302 neurônios é do autor do vídeo."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 639ec7ad3ed8cad9098bce3c2eb19e8d82196498): o número consta literalmente — 'NEMA, short for nematode, is a 302 neuron model built on the real wiring diagram of Caenorhabditis elegans' e '302 neurons, 3,709 directed chemical connections'; confirma 'Does tail touch push the network forward? Yes, strongly. It beats 100 out of 100 random pokes' e 'Does nose touch push it backward? Yes', além da camada em que 'its state nudge a local language model'."
     },
     {
      "n": 17,
@@ -2257,8 +2209,7 @@
      "timestamp": "06:58",
      "github_url": "https://github.com/szabadkai/c64-keyboard-font",
      "summary_pt": "Recria as letras impressas no teclado do Commodore 64 a partir de fotos de uma máquina real, incluindo setas, teclas de função e os símbolos PETSCII impressos na frente das teclas. É o letreiro das teclas, não a conhecida fonte pixelada da tela. Inclui fontes para desktop, fonte web, contornos editáveis e uma prévia no navegador para testar os símbolos.",
-     "verify": true,
-     "verify_note": "Número de 63 símbolos PETSCII é do autor; trecho final vaza para o projeto seguinte ('Gen-X is a desktop workspace for making')."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 5cb954dbefb3ca91be2eb415f14444e381c23a0f): o número consta literalmente — 'All 63 PETSCII graphic front legends, arranged by key in the preview'; confirma 'A font recreated from photographs of classic Commodore 64 keycaps', 'recreates printed key legends' e 'rather than the screen bitmap font', com 'Try it in your browser' e downloads TTF/OTF/Webfont. O trecho vazado do projeto seguinte não consta do README."
     },
     {
      "n": 18,
@@ -2447,9 +2398,8 @@
      "name": "mailcheap",
      "timestamp": "01:26",
      "github_url": "https://github.com/marclou/mailcheap",
-     "summary_pt": "Aplicativo auto-hospedado de newsletter que envia via Amazon SES por cerca de 10 centavos a cada mil e-mails — algo como US$ 4 por mês para 10 mil leitores com quatro edições. Você escreve num editor com prévia ao vivo, e o app checa a presença de link de descadastro e domínio verificado antes de qualquer envio. Os envios saem em lotes e o sistema se pausa se bounces ou reclamações subirem demais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Mailchimp' — conflito com a marca conhecida; valores (10 centavos por mil e-mails, ~US$ 4) são do autor, não verificados de forma independente."
+     "summary_pt": "Aplicativo auto-hospedado de newsletter que envia via Amazon SES por 10 a 16 centavos a cada mil e-mails — algo como US$ 4 a 6 por mês para 10 mil leitores com quatro edições. Você escreve num editor com prévia ao vivo, e o app checa a presença de link de descadastro e domínio verificado antes de qualquer envio. Os envios saem em lotes e o sistema se pausa se bounces ou reclamações subirem demais.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 107280a8ee8ef20bfc4a7d44fa472a400e52d6a4): o nome é 'MailCheap' ('MailCheap is a newsletter app'), mas os valores do verbete eram só o piso da faixa do README: 'Free, plus what your provider charges per email: $0.10 to $0.16 per 1,000 on Amazon SES' e '10,000 readers and 4 issues a month is 40,000 emails, about $4 to $6 on Amazon SES' — corrigido para 10–16 centavos por mil e US$ 4–6; confirma 'Self-host it with your own Amazon SES', a revisão com 'unsubscribe link' e 'a send pauses past 2.5% hard bounces, 0.08% complaints'."
     },
     {
      "n": 5,
@@ -2470,9 +2420,8 @@
      "name": "esp32-iphone-agent",
      "timestamp": "02:42",
      "github_url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-     "summary_pt": "Deixa um modelo de IA usar um iPhone de verdade com uma placa ESP32-S3 barata como suas mãos: o telefone espelha a tela para o computador via AirPlay, para o modelo enxergar, e a placa se conecta como mouse e teclado USB comuns — com o Assistive Touch ligado, cada clique vira um toque. Um modelo planejador escreve os passos e um modelo ator executa cada ação a partir da captura de tela mais recente.",
-     "verify": true,
-     "verify_note": "Preço da placa (US$ 7) informado pelo autor, não verificado de forma independente."
+     "summary_pt": "Deixa um modelo de IA usar um iPhone de verdade com uma placa ESP32-S3 barata como suas mãos: o telefone espelha a tela para a placa via AirPlay, para o modelo enxergar, e a placa se conecta como mouse e teclado USB comuns — com o Assistive Touch ligado, cada clique vira um toque. Um modelo planejador escreve os passos e um modelo ator executa cada ação a partir da captura de tela mais recente, tudo no próprio telefone, sem computador.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 6d708decf457b4fb556d6b2bfdeff18181430239): o preço consta literalmente — 'A $7 ESP32-S3 board is its eyes (AirPlay) and hands (USB or Bluetooth HID)' e 'standard Seeed Studio XIAO ESP32S3 with external antenna (~$7, not Sense)'; mas o verbete dizia que a tela espelha para o computador, e o README diz o contrário: 'the $7 ESP32-S3 board replaces the computer' e 'the iPhone runs tasks completely on its own', com 'AssistiveTouch turns pointer clicks and drags into taps and swipes' e 'runs planner + actor models' no app — corrigido o destino do espelhamento."
     },
     {
      "n": 8,
@@ -2480,8 +2429,7 @@
      "timestamp": "03:09",
      "github_url": "https://github.com/shaongitbd/doory",
      "summary_pt": "Editor de design em estilo canvas que você roda no seu próprio servidor, podendo começar sem conta, com designs de convidado salvos no navegador. Traz camadas, máscaras, texto curvo, 27 animações de entrada e saída e remoção de fundo que roda no próprio navegador, além de exportação de animação e vídeo. Equipes podem editar juntas em tempo real.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Dory'; 27 animações é número do autor."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA aa15f2ecc0dda3a5cf7f14310346e20b4b7d7a59): o número consta literalmente — '27 enter and exit animations, 12 emphasis animations, 16 page transitions'; confirma o nome 'Doory', 'you don't need an account to start', 'Guests design straight away and their work is saved in the browser', 'curved text', 'masks', 'background removal that runs in the browser' e 'real-time co-editing'."
     },
     {
      "n": 9,
@@ -2573,9 +2521,8 @@
      "name": "motionmaxxing",
      "timestamp": "08:17",
      "github_url": "https://github.com/tejashmakwana/motionmaxxing",
-     "summary_pt": "Skill de agente para o Claude Code que faz vídeos de motion gerados por IA parecerem feitos por um motion designer: constrói cada filme em HTML puro com GSAP e 3.js e renderiza localmente. A skill segue 10 passos, da captura da marca a partir de uma URL até o som, e checagens roteirizadas pegam quadros mortos e cartões finais longos demais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Motion maxing'; 10 passos é número do autor."
+     "summary_pt": "Skill de agente para o Claude Code que faz vídeos de motion gerados por IA parecerem feitos por um motion designer: constrói cada filme em HTML puro com GSAP e Three.js e renderiza localmente. A skill segue 10 passos, da captura da marca a partir de uma URL até o som, e checagens roteirizadas pegam quadros mortos e cartões finais longos demais.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 69dbe52f294a0a760778f4287c3b25502cdfacae): os 10 passos constam literalmente — 'Ten steps, the same order every time' e 'the 10-step process' —, mas o verbete grafava '3.js' e o README diz 'Three.js is vendored' e 'hero3d. A Three.js hero object'; corrigida a grafia para Three.js. Confirma 'motionmaxxing is an agent skill', 'Everything renders locally from plain HTML', 'captures the brand' a partir de um site, 'more than 3 flat frames in a row fails' e 'end card short'."
     },
     {
      "n": 21,
@@ -2598,9 +2545,8 @@
      "name": "ps2-web-recomp",
      "timestamp": "09:35",
      "github_url": "https://github.com/snuri00/ps2-web-recomp",
-     "summary_pt": "Traduz código de jogos de PS2 para C++ e compila para WebAssembly com gráficos WebGPU: os mantenedores relatam Gran Turismo 4 rodando a 50 quadros por segundo no Chrome com gráficos integrados, no dobro da resolução original. Memory cards do navegador guardam seus saves. A ressalva é que só dois jogos foram adaptados até agora — você fornece sua própria imagem de disco e as builds geradas ficam na sua máquina.",
-     "verify": true,
-     "verify_note": "50 fps em Gran Turismo 4 e 'apenas dois jogos' são afirmações dos mantenedores/autor, não verificadas de forma independente."
+     "summary_pt": "Traduz código de jogos de PS2 para C++ e compila para WebAssembly com gráficos WebGPU: os mantenedores relatam Gran Turismo 4 rodando a 50 quadros por segundo no Chrome com gráficos integrados, no dobro da resolução original. Memory cards do navegador guardam seus saves. Dois jogos são nomeados no README, Gran Turismo 4 e God of War II, e há scripts para adaptar outros — você fornece sua própria imagem de disco e as builds geradas ficam na sua máquina.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 1d413147fad9f06409933ab85bcec3316342da2b): os 50 fps constam literalmente (números dos mantenedores, não reproduzidos aqui): 'A race runs at full speed, 50 frames per second for this PAL release, in Chrome on a laptop's integrated GPU at twice the PS2's resolution'; mas o 'só dois jogos' não consta como exclusividade — o README nomeia 'The first title brought up this way is Gran Turismo 4' e 'God of War II followed through the same scripts', e oferece 'Port a game of your own' —, por isso o verbete passou a dizer dois jogos nomeados. Confirma 'translated ahead of time into C++ and compiled to WebAssembly', 'draws with WebGPU', 'saves to a memory card kept in the browser' e 'You bring a disc image of a game you own'."
     },
     {
      "n": 24,
@@ -2646,9 +2592,8 @@
      "name": "gbos-vm",
      "timestamp": "12:06",
      "github_url": "https://github.com/skylartaylor/gbos-vm",
-     "summary_pt": "Roda o sistema Android feito para o Google Book num ambiente virtual com aceleração de GPU em Macs Apple Silicon: o script de instalação baixa a imagem de recuperação do próprio Google, confere contra um hash fixado e troca partes de hardware virtual vindas do projeto Cuttlefish do Google. Tudo inicializa sob QEMU com Vulkan traduzido para Metal, empacotado como um app Mac comum.",
-     "verify": true,
-     "verify_note": "'Vulcan' é Vulkan (ASR); afirmações sobre o sistema ('Google Book OS', 'Dell Google Book') não verificadas de forma independente."
+     "summary_pt": "Roda o sistema Android feito para o Googlebook num ambiente virtual com aceleração de GPU em Macs Apple Silicon: o script de instalação baixa a imagem de recuperação do próprio Google, confere contra um hash fixado e troca partes de hardware virtual vindas do projeto Cuttlefish do Google. Tudo inicializa sob QEMU com Vulkan traduzido para Metal, empacotado como um app Mac comum.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA d50f307397e190ff3548ca1466fe23cd63bf8c6c): é Vulkan, e a grafia do README é 'Googlebook', não 'Google Book': 'Runs a real Googlebook OS image in a VM on an Apple Silicon Mac', 'downloads Google's own recovery image for the Dell Googlebook (ARM64, Android 17)' e 'boots it under QEMU with Vulkan passed through to Metal' — corrigida a grafia no verbete. Confirma 'checks it against a pinned SHA-256', 'virtual-device replacements from Google's own Cuttlefish project' e 'GPU-accelerated'."
     },
     {
      "n": 30,
@@ -2662,9 +2607,8 @@
      "name": "w1700k-sdr",
      "timestamp": "13:00",
      "github_url": "https://github.com/h0m3us3r/w1700k-sdr",
-     "summary_pt": "Transforma um roteador Wi-Fi 7 Gemtek U1700K num receptor de rádio definido por software de banda larga: substitui o firmware do rádio pelo código do projeto, decodificado registro a registro. O rádio captura amostras brutas a até 320 milhões por segundo nas bandas de 2.4, 5 e 6 GHz, que fluem por Ethernet de 10 gigabits para uma máquina Linux, mostrando espectro e waterfall ao vivo no navegador.",
-     "verify": true,
-     "verify_note": "Números (320 milhões de amostras/s, bandas 2.4/5/6 GHz, Ethernet 10 Gb) são do autor, não verificados de forma independente."
+     "summary_pt": "Transforma um roteador Wi-Fi 7 Gemtek W1700K num receptor de rádio definido por software de banda larga: substitui o firmware do rádio pelo código do projeto, decodificado registro a registro. O rádio captura amostras brutas a até 320 milhões por segundo nas bandas de 2.4, 5 e 6 GHz, que fluem por Ethernet de 10 gigabits para uma máquina Linux, mostrando espectro e waterfall ao vivo no navegador.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 64f7789a1c879f0be793dd4c2b5a0f644104812c): os números constam literalmente — 'captures raw 14-bit IQ at up to 320 Msps', 'Bands | 2.4 GHz (MT7976), 5 GHz and 6 GHz' e 'streams it over 10 GbE' —, mas o modelo do verbete estava errado: não é U1700K, e sim 'Turns a Gemtek W1700K Wi-Fi 7 router into a wideband software-defined receiver'; corrigido o modelo. Confirma 'The MT7996 runs only our own firmware', a inicialização 'decoded register by register' e 'live spectrum and waterfall in the browser'."
     },
     {
      "n": 32,
@@ -2831,9 +2775,8 @@
      "name": "trim-1",
      "timestamp": "06:31",
      "github_url": "https://github.com/caveman-ai/trim-1",
-     "summary_pt": "Modelo minúsculo que decide quais linhas de um contexto um agente de IA realmente precisa para a pergunta atual: escrito em Go puro, roda sobre 712 árvores de gradient boosting num arquivo de cerca de um megabyte — não uma rede neural. Dê um log, arquivo ou resultado de ferramenta com uma consulta e ele mantém as linhas úteis na ordem original, marcando onde algo foi cortado.",
-     "verify": true,
-     "verify_note": "Números (712 árvores, ~1 MB) são do autor, não verificados de forma independente."
+     "summary_pt": "Modelo minúsculo que decide quais linhas de um contexto um agente de IA realmente precisa para a pergunta atual: o repositório agora traz o trim-2, sucessor do trim-1, escrito em Go puro e rodando sobre árvores de gradient boosting em dois estágios — 701 árvores no primeiro e 641 no segundo — num arquivo de 3,57 MB, não uma rede neural. Dê um log, arquivo ou resultado de ferramenta com uma consulta e ele mantém as linhas úteis na ordem original, marcando onde algo foi cortado.",
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA b768a6b2c66d44960abfd2295803c7fcd0abf785): o repositório agora traz o trim-2 no lugar do trim-1 — 'trim-2 replaces trim-1 in this repository' — e os números divergem dos 712 árvores/~1 MB do verbete: '3.57 MB', com '701 stage-1 trees' mais '641 DAgger stage-2 trees' de gradient boosting, 'Not a neural network' e 'Pure Go, standard library only'; summary corrigido com os números e o método do autor."
     },
     {
      "n": 17,
@@ -2944,8 +2887,7 @@
      "timestamp": "12:33",
      "github_url": "https://github.com/cranebeaker/coop-anything",
      "summary_pt": "Dá a agentes de código de IA um manual para adicionar multiplayer cooperativo a jogos single-player de PC: um servidor MCP descobre o motor do jogo a partir da pasta de instalação e consulta um diretório com mais de 230 mods co-op. Daí o agente termina um mod existente ou faz engenharia reversa do jogo e constrói o co-op do zero. Bots testam cada build com clientes reais do jogo por um relay Steam, para os amigos entrarem sem abrir portas.",
-     "verify": true,
-     "verify_note": "Número (mais de 230 mods co-op) é do autor, não verificado de forma independente."
+     "note": "Verificado em 2026-12-13 no README do repositório (SHA 725b6e06e2f8d4af4afe198a1e84da2903b36e17): o diretório de mods consta literalmente — 'directory of 230+ co-op mods and gaps' — e o servidor MCP 'lets any agent search the co-op directory, detect a game's engine'; número do autor confirmado no README."
     },
     {
      "n": 31,
