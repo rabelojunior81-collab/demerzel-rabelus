@@ -17,8 +17,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/t4t5/owly",
      "summary_pt": "O owly permite que um iPhone envie e receba arquivos por AirDrop diretamente de um computador Linux, usando hardware Wi-Fi compatível que não seja da Apple. Dá para enviar e receber pelo terminal ou combiná-lo com uma interface desktop. Como ele implementa o protocolo sem fio direto da Apple, a compatibilidade depende da placa Wi-Fi e do driver exatos: algumas placas mantêm o Wi-Fi conectado durante a transferência, outras desconectam temporariamente até o owly liberar o rádio.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ollie' e interface companheira ouvida como 'Amdrop' na transcrição automática; nome da interface não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Ollie' e interface companheira ouvida como 'Amdrop' na transcrição automática; nome da interface não confirmado."
     },
     {
      "n": 2,
@@ -26,8 +25,7 @@
      "timestamp": "00:38",
      "github_url": "https://github.com/ai-job-search-dev/ai-job-search",
      "summary_pt": "O ai-job-search transforma o Claude Code num assistente de candidatura a empregos que roda na própria máquina do usuário. Monta-se um perfil uma vez, a partir do currículo e de documentos, e então, diante de um anúncio de vaga, ele confere a compatibilidade, redige currículo e carta sob medida e faz um segundo agente revisá-los antes de compilar os PDFs. Ele também confere o currículo do jeito que um sistema de triagem de candidatos o leria.",
-     "verify": true,
-     "verify_note": "'Claude Code' ouvido como 'Claude code' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Claude Code' ouvido como 'Claude code' na transcrição automática."
     },
     {
      "n": 3,
@@ -72,8 +70,7 @@
      "timestamp": "03:10",
      "github_url": "https://github.com/wesbos/3d-model-anything",
      "summary_pt": "O 3d-model-anything escaneia um cômodo com o iPhone e o transforma numa cena editável em Three.js, com um agente de IA fazendo boa parte da modelagem. O aplicativo do iPhone captura a geometria por lidar e fotos. Depois, uma skill guia o agente por medir o espaço, construir o modelo e compará-lo com as fotos originais a partir de ângulos de câmera correspondentes.",
-     "verify": true,
-     "verify_note": "Nome do autor ouvido como 'West Boss' e 'Three.js' como '3JS' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome do autor ouvido como 'West Boss' e 'Three.js' como '3JS' na transcrição automática."
     },
     {
      "n": 9,
@@ -98,8 +95,7 @@
      "timestamp": "04:29",
      "github_url": "https://github.com/spovalova/openterminal",
      "summary_pt": "O openterminal é uma ferramenta de pesquisa para traders que monta a própria interface a partir de uma pergunta em linguagem comum. Ao perguntar algo, um agente monta um espaço de trabalho com gráficos, tabelas e cadeias de opções, e responde apontando para os widgets que criou. Roda como um único processo na própria máquina, com o navegador como interface, e o servidor confere se os números da resposta batem com os dados na tela.",
-     "verify": true,
-     "verify_note": "Trecho deturpado na transcrição automática ('pointing at the widget the widgets it made')."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho deturpado na transcrição automática ('pointing at the widget the widgets it made')."
     },
     {
      "n": 12,
@@ -107,8 +103,7 @@
      "timestamp": "04:55",
      "github_url": "https://github.com/xevrion/hatchzip",
      "summary_pt": "O hatchzip é uma ferramenta em Rust que extrai arquivos compactados enormes no próprio lugar, recuperando espaço em disco pelo caminho. Normalmente é preciso espaço para o arquivo e para tudo o que há dentro dele; o hatchzip extrai a partir do fim do arquivo e vai aparando o arquivo após cada lote, de modo que só é preciso cerca do tamanho da saída. Ele confere se há espaço suficiente antes de tocar em qualquer coisa, verifica os arquivos com CRC-32 e pode retomar se for interrompido.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Hatch Zip' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Hatch Zip' na transcrição automática."
     },
     {
      "n": 13,
@@ -116,8 +111,7 @@
      "timestamp": "05:23",
      "github_url": "https://github.com/stencil-hq/dquickts",
      "summary_pt": "O dquickts é um fork do motor JavaScript QuickJS, de Fabrice Bellard, que acrescenta execução durável. Ele pode pausar o JavaScript em execução num ponto seguro, mesmo no meio de um laço, e salvar toda a memória como uma fotografia do estado. Depois, outro processo pode carregar essa fotografia e continuar exatamente de onde o código parou, e fotografias seguintes guardam só o que mudou, podendo ser minúsculas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'De Quick Test' e 'QuickJS' como 'Quick JS' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'De Quick Test' e 'QuickJS' como 'Quick JS' na transcrição automática."
     },
     {
      "n": 14,
@@ -132,8 +126,7 @@
      "timestamp": "06:14",
      "github_url": "https://github.com/dsmurrell/onkey",
      "summary_pt": "O onkey é um treinador de canto gratuito para macOS que dá retorno de afinação enquanto a pessoa canta junto com músicas no Spotify, Apple Music ou YouTube. É feito com Tauri e Rust, e roda seus modelos no próprio Mac. Na primeira vez que uma música toca, ele extrai o vocal principal, acompanha a afinação do cantor e a transforma em barras de notas, uma por sílaba; nas execuções seguintes, segue a música e pontua a voz ao vivo, linha a linha.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'On Key' e 'Tauri' como 'Tory' na transcrição automática; o trecho final vaza para o projeto seguinte (Sumi.css)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'On Key' e 'Tauri' como 'Tory' na transcrição automática; o trecho final vaza para o projeto seguinte (Sumi.css)."
     },
     {
      "n": 16,
@@ -141,8 +134,7 @@
      "timestamp": "06:41",
      "github_url": "https://github.com/vladocar/sumi.css",
      "summary_pt": "O Sumi.css estiliza HTML puro, de modo que formulários, tabelas e navegação fiquem consistentes antes de qualquer classe ser acrescentada. Ligando uma única folha de estilos, ele segue a preferência de tema claro ou escuro do visitante, com classes opcionais para grades e layout. Cores, espaçamentos e fontes vêm de variáveis CSS, e os estilos de elementos-base têm especificidade zero, para o CSS do próprio usuário sobrescrever sem briga, sem etapa de build nem JavaScript.",
-     "verify": true,
-     "verify_note": "Início truncado no trecho do projeto anterior (onkey); resumido a partir da parte pertencente ao Sumi.css."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Início truncado no trecho do projeto anterior (onkey); resumido a partir da parte pertencente ao Sumi.css."
     },
     {
      "n": 17,
@@ -150,8 +142,7 @@
      "timestamp": "07:07",
      "github_url": "https://github.com/browser-use/rl-env-use",
      "summary_pt": "O rl-env-use, da equipe do browser-use, constrói um ambiente de aprendizado por reforço a partir de uma descrição de uma linha. Seus agentes mineram material-fonte real da web, como protocolos de ensaios clínicos ou relatórios financeiros, junto com os desfechos publicados depois. Código calcula as respostas corretas, e qualquer tarefa que um modelo de fronteira já resolva é reescrita para ficar mais difícil; depois ele ajusta o prompt de um modelo contra uma divisão de treino e teste.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'RL E N Views' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'RL E N Views' na transcrição automática."
     },
     {
      "n": 18,
@@ -166,8 +157,7 @@
      "timestamp": "08:02",
      "github_url": "https://github.com/tek-sys-hub/rubix-lang",
      "summary_pt": "O Rubix-lang é uma linguagem de programação de sistemas experimental cujo compilador inteiro é escrito à mão em assembly x86-64. Ele transforma arquivos-fonte .ix em programas autônomos para Linux e Windows, sem libc, sem LLVM e sem cadeia de ferramentas externa. Tem estruturas, vetores, matemática de ponto flutuante, importações de vários arquivos e mensagens de erro no estilo Rust, com trechos do código-fonte; no Windows, ele até encontra em tempo de execução as funções do sistema de que precisa.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Rubex' e 'libc' como 'lib C' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Rubex' e 'libc' como 'lib C' na transcrição automática."
     },
     {
      "n": 20,
@@ -175,8 +165,7 @@
      "timestamp": "08:28",
      "github_url": "https://github.com/lovisdotio/motion2code",
      "summary_pt": "O motion2code guia um agente de codificação na reconstrução de um vídeo de motion design como código editável em SVG e GSAP. Ele extrai primeiro quadros e cores, depois coloca a animação numa única linha do tempo, em que dá para buscar qualquer momento. Ferramentas de comparação mostram a fonte ao lado da renderização e sinalizam quadros divergentes ou um salto na emenda do laço, e o resultado continua editável: mudar uma cor ou um tempo é mudar código.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Motion Toad' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Motion Toad' na transcrição automática."
     },
     {
      "n": 21,
@@ -191,8 +180,7 @@
      "timestamp": "09:20",
      "github_url": "https://github.com/ely-open-source/elyterminal",
      "summary_pt": "O ELYTerminal é apresentado como um terminal de código aberto para macOS, Windows e Linux, escrito em Rust, com o motor de terminal do Alacritty por baixo. As sessões ficam à esquerda, o terminal no meio e os painéis de Git e arquivos à direita. A integração com o shell informa em que pasta cada prompt está e como cada comando se saiu, para os painéis laterais acompanharem.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'iTerm 2' — divergente do nome do repositório — e framework ouvido como 'GPU I' (provável GPUI) na transcrição automática; interpretações incertas."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'iTerm 2' — divergente do nome do repositório — e framework ouvido como 'GPU I' (provável GPUI) na transcrição automática; interpretações incertas."
     },
     {
      "n": 23,
@@ -215,8 +203,7 @@
      "timestamp": "10:34",
      "github_url": "https://github.com/abdullahalhariri/penmentor",
      "summary_pt": "O penmentor é um tutor de matemática que funciona numa mesa digitalizadora com caneta. Escreve-se um problema à mão no Xournal++, aperta-se uma tecla e um modelo de IA corrige o trabalho direto na página, circulando erros e marcando as linhas certas como um professor faria. Em vez de entregar a resposta, ele dá dicas graduadas, de um empurrão gentil a um fantasma tênue do próximo passo, e pode até gerar uma animação no estilo 3Blue1Brown da ideia por trás do problema.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Pen Mentor' e '3Blue1Brown' como '3 Blue 1 Brown' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Pen Mentor' e '3Blue1Brown' como '3 Blue 1 Brown' na transcrição automática."
     },
     {
      "n": 26,
@@ -224,8 +211,7 @@
      "timestamp": "11:02",
      "github_url": "https://github.com/recursive-oss/rec",
      "summary_pt": "O rec é um motor de inferência local da Recursive para rodar seus modelos de linguagem Flint num Mac com Apple Silicon. Um comando lança o modelo dentro de um ambiente de codificação, baixando tudo na primeira execução. Ele também pode servir uma API compatível com a da OpenAI em localhost, para outras ferramentas apontarem para o modelo local com uma chave local de autenticação, e o servidor continua rodando após o fechamento do terminal, até ser parado.",
-     "verify": true,
-     "verify_note": "Nomes dos ambientes de codificação ouvidos como 'pie' e 'open code' na transcrição automática; não confirmados."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nomes dos ambientes de codificação ouvidos como 'pie' e 'open code' na transcrição automática; não confirmados."
     },
     {
      "n": 27,
@@ -255,8 +241,7 @@
      "timestamp": "12:47",
      "github_url": "https://github.com/uclanlp/openvlharness",
      "summary_pt": "O OpenVLHarness dá a modelos de visão e linguagem ferramentas para inspecionar imagens sem retreinar seus pesos. Um modelo pode localizar objetos, ler texto, estimar profundidade ou buscar correspondências visuais, e depois usar Python para calcular sobre os resultados. Imagens, máscaras e medições permanecem endereçáveis ao longo de cada pergunta, e o rastro das ferramentas fica disponível para inspeção.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Open VL harness' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Open VL harness' na transcrição automática."
     },
     {
      "n": 31,
@@ -264,8 +249,7 @@
      "timestamp": "13:10",
      "github_url": "https://github.com/appariciojunior/video-editor-skills",
      "summary_pt": "O video-editor-skills é um conjunto de skills do Claude Code que transforma o Claude num editor de vídeo de primeira passagem dentro do DaVinci Resolve. Ele corta o material a partir da transcrição, aparando refilmagens e silêncios, depois encaixa imagens de apoio, música, legendas e motion graphics, e prepara a exportação para o YouTube. As decisões criativas continuam com a pessoa; ele lê os silêncios para ritmar a fala, escolhe imagens de apoio e equilibra o volume.",
-     "verify": true,
-     "verify_note": "Trecho deturpado na transcrição automática ('reads the silences to pace of log'); interpretação aplicada com cautela."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho deturpado na transcrição automática ('reads the silences to pace of log'); interpretação aplicada com cautela."
     },
     {
      "n": 32,
@@ -288,8 +272,7 @@
      "timestamp": "14:25",
      "github_url": "https://github.com/hi3d-official/hi3dv1.0",
      "summary_pt": "O Hi3Dv1.0 pega uma malha 3D grosseira e uma imagem de referência do mesmo objeto e refina a geometria em passagens progressivamente mais finas. Alimentando-o com um modelo grosseiro e uma foto, ele exporta uma malha refinada por Python ou pela linha de comando. Ele produz só geometria, de modo que as texturas precisam de outra etapa; superfícies ocultas são inferidas, e rodá-lo exige Linux com uma GPU NVIDIA compatível.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'I3D' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'I3D' na transcrição automática."
     },
     {
      "n": 35,
@@ -317,8 +300,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/egoist/kero",
      "summary_pt": "O Kero dá aos agentes de codificação um terminal que lembra onde cada sessão parou. Claude Code, Codex e o servidor de desenvolvimento ganham sessões próprias, agrupadas por projeto, e a barra lateral mostra quais precisam de atenção. Fechar a janela não encerra o trabalho, e sessões de uma máquina remota podem entrar na mesma vista — útil quando não é o laptop que faz o trabalho pesado.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Caro' e 'Claude Code' como 'Cloud code' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Caro' e 'Claude Code' como 'Cloud code' na transcrição automática."
     },
     {
      "n": 2,
@@ -356,8 +338,7 @@
      "timestamp": "02:26",
      "github_url": "https://github.com/aschmelyun/print-my-profile-pic",
      "summary_pt": "O print-my-profile-pic é um projeto de hardware divertido: ao dar uma estrela no repositório, a foto de perfil do GitHub de quem estrelou é impressa numa impressora de recibos. A estrela dispara um webhook por um túnel Cloudflare até um pequeno script PHP num Raspberry Pi. O script pega avatar e nome, monta uma moldurinha e imprime o recibo numa impressora térmica, depois fixado numa parede chamada de 'Hall of Frame'.",
-     "verify": true,
-     "verify_note": "Nome do autor ouvido de forma deturpada ('Andrew Schmellian') na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome do autor ouvido de forma deturpada ('Andrew Schmellian') na transcrição automática."
     },
     {
      "n": 7,
@@ -365,8 +346,7 @@
      "timestamp": "02:53",
      "github_url": "https://github.com/t8y2/motty",
      "summary_pt": "O motty reúne as ferramentas de servidor remoto num único aplicativo desktop nativo, sem precisar pular entre clientes separados. Ele combina terminais SSH, transferências SFTP, redirecionamento de portas e sessões VNC ou RDP na mesma janela. Traz ainda um assistente de IA e suporte a MCP, e é feito em Go sem embutir uma webview.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Mody' e framework de interface ouvido como 'Viva UI' na transcrição automática; termo do framework não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Mody' e framework de interface ouvido como 'Viva UI' na transcrição automática; termo do framework não confirmado."
     },
     {
      "n": 8,
@@ -389,8 +369,7 @@
      "timestamp": "04:04",
      "github_url": "https://github.com/copilotkit/openduet",
      "summary_pt": "O OpenDuet é o agente proativo de código aberto da CopilotKit, que adianta trabalho antes de ser pedido. Ele começa o dia com um resumo curto do que mudou e do que precisa de decisão, e separa e-mails e calendário entre o que exige atenção agora e o que pode esperar. Ao receber uma tarefa, continua trabalhando num computador próprio, com navegador de verdade e arquivos próprios.",
-     "verify": true,
-     "verify_note": "Plataforma de base ouvida como 'open bot platform' na transcrição automática; nome não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Plataforma de base ouvida como 'open bot platform' na transcrição automática; nome não confirmado."
     },
     {
      "n": 11,
@@ -398,8 +377,7 @@
      "timestamp": "04:30",
      "github_url": "https://github.com/kargulstudio/calender-app-design",
      "summary_pt": "O calender-app-design é um protótipo de calendário para estudar uma interface funcionando, em vez de mais um mock-up estático de painel. Dá para arrastar eventos, redimensioná-los e alternar entre as vistas de dia, semana e mês. A página de folgas conta os dias úteis e mostra a prévia do saldo restante, e tudo roda no navegador com Next.js, guardando os dados no armazenamento local, sem back-end.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Cargos calendar prototype' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Cargos calendar prototype' na transcrição automática."
     },
     {
      "n": 12,
@@ -407,8 +385,7 @@
      "timestamp": "04:56",
      "github_url": "https://github.com/interplains/zero-breach-toolkit",
      "summary_pt": "O Zero-Breach-Toolkit é uma ferramenta gratuita em Python que procura, no computador, no celular Android ou num backup de iPhone, rastros de spywares mercenários conhecidos, como Pegasus, Predator e Graphite. Ele só lê, nunca altera nada, e não faz requisições de rede durante a varredura. O que encontra é comparado com indicadores publicados por pesquisadores de segurança.",
-     "verify": true,
-     "verify_note": "O trecho final vaza para o projeto seguinte (bygga); resumido só a parte do Zero-Breach-Toolkit."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho final vaza para o projeto seguinte (bygga); resumido só a parte do Zero-Breach-Toolkit."
     },
     {
      "n": 13,
@@ -424,8 +401,7 @@
      "timestamp": "05:45",
      "github_url": "https://github.com/yjid/kensaku",
      "summary_pt": "O kensaku é um aplicativo desktop de busca local para arquivos, documentos, código e imagens. Ele lê cada arquivo uma vez e monta um índice por palavras-chave e outro semântico, permitindo buscar por termos exatos ou por significado. Extrai texto de PDFs, arquivos de escritório e código, e até lê texto em capturas de tela com OCR, ordenando os resultados por relevância, similaridade, recência e localização.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Kinsaku' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Kinsaku' na transcrição automática."
     },
     {
      "n": 15,
@@ -440,8 +416,7 @@
      "timestamp": "06:34",
      "github_url": "https://github.com/anomalyco/hokum",
      "summary_pt": "O hokum dá ao desktop Wayland uma central de controle para notificações, som e Bluetooth. Os cartões de notificação deslizam e se rearranjam, e um painel de bandeja deixa volume, dispositivos conectados e o modo não perturbe à mão. Dá para parear dispositivos Bluetooth pelo aplicativo e controlar as notificações pelo teclado; é escrito em Rust e funciona com compositores como Hyprland e Sway.",
-     "verify": true,
-     "verify_note": "Nomes de compositores deturpados na transcrição automática ('Hyperland', 'Neery'); o terceiro compositor citado não foi confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nomes de compositores deturpados na transcrição automática ('Hyperland', 'Neery'); o terceiro compositor citado não foi confirmado."
     },
     {
      "n": 17,
@@ -456,8 +431,7 @@
      "timestamp": "07:26",
      "github_url": "https://github.com/hugues31/duckpad",
      "summary_pt": "O duckpad é um espaço de trabalho SQL de código aberto para montar pipelines visuais de dados com DuckDB, instalado como pacote Python. Dá para conectar fontes, junções e peças reutilizáveis num pipeline, ou escrever SQL direto no editor. Clicar numa célula do resultado rastreia de volta aos valores exatos de origem, e os projetos são salvos de forma versionável, permitindo ramificar, comparar mudanças e revisar merges como código.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'DuckDB' e 'salvar no Git' ouvido como 'save to get' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'DuckDB' e 'salvar no Git' ouvido como 'save to get' na transcrição automática."
     },
     {
      "n": 19,
@@ -480,8 +454,7 @@
      "timestamp": "08:44",
      "github_url": "https://github.com/0xs4n4tg/kinetograph",
      "summary_pt": "O kinetograph é um motor de vídeo programático feito para agentes de IA. Os vídeos são escritos em TypeScript com a API do Remotion, usando CSS, SVG, canvas e até shaders WebGL. Em vez de dirigir um Chrome oculto, ele usa um compositor em Rust na GPU, com Skia e FFmpeg, sem navegador em nenhuma parte do pipeline; projetos Remotion existentes renderizam como estão, e ele traz um servidor MCP para um agente comandá-lo.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Kinetic Graph' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Kinetic Graph' na transcrição automática."
     },
     {
      "n": 22,
@@ -519,8 +492,7 @@
      "timestamp": "10:52",
      "github_url": "https://github.com/nebelung-cloud/glyph-rice",
      "summary_pt": "O glyph-rice traz o visual do Nothing OS para um desktop Hyprland, com fundos pretos, texto branco pontilhado e um toque de vermelho. É construído com Quickshell e inclui lançador, ajustes rápidos, capturas de tela e tela de bloqueio. As bordas da tela até acendem para coisas como mudanças de volume e notificações, e há bastante material para quem gosta de mexer no desktop Linux desmontar e estudar.",
-     "verify": true,
-     "verify_note": "Nomes deturpados na transcrição automática ('Glyph', 'Hyperland', 'Quick Shell'); interpretações aplicadas com cautela."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nomes deturpados na transcrição automática ('Glyph', 'Hyperland', 'Quick Shell'); interpretações aplicadas com cautela."
     },
     {
      "n": 27,
@@ -528,8 +500,7 @@
      "timestamp": "11:17",
      "github_url": "https://github.com/openbmb/minicpm-ocr",
      "summary_pt": "O MiniCPM-OCR transforma PDFs e imagens de documentos em texto, tabelas e fórmulas utilizáveis, mesmo quando as páginas são fotografadas ou curvadas. A parte interessante é o modelo companheiro, que pontua regiões individuais do resultado para ajudar a encontrar o que precisa de um olhar mais próximo. Os modelos podem rodar localmente e exportar os documentos analisados como Markdown ou JSON.",
-     "verify": true,
-     "verify_note": "Nome do modelo companheiro ouvido como 'Jev' na transcrição automática; não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome do modelo companheiro ouvido como 'Jev' na transcrição automática; não confirmado."
     },
     {
      "n": 28,
@@ -545,8 +516,7 @@
      "timestamp": "12:08",
      "github_url": "https://github.com/johncassil/dontallow",
      "summary_pt": "O dontallow é uma ferramenta minúscula para macOS que clica automaticamente em 'não permitir' naqueles avisos de encontrar dispositivos na rede local. Escrita em Swift, sem dependências, ela roda quieta em segundo plano e não usa CPU até um aviso aparecer. Quando um surge, ela confere se o diálogo é mesmo um pedido de rede local e se o aplicativo não está na lista de permitidos, e então nega.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Don't tell oh' e 'macOS' como 'Mac OS' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Don't tell oh' e 'macOS' como 'Mac OS' na transcrição automática."
     },
     {
      "n": 30,
@@ -554,8 +524,7 @@
      "timestamp": "12:31",
      "github_url": "https://github.com/lovisdotio/video-to-game",
      "summary_pt": "O video-to-game é uma skill para agentes de codificação como Claude Code e Codex que transforma um vídeo de gameplay num jogo de navegador jogável, feito com Three.js. O agente estuda o clipe quadro a quadro, extraindo o visual, a paleta e os cortes. Depois escreve uma especificação do jogo, gera cada recurso — de imagens a modelos 3D e som — e monta o jogo inteiro num único arquivo HTML.",
-     "verify": true,
-     "verify_note": "'Three.js' ouvido como '3.js' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Three.js' ouvido como '3.js' na transcrição automática."
     },
     {
      "n": 31,
@@ -563,8 +532,7 @@
      "timestamp": "12:55",
      "github_url": "https://github.com/jmanico/grim-prompter",
      "summary_pt": "O grim-prompter é um conjunto de prompts de modelagem de ameaças para agentes de codificação como Claude Code e Codex, do especialista em segurança Jim Manico. Ligando a skill ao agente, pede-se um modelo de ameaças rápido ou profundo. O agente lê o código sem alterar nada e trabalha com frameworks estabelecidos como STRIDE e MITRE ATT&CK; cada achado aponta o arquivo e a linha exatos, e cada correção proposta vem com um plano para conferir se ela realmente funciona.",
-     "verify": true,
-     "verify_note": "Nomes dos frameworks deturpados na transcrição automática ('stride', 'miter attack'); interpretações aplicadas com cautela."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nomes dos frameworks deturpados na transcrição automática ('stride', 'miter attack'); interpretações aplicadas com cautela."
     },
     {
      "n": 32,
@@ -629,8 +597,7 @@
      "timestamp": "01:02",
      "github_url": "https://github.com/thtbee/nectarlink",
      "summary_pt": "O nectarlink conecta o celular Android ao PC com Windows para a pessoa parar de pegar o telefone a cada notificação. Dá para responder mensagens, mover arquivos, compartilhar a área de transferência ou abrir aplicativos do celular em janelas próprias no computador. Os dispositivos se conectam direto pela rede ou por USB, sem conta, embora alguns recursos exijam a depuração sem fio configurada antes no celular.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Nectar Link' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Nectar Link' na transcrição automática."
     },
     {
      "n": 4,
@@ -653,8 +620,7 @@
      "timestamp": "02:24",
      "github_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
      "summary_pt": "O dsh-superagent-prototype é um protótipo de agente de codificação proativo para um único repositório do GitHub. Quando alguém da equipe pede um trabalho no GitHub — ou no Feishu, se conectado —, ele abre um item de trabalho e o trata em sua própria sessão e pasta de agente. Depois responde bem onde foi pedido, muitas vezes com um pull request; ele só age quando solicitado, ou quando uma regra da equipe permite.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'DSH Super Agent' e plataforma ouvida como 'Deep Sea Harness' na transcrição automática; nome da plataforma não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'DSH Super Agent' e plataforma ouvida como 'Deep Sea Harness' na transcrição automática; nome da plataforma não confirmado."
     },
     {
      "n": 7,
@@ -700,8 +666,7 @@
      "timestamp": "05:04",
      "github_url": "https://github.com/0xcodez/duodesk",
      "summary_pt": "O DuoDesk conecta computadores e dispositivos Android para que pareçam um único espaço de trabalho. Dá para mover o mouse entre um Mac e um PC com Windows, copiar texto entre dispositivos ou usar um tablet como segunda tela. Ele também pode trazer chamadas, mensagens e a câmera do celular para o computador; os dispositivos se conectam direto, sem conta na nuvem, e a pessoa escolhe quais recursos ligar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Duo Desk' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Duo Desk' na transcrição automática."
     },
     {
      "n": 13,
@@ -716,8 +681,7 @@
      "timestamp": "05:53",
      "github_url": "https://github.com/egoist/godraw",
      "summary_pt": "O godraw é um aplicativo nativo de quadro branco escrito em Go pelo Egoist, no estilo do tldraw e capaz de abrir e salvar os mesmos arquivos .tldr. Não há webview nem JavaScript: só uma interface nativa construída sobre o framework MyGo dele. Há formas, setas, molduras e marca-texto, com agrupamento, alinhamento e desfazer completo; os quadros podem ter várias páginas, salvam automaticamente e exportam para PNG ou SVG.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Godra' e 'tldraw' como 'TL Draw'/'TLDR' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Godra' e 'tldraw' como 'TL Draw'/'TLDR' na transcrição automática."
     },
     {
      "n": 15,
@@ -725,8 +689,7 @@
      "timestamp": "06:18",
      "github_url": "https://github.com/azlen/initialis",
      "summary_pt": "O initialis gera capitulares ornamentadas que parecem pertencer ao início de um manuscrito antigo. Arrastando para explorar os desenhos e escolhendo uma letra, a tela se enche de variações. Dá para marcar favoritos, pré-visualizar uma numa página impressa ou baixá-la como imagem ou animação; cada desenho é feito no navegador, e há uma biblioteca para acrescentar uma ao próprio site.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Initialist' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Initialist' na transcrição automática."
     },
     {
      "n": 16,
@@ -734,8 +697,7 @@
      "timestamp": "06:44",
      "github_url": "https://github.com/moh4696/open-3d-skills",
      "summary_pt": "O open-3d-skills dá ao agente de codificação um conjunto de roteiros para construir sites animados. Ele cobre de cenas em Three.js e filmes guiados pela rolagem a diagramas interativos que desmontam máquinas. O pacote também ajuda o agente a conferir layouts em navegadores de verdade e a gravar a página finalizada como vídeo; alguns efeitos precisam de um serviço externo de geração de imagem ou vídeo, mas as cenas 3D construídas em código, não.",
-     "verify": true,
-     "verify_note": "'Three.js' ouvido como '3.js' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Three.js' ouvido como '3.js' na transcrição automática."
     },
     {
      "n": 17,
@@ -757,8 +719,7 @@
      "timestamp": "07:56",
      "github_url": "https://github.com/ywedai/teachable-figures",
      "summary_pt": "O teachable-figures é uma skill de agente para Claude Code e Codex que constrói figuras interativas para ensino, em que os alunos aprendem fazendo, em vez de só olhando. Cada lição pede ao aluno que preveja o que vai acontecer, mude uma causa, observe o efeito e depois explique um caso totalmente novo. O agente começa anotando a ideia, o equívoco comum e o comportamento real, e depois escolhe um estilo, de SVG simples a 3D completo.",
-     "verify": true,
-     "verify_note": "Trecho deturpado na transcrição automática ('asks the learner to what will happen')."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho deturpado na transcrição automática ('asks the learner to what will happen')."
     },
     {
      "n": 20,
@@ -774,8 +735,7 @@
      "timestamp": "08:47",
      "github_url": "https://github.com/yalongwastaken/git-koi",
      "summary_pt": "O git-koi transforma a atividade no GitHub numa carpa koi em pixel art que nada pela página de perfil, feito em Rust. Toda noite, uma ação do GitHub desenha um GIF novo em laço para o README do perfil. As cores do peixe vêm das linguagens em que a pessoa programa, ele cresce conforme as contribuições se acumulam, as sequências de dias aparecem como marcas no corpo e a atividade de ontem decide o quão animado ele nada.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Git Koi' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Git Koi' na transcrição automática."
     },
     {
      "n": 22,
@@ -783,8 +743,7 @@
      "timestamp": "09:13",
      "github_url": "https://github.com/4yk5/ghostman",
      "summary_pt": "O Ghostman traz os testes de API para o terminal, com atalhos de teclado para enviar requisições e salvá-las em coleções. As respostas aparecem com JSON formatado, códigos de status e detalhes de tempo, enquanto as requisições salvas ficam em arquivos locais. Ele também tem um ouvinte de webhook embutido, para capturar uma chamada de retorno e inspecionar seus cabeçalhos e corpo sem sair do terminal.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Ghost Man' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Ghost Man' na transcrição automática."
     },
     {
      "n": 23,
@@ -792,8 +751,7 @@
      "timestamp": "09:38",
      "github_url": "https://github.com/ferluht/fm1-sampler",
      "summary_pt": "O fm1-sampler transforma um controlador musical pequeno num sampler e looper de oito trilhas, alimentado pelo celular Android. O controlador fornece as teclas, os botões giratórios e sua telinha, enquanto o celular faz todo o processamento de som com código de áudio escrito do zero. Dá para gravar pelo microfone, importar um arquivo ou escolher da biblioteca embutida, e depois tocar como notas melódicas, fatias cortadas ou texturas granulares.",
-     "verify": true,
-     "verify_note": "Nome do controlador ouvido como 'M Wave FM 1' na transcrição automática; nome exato não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome do controlador ouvido como 'M Wave FM 1' na transcrição automática; nome exato não confirmado."
     },
     {
      "n": 24,
@@ -801,8 +759,7 @@
      "timestamp": "10:05",
      "github_url": "https://github.com/millillion/lasm",
      "summary_pt": "O lasm compila programas em Lean 4 antecipadamente para WebAssembly, levando uma linguagem feita para provas matemáticas ao mundo JavaScript. Escreve-se o código em Lean, roda-se um comando de construção e obtém-se um arquivo WebAssembly mais um pequeno lançador JavaScript. O mesmo código pode rodar como servidor Node, função sem servidor na AWS Lambda ou em Cloudflare Workers, ou aplicativo no navegador.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Lasem' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Lasem' na transcrição automática."
     },
     {
      "n": 25,
@@ -810,8 +767,7 @@
      "timestamp": "10:29",
      "github_url": "https://github.com/apekshik/anyscene",
      "summary_pt": "O anyscene constrói cenas fotorrealistas do Blender a partir de um único parágrafo, com agentes de IA fazendo cada etapa. O agente começa gerando imagens de referência, depois transforma cada objeto num modelo 3D por dois serviços diferentes e fica com o que sair melhor. Ele programa o layout do cômodo, monta a iluminação e acrescenta desgaste e sujeira, para nada parecer limpo demais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Any scene' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Any scene' na transcrição automática."
     },
     {
      "n": 26,
@@ -835,8 +791,7 @@
      "timestamp": "11:47",
      "github_url": "https://github.com/koppar-ai/koppar-lte-modem",
      "summary_pt": "O koppar-lte-modem é uma placa de circuito de hardware aberto que dá ao computador sua própria linha telefônica por um único cabo USB-C. Ela é construída ao redor de um módulo LTE da Quectel, de modo que o computador ganha dados móveis, mensagens de texto e chamadas de voz de verdade. Um pequeno chip RP2040 na placa aparece como uma placa de som USB, para o áudio da chamada passar como um microfone e alto-falante comuns.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Copart LTE modem' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Copart LTE modem' na transcrição automática."
     },
     {
      "n": 29,
@@ -844,8 +799,7 @@
      "timestamp": "12:11",
      "github_url": "https://github.com/artemnovitckii/claude-animation-skills",
      "summary_pt": "O claude-animation-skills ajuda a criar vídeos animados curtos sem filmar nada. Cada skill faz um estilo diferente: um explicativo 'e se' em desenho 3D, um explicativo de boneco de palitos, arte de linha mínima em preto e branco, uma rota 3D num mapa, uma vista explodida de um objeto e um gráfico de linha animado. Por baixo, elas usam Three.js e GSAP, com um modelo de voz local lendo o roteiro e cronometrando a animação para combinar.",
-     "verify": true,
-     "verify_note": "'Three.js' ouvido como '3.js' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Three.js' ouvido como '3.js' na transcrição automática."
     },
     {
      "n": 30,
@@ -853,8 +807,7 @@
      "timestamp": "12:38",
      "github_url": "https://github.com/moonoops/droy",
      "summary_pt": "O Droy é um assistente de IA de código aberto que roda no celular Android, com interface em Kotlin. Dando-lhe uma tarefa, um agente planeja os passos, lê o que está na tela, toca, desliza e digita pelos aplicativos, e depois confere se funcionou. Ele devolve o celular à pessoa sempre que surge uma entrada em conta ou código de verificação, e pode ser parado a qualquer momento.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Droid' e plataforma ouvida como 'DeepSeek Harness' na transcrição automática; nome da plataforma não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Droid' e plataforma ouvida como 'DeepSeek Harness' na transcrição automática; nome da plataforma não confirmado."
     },
     {
      "n": 31,
@@ -894,8 +847,7 @@
      "timestamp": "14:52",
      "github_url": "https://github.com/balanov/skein",
      "summary_pt": "O skein é um plano de controle para rodar um enxame de agentes locais de IA com segurança, escrito em Go como um único binário estático, sem daemon nem banco de dados. Descrevem-se as tarefas em JSON, com quais dependem de quais, quantas podem rodar de uma vez e quanto tempo cada uma tem. Os comandos rodam direto, nunca por um shell oculto, e cada lote de trabalho pertence a uma época.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Skayne' na transcrição automática; trecho final pode estar truncado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Skayne' na transcrição automática; trecho final pode estar truncado."
     }
    ]
   },
@@ -923,8 +875,7 @@
      "timestamp": "00:38",
      "github_url": "https://github.com/longbridge/nsh",
      "summary_pt": "O nsh é um framework de código aberto feito em Rust que transforma TSX e Tailwind em interfaces nativas de verdade. O mesmo módulo renderiza com UIKit no iOS, Views do Android, AppKit, Win32, GTK ou HTML na web. Aplicativos hospedeiros podem carregar esses módulos em tempo de execução como plugins assinados, cada um em sua própria máquina virtual QuickJS em caixa de areia, com o texto, a rolagem e a acessibilidade do próprio sistema.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Native Shell' e um dos alvos ouvido como 'GUI' na transcrição automática; alvo não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Native Shell' e um dos alvos ouvido como 'GUI' na transcrição automática; alvo não confirmado."
     },
     {
      "n": 3,
@@ -932,8 +883,7 @@
      "timestamp": "01:04",
      "github_url": "https://github.com/d3voz/openjutsu",
      "summary_pt": "O openjutsu permite trocar um personagem num vídeo usando uma foto de referência. Soltando o clipe e escolhendo um personagem, ele usa IA para seguir o movimento da pessoa original mantendo a trilha sonora. Também dá para trocar roupas, substituir objetos ou editar o fundo; ele roda localmente via ComfyUI numa GPU NVIDIA, para fazer as edições na própria máquina.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Open Jitsu' e 'ComfyUI' como 'comfy UI' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Open Jitsu' e 'ComfyUI' como 'comfy UI' na transcrição automática."
     },
     {
      "n": 4,
@@ -941,8 +891,7 @@
      "timestamp": "01:28",
      "github_url": "https://github.com/leviidev/henge",
      "summary_pt": "O Henge é um projeto de emulador de código aberto que inicializa o macOS num iPhone ou iPad. Em vez do QEMU ou do framework de virtualização da Apple, ele roda o código arm64 do Mac por seu próprio motor, com gerenciamento de memória e dispositivos virtuais próprios. Os gráficos passam por uma GPU virtual personalizada, cujos comandos são reproduzidos com Metal; a tela sensível ao toque vira um trackpad e, no iPad, a tela do Mac se redimensiona para caber.",
-     "verify": true,
-     "verify_note": "Trechos deturpados na transcrição automática ('max arm 64', 'git engine', 'metal'); interpretações aplicadas com cautela."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trechos deturpados na transcrição automática ('max arm 64', 'git engine', 'metal'); interpretações aplicadas com cautela."
     },
     {
      "n": 5,
@@ -950,8 +899,7 @@
      "timestamp": "01:55",
      "github_url": "https://github.com/dhvanilpatel/swarm-cursors",
      "summary_pt": "O swarm-cursors é uma extensão do Chrome feita como tributo a um site de enxame de cursores. Apertando um atalho, a página atual é apagada até virar uma tela em branco. Depois, uma multidão de cursores multiusuário a reconstrói a partir de uma fotografia do estado, arrastando caixas, digitando texto, desenhando com uma ferramenta de caneta e duplicando partes repetidas, tudo com efeitos sonoros sintetizados; é escrito em JavaScript, sem dependências.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Swarm Rebuild' e nome do homenageado deturpado ('Joel Khalifa') na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Swarm Rebuild' e nome do homenageado deturpado ('Joel Khalifa') na transcrição automática."
     },
     {
      "n": 6,
@@ -973,8 +921,7 @@
      "timestamp": "03:11",
      "github_url": "https://github.com/mromidev/claude-animated-shorts",
      "summary_pt": "O claude-animated-shorts é uma skill que faz o Claude Code construir um curta animado vertical completo, usando Three.js e Remotion. O Claude trabalha o tema, o roteiro, a voz e o plano de tomadas, depois renderiza personagens 2D dentro de uma cidade 3D pintada, com contornos de tinta, desfoque de lente e câmeras deslizantes. Até a trilha e os efeitos sonoros são sintetizados em código, e cada quadro renderiza no próprio PC, sem gerador de vídeo com IA envolvido.",
-     "verify": true,
-     "verify_note": "'Three.js' ouvido como '3JS' e trecho deturpado ('march score') na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Three.js' ouvido como '3JS' e trecho deturpado ('march score') na transcrição automática."
     },
     {
      "n": 9,
@@ -982,8 +929,7 @@
      "timestamp": "03:39",
      "github_url": "https://github.com/devvmhq/devvm",
      "summary_pt": "O devvm dá a cada pasta de projeto sua própria máquina virtual Linux isolada. Ele lê os arquivos do projeto para montar a cadeia de ferramentas certa e depois roda Claude Code, Codex ou OpenCode dentro dela. A máquina virtual só enxerga aquela pasta, o acesso à rede começa numa lista de permitidos e os tokens do GitHub e do Claude ficam no hospedeiro; no modo clone, o agente trabalha em sua própria cópia e nada chega ao repositório até ser buscado.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Dev M' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Dev M' na transcrição automática."
     },
     {
      "n": 10,
@@ -1021,8 +967,7 @@
      "timestamp": "05:49",
      "github_url": "https://github.com/akarachen/cc-remote",
      "summary_pt": "O cc-remote roda o Claude Code como agente ACP com uma divisão de trabalho: o modelo roda num servidor remoto por SSH, enquanto leituras de arquivos, edições e comandos de shell acontecem na própria máquina. Ele dá ao agente as ferramentas locais usuais e se conecta a clientes ACP; as sessões podem ser espelhadas, retomadas e bifurcadas. Servidores MCP locais funcionam com entrada OAuth, e comandos Bash passam por pedidos de permissão aprovaveis por prefixo.",
-     "verify": true,
-     "verify_note": "Cliente ACP ouvido como 'Z' na transcrição automática; nome não confirmado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Cliente ACP ouvido como 'Z' na transcrição automática; nome não confirmado."
     },
     {
      "n": 15,
@@ -1045,8 +990,7 @@
      "timestamp": "07:08",
      "github_url": "https://github.com/jamesondh/chimera-vocal-synth",
      "summary_pt": "O chimera-vocal-synth é um sintetizador de voz no navegador em que cada som vem de uma via aérea simulada, sem amostras em lugar nenhum. Moldando língua, lábios e mandíbula num corte ao vivo de uma cabeça, ele pode falar a partir de texto, cantar uma partitura em piano roll com letra ou fazer beatbox num sequenciador de passos. Um modo bestiário dá vozes de criaturas, de um pássaro canoro a um elefante, e corpos masculino, feminino e infantil se misturam suavemente.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Chimera' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Chimera' na transcrição automática."
     },
     {
      "n": 18,
@@ -1077,8 +1021,7 @@
      "timestamp": "08:53",
      "github_url": "https://github.com/ai-timon/timon",
      "summary_pt": "O timon é uma plataforma auto-hospedada que roda uma equipe inteira de agentes de codificação com IA na própria máquina. Descrevendo um trabalho, um orquestrador o divide em tarefas para agentes que programam, revisam, fazem merge e pesquisam. Cada tarefa ganha sua própria árvore de trabalho Git, um segundo modelo revisa o trabalho e etapas arriscadas esperam aprovação; funciona com Claude Code, Codex, OpenCode e mais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Teeman' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Teeman' na transcrição automática."
     },
     {
      "n": 22,
@@ -1094,8 +1037,7 @@
      "timestamp": "09:44",
      "github_url": "https://github.com/lxe/phoneuse",
      "summary_pt": "O phoneuse permite que um PC Linux veja e controle um iPhone sem modificações, sem jailbreak, cabo ou aplicativo no celular. A tela chega por AirPlay como uma janela na área de trabalho, enquanto o PC finge ser um mouse e teclado Bluetooth, de modo que cliques viram toques e arrastos viram deslizes. Agentes recebem os mesmos controles por linha de comando ou servidor MCP e podem ler a tela como texto antes de agir.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Phone Use' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Phone Use' na transcrição automática."
     },
     {
      "n": 24,
@@ -1111,8 +1053,7 @@
      "timestamp": "10:37",
      "github_url": "https://github.com/umarz317/watchpointer",
      "summary_pt": "O WatchPointer transforma um Apple Watch num apontador para o Mac, conectado por Bluetooth, sem Wi-Fi nem servidores. Mirando a borda superior do relógio, o cursor segue por todas as telas. Toca-se para clicar, segura-se para arrastar e usa-se a coroa digital para rolar; um pequeno painel no entalhe do Mac mostra bateria e mira ao vivo, e há até um joguinho de pistola de luz para testar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Watch Pointer' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Watch Pointer' na transcrição automática."
     },
     {
      "n": 26,
@@ -1120,8 +1061,7 @@
      "timestamp": "11:01",
      "github_url": "https://github.com/graphicle-ai/graphicle",
      "summary_pt": "O graphicle dá a agentes de codificação uma memória do projeto, rodando como um único programa em Rust, sem chave de API, conta ou telemetria. Ele analisa o repositório com tree-sitter num grafo de arquivos, funções, chamadas e importações, e guarda documentos, decisões e sessões passadas de agentes ao lado dele. Os agentes consultam tudo por MCP e recebem trechos curtos com citações de arquivo e linha, e memórias velhas são sinalizadas quando o código muda.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Graphical' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Graphical' na transcrição automática."
     },
     {
      "n": 27,
@@ -1143,8 +1083,7 @@
      "timestamp": "12:18",
      "github_url": "https://github.com/huacnlee/spotish",
      "summary_pt": "O Spotish é um cliente desktop nativo não oficial para o Spotify, construído com o nsh. Em vez de abrir o aplicativo web numa janela inteira do navegador, ele roda o próprio reprodutor web do Spotify oculto num navegador já existente e o dirige pelo protocolo Chrome DevTools. A interface por cima é desenhada nativamente; funciona com contas gratuitas ou premium e acrescenta recursos próprios sobre o que o Spotify serve.",
-     "verify": true,
-     "verify_note": "Trecho final deturpado na transcrição automática ('adds play just as Spotify serves them'); detalhe omitido."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho final deturpado na transcrição automática ('adds play just as Spotify serves them'); detalhe omitido."
     },
     {
      "n": 30,
@@ -1159,8 +1098,7 @@
      "timestamp": "13:08",
      "github_url": "https://github.com/dreamers-laboratory/good-door",
      "summary_pt": "O good-door é um gerenciador de segredos de linha de comando para pessoas e agentes de IA. A chave de cada máquina vive no cofre do sistema operacional ou em hardware seguro, como o Secure Enclave do Mac ou um TPM no Linux. Agentes podem rodar comandos que precisam de credenciais sem nunca ver os valores, e a saída é mascarada nos shells de agentes; ele também criptografa chaves SSH, entradas em nuvem e arquivos .env no próprio lugar.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Good Door' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Good Door' na transcrição automática."
     },
     {
      "n": 32,
@@ -1176,8 +1114,7 @@
      "timestamp": "13:56",
      "github_url": "https://github.com/stencil-hq/ovnfs",
      "summary_pt": "O ovnfs dá a cada agente de codificação sua própria cópia isolada, com escrita na cópia, de qualquer pasta — repositório Git ou não — sem copiá-la. Ele roda um único daemon em segundo plano que serve cada cópia como uma única montagem, usando NFS no macOS, FUSE no Linux e SMB no Windows. Os agentes trabalham em sua cópia, a pessoa revisa as mudanças com um diff e uma aplicação de três vias as funde de volta.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Open FS' — divergente do nome do repositório (ovnfs) — na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Open FS' — divergente do nome do repositório (ovnfs) — na transcrição automática."
     },
     {
      "n": 34,
@@ -1185,8 +1122,7 @@
      "timestamp": "14:20",
      "github_url": "https://github.com/smokeeaasd/flawless-ui-ux",
      "summary_pt": "O flawless-ui-ux é uma skill e ferramenta local de linha de comando que ajuda Codex e OpenCode a projetar, reprojetar e refinar interfaces web. Em vez de empurrar um visual único, ele parte do produto e depois confere o resultado renderizado num navegador de verdade, com Playwright e Axe. Ele sinaliza baixo contraste, texto minúsculo, estouro horizontal, imagens quebradas e textos repetidos, nos tamanhos de desktop e celular.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Flawless UI UX' na transcrição automática."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Flawless UI UX' na transcrição automática."
     },
     {
      "n": 35,
@@ -1230,8 +1166,7 @@
      "timestamp": "01:04",
      "github_url": "https://github.com/vercel-labs/ui",
      "summary_pt": "O ui, da Vercel Labs, é uma biblioteca para construir interfaces a partir de comportamentos reutilizáveis. O núcleo cuida de navegação por teclado, foco e seleção, além de interações como pop-ups e arrastar e soltar, incluindo os atributos ARIA necessários. Esses comportamentos são combinados em um componente e renderizados por um adaptador para o framework escolhido. Há suporte a React, Vue, Svelte, Solid e Web Components, além de uma skill para agentes de código.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o projeto seguinte (panel) no final; resumida só a parte do ui."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o projeto seguinte (panel) no final; resumida só a parte do ui."
     },
     {
      "n": 4,
@@ -1239,8 +1174,7 @@
      "timestamp": "01:32",
      "github_url": "https://github.com/serveroshq/panel",
      "summary_pt": "O panel é um painel web para gerenciar servidores Linux em diferentes provedores de hospedagem. Cada servidor roda um pequeno daemon conectado ao painel, onde é possível implantar apps a partir do Git, configurar domínios e HTTPS e inspecionar o uso de recursos. Backups, alertas de uptime e logs de serviços ficam reunidos em um só lugar. Workflows podem rodar por agendamento ou a cada push, e um servidor MCP permite que assistentes trabalhem com os servidores.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado (início no projeto anterior) e vaza para o sand3d no final; 'assistance' parece deturpação de ASR para assistentes."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado (início no projeto anterior) e vaza para o sand3d no final; 'assistance' parece deturpação de ASR para assistentes."
     },
     {
      "n": 5,
@@ -1248,8 +1182,7 @@
      "timestamp": "01:59",
      "github_url": "https://github.com/sandflow-ai/sand3d",
      "summary_pt": "O sand3d é uma biblioteca para construir objetos 3D como programas curtos, pensados para modelos de linguagem escreverem e pessoas lerem. Roda sobre a API Python do Blender, com comandos para formas, cortes e montagens. Peças, arestas e faces podem ser referenciadas por nome, e juntas descrevem como os componentes se movem. O mesmo modelo pode ser exportado como GLB para visualização, URDF para robótica ou STL para impressão.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado e vaza para o yogurt no final; resumida só a parte do sand3d."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado e vaza para o yogurt no final; resumida só a parte do sand3d."
     },
     {
      "n": 6,
@@ -1257,8 +1190,7 @@
      "timestamp": "02:25",
      "github_url": "https://github.com/frigadehq/yogurt",
      "summary_pt": "O yogurt é um app de notas de reunião para Mac, Windows e Linux que grava o microfone e o áudio da chamada. Ele transcreve a conversa e a combina com as anotações do usuário para escrever um resumo usando modelos que rodam no próprio computador. Depois de baixar esses modelos, transcrição e resumos funcionam offline. É possível fazer perguntas sobre reuniões passadas, seguir links até a fonte e exportar as notas em Markdown.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado e vaza para o agentes-chat no final, com o nome deturpado pela ASR como 'Agentis Chat'."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado e vaza para o agentes-chat no final, com o nome deturpado pela ASR como 'Agentis Chat'."
     },
     {
      "n": 7,
@@ -1266,8 +1198,7 @@
      "timestamp": "02:52",
      "github_url": "https://github.com/agentes-chat/agentes-chat",
      "summary_pt": "O agentes-chat é um app de chat de equipe auto-hospedável em que agentes de IA participam de canais e mensagens diretas ao lado de pessoas. Cada agente tem um papel, um responsável e um orçamento, com acesso a ferramentas MCP e a um computador para executar tarefas. Rotinas podem ser agendadas ou disparadas por eventos. Ações como merges e deploys aguardam aprovação no próprio chat, onde a equipe pode revisá-las.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
     },
     {
      "n": 8,
@@ -1282,8 +1213,7 @@
      "timestamp": "03:46",
      "github_url": "https://github.com/parcha-ai/agentrun",
      "summary_pt": "O agentrun é uma plataforma para gerenciar agentes construídos com ferramentas como Claude Code, Codex e OpenCode. Ele acompanha as execuções para que o trabalho possa ser retomado após reiniciar o servidor, com aprovações e limites de gasto em um único console. Ao fim de uma execução, o agente pode propor notas, skills ou workflows reutilizáveis para revisão e armazenamento. Execuções futuras começam com esse conhecimento salvo, que pode ser inspecionado na aba de aprendizado.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o projeto seguinte (ScanDot) no final; resumida só a parte do agentrun."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o projeto seguinte (ScanDot) no final; resumida só a parte do agentrun."
     },
     {
      "n": 10,
@@ -1321,8 +1251,7 @@
      "timestamp": "06:01",
      "github_url": "https://github.com/mzulali/xj-scanner",
      "summary_pt": "O xj-scanner conecta um laptop ao computador do motor de um Jeep antigo por meio de um Arduino Nano. Ele lê códigos de falha e dados do motor ao vivo, com ferramentas de registro e playbooks que ajudam um agente de código a guiar a instalação. O projeto mira computadores OBD1 da Chrysler e da Jeep de 1991 a 1995, embora tenha sido testado em um único Cherokee 1994. Um modo de Jeep simulado permite conferir o software do laptop antes de conectar o hardware.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o Haru no final e 'OBD one' é deturpação de ASR para OBD1; resumida só a parte do xj-scanner."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o Haru no final e 'OBD one' é deturpação de ASR para OBD1; resumida só a parte do xj-scanner."
     },
     {
      "n": 15,
@@ -1330,8 +1259,7 @@
      "timestamp": "06:30",
      "github_url": "https://github.com/higurashi-ai/haru",
      "summary_pt": "O Haru é um modelo de conversa por voz multilíngue que escuta e fala ao mesmo tempo. Um cartão de texto define seu personagem, enquanto uma gravação de referência define a voz. O repositório inclui uma demo no navegador, uma implementação em PyTorch e uma versão MLX para Apple Silicon, além de servir o modelo via vLLM-Omni. É um modelo voltado à pesquisa, com foco em conversa natural.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado e o nome 'VLLM Omni' pode estar deturpado pela ASR; grafia a confirmar."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado e o nome 'VLLM Omni' pode estar deturpado pela ASR; grafia a confirmar."
     },
     {
      "n": 16,
@@ -1339,8 +1267,7 @@
      "timestamp": "06:54",
      "github_url": "https://github.com/klad-app/klad",
      "summary_pt": "O klad é um app de pintura e animação em que o usuário e um agente de código trabalham no mesmo desenho. O usuário pinta no editor enquanto o agente usa ferramentas de linha de comando com os mesmos pincéis e camadas. Cada traço guarda seu caminho, pressão e cor, permitindo remodelar ou recolorir marcas individuais depois. É possível fixar comentários direto na tela e exportar animações prontas como sprite sheets ou para a Godot.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR como 'Clad'; usado o nome da descrição, klad."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR como 'Clad'; usado o nome da descrição, klad."
     },
     {
      "n": 17,
@@ -1370,8 +1297,7 @@
      "timestamp": "08:40",
      "github_url": "https://github.com/pedrocatalao/github-cool-readme",
      "summary_pt": "O github-cool-readme gera cartões animados de estatísticas em SVG para o perfil, usando uma GitHub Action agendada. Ele pode incluir contribuições privadas e de organizações, mostrando apenas os totais do trabalho privado. Os cartões cobrem atividade, uso de linguagens e pull requests notáveis, em estilos clássico de matriz de pontos ou OLED. As imagens geradas ficam em uma branch separada do repositório de perfil, e é possível ajustar cores e quais estatísticas aparecem.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o projeto seguinte (openshelf) no final; resumida só a parte do github-cool-readme."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o projeto seguinte (openshelf) no final; resumida só a parte do github-cool-readme."
     },
     {
      "n": 21,
@@ -1379,8 +1305,7 @@
      "timestamp": "09:09",
      "github_url": "https://github.com/wingedpanther/openshelf",
      "summary_pt": "O openshelf é uma loja de apps para Android TV que instala aplicativos direto dos releases do GitHub usando o controle remoto. É possível navegar por categorias ou buscar pelo que o app faz, e ele escolhe o APK compatível com o processador da TV. Também acompanha atualizações dos apps do catálogo e confere suas chaves de assinatura antes de atualizar. Se uma chave mudar, a atualização fica retida para revisão.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
     },
     {
      "n": 22,
@@ -1388,8 +1313,7 @@
      "timestamp": "09:34",
      "github_url": "https://github.com/simplexai-labs/linger",
      "summary_pt": "O linger é um app de agente pessoal que pode rodar modelos localmente em Macs e PCs compatíveis. Ele trabalha com arquivos e apps autorizados pelo usuário, com páginas wiki pesquisáveis que preservam preferências e decisões entre conversas. Pode monitorar caixa de entrada, calendário e Slack, trazendo outros agentes quando uma tarefa precisa deles. No modo local, suas memórias ficam no próprio dispositivo.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o projeto seguinte (mate) no final; resumida só a parte do linger."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o projeto seguinte (mate) no final; resumida só a parte do linger."
     },
     {
      "n": 23,
@@ -1406,8 +1330,7 @@
      "timestamp": "10:23",
      "github_url": "https://github.com/codepawl/creator-generalist",
      "summary_pt": "O creator-generalist é um pacote de skills que guia agentes de código por animação 2D, cenas 3D e desenvolvimento de jogos. Ele conecta etapas de produção com ferramentas como Blender, Three.js e Godot, cobrindo assets, animação e som. Antes de construir a peça final, o agente mostra quadros de estilo e uma prévia para receber comentários. Para jogos, começa com um protótipo jogável e depois verifica itens como comportamento de reinício, desempenho e caminhos que poderiam deixar jogadores presos.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
     },
     {
      "n": 25,
@@ -1415,8 +1338,7 @@
      "timestamp": "10:53",
      "github_url": "https://github.com/scottduncanai/pid-to-knowledge-graph",
      "summary_pt": "O PID-to-Knowledge-Graph é uma skill do Claude que lê diagramas de tubulação e instrumentação (P&ID) em PDFs e os transforma em um grafo de conhecimento de processo, com scripts Python testados cuidando da preparação e do controle de qualidade. Ele mapeia o que flui a montante e a jusante de cada equipamento, qual instrumento mede o quê e cada malha de controle, do sensor à válvula.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR como 'P and ID'; interpretado como P&ID a partir do nome da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR como 'P and ID'; interpretado como P&ID a partir do nome da descrição."
     },
     {
      "n": 26,
@@ -1440,8 +1362,7 @@
      "timestamp": "12:08",
      "github_url": "https://github.com/skild-ai/steel",
      "summary_pt": "O steel é um solver de física em GPU da Skild AI para simular manipulação robótica. Ele roda dentro do motor de física Newton, com exemplos de braços robóticos, garras e pilhas de objetos. O repositório traz cenas, tutoriais e fluxos para ajustar simulações e investigar comportamento instável. É possível abrir exemplos em um navegador interativo, ajustar o solver ao vivo e medir o desempenho da cena antes de usá-la em um ambiente de aprendizado de robôs.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado e com frase deturpada ('developed with for simulating'), nome da empresa como 'Skilled AI' em vez de Skild AI, e vazamento para o ThreeRT no final."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado e com frase deturpada ('developed with for simulating'), nome da empresa como 'Skilled AI' em vez de Skild AI, e vazamento para o ThreeRT no final."
     },
     {
      "n": 29,
@@ -1449,8 +1370,7 @@
      "timestamp": "12:39",
      "github_url": "https://github.com/meshy-dev/threert",
      "summary_pt": "O ThreeRT é um runtime de renderização e jogos com API TypeScript no estilo do Three.js. Seu motor em Rust e WGPU usa ray tracing em GPU para sombras, reflexos e luz rebatida, incluindo superfícies que brilham e iluminam a cena. A lógica de cena e de jogo é escrita em conjunto, com pacotes para física e mundos voxel destrutíveis.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado; 'Mesh AI' e '3JS' parecem deturpações de ASR (organização meshy-dev e Three.js), a confirmar."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado; 'Mesh AI' e '3JS' parecem deturpações de ASR (organização meshy-dev e Three.js), a confirmar."
     },
     {
      "n": 30,
@@ -1458,8 +1378,7 @@
      "timestamp": "13:00",
      "github_url": "https://github.com/howznguyen/shorts-kit",
      "summary_pt": "O shorts-kit é um kit de ferramentas do Remotion que guia agentes de código na criação de vídeos narrados. Cobre checagem de fatos, roteiros e temporização da voz, e depois monta cenas com legendas, mapas e motion graphics. É possível usar uma voz gerada ou trazer a própria gravação. Um painel local permite revisar o storyboard, ouvir a narração e inspecionar quadros fixos antes de renderizar, com capa e legenda do vídeo prontas para upload.",
-     "verify": true,
-     "verify_note": "O trecho vaza para o projeto seguinte (prime-files) no final; resumida só a parte do shorts-kit."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). O trecho vaza para o projeto seguinte (prime-files) no final; resumida só a parte do shorts-kit."
     },
     {
      "n": 31,
@@ -1467,8 +1386,7 @@
      "timestamp": "13:29",
      "github_url": "https://github.com/cakedev4k/prime-files",
      "summary_pt": "O prime-files é um explorador de arquivos para Windows escrito em Rust, com abas e visão dividida para trabalhar entre pastas. O visualizador embutido lida com arquivos como PDFs, vídeos e modelos 3D, mantendo as miniaturas do Windows e o menu familiar do botão direito. Há também um terminal com abas e busca em todo o computador. O modo compacto esconde os controles ao redor até o ponteiro chegar à borda, dando mais espaço à lista de arquivos.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado e vaza para o satellites no final, com apresentação deturpada ('Watched shows'); resumida só a parte do prime-files."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado e vaza para o satellites no final, com apresentação deturpada ('Watched shows'); resumida só a parte do prime-files."
     },
     {
      "n": 32,
@@ -1484,8 +1402,7 @@
      "timestamp": "14:23",
      "github_url": "https://github.com/tensaikunyt/videohub",
      "summary_pt": "O Videohub é um estúdio local de revisão para vídeos construídos como código pelo Claude Code ou OpenCode. Ele reproduz o filme direto da página web, permitindo avançar quadro a quadro e desenhar anotações antes de renderizar. O agente lê essas anotações via MCP, corrige o código e atualiza a prévia. Uma fila de renderização processa um trabalho por vez, e projetos divididos em trechos podem re-renderizar só as seções alteradas.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa truncado, com o início da apresentação no fim do projeto anterior."
     },
     {
      "n": 34,
@@ -1501,8 +1418,7 @@
      "timestamp": "15:13",
      "github_url": "https://github.com/omacom/folio",
      "summary_pt": "O folio é um gerenciador de arquivos feito com C++ e Qt Quick. Ele segue o tema do desktop e suporta navegação por teclado nas visões em grade, lista e colunas no estilo Finder. A barra de espaço mostra prévia dos arquivos, e a janela pode ser dividida para mover itens entre pastas. Plugins adicionam recursos como navegar em máquinas da rede Tailscale via SFTP e compartilhar pelo LocalSend.",
-     "verify": true,
-     "verify_note": "Autor deturpado pela ASR como 'Omar Key' (organização omacom na URL) e 'Local Send' interpretado como LocalSend; a confirmar."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Autor deturpado pela ASR como 'Omar Key' (organização omacom na URL) e 'Local Send' interpretado como LocalSend; a confirmar."
     }
    ]
   },
@@ -1523,8 +1439,7 @@
      "timestamp": "00:10",
      "github_url": "https://github.com/erkamyaman/rust-anything",
      "summary_pt": "O rust-anything ajuda a migrar um aplicativo existente para Rust aos poucos, peça por peça. Diante de um trecho lento, como uma caixa de busca, ele faz o perfil do código para localizar o laço que vale converter e cria uma ponte para o restante do programa continuar chamando-o do mesmo jeito. Você ou seu agente de código escreve a versão em Rust. A ferramenta então repete casos gravados para conferir os resultados e compara o desempenho das duas versões.",
-     "verify": true,
-     "verify_note": "Trecho vaza para o projeto seguinte no fim (início da apresentação do Wireless-Device-Battery-Monitor); resumida só a parte do rust-anything."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho vaza para o projeto seguinte no fim (início da apresentação do Wireless-Device-Battery-Monitor); resumida só a parte do rust-anything."
     },
     {
      "n": 2,
@@ -1532,8 +1447,7 @@
      "timestamp": "00:34",
      "github_url": "https://github.com/krisgfx9/wireless-device-battery-monitor",
      "summary_pt": "O Wireless-Device-Battery-Monitor exibe os níveis de bateria de dispositivos sem fio ao lado do relógio no Windows 10 e no Windows 11. Ele lê um mouse Logitech e um headset SteelSeries pelos receptores USB, dispensando manter abertos os aplicativos das duas marcas. Cada aparelho ganha um ícone e uma porcentagem, que fica vermelha ao atingir 15%. Se o mouse adormecer, a última leitura continua visível em texto esmaecido.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase de apresentação e vaza no fim para o trnrt (grafado 'Tren RT' pela ASR); resumida só a parte deste projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da frase de apresentação e vaza no fim para o trnrt (grafado 'Tren RT' pela ASR); resumida só a parte deste projeto."
     },
     {
      "n": 3,
@@ -1549,8 +1463,7 @@
      "timestamp": "01:27",
      "github_url": "https://github.com/replit/datacat",
      "summary_pt": "O datacat é a ferramenta auto-hospedada de observabilidade da Replit. Apontando para ele um coletor OpenTelemetry ou um agente Datadog, é possível buscar logs, montar gráficos de métricas e inspecionar traces em um único painel. Quando uma requisição fica lenta, o trace mostra qual serviço consumiu mais tempo e permite abrir os logs ligados àquela requisição. Também dá para enviar alertas ao Slack quando um monitor dispara.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase de apresentação (o nome datacat ficou no segmento anterior)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da frase de apresentação (o nome datacat ficou no segmento anterior)."
     },
     {
      "n": 5,
@@ -1591,8 +1504,7 @@
      "timestamp": "03:34",
      "github_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
      "summary_pt": "O inference-optimisation-skill é uma skill de agente que ensina seu agente de código a acelerar um servidor local de LLM com método. Primeiro ela calcula o teto teórico a partir da largura de banda e dos FLOPS do hardware, depois muda uma coisa de cada vez e mede contra controles intercalados. Cada execução, inclusive as que falham, entra em um registro. Nada conta como melhoria sem passar em uma checagem de recuperação em contexto longo.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase de apresentação (o nome da skill ficou no segmento anterior)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da frase de apresentação (o nome da skill ficou no segmento anterior)."
     },
     {
      "n": 10,
@@ -1600,8 +1512,7 @@
      "timestamp": "03:59",
      "github_url": "https://github.com/dmitrykurash/holospot",
      "summary_pt": "O holospot dá a objetos 3D na web as cores mutáveis de uma folha holográfica. Aplicado a uma carta colecionável que inclina com o cursor, o shader calcula quais cores as ranhuras minúsculas da folha enviariam ao olho a partir de cada luz. O repositório inclui materiais de faixas arco-íris, folha dourada rachada e glitter. Traz também instruções para um agente de código adicionar esses materiais à sua cena.",
-     "verify": true,
-     "verify_note": "Termo deturpado pela ASR ('coating agent' por agente de código) e trecho vaza para o stick-scene no fim."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Termo deturpado pela ASR ('coating agent' por agente de código) e trecho vaza para o stick-scene no fim."
     },
     {
      "n": 11,
@@ -1609,8 +1520,7 @@
      "timestamp": "04:24",
      "github_url": "https://github.com/nilbuild/stick-scene",
      "summary_pt": "O stick-scene é uma skill de agente, de Kamran Ahmed, que desenha pequenas animações de bonecos de palito mostrando o que seu produto faz. Ao rodar o comando com uma descrição curta, o agente lê seu projeto, propõe duas ou três ideias e escreve a cena como um canvas único, sem dependências. Cada animação fica parada até entrar na tela ao rolar a página, ser clicada ou receber o cursor por cima, e então toca.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação (o nome stick-scene ficou no segmento anterior)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação (o nome stick-scene ficou no segmento anterior)."
     },
     {
      "n": 12,
@@ -1625,8 +1535,7 @@
      "timestamp": "05:13",
      "github_url": "https://github.com/staryone/motlab",
      "summary_pt": "O motlab é um motor de vídeo que permite a um agente de código transformar suas capturas de tela, filmagens e um briefing curto em um vídeo editável. O agente escreve cada cena como código que desenha em um canvas HTML. No visualizador, você pode pausar em um quadro, desenhar uma caixa ao redor do que precisa mudar e deixar uma nota que o agente consegue ler. Quando o corte está pronto, o motlab exporta um MP4 com o áudio já mixado.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR como 'Matplotlib' (correto: motlab), 'coating agent' por agente de código, e vazamento no fim para o chronytop (grafado 'Crony Top')."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR como 'Matplotlib' (correto: motlab), 'coating agent' por agente de código, e vazamento no fim para o chronytop (grafado 'Crony Top')."
     },
     {
      "n": 14,
@@ -1634,8 +1543,7 @@
      "timestamp": "05:37",
      "github_url": "https://github.com/geerlingguy/chronytop",
      "summary_pt": "O chronytop dá ao seu servidor de tempo Linux um painel no terminal no estilo do btop. Se o tráfego NTP disparar, dá para ver isso no gráfico de requisições por segundo e checar qual cliente o chrony está limitando mais. A mesma tela mostra quais fontes de tempo o servidor está usando e quanto de CPU e memória o chrony consome. Os painéis podem ser alternados com as teclas numéricas.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação e a ASR grafa 'crony' onde o contexto indica chrony."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação e a ASR grafa 'crony' onde o contexto indica chrony."
     },
     {
      "n": 15,
@@ -1643,8 +1551,7 @@
      "timestamp": "06:00",
      "github_url": "https://github.com/toyxyz/toyxyz_rgbmocap",
      "summary_pt": "O toyxyz_RGBMocap transforma filmagens de uma pessoa em animação 3D editável no Windows. Dando a ele um vídeo de alguém andando, ele roda modelos de IA localmente para estimar como o corpo se move. É possível pré-visualizar o movimento, aplicá-lo ao rig do seu próprio personagem e exportar a animação. O aplicativo também suporta captura com várias câmeras e pode transmitir o movimento para o Blender.",
-     "verify": true,
-     "verify_note": "Trecho vaza para o sutra-os no fim; resumida só a parte do toyxyz_RGBMocap."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho vaza para o sutra-os no fim; resumida só a parte do toyxyz_RGBMocap."
     },
     {
      "n": 16,
@@ -1675,8 +1582,7 @@
      "timestamp": "07:37",
      "github_url": "https://github.com/johnlindquist/pi-emphasis",
      "summary_pt": "O pi-emphasis é uma extensão que torna as respostas do agente de código Pi mais fáceis de escanear no terminal. Quando o agente marca uma tarefa como concluída, aparece um selo verde. Se ele precisa de uma decisão sua, surge um aviso em amarelo indicando que precisa de você. A extensão dá ao Pi instruções sobre quando usar esses rótulos, para você localizar o que pede sua atenção em uma resposta longa.",
-     "verify": true,
-     "verify_note": "Trecho vaza para o projeto seguinte no fim, com o nome Muelle deturpado como 'Muell' pela ASR."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho vaza para o projeto seguinte no fim, com o nome Muelle deturpado como 'Muell' pela ASR."
     },
     {
      "n": 20,
@@ -1684,8 +1590,7 @@
      "timestamp": "08:00",
      "github_url": "https://github.com/crafter-station/muelle",
      "summary_pt": "O Muelle substitui a barra de tarefas do Windows 10 ou 11 por um dock inspirado no Mac. Ao passar o cursor sobre um aplicativo, o ícone cresce sob o ponteiro. Se o aplicativo tiver várias janelas abertas, dá para escolher a desejada a partir de pré-visualizações ao vivo. Janelas minimizadas podem se dobrar para dentro dos ícones com uma animação de gênio, e uma barra superior opcional guarda relógio, volume e bateria.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase de apresentação (o nome Muelle ficou, deturpado, no segmento anterior)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da frase de apresentação (o nome Muelle ficou, deturpado, no segmento anterior)."
     },
     {
      "n": 21,
@@ -1701,8 +1606,7 @@
      "timestamp": "08:50",
      "github_url": "https://github.com/tarpetos/mimvox",
      "summary_pt": "O mimvox é um aplicativo desktop que transforma texto digitado em fala com a sua própria voz. Você começa com uma gravação que já tem ou lê uma passagem curta no microfone. Depois digita uma frase em inglês ou ucraniano e a ouve falada de volta na sua voz. O aplicativo também pode treinar um modelo para combinar melhor com o seu timbre, com gravações e áudio gerado permanecendo no seu computador.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação e vaza no fim para o noda-local-ai-notes, chamado de 'Nota' pela ASR."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação e vaza no fim para o noda-local-ai-notes, chamado de 'Nota' pela ASR."
     },
     {
      "n": 23,
@@ -1710,8 +1614,7 @@
      "timestamp": "09:15",
      "github_url": "https://github.com/timaga/noda-local-ai-notes",
      "summary_pt": "O noda-local-ai-notes é um aplicativo Windows que guarda suas notas em arquivos Markdown e permite fazer perguntas sobre elas com um modelo local de IA. Com um atalho de teclado, você anota algo enquanto trabalha, e ele pode sugerir título e etiquetas. Depois, ao perguntar o que foi decidido em um projeto, o chat aponta para as notas usadas, para você conferir a redação original.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação e a ASR chama o projeto de 'Nota', enquanto o nome da descrição é noda-local-ai-notes."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação e a ASR chama o projeto de 'Nota', enquanto o nome da descrição é noda-local-ai-notes."
     },
     {
      "n": 24,
@@ -1719,8 +1622,7 @@
      "timestamp": "09:38",
      "github_url": "https://github.com/tholtman1-del/deadboard",
      "summary_pt": "O deadboard é um treinador de reparo de placas de circuito que roda no navegador. Você começa com uma placa que não liga, testa com um multímetro e usa um ferro de solda virtual para corrigir a falha. As leituras vêm de um simulador de circuitos, então uma gota de solda fora do lugar pode curto-circuitar uma linha de alimentação. Também dá para importar um projeto KiCad e plantar falhas para outra pessoa diagnosticar.",
-     "verify": true,
-     "verify_note": "Trecho vaza para o opentaskbar no fim; resumida só a parte do deadboard."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho vaza para o opentaskbar no fim; resumida só a parte do deadboard."
     },
     {
      "n": 25,
@@ -1728,8 +1630,7 @@
      "timestamp": "10:01",
      "github_url": "https://github.com/alztrk/opentaskbar",
      "summary_pt": "O opentaskbar substitui a barra de tarefas do Windows 10 ou 11 por um dock flutuante que pode ficar embaixo ou em qualquer um dos lados da tela. Com o botão direito em um aplicativo, abre-se a lista de atalhos usual do Windows; ao passar o cursor, veem-se pré-visualizações ao vivo das janelas. Dá para adicionar medidor de CPU, controles de mídia ou um temporizador de foco. O dock pode deslizar para fora quando uma janela o sobrepõe.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação e vaza para o tatami no fim."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação e vaza para o tatami no fim."
     },
     {
      "n": 26,
@@ -1737,8 +1638,7 @@
      "timestamp": "10:24",
      "github_url": "https://github.com/gakonst/tatami",
      "summary_pt": "O tatami é um gerenciador de janelas em mosaico para macOS, escrito do zero em Zig e sem dependências externas. O gerenciador em si é uma máquina de estados pura, sem entrada e saída, envolvida por uma casca fina que lida com os eventos do macOS, e um simulador o testa contra aplicativos falsos deliberadamente hostis. Ele oferece mosaico, espaços de trabalho virtuais, redimensionamento com o mouse e regras de janela. Os atalhos seguem o estilo do yabai, com uma linha de comando em JSON.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da frase de apresentação (o nome tatami ficou no segmento anterior)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da frase de apresentação (o nome tatami ficou no segmento anterior)."
     },
     {
      "n": 27,
@@ -1746,8 +1646,7 @@
      "timestamp": "10:50",
      "github_url": "https://github.com/scarletkc/colab-playground",
      "summary_pt": "O colab-playground é um aplicativo desktop para gerenciar sessões do Google Colab pela CLI oficial. Você pode iniciar uma sessão com GPU, ver a velocidade com que ela consome unidades de computação e programá-la para parar após tempo ocioso demais. Esse temporizador de ociosidade roda no Colab, então consegue parar a sessão mesmo depois de você fechar o aplicativo. Um plugin incluído também pode servir um modelo em formato de arquivo local com o llama.cpp.",
-     "verify": true,
-     "verify_note": "Termo deturpado pela ASR como 'GGF', provavelmente GGUF; o resumo evita afirmar o formato."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Termo deturpado pela ASR como 'GGF', provavelmente GGUF; o resumo evita afirmar o formato."
     },
     {
      "n": 28,
@@ -1755,8 +1654,7 @@
      "timestamp": "11:14",
      "github_url": "https://github.com/shadowdragons/vsux",
      "summary_pt": "O vsux é um editor centrado no terminal para Macs com Apple Silicon, que mantém vários projetos em uma única janela. Você roda seu agente de código em um painel e os testes em outro, e revisa o diff do Git sem sair do espaço de trabalho. Cada projeto tem seus próprios comandos salvos e seu arranjo de terminal. Dá para manter um servidor de desenvolvimento rodando em segundo plano e conferir a saída ao voltar para ele.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR como 'V C X' (correto: vsux)."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR como 'V C X' (correto: vsux)."
     },
     {
      "n": 29,
@@ -1772,8 +1670,7 @@
      "timestamp": "12:06",
      "github_url": "https://github.com/antoniocosta/unifi-openwrt",
      "summary_pt": "O unifi-openwrt permite gerenciar um ponto de acesso OpenWrt a partir do seu controlador UniFi. Um pequeno serviço no ponto de acesso fala o protocolo de gerenciamento da UniFi, então dá para enviar configurações de Wi-Fi e ver os clientes conectados ao lado dos demais pontos de acesso. O projeto começou com um Google OnHub aposentado. Ele consegue reverter uma mudança de configuração se o Wi-Fi não voltar a funcionar.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação, com UniFi deturpado como 'Unify' e 'Google On Hub' por Google OnHub; vaza no fim para o SmartImposter."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação, com UniFi deturpado como 'Unify' e 'Google On Hub' por Google OnHub; vaza no fim para o SmartImposter."
     },
     {
      "n": 31,
@@ -1789,8 +1686,7 @@
      "timestamp": "12:54",
      "github_url": "https://github.com/prapaa-ai/agav",
      "summary_pt": "O agav é um assistente de código de IA nativo de terminal, escrito em TypeScript e compilado com Bun em um único binário. Ele lê, busca e edita código no repositório em que você o roda, executa comandos e testes e mantém memória delimitada a cada projeto. Dá para usar Anthropic, OpenAI, Gemini, OpenRouter ou um modelo Llama local. Os comandos de shell rodam em uma caixa de areia.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação e vaza no fim para o venndb, deturpado como 'VanDB'."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação e vaza no fim para o venndb, deturpado como 'VanDB'."
     },
     {
      "n": 33,
@@ -1798,8 +1694,7 @@
      "timestamp": "13:17",
      "github_url": "https://github.com/plabayo/venndb",
      "summary_pt": "O venndb é um banco de dados Rust em memória para dados que você carrega na inicialização e filtra repetidas vezes. Adicionando sua macro derive a uma struct, ele gera uma API de consulta a partir dos campos que você marca. Para achar, por exemplo, engenheiros com acesso de administrador, ele combina as linhas correspondentes de cada filtro usando bitmaps. Novas linhas podem ser acrescentadas conforme chegam.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da apresentação, com venndb deturpado como 'VanDB' pela ASR, e vazamento no fim para o bevel-os."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa no meio da apresentação, com venndb deturpado como 'VanDB' pela ASR, e vazamento no fim para o bevel-os."
     },
     {
      "n": 34,
@@ -1842,8 +1737,7 @@
      "timestamp": "00:39",
      "github_url": "https://github.com/vorssaint/vorssaint-utils",
      "summary_pt": "O vorssaint-utils é um kit modular em Swift para a barra de menus de Macs com Apple Silicon, pensado para substituir vários utilitários pagos separados. Em um só aplicativo, reúne mixer de volume por app, encaixe de janelas, monitoramento do sistema, histórico local da área de transferência, OCR offline e gravação de tela. Cada módulo é opcional e removível nas configurações, e as permissões ficam restritas a cada recurso, sem contas nem telemetria.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR na transcrição (\"Vorsain\"); usado o nome da descrição, vorssaint-utils."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR na transcrição (\"Vorsain\"); usado o nome da descrição, vorssaint-utils."
     },
     {
      "n": 3,
@@ -1867,8 +1761,7 @@
      "timestamp": "01:57",
      "github_url": "https://github.com/erkamyaman/rea-games",
      "summary_pt": "O rea-games é uma skill de agente para portar jogos open source para web, Rust ou Godot, conferindo a reconstrução quadro a quadro. Ele dirige o original com relógio externo e RNG controlado, capturando regras e peculiaridades numa especificação em Markdown. Ao reproduzir esse registro na nova versão, qualquer divergência volta ao agente até todos os quadros alinharem; até aqui, foi testado em 2048 e no dinossauro offline do Chrome.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR (\"Ria Games\") e nome do arquivo de especificação incerto (\"gamed MD\", provavelmente GAME.md); confirmar."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR (\"Ria Games\") e nome do arquivo de especificação incerto (\"gamed MD\", provavelmente GAME.md); confirmar."
     },
     {
      "n": 6,
@@ -1876,8 +1769,7 @@
      "timestamp": "02:23",
      "github_url": "https://github.com/goblinmine/homelab-diagram",
      "summary_pt": "O homelab-diagram é um script em Python que transforma um inventário YAML da rede doméstica num diagrama no estilo dos publicados pela comunidade de homelab, renderizado em SVG e PNG. Ele desenha o caminho da internet pelo roteador, firewall e switch principal, com VLANs por porta, cabos dimensionados pela velocidade do enlace, cartões de dispositivos e uma seção do que está exposto à internet. Domínio real e nomes de Wi-Fi são ocultados por padrão para permitir a publicação do diagrama.",
-     "verify": true,
-     "verify_note": "Referência deturpada pela ASR (\"R Home Lab style\", provavelmente r/homelab); confirmar o estilo citado."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Referência deturpada pela ASR (\"R Home Lab style\", provavelmente r/homelab); confirmar o estilo citado."
     },
     {
      "n": 7,
@@ -2019,8 +1911,7 @@
      "timestamp": "09:58",
      "github_url": "https://github.com/midplane/taar",
      "summary_pt": "O taar encaminha códigos de uso único das mensagens de texto de um telefone Android — como OTPs de banco, códigos de entrega e PINs de corrida — para um laptop ou outro telefone da casa, com criptografia de ponta a ponta. O retransmissor é um Cloudflare Worker que o próprio usuário implanta, e o aplicativo Android é feito em Kotlin. O laptop não precisa instalar nada: basta abrir a página do retransmissor e escanear um QR code, e mensagens comuns nunca saem do telefone.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR (\"Tar\"); usado o nome da descrição, taar."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome deturpado pela ASR (\"Tar\"); usado o nome da descrição, taar."
     },
     {
      "n": 25,
@@ -2076,8 +1967,7 @@
      "timestamp": "12:50",
      "github_url": "https://github.com/moh4696/inkworks-skill",
      "summary_pt": "O inkworks-skill é uma skill de agente que constrói páginas 3D interativas explicando como máquinas funcionam — motores, bombas, fechaduras e caixas de engrenagem — desenhadas como folhas de engenharia brancas, com contornos em tinta e chamadas de desenho técnico. Tudo é feito em código, com primitivas do Three.js e cinemática real, sem arquivos de modelo nem vídeo gerado. O leitor pode pausar, avançar fase a fase, percorrer um gráfico do ciclo e orbitar a câmera.",
-     "verify": true,
-     "verify_note": "ASR deturpou \"Three.js\" como \"three JS\"; confirmar a biblioteca usada."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR deturpou \"Three.js\" como \"three JS\"; confirmar a biblioteca usada."
     },
     {
      "n": 32,
@@ -2143,8 +2033,7 @@
      "timestamp": "00:35",
      "github_url": "https://github.com/anomalyco/opencode-rune",
      "summary_pt": "O opencode-rune é uma reescrita em Rust do aplicativo desktop do OpenCode para trabalhar com um agente de código de IA. Nele, é possível revisar as edições do agente lado a lado e executar testes em um terminal baseado em Ghostty na mesma sessão. O Rune desenha o texto diretamente a partir dos contornos das fontes na GPU, mantendo o código nítido ao ampliar. O aplicativo só baixa o Chromium quando o painel de navegador é aberto.",
-     "verify": true,
-     "verify_note": "ASR grafou Ghostty como “ghosty”; a interpretação do nome do terminal precisa de confirmação."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR grafou Ghostty como “ghosty”; a interpretação do nome do terminal precisa de confirmação."
     },
     {
      "n": 3,
@@ -2159,8 +2048,7 @@
      "timestamp": "01:21",
      "github_url": "https://github.com/koimsurai/arke",
      "summary_pt": "O Arke é um explorador de arquivos para Windows, feito em Rust, que mantém a navegação ativa enquanto uma pasta de rede lenta carrega. Listagens e miniaturas são tratadas em segundo plano, permitindo trocar de aba ou rolar outra pasta durante a espera. Uma aba pode ser dividida para comparar duas pastas lado a lado. Também é possível arrastar arquivos para outra aba para copiá-los ou movê-los.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Archi”, diferente do nome Arke da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto de “Archi”, diferente do nome Arke da descrição."
     },
     {
      "n": 5,
@@ -2200,8 +2088,7 @@
      "timestamp": "03:22",
      "github_url": "https://github.com/finiteloop/truss",
      "summary_pt": "O truss é uma linguagem de programação protótipo, de Brett Taylor, feita para software escrito por agentes e que prioriza verificação formal em vez de conveniência para autores humanos. Cada pacote começa com um contrato que especifica valores de retorno, acesso à memória e mudanças de estado. Cada provedor entrega um arquivo de prova ao lado da implementação. Assim, builds seguintes verificam essa evidência sem refazer a prova.",
-     "verify": true,
-     "verify_note": "Trecho truncado e vazando para o projeto seguinte: termina com o início da apresentação do glsl-studies e o número 454; esse vazamento foi excluído do resumo."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho truncado e vazando para o projeto seguinte: termina com o início da apresentação do glsl-studies e o número 454; esse vazamento foi excluído do resumo."
     },
     {
      "n": 10,
@@ -2218,8 +2105,7 @@
      "timestamp": "04:17",
      "github_url": "https://github.com/dqev/rustorizer",
      "summary_pt": "O rustorizer transforma um logotipo em PNG ou um esboço digitalizado em um SVG editável. Ele traça os pixels em formas que podem ser redimensionadas e recoloridas. Onde duas cores se encontram, as duas formas compartilham a mesma borda, o que ajuda a evitar frestas finas ao ampliar a imagem. A conversão pode ser feita no navegador ou pela linha de comando, com predefinições para arte em linhas, fotos ou gradientes.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Rasterizer”, diferente do nome rustorizer da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto de “Rasterizer”, diferente do nome rustorizer da descrição."
     },
     {
      "n": 12,
@@ -2261,8 +2147,7 @@
      "timestamp": "06:22",
      "github_url": "https://github.com/zabaca/peat",
      "summary_pt": "O peat é um fork do Neon que leva o Postgres serverless para o próprio cluster Kubernetes do usuário. Seu operador gerencia cada banco de dados como um objeto do Kubernetes. Se uma migração der errado, é possível ramificar o banco a partir do estado imediatamente anterior e inspecionar os dados antigos. O branch compartilha os dados existentes e guarda apenas as próprias mudanças, e seu compute dorme quando fica ocioso até a próxima conexão acordá-lo.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Pete”, diferente do nome peat da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto de “Pete”, diferente do nome peat da descrição."
     },
     {
      "n": 17,
@@ -2286,8 +2171,7 @@
      "timestamp": "07:38",
      "github_url": "https://github.com/nickvasilescu/os1-her",
      "summary_pt": "O os1-her é um assistente desktop centrado em voz, inspirado no filme Her. É possível continuar conversando enquanto um agente em segundo plano cuida de tarefas mais longas em seu próprio computador na nuvem. Na caixa de entrada, dizer “abra o número um” faz o assistente associar as palavras diretamente ao controle exibido na tela. Dá para acompanhar o agente ao vivo e, se ele estiver controlando o Mac, dizer “deixa eu dirigir” para retomar o controle.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto apenas de “OS 1”, sem o sufixo -her do nome da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto apenas de “OS 1”, sem o sufixo -her do nome da descrição."
     },
     {
      "n": 20,
@@ -2295,8 +2179,7 @@
      "timestamp": "08:02",
      "github_url": "https://github.com/emilnator/orbit",
      "summary_pt": "O orbit é um navegador web para macOS com shell em Rust, construído sobre o framework GPUI do Zed, que embute o Chromium via CEF. Sua janela tem uma barra lateral de espaços com abas fixadas e abertas, além de uma barra de comandos. Chamadas viram uma janela flutuante, o vídeo flutua ao sair da aba e links copiados perdem os parâmetros de rastreamento. Ele também executa extensões do Chrome em Manifest V3.",
-     "verify": true,
-     "verify_note": "ASR trouxe “GPUi ZUI framework”, deturpação provável de GPUI e do nome ligado ao Zed; a interpretação precisa de confirmação."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR trouxe “GPUi ZUI framework”, deturpação provável de GPUI e do nome ligado ao Zed; a interpretação precisa de confirmação."
     },
     {
      "n": 21,
@@ -2304,8 +2187,7 @@
      "timestamp": "08:26",
      "github_url": "https://github.com/itsthecsguy/ratchet",
      "summary_pt": "O ratchet é um linter e fiscalizador em Rust para arquivos de orientação de agentes, como CLAUDE.md, AGENTS.md e SKILL.md. Ele transforma regras em prosa, como sempre usar pnpm, em verificações determinísticas e sinaliza caminhos desatualizados, links quebrados e contradições entre arquivos. A fiscalização roda pelos hooks nativos de cada agente. Assim, um comando que quebra uma regra é negado já acompanhado da correção.",
-     "verify": true,
-     "verify_note": "ASR deturpou pnpm como “PNP M” e grafou os nomes dos arquivos de orientação sem a forma usual."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR deturpou pnpm como “PNP M” e grafou os nomes dos arquivos de orientação sem a forma usual."
     },
     {
      "n": 22,
@@ -2313,8 +2195,7 @@
      "timestamp": "08:48",
      "github_url": "https://github.com/jakubkrehel/outtrue",
      "summary_pt": "O outtrue fornece regras do Oxlint para conferir código React e Tailwind contra o sistema de design do projeto. Se um agente de código colocar uma margem superior fixa de 16 pixels em um botão compartilhado e arredondá-lo como pílula, o outtrue sugere mt-4 para o espaçamento e indica uma variante de botão para o formato. Em um projeto existente, é possível registrar as violações atuais. Assim, só as violações novas fazem a verificação falhar.",
-     "verify": true,
-     "verify_note": "ASR separou outtrue como “Out true”, Oxlint como “ox lint” e mt-4 como “MT4”."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR separou outtrue como “Out true”, Oxlint como “ox lint” e mt-4 como “MT4”."
     },
     {
      "n": 23,
@@ -2331,8 +2212,7 @@
      "timestamp": "09:38",
      "github_url": "https://github.com/athar-hq/athar",
      "summary_pt": "O Athar permite que equipes de segurança escrevam uma única regra YAML para reconhecer um serviço de rede e a reutilizem em diferentes scanners e mecanismos de busca. A regra pode procurar pistas no título de uma página, em um cabeçalho HTTP ou em um certificado TLS. No exemplo do projeto, um teste confere se a regra reconhece um console de segurança renomeado. Um segundo teste verifica se uma página de fornecedor com texto parecido fica fora dos resultados.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Author”, diferente do nome Athar da descrição."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto de “Author”, diferente do nome Athar da descrição."
     },
     {
      "n": 25,
@@ -2349,8 +2229,7 @@
      "timestamp": "10:32",
      "github_url": "https://github.com/rinnguyens/vnlogos",
      "summary_pt": "O vnlogos ajuda desenvolvedores a transformar lançamentos de extratos de cartão vietnamitas em nomes e logotipos de comerciantes reconhecíveis. Ao receber um lançamento de exemplo ligado à GS25 em Ho Chi Minh, ele identifica a GS25 para um aplicativo de orçamento exibir o logotipo da loja ao lado da cobrança. Ele também lida com diferenças de acentos e de maiúsculas. Um comando adiciona os logotipos escolhidos diretamente ao projeto como componentes React, Vue ou Svelte.",
-     "verify": true,
-     "verify_note": "A cadeia de exemplo do extrato foi transcrita de forma deturpada como “matcher POS GS 25 HCM”; sua forma exata é incerta."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). A cadeia de exemplo do extrato foi transcrita de forma deturpada como “matcher POS GS 25 HCM”; sua forma exata é incerta."
     },
     {
      "n": 27,
@@ -2358,8 +2237,7 @@
      "timestamp": "10:57",
      "github_url": "https://github.com/rainyzhou2/ebpftrace",
      "summary_pt": "O eBPFTrace é um profiler para Linux que mostra onde um programa passa tempo esperando. Quando uma thread bloqueia, ele registra por quanto tempo ela esperou e traça a cadeia de threads que a acordou. Também acompanha o tempo em que o host fica bloqueado em chamadas CUDA ou NCCL. Ao ligar cada espera ao span ativo do OpenTelemetry, dá para ver qual parte de uma requisição lenta sofreu o impacto.",
-     "verify": true,
-     "verify_note": "ASR separou eBPFTrace como “EB PF Trace”, trocou wait por “weight” e separou OpenTelemetry."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR separou eBPFTrace como “EB PF Trace”, trocou wait por “weight” e separou OpenTelemetry."
     },
     {
      "n": 28,
@@ -2376,8 +2254,7 @@
      "timestamp": "11:44",
      "github_url": "https://github.com/steller-chen/videorsi-code",
      "summary_pt": "O VideoRSI-code transforma um prompt de texto em vídeo escrevendo primeiro a cena como uma cena em Three.js. Ele executa o código e acompanha como os objetos e a câmera se movem. Em uma demonstração, o modelo de referência faz a roda de uma bicicleta atravessar o tabuleiro de uma ponte, enquanto o VideoRSI mantém a roda sobre a superfície. O diretor aprende com as cenas que passam nessas verificações, e um modelo de vídeo usa uma renderização grosseira para produzir a cena final.",
-     "verify": true,
-     "verify_note": "ASR grafou Three.js como “3JS” e omitiu o sufixo -code do nome do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR grafou Three.js como “3JS” e omitiu o sufixo -code do nome do projeto."
     },
     {
      "n": 30,
@@ -2385,8 +2262,7 @@
      "timestamp": "12:10",
      "github_url": "https://github.com/superultrainc/pods",
      "summary_pt": "O pods permite usar AirPods no Linux mantendo a música em estéreo de alta qualidade. Ele lê o microfone pelo protocolo próprio dos AirPods e o disponibiliza para aplicativos de gravação via PipeWire. No painel do desktop, dá para conferir a carga de cada fone e do estojo, trocar os modos de escuta e fazer a música pausar ao tirar um fone. O vídeo o apresenta com o nome Super Whisper Pods.",
-     "verify": true,
-     "verify_note": "A transcrição chama o projeto de “Super Whisper Pods”, enquanto o nome da descrição é apenas pods; a forma completa precisa de confirmação."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). A transcrição chama o projeto de “Super Whisper Pods”, enquanto o nome da descrição é apenas pods; a forma completa precisa de confirmação."
     },
     {
      "n": 31,
@@ -2394,8 +2270,7 @@
      "timestamp": "12:34",
      "github_url": "https://github.com/brmmm3/zar-rs",
      "summary_pt": "O zar-rs é um arquivador em Rust que mantém um histórico de mudanças dentro do próprio arquivo. Na demonstração do projeto, ele empacota a árvore de código-fonte do kernel Linux e depois salva um Makefile editado como um segundo commit. É possível navegar pelas duas versões, extrair apenas o Makefile original do primeiro commit e verificá-lo byte a byte. No Linux, o arquivo também pode ser montado como um sistema de arquivos somente leitura.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto apenas de “Zar” e separou Makefile como “make file”."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto apenas de “Zar” e separou Makefile como “make file”."
     },
     {
      "n": 32,
@@ -2403,8 +2278,7 @@
      "timestamp": "12:58",
      "github_url": "https://github.com/spilveru/mergeon",
      "summary_pt": "O mergeon é um cliente Git desktop feito em Rust com interface gráfica. Sua tela ao vivo reúne o histórico de branches, worktrees vinculadas e mudanças não commitadas em um único mapa. Clicar em um arquivo alterado mostra seu diff lado a lado, e clicar em um commit permite inspecionar uma mudança anterior. Com o Remote Watch, dá para acompanhar commits e edições em uma máquina Linux via Tailscale por uma conexão somente leitura.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Mergin”; o termo transcrito como “GUI” pode esconder o nome do framework de interface e é incerto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR chamou o projeto de “Mergin”; o termo transcrito como “GUI” pode esconder o nome do framework de interface e é incerto."
     },
     {
      "n": 33,
@@ -2412,8 +2286,7 @@
      "timestamp": "13:22",
      "github_url": "https://github.com/click6067-ship-it/token-tv",
      "summary_pt": "O token-tv transforma um relógio de mesa em formato de TV pequena da GeekMagic em um pet de pixels que reage ao Claude Code e ao Codex. Ele se conecta por Wi-Fi, funciona com o firmware original do relógio e mostra os limites de uso. Quando o Claude precisa de permissão, o pet levanta a mão, e ao apagar um arquivo um fantasminha passa flutuando. No modo arcade, o Codex aparece como uma nuvem chovendo código sobre um jardim.",
-     "verify": true,
-     "verify_note": "ASR deturpou Codex como “codecs” duas vezes e separou GeekMagic e Claude Code."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR deturpou Codex como “codecs” duas vezes e separou GeekMagic e Claude Code."
     },
     {
      "n": 34,
@@ -2459,8 +2332,7 @@
      "timestamp": "00:55",
      "github_url": "https://github.com/matars/gitfetch",
      "summary_pt": "O gitfetch é uma ferramenta de CLI no estilo do Neofetch que transforma o perfil do GitHub num painel colorido no terminal, com commits, repositórios, contribuições e estatísticas renderizados com arte ASCII. Ele usa cache em SQLite para as execuções seguintes carregarem rápido, suporta configurações persistentes e autenticação pela CLI do GitHub. Funciona em macOS e Linux, segundo o vídeo.",
-     "verify": true,
-     "verify_note": "ASR deturpou termos interpretados com cautela: 'Neoetch' = Neofetch, 'ASKI' = ASCII, 'seclite' = SQLite."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). ASR deturpou termos interpretados com cautela: 'Neoetch' = Neofetch, 'ASKI' = ASCII, 'seclite' = SQLite."
     },
     {
      "n": 3,
@@ -2468,8 +2340,7 @@
      "timestamp": "01:29",
      "github_url": "https://github.com/schellingb/dosbox-pure-unleashed",
      "summary_pt": "O DOSBox Pure Unleashed é um fork standalone de nova geração do DOSBox, reconstruído para simplificar a emulação de jogos clássicos de DOS. Basta arrastar e soltar ZIPs, ISOs ou imagens de disquete antigos que ele cuida de montar discos, gerenciar saves e detectar mapeamentos de gamepad. Inclui teclado na tela, menu inicial dinâmico, emulação de 3dfx Voodoo, save states com avanço rápido e filtros CRT.",
-     "verify": true,
-     "verify_note": "Trecho começa com o fim da chamada do projeto anterior e termina com a chamada do seguinte; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa com o fim da chamada do projeto anterior e termina com a chamada do seguinte; resumida só a parte do projeto."
     },
     {
      "n": 4,
@@ -2477,8 +2348,7 @@
      "timestamp": "02:07",
      "github_url": "https://github.com/rudyaa-sd/screendiffusion",
      "summary_pt": "O Screen Diffusion é uma ferramenta de transformação por IA em tempo real que converte a tela inteira em arte viva: jogo, webcam, render 3D ou papel de parede. Usando StreamDiffusion e Stable Diffusion Turbo, ele reimagina o conteúdo instantaneamente, como transformar gameplay em aquarela ou a webcam numa pintura cyberpunk ao vivo. Traz aceleração com RTX, prompts ao vivo e ajuste dinâmico de estilo para artistas e streamers.",
-     "verify": true,
-     "verify_note": "Trecho termina vazando para a chamada do projeto seguinte; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho termina vazando para a chamada do projeto seguinte; resumida só a parte do projeto."
     },
     {
      "n": 5,
@@ -2486,8 +2356,7 @@
      "timestamp": "02:46",
      "github_url": "https://github.com/itanishqshelar/smartrag",
      "summary_pt": "O SmartRAG é um sistema de RAG multimodal com foco em privacidade que permite conversar com os próprios dados localmente, no dispositivo, sem chaves de API, nuvem ou vazamento de dados. Aceita PDFs, imagens e áudio — artigos, relatórios, imagens de design e gravações de voz. Segundo o vídeo, usa LLMs locais via Ollama, Whisper para fala em texto e CLIP para compreensão de imagens, respondendo de forma contextual.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Smartra Rag'; 'Alama' interpretado como Ollama e 'Clip' como CLIP; trecho vaza nas duas pontas para os projetos vizinhos."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Smartra Rag'; 'Alama' interpretado como Ollama e 'Clip' como CLIP; trecho vaza nas duas pontas para os projetos vizinhos."
     },
     {
      "n": 6,
@@ -2495,8 +2364,7 @@
      "timestamp": "03:24",
      "github_url": "https://github.com/edrickleong/obsidian-feed-bases",
      "summary_pt": "O Obsidian Feed Bases adiciona um layout em formato de feed às bases do Obsidian, permitindo rolar por todas as notas, legíveis e editáveis, numa única visão em feed. A ideia é uma linha do tempo dinâmica dos pensamentos, com cada nota visível, pesquisável e editável onde ela vive. Dá para ordenar por data de modificação, criação ou nome, abrir e editar pelo título, e as alterações são sincronizadas de volta ao arquivo de origem.",
-     "verify": true,
-     "verify_note": "Trecho começa e termina com chamadas dos projetos vizinhos; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa e termina com chamadas dos projetos vizinhos; resumida só a parte do projeto."
     },
     {
      "n": 7,
@@ -2504,8 +2372,7 @@
      "timestamp": "04:00",
      "github_url": "https://github.com/project-codeguard/rules",
      "summary_pt": "O CodeGuard é um framework de regras de segurança para agentes de codificação com IA, pensado para que o código gerado siga práticas seguras por padrão. Funciona com ferramentas como GitHub Copilot, Cursor, Codex e Claude Code, afastando a IA de armadilhas comuns. Segundo o vídeo, integra-se antes, durante e depois da geração de código, ajudando a escrever código seguro desde o início e auditando o resultado.",
-     "verify": true,
-     "verify_note": "'codeex' e 'clawed code' interpretados como Codex e Claude Code; trecho vaza nas duas pontas para os projetos vizinhos."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'codeex' e 'clawed code' interpretados como Codex e Claude Code; trecho vaza nas duas pontas para os projetos vizinhos."
     },
     {
      "n": 8,
@@ -2513,8 +2380,7 @@
      "timestamp": "04:35",
      "github_url": "https://github.com/nvlabs/qerl",
      "summary_pt": "O QeRL é um framework de aprendizado por reforço para grandes modelos de linguagem, área crucial para ensinar LLMs a raciocinar e agir, mas pesada em GPU e lenta. Combinando quantização NVFP4 com adaptação de baixo posto (LoRA), ele reduz o uso de memória e acelera a fase de rollout sem sacrificar desempenho, segundo o vídeo. O ruído da quantização ainda aumentaria a entropia da política, estimulando a exploração de estratégias melhores durante o treino.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'QRL' e 'Curl' na transcrição automática; trecho termina com a chamada do projeto seguinte."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'QRL' e 'Curl' na transcrição automática; trecho termina com a chamada do projeto seguinte."
     },
     {
      "n": 9,
@@ -2522,8 +2388,7 @@
      "timestamp": "05:12",
      "github_url": "https://github.com/ltjed/freephdlabor",
      "summary_pt": "O freephdlabor é apresentado como um laboratório de pesquisa pessoal movido a IA, trabalhando sem parar nas perguntas científicas do usuário, como uma equipe de doutorandos que nunca dorme. É um framework multiagente de código aberto que automatiza o pipeline completo de pesquisa: gerar hipóteses, rodar experimentos, gerenciar contexto e memória e produzir artigos em LaTeX com figuras e citações. Pode ser adaptado a qualquer domínio definindo ferramentas ou agentes próprios.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'freephed labor'; trecho começa com a chamada vinda do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'freephed labor'; trecho começa com a chamada vinda do projeto anterior."
     },
     {
      "n": 10,
@@ -2531,8 +2396,7 @@
      "timestamp": "05:51",
      "github_url": "https://github.com/maximerivest/mcp2py",
      "summary_pt": "O mcp2py transforma qualquer servidor MCP num módulo Python nativo: ferramentas viram funções, recursos viram atributos e prompts viram funções-modelo. Segundo o vídeo, funciona sem configuração — login OAuth abre o navegador automaticamente, o terminal pede entradas quando necessário e pedidos de LLM ao servidor são tratados. Para usuários avançados, tudo é personalizável, de padrões e fluxos de autenticação a aplicações prontas para produção.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'MCP2'/'MCPI'; 'OOTH' interpretado como OAuth e 'off flows' como fluxos de autenticação; trecho termina com a chamada do projeto seguinte."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'MCP2'/'MCPI'; 'OOTH' interpretado como OAuth e 'off flows' como fluxos de autenticação; trecho termina com a chamada do projeto seguinte."
     },
     {
      "n": 11,
@@ -2540,8 +2404,7 @@
      "timestamp": "06:26",
      "github_url": "https://github.com/saihgupr/homeassistanttimemachine",
      "summary_pt": "O Home Assistant Time Machine é uma ferramenta web para viajar pelo histórico da configuração do Home Assistant, navegando por backups dos arquivos YAML e vendo diffs lado a lado entre um backup e a configuração atual. Permite restaurar itens individuais, como uma automação ou script, sem sobrescrever toda a configuração, e cria um backup automático antes de restaurar. Depois da restauração, dá para recarregar automações e scripts pela interface e agendar backups periódicos.",
-     "verify": true,
-     "verify_note": "Trecho termina com a chamada do projeto seguinte; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho termina com a chamada do projeto seguinte; resumida só a parte do projeto."
     },
     {
      "n": 12,
@@ -2549,8 +2412,7 @@
      "timestamp": "07:08",
      "github_url": "https://github.com/neozmmv/blockgate",
      "summary_pt": "O BlockGate é uma plataforma auto-hospedada de gerenciamento de servidores Minecraft voltada a desenvolvedores, para criar, gerenciar e monitorar servidores por uma interface web moderna na própria infraestrutura, usando Docker. Cada servidor roda num contêiner isolado, combinando simplicidade plug-and-play com orquestração completa via Docker. A arquitetura modular separa o painel web do agente local que controla o Docker, o que, segundo o vídeo, o torna escalável.",
-     "verify": true,
-     "verify_note": "Trecho começa com a chamada vinda do projeto anterior; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho começa com a chamada vinda do projeto anterior; resumida só a parte do projeto."
     },
     {
      "n": 13,
@@ -2585,8 +2447,7 @@
      "timestamp": "09:42",
      "github_url": "https://github.com/jfernandez/mdserve",
      "summary_pt": "O mdserve é um servidor rápido de prévia de Markdown com recarregamento instantâneo ao vivo: cada alteração atualiza em tempo real, sem recarregar o navegador. Oferece vários temas embutidos, incluindo variantes Catppuccin, e é totalmente compatível com o GitHub Flavored Markdown. Tabelas, blocos de código, listas de tarefas e diagramas Mermaid — de fluxogramas a diagramas de sequência — são renderizados automaticamente.",
-     "verify": true,
-     "verify_note": "'catpooin' interpretado como Catppuccin; trecho termina com a chamada do projeto seguinte."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'catpooin' interpretado como Catppuccin; trecho termina com a chamada do projeto seguinte."
     },
     {
      "n": 17,
@@ -2634,8 +2495,7 @@
      "timestamp": "00:58",
      "github_url": "https://github.com/za1815/caniscrape",
      "summary_pt": "O caniscrape é uma ferramenta de reconhecimento para quem faz web scraping: antes de escrever código e ser bloqueado, basta colar uma URL para escanear as proteções ativas do site. Ele detecta WAFs como Cloudflare e DataDome, limitação de taxa, renderização JavaScript, captchas, fingerprinting TLS e armadilhas comportamentais como links honeypot e rastreamento de mouse. O resultado é uma pontuação de dificuldade de 0 a 10 com recomendações de ferramentas, proxies ou navegadores headless.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Canoscrape'/'Cancape'; 'capture' interpretado como captcha, 'WFTs' como WAFs e 'data dome' como DataDome."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Canoscrape'/'Cancape'; 'capture' interpretado como captcha, 'WFTs' como WAFs e 'data dome' como DataDome."
     },
     {
      "n": 3,
@@ -2652,8 +2512,7 @@
      "timestamp": "02:19",
      "github_url": "https://github.com/lackeyjb/playwright-skill",
      "summary_pt": "A playwright-skill é uma skill/plugin de Playwright para o Claude Code que dá ao Claude automação completa de navegador, como ensiná-lo a dirigir a web. De testes simples de página a fluxos complexos de vários passos, o Claude escreve e executa scripts Playwright na hora. Segundo o vídeo, ela carrega só o contexto necessário, roda o navegador de forma visível por padrão, evita erros de resolução de módulos e limpa arquivos temporários automaticamente.",
-     "verify": true,
-     "verify_note": "Trecho termina com a chamada do projeto seguinte; resumida só a parte do projeto."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Trecho termina com a chamada do projeto seguinte; resumida só a parte do projeto."
     },
     {
      "n": 5,
@@ -2661,8 +2520,7 @@
      "timestamp": "02:54",
      "github_url": "https://github.com/hexrayssa/ida-cyberchef",
      "summary_pt": "O IDA CyberChef funde engenharia reversa e transformação de dados, embutindo todo o motor JavaScript do CyberChef dentro da interface Qt do IDA Pro. Assim, dá para decodificar, aplicar XOR, gerar hashes e transformar dados binários direto no disassembler, sem navegador nem copiar e colar entre ferramentas. Para analistas de malware, é o poder completo do CyberChef dentro do fluxo de engenharia reversa, como 'assar' uma cadeia de transformações sobre um payload em Base64.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'IDA Cybersh'; 'cute interface' interpretado como interface Qt e 'exor' como XOR."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'IDA Cybersh'; 'cute interface' interpretado como interface Qt e 'exor' como XOR."
     },
     {
      "n": 6,
@@ -2670,8 +2528,7 @@
      "timestamp": "03:36",
      "github_url": "https://github.com/wangshy31/onerec-think",
      "summary_pt": "O OneRec-Think é um framework de recomendação movido a LLM que não só prevê o que o usuário vai gostar, mas raciocina sobre isso, em vez de agir como um adivinho sem explicações. Ele integra três camadas: alinhamento 'itemic', que mapeia itens para o espaço de linguagem do modelo; ativação de raciocínio, com fine-tuning de cadeia de pensamento; e aprimoramento de raciocínio, que recompensa reconhecer que preferências não são iguais para todos.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'OneR Think'/'One think'; termo 'itemic' mantido como ouvido, sem verificação."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'OneR Think'/'One think'; termo 'itemic' mantido como ouvido, sem verificação."
     },
     {
      "n": 7,
@@ -2697,8 +2554,7 @@
      "timestamp": "05:28",
      "github_url": "https://github.com/orange-3dv-team/mocha",
      "summary_pt": "O MoCha é um framework de substituição de personagens em vídeo de ponta a ponta, sem máscaras por quadro nem guias estruturais rígidos, que costumam falhar com oclusões, poses incomuns e iluminação dinâmica. Com uma única máscara do primeiro quadro, ele renderiza os personagens unificando condições diversas num único fluxo de tokens. Usa ainda um RoPE ciente de condições para lidar com várias imagens de referência e vídeos de duração variável, mantendo a consistência em clipes longos.",
-     "verify": true,
-     "verify_note": "'rope' interpretado como RoPE; trecho termina com a chamada do projeto seguinte."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'rope' interpretado como RoPE; trecho termina com a chamada do projeto seguinte."
     },
     {
      "n": 10,
@@ -2723,8 +2579,7 @@
      "timestamp": "07:30",
      "github_url": "https://github.com/gokapso/whatsapp-cloud-inbox",
      "summary_pt": "O WhatsApp Inbox é uma caixa de entrada estilo web, construída com Next.js, para a API do WhatsApp Cloud, dando uma interface amigável a desenvolvedores para enviar mensagens, modelos e botões interativos pelo navegador. Suporta mensagens em tempo real com polling automático, modelos completos com cabeçalho, corpo e botões, e mensagens interativas com até três ações personalizadas. Também envia mídia — imagens, vídeos, documentos e áudio — respeitando automaticamente a janela de mensagens de 24 horas do WhatsApp.",
-     "verify": true,
-     "verify_note": "'Nex.js' interpretado como Next.js; trecho começa com a chamada vinda do projeto anterior."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'Nex.js' interpretado como Next.js; trecho começa com a chamada vinda do projeto anterior."
     },
     {
      "n": 13,
@@ -2732,8 +2587,7 @@
      "timestamp": "08:07",
      "github_url": "https://github.com/kartiklabhshetwar/quotick",
      "summary_pt": "O Quotick é uma extensão inteligente do VS Code que facilita o trabalho com template literals em JavaScript, de forma ciente de contexto: pula comentários, importações e áreas de código inválidas. Funciona em várias linguagens, incluindo JS, TS, JSX, TSX e Svelte, tudo em tempo real e bidirecional, para digitar naturalmente sem conversões manuais. As configurações permitem ativar, desativar ou personalizar o comportamento.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Quotic'; 'spelt' interpretado como Svelte e 'birectionally' como bidirecionalmente."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). Nome ouvido como 'Quotic'; 'spelt' interpretado como Svelte e 'birectionally' como bidirecionalmente."
     },
     {
      "n": 14,
@@ -2748,8 +2602,7 @@
      "timestamp": "09:23",
      "github_url": "https://github.com/dovvnloading/graphite",
      "summary_pt": "O Graphite é uma interface visual baseada em nós para interagir com grandes modelos de linguagem, transformando o diálogo num mapa mental interativo numa tela infinita, em vez da conversa linear dos chatbots tradicionais. Construído com Python e PyQt e rodando localmente via Ollama, garante privacidade total e permite ramificar conversas, explorar ideias alternativas e construir um grafo de conhecimento. Cada prompt e resposta é um nó distinto e móvel, conectado para mostrar a evolução do pensamento.",
-     "verify": true,
-     "verify_note": "'PyQ5' interpretado como PyQt5 (incerto) e 'Olama' como Ollama; trecho termina com a chamada do projeto seguinte."
+     "note": "Identidade confirmada em 2026-12-13: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados, sem afirmação numérica pendente (triagem B+A; selo distinto do “Verificado” de README). 'PyQ5' interpretado como PyQt5 (incerto) e 'Olama' como Ollama; trecho termina com a chamada do projeto seguinte."
     },
     {
      "n": 16,
