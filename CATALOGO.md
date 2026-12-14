@@ -33,9 +33,9 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (722 relevantes de 2.747 varridos, em 95 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-12
-- **Data:** 2026-12-12
-- **Verificação feita:** ranking recalculado dos dados-fonte por prancha — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha); identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
+- **Origem:** Matriz de Comparação Rabelus Lab (810 relevantes de 3.329 varridos, em 115 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-14
+- **Data:** 2026-12-12 a 2026-12-14
+- **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-14 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.045 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel
 
 ## 5. Mapa do Canal Github Awesome
