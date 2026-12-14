@@ -405,3 +405,32 @@ corrigidos pelo README, 4 mantidos, 9 indisponíveis; coop-anything selado nas
 acrescentou 445 itens desde 11/dez contra 113 selos — fila cresce ~4x mais
 rápido que a verificação sela. Relatório em
 `data/work/verify-48h-20261213-REPORT.md`.
+
+## Dia 9 (14/dez/2026): Today #23–#32
+
+Trava anti-sobreposição: saúde do canal terminou pela manhã (journal 94,
+sync 12:23), Omarchy sem novidade às 12:55, nenhum cartão pendente; base
+levantada às 13:30 -03. 10 vídeos, 340 projetos (31–36 por episódio),
+320 novos únicos, 20 repetições com episódios já presentes (16 com a
+Monthly #5/#6, que recapitula fev–abr/2026; obscura chega à 3ª aparição),
+nenhuma interna, 276 itens "A verificar" (fila 396 → 672). Wikipedia
+após o dia 9: 115 episódios, 3.329 projetos únicos, 3.647 aparições, 303
+repetições (288 com 2, 15 com 3, nenhum com 4+). Detalhes em
+`data/work/day9-REPORT.md`; dados em `episodes-today-23-32.json`.
+
+Ressalvas: `youtube_transcript_api` bloqueou o IP nos 10 vídeos — todos
+usaram legendas automáticas do yt-dlp em json3. Today #23: descrição
+lista freeflow antes de IronClaw, mas a narração (e a página do episódio)
+apresenta IronClaw primeiro; resumos montados pelo trecho que descreve
+cada projeto, ambos marcados `verify`.
+
+**Recoleta + enriquecimento no mesmo dia (regra viva nº 9):** os 41
+metadados a recoletar (4 do dia 7 + 37 do dia 8) foram recoletados antes
+do lote, sequencialmente: 34 ok, 7 indisponíveis de verdade, 0 restantes,
+sem rate limit. Metadados dos 320 novos únicos pela rota sem aprovação,
+2 frentes sequenciais com pausa: 282 ok, 38 indisponíveis. Snapshot
+`repo-metadata.json` 2026-12-14: 3.329 repos (3.166 ok, 163
+indisponíveis, 141 renomeados), integridade 1:1 verificada.
+
+**Próximo dia (15/dez, dia 10): Today #33–#42** — último lote; resumo
+final e remoção do agendamento ao final.
