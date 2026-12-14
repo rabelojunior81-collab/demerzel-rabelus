@@ -12514,17 +12514,1560 @@
           "justification_pt": "Montado com Docker e pronto sem configuração: contêiner como forma de entrega da prancha 04."
         }
       ]
+    },
+    {
+      "name": "CloudMeet",
+      "series": "Today",
+      "episode": 13,
+      "n": 5,
+      "timestamp": "02:05",
+      "github_url": "https://github.com/dennisklappe/cloudmeet",
+      "type": "Agendador de reuniões open source",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "A implantação via GitHub Actions toca a entrega contínua do board, mas é recurso secundário frente ao agendamento e a hospedagem é na infraestrutura da Cloudflare, não em VPS própria."
+        }
+      ]
+    },
+    {
+      "name": "Openinary",
+      "series": "Today",
+      "episode": 13,
+      "n": 7,
+      "timestamp": "03:02",
+      "github_url": "https://github.com/openinary/openinary",
+      "type": "Serviço auto-hospedável de mídia",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Alternativa auto-hospedável ao Cloudinary: processar e entregar imagens e vídeos no próprio servidor complementa a auto-hospedagem do board, sem cobrir conceitos de VPS como KVM ou snapshot."
+        }
+      ]
+    },
+    {
+      "name": "pbnj",
+      "series": "Today",
+      "episode": 13,
+      "n": 8,
+      "timestamp": "03:32",
+      "github_url": "https://github.com/bhavnicksm/pbnj",
+      "type": "Pastebin auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Pastebin auto-hospedado de implantação simples, com pastes privados e publicação por CLI: exemplo prático de serviço rodando no servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "Pingora Proxy Manager",
+      "series": "Today",
+      "episode": 13,
+      "n": 9,
+      "timestamp": "04:01",
+      "github_url": "https://github.com/dduldduck/pingora-proxy-manager",
+      "type": "Proxy reverso com painel",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Proxy reverso com SSL automático, hosts virtuais e rotas por caminho é peça típica de servidor próprio/VPS para expor serviços auto-hospedados; complementa a administração do board."
+        }
+      ]
+    },
+    {
+      "name": "Stepifi",
+      "series": "Today",
+      "episode": 14,
+      "n": 8,
+      "timestamp": "03:17",
+      "github_url": "https://github.com/voron69-bit/stepifi",
+      "type": "Conversor auto-hospedado STL para STEP",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Conversor auto-hospedado com interface web própria: serviço que o usuário roda na sua máquina/servidor, no espírito da auto-hospedagem do board."
+        }
+      ]
+    },
+    {
+      "name": "DimanDocs",
+      "series": "Today",
+      "episode": 14,
+      "n": 17,
+      "timestamp": "07:11",
+      "github_url": "https://github.com/adubovskoy/dimandocs",
+      "type": "Navegador web de documentação Markdown",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "A implantação em um único binário sugere serviço web próprio para servir a documentação, mas a auto-hospedagem é tangencial ao foco de navegação em Markdown."
+        }
+      ]
+    },
+    {
+      "name": "Fuzzy Canary",
+      "series": "Today",
+      "episode": 15,
+      "n": 7,
+      "timestamp": "03:03",
+      "github_url": "https://github.com/vivienhenz24/fuzzy-canary",
+      "type": "Truque anti-raspagem para site próprio",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Voltado a quem hospeda o próprio site ou blog, toca a auto-hospedagem do board apenas de forma tangencial, como defesa do conteúdo servido."
+        }
+      ]
+    },
+    {
+      "name": "GitHub Yule Log",
+      "series": "Today",
+      "episode": 15,
+      "n": 10,
+      "timestamp": "04:23",
+      "github_url": "https://github.com/leereilly/gh-yule-log",
+      "type": "Extensão festiva da CLI do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Extensão da CLI do GitHub (gh) sem pretensão de produtividade: só toca a plataforma, sem PR, issue, revisão ou colaboração."
+        }
+      ]
+    },
+    {
+      "name": "GitStory",
+      "series": "Today",
+      "episode": 15,
+      "n": 15,
+      "timestamp": "06:40",
+      "github_url": "https://github.com/vishkx/gitstory",
+      "type": "Retrospectiva animada de atividade no GitHub",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Mostra total de commits e sequências de atividade, tocando o conceito de commit apenas como estatística, sem trabalhar árvore, branch ou merge."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Transforma a atividade de uma conta do GitHub em slides de commits, dias movimentados e tecnologias: complementa a leitura do perfil e da colaboração na plataforma."
+        }
+      ]
+    },
+    {
+      "name": "BackApp",
+      "series": "Today",
+      "episode": 16,
+      "n": 12,
+      "timestamp": "05:01",
+      "github_url": "https://github.com/dennis960/backapp",
+      "type": "Backup de servidores remotos via SSH",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Agenda e inspeciona backups de servidores remotos via SSH, sem scripts nem cron complicado: uso prático e central do acesso remoto seguro do board."
+        },
+        {
+          "board": "06",
+          "utility": "Alta",
+          "justification_pt": "Gerencia backups de vários servidores próprios por interface web, com perfis flexíveis: cobre na prática o tema backup de servidor/VPS do board."
+        }
+      ]
+    },
+    {
+      "name": "neTV",
+      "series": "Today",
+      "episode": 16,
+      "n": 15,
+      "timestamp": "06:18",
+      "github_url": "https://github.com/jvdillon/netv",
+      "type": "Interface web auto-hospedada de IPTV",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Interface web auto-hospedada e leve para IPTV, com transcodificação por hardware: serviço rodando no servidor próprio, complementando a auto-hospedagem do board."
+        }
+      ]
+    },
+    {
+      "name": "Clopus Watcher",
+      "series": "Today",
+      "episode": 16,
+      "n": 24,
+      "timestamp": "10:10",
+      "github_url": "https://github.com/kubeden/clopus-watcher",
+      "type": "Monitor de pods Kubernetes",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Monitora pods do Kubernetes (CrashLoopBackOff, logs, correções), o que toca o universo de contêineres do board, mas o resumo não menciona Docker, imagem ou Compose."
+        }
+      ]
+    },
+    {
+      "name": "git-wt",
+      "series": "Today",
+      "episode": 16,
+      "n": 25,
+      "timestamp": "10:37",
+      "github_url": "https://github.com/k1low/git-wt",
+      "type": "Subcomando Git para worktrees",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Simplifica o uso de worktrees do Git para trabalhar em diferentes branches com várias árvores de trabalho: conceito central do board, usável na prática."
+        }
+      ]
+    },
+    {
+      "name": "Maestro",
+      "series": "Today",
+      "episode": 17,
+      "n": 4,
+      "timestamp": "01:36",
+      "github_url": "https://github.com/pedramamini/maestro",
+      "type": "aplicativo de agentes de IA",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "A integração com Git é um recurso entre vários do aplicativo de agentes; o acesso remoto pelo celular não menciona SSH nem VPN."
+        }
+      ]
+    },
+    {
+      "name": "gh-issue-sync",
+      "series": "Today",
+      "episode": 17,
+      "n": 6,
+      "timestamp": "02:29",
+      "github_url": "https://github.com/mitsuhiko/gh-issue-sync",
+      "type": "ferramenta de sincronização de issues",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "Espelha issues do GitHub em Markdown local e sincroniza de volta, trabalhando diretamente o conceito de issue e a colaboração na plataforma."
+        }
+      ]
+    },
+    {
+      "name": "payme",
+      "series": "Today",
+      "episode": 17,
+      "n": 10,
+      "timestamp": "04:18",
+      "github_url": "https://github.com/cachebag/payme",
+      "type": "rastreador de finanças auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Auto-hospedagem afirmada no resumo: roda em Raspberry Pi, NAS ou servidor sempre ligado, com dados locais e sem serviços de terceiros."
+        }
+      ]
+    },
+    {
+      "name": "QuantDinger",
+      "series": "Today",
+      "episode": 17,
+      "n": 21,
+      "timestamp": "09:07",
+      "github_url": "https://github.com/brokermr810/quantdinger",
+      "type": "espaço de trading auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Espaço de trabalho auto-hospedado, com estratégias, registros e chaves de API guardados localmente."
+        }
+      ]
+    },
+    {
+      "name": "Hindsight",
+      "series": "Today",
+      "episode": 17,
+      "n": 25,
+      "timestamp": "10:56",
+      "github_url": "https://github.com/chaosprint/hindsight",
+      "type": "visualizador de contribuições Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Varre repositórios Git locais e agrega o histórico de commits numa visualização; o estilo é o do GitHub, mas sem conta nem plataforma."
+        }
+      ]
+    },
+    {
+      "name": "doom-coding",
+      "series": "Today",
+      "episode": 18,
+      "n": 6,
+      "timestamp": "02:35",
+      "github_url": "https://github.com/rberg27/doom-coding",
+      "type": "guia de programação remota pelo celular",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Combina VPN Tailscale, terminal Termius e acesso SSH configurado para programar de qualquer lugar — conceitos centrais da prancha."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Depende de um computador próprio ligado em casa o tempo todo como máquina de destino, sem ser uma VPS."
+        }
+      ]
+    },
+    {
+      "name": "CheckMyGit",
+      "series": "Today",
+      "episode": 18,
+      "n": 11,
+      "timestamp": "04:59",
+      "github_url": "https://github.com/whoisyurii/checkmygit",
+      "type": "gerador de portfólio a partir do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Só lê o perfil do GitHub (contribuições, projetos fixados) para montar portfólio, sem PR, issue ou revisão."
+        }
+      ]
+    },
+    {
+      "name": "Porthat",
+      "series": "Today",
+      "episode": 18,
+      "n": 14,
+      "timestamp": "06:23",
+      "github_url": "https://github.com/pixperk/porthat",
+      "type": "modelo de portfólio web",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Está pronto para publicar também em Docker, mas é uma opção de publicação entre Vercel e Netlify, não o tema do projeto."
+        }
+      ]
+    },
+    {
+      "name": "CodexMonitor",
+      "series": "Today",
+      "episode": 18,
+      "n": 18,
+      "timestamp": "08:10",
+      "github_url": "https://github.com/dimillian/codexmonitor",
+      "type": "aplicativo de sessões de codificação",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Mostra diffs do Git ao lado do chat das sessões do Codex; o diff é recurso secundário do gerenciador de sessões."
+        }
+      ]
+    },
+    {
+      "name": "Tailsnitch",
+      "series": "Today",
+      "episode": 18,
+      "n": 21,
+      "timestamp": "09:36",
+      "github_url": "https://github.com/adversis/tailsnitch",
+      "type": "auditor de segurança de Tailnet",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Varre a Tailnet em busca de políticas permissivas, chaves reutilizáveis, Tailnet Lock desativado, Funnel público e SSH de root — auditoria direta dos conceitos da prancha."
+        }
+      ]
+    },
+    {
+      "name": "talos-pilot",
+      "series": "Today",
+      "episode": 18,
+      "n": 25,
+      "timestamp": "11:20",
+      "github_url": "https://github.com/handfish/talos-pilot",
+      "type": "painel de clusters Kubernetes/Talos",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Administra nós e configurações de máquinas de cluster e atualiza o sistema operacional, tocando a administração de servidores próprios sem ser VPS nem auto-hospedagem afirmada."
+        }
+      ]
+    },
+    {
+      "name": "tuicr",
+      "series": "Today",
+      "episode": 18,
+      "n": 27,
+      "timestamp": "12:09",
+      "github_url": "https://github.com/agavra/tuicr",
+      "type": "painel de revisão de código no terminal",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "Puxa pull requests do GitHub para o terminal, com navegação por arquivos e comentários — revisão de PR é o conceito central."
+        },
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Exibe os diffs da revisão com destaque de sintaxe, tocando o conceito de diff do Git."
+        }
+      ]
+    },
+    {
+      "name": "claude-code-safety-net",
+      "series": "Today",
+      "episode": 19,
+      "n": 29,
+      "timestamp": "13:24",
+      "github_url": "https://github.com/kenryu42/claude-code-safety-net",
+      "type": "plugin de segurança para agente de código",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Intercepta comandos do agente e bloqueia, entre outros, force push sobre o trabalho da equipe, protegendo o histórico e o remoto."
+        }
+      ]
+    },
+    {
+      "name": "critique",
+      "series": "Today",
+      "episode": 20,
+      "n": 4,
+      "timestamp": "01:34",
+      "github_url": "https://github.com/remorses/critique",
+      "type": "interface de revisão de mudanças Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Revisa mudanças do git com diffs, alterações staged, commits passados e intervalos de revisões — conceitos centrais de diff, staging e commit."
+        }
+      ]
+    },
+    {
+      "name": "Clawdbot",
+      "series": "Today",
+      "episode": 20,
+      "n": 7,
+      "timestamp": "02:55",
+      "github_url": "https://github.com/clawdbot/clawdbot",
+      "type": "assistente local comandado por mensagens",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda no computador local e permite comandar o servidor por mensagem, com tudo em arquivos locais; auto-hospedagem secundária, sem SSH ou VPN."
+        }
+      ]
+    },
+    {
+      "name": "a-to-z-of-networking",
+      "series": "Today",
+      "episode": 20,
+      "n": 16,
+      "timestamp": "06:52",
+      "github_url": "https://github.com/iam-veeramalla/a-to-z-of-networking",
+      "type": "guia de redes",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Guia de redes que cobre VPNs, firewalls e proxies entre os fundamentos, complementando os conceitos de rede privada segura."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Inclui redes em Docker e Kubernetes como etapa final do guia, tocando o tema de rede de contêineres."
+        }
+      ]
+    },
+    {
+      "name": "Agent Trace",
+      "series": "Today",
+      "episode": 21,
+      "n": 9,
+      "timestamp": "03:50",
+      "github_url": "https://github.com/cursor/agent-trace",
+      "type": "especificação de proveniência de código",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Registra linha a linha a origem do código de IA funcionando junto ao Git, complementando blame e histórico de commits com proveniência por trecho."
+        }
+      ]
+    },
+    {
+      "name": "TAKT",
+      "series": "Today",
+      "episode": 21,
+      "n": 14,
+      "timestamp": "06:06",
+      "github_url": "https://github.com/nrslib/takt",
+      "type": "orquestrador de agentes de codificação",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Roda tarefas a partir de issues do GitHub, ligando o fluxo de agentes à colaboração na plataforma."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Integra-se ao CI, mas o resumo não detalha Actions, jobs ou runners; relação tangencial com a prancha."
+        }
+      ]
+    },
+    {
+      "name": "Lynkr",
+      "series": "Today",
+      "episode": 21,
+      "n": 22,
+      "timestamp": "09:37",
+      "github_url": "https://github.com/fast-editor/lynkr",
+      "type": "proxy auto-hospedado para Claude Code",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Proxy auto-hospedado afirmado no resumo, rodando sob controle do usuário para conectar o Claude Code a outros provedores ou modelos locais."
+        }
+      ]
+    },
+    {
+      "name": "VortexL2",
+      "series": "Today",
+      "episode": 22,
+      "n": 22,
+      "timestamp": "09:27",
+      "github_url": "https://github.com/iliya-developer/vortexl2",
+      "type": "automação de túneis entre servidores",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Automatiza túneis Ethernet L2TPv3 entre servidores, inclusive atrás de firewall restritivo, tocando o conceito de rede privada/VPN da prancha."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Envolve um VPS remoto com HAProxy e serviços systemd para o túnel sobreviver a reinicializações, administração prática de servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "crust",
+      "series": "Today",
+      "episode": 22,
+      "n": 24,
+      "timestamp": "10:19",
+      "github_url": "https://github.com/bakelens/crust",
+      "type": "gateway de segurança para agentes",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Pode proteger chaves SSH contra chamadas perigosas do agente, mas SSH é recurso secundário frente ao gateway de segurança."
+        }
+      ]
+    },
+    {
+      "name": "devops-interviews",
+      "series": "Today",
+      "episode": 23,
+      "n": 4,
+      "timestamp": "01:31",
+      "github_url": "https://github.com/devops-interviews/devops-interviews",
+      "type": "banco de perguntas de entrevistas DevOps",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Git é um dos temas das perguntas de entrevista, sem aprofundar conceitos da prancha."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "CI/CD aparece como tema das perguntas, sem workflow, job ou runner próprios."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Docker é um dos temas cobertos nas perguntas, de forma tangencial ao estudo da prancha."
+        }
+      ]
+    },
+    {
+      "name": "GitHub Agentic Workflows",
+      "series": "Today",
+      "episode": 23,
+      "n": 26,
+      "timestamp": "10:59",
+      "github_url": "https://github.com/github/gh-aw",
+      "type": "workflows agênticos do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "O repositório cuida das próprias issues e faz revisões de código agendadas com agentes, colaboração central da plataforma."
+        },
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Converte um Markdown com front matter (quando roda, o que pode tocar) em workflow do GitHub Actions, conceito central da prancha."
+        }
+      ]
+    },
+    {
+      "name": "Clawbox",
+      "series": "Today",
+      "episode": 23,
+      "n": 32,
+      "timestamp": "13:26",
+      "github_url": "https://github.com/joshavant/clawbox",
+      "type": "instalador de OpenClaw em VM",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Provisiona a VM com SSH configurado e flag opcional de Tailscale, acesso remoto seguro na prática."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda numa VM macOS totalmente provisionada e recriável por comando; ilustra máquina virtual, mas não é VPS."
+        }
+      ]
+    },
+    {
+      "name": "BrainRotGuard",
+      "series": "Today",
+      "episode": 24,
+      "n": 8,
+      "timestamp": "03:19",
+      "github_url": "https://github.com/ghjj123/brainrotguard",
+      "type": "aprovação de vídeos para crianças",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Sistema autohospedado afirmado no resumo, rodando sob controle do responsável para aprovar vídeos via Telegram."
+        }
+      ]
+    },
+    {
+      "name": "YumCut",
+      "series": "Today",
+      "episode": 24,
+      "n": 11,
+      "timestamp": "04:40",
+      "github_url": "https://github.com/igorshadurin/app.yumcut.com",
+      "type": "gerador de vídeos curtos com IA",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Gerador autohospedado afirmado no resumo, com chaves de API do próprio usuário e componentes locais ajustáveis."
+        }
+      ]
+    },
+    {
+      "name": "Parallel Code",
+      "series": "Today",
+      "episode": 24,
+      "n": 14,
+      "timestamp": "05:57",
+      "github_url": "https://github.com/johannesjo/parallel-code",
+      "type": "app desktop de agentes em paralelo",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Cada agente trabalha na sua worktree isolada do Git, com branch automática, visualizador de diff e mesclagem de volta à main com um clique — conceitos centrais da prancha em uso prático."
+        }
+      ]
+    },
+    {
+      "name": "Fynt",
+      "series": "Today",
+      "episode": 24,
+      "n": 21,
+      "timestamp": "08:59",
+      "github_url": "https://github.com/abhinavkale-dev/fynt",
+      "type": "plataforma de automação de fluxos",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "A autohospedagem completa sobe com um comando de docker compose, uso prático de Compose para a stack."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Plataforma autohospedável afirmada no resumo, alternativa própria ao Zapier/n8n rodando sob controle do usuário."
+        }
+      ]
+    },
+    {
+      "name": "walkie",
+      "series": "Today",
+      "episode": 24,
+      "n": 24,
+      "timestamp": "10:24",
+      "github_url": "https://github.com/vikasprogrammer/walkie",
+      "type": "comunicação P2P entre agentes",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Agentes em máquinas diferentes se encontram ponto a ponto com segredo compartilhado e comunicação criptografada, sem servidor relay; toca a ideia de rede privada, mas não é SSH, WireGuard nem Tailscale."
+        }
+      ]
+    },
+    {
+      "name": "gitas",
+      "series": "Today",
+      "episode": 24,
+      "n": 29,
+      "timestamp": "12:36",
+      "github_url": "https://github.com/letmutex/gitas",
+      "type": "CLI de identidades do Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Troca entre identidades do Git (pessoal, trabalho, projeto paralelo) e roda comandos git com identidade temporária sem tocar a configuração global, evitando commit com a conta errada."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "O comando de adicionar usa login OAuth do GitHub, relação secundária com a plataforma."
+        }
+      ]
+    },
+    {
+      "name": "deff",
+      "series": "Today",
+      "episode": 25,
+      "n": 12,
+      "timestamp": "05:12",
+      "github_url": "https://github.com/flamestro/deff",
+      "type": "revisor de diffs no terminal",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Revisa diffs do Git lado a lado, com linhas adicionadas/removidas e marcação de itens revisados — conceito central de diff usável na prática."
+        }
+      ]
+    },
+    {
+      "name": "Git City",
+      "series": "Today",
+      "episode": 25,
+      "n": 22,
+      "timestamp": "09:28",
+      "github_url": "https://github.com/srizzon/git-city",
+      "type": "visualização 3D de perfil do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Transforma perfil do GitHub em cidade 3D a partir de commits e repositórios; só toca a plataforma de forma visual, sem PR, issue ou revisão."
+        }
+      ]
+    },
+    {
+      "name": "superbrain",
+      "series": "Today",
+      "episode": 25,
+      "n": 24,
+      "timestamp": "10:18",
+      "github_url": "https://github.com/sidinsearch/superbrain",
+      "type": "aplicativo Android auto-hospedado de links salvos",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Aplicativo declarado auto-hospedado, com banco SQLite local, para salvar URLs do celular — complementa a prática de auto-hospedagem, sem conceitos de VPS."
+        }
+      ]
+    },
+    {
+      "name": "gitcredits",
+      "series": "Today",
+      "episode": 25,
+      "n": 31,
+      "timestamp": "13:16",
+      "github_url": "https://github.com/higangssh/gitcredits",
+      "type": "visualização de créditos do histórico Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Lê o histórico do Git e exibe contribuidores como créditos de filme; toca histórico/commits de forma tangencial e lúdica."
+        }
+      ]
+    },
+    {
+      "name": "Aqua",
+      "series": "Today",
+      "episode": 25,
+      "n": 32,
+      "timestamp": "13:41",
+      "github_url": "https://github.com/quailyquaily/aqua",
+      "type": "mensagens P2P criptografadas para agentes",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Protocolo P2P com criptografia de ponta a ponta e retransmissão que contorna firewalls; toca a ideia de rede privada, mas não é SSH, VPN WireGuard nem tailnet."
+        }
+      ]
+    },
+    {
+      "name": "TerraInk",
+      "series": "Today",
+      "episode": 26,
+      "n": 1,
+      "timestamp": "00:14",
+      "github_url": "https://github.com/yousifamanuel/terraink",
+      "type": "motor de pôsteres de mapas no navegador",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Oferece suporte a Docker para auto-hospedagem, recurso secundário frente ao motor de pôsteres."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "A auto-hospedagem via Docker é opção secundária de um gerador de pôsteres que roda no navegador."
+        }
+      ]
+    },
+    {
+      "name": "Overstory",
+      "series": "Today",
+      "episode": 26,
+      "n": 3,
+      "timestamp": "01:04",
+      "github_url": "https://github.com/jayminwest/overstory",
+      "type": "orquestrador de agentes em worktrees",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Cria trabalhadores em worktrees isolados do Git e funde o trabalho de volta com resolução de conflitos em camadas — worktree, merge e conflito centrais e usáveis."
+        }
+      ]
+    },
+    {
+      "name": "Open Terminal",
+      "series": "Today",
+      "episode": 26,
+      "n": 4,
+      "timestamp": "01:28",
+      "github_url": "https://github.com/open-webui/open-terminal",
+      "type": "sandbox Docker para assistente de IA",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Dá ao assistente um sistema operacional real em sandbox via Docker, com shell isolado da máquina do usuário — uso prático de contêiner como isolamento."
+        }
+      ]
+    },
+    {
+      "name": "Vibra Code",
+      "series": "Today",
+      "episode": 26,
+      "n": 10,
+      "timestamp": "04:03",
+      "github_url": "https://github.com/sa4hnd/vibra-code",
+      "type": "gerador de aplicativos móveis com IA",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "O código-fonte completo pode ser bifurcado e auto-hospedado, mas a auto-hospedagem é secundária; a geração roda em sandbox na nuvem de terceiros."
+        }
+      ]
+    },
+    {
+      "name": "Symphony-ts",
+      "series": "Today",
+      "episode": 26,
+      "n": 14,
+      "timestamp": "05:43",
+      "github_url": "https://github.com/oasaistudio/symphony-ts",
+      "type": "orquestração autônoma de trabalhadores de código",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Traz geração de PRs para o ecossistema Node.js, complementando o fluxo de colaboração por pull request."
+        },
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Inclui verificação de CI na orquestração autônoma de trabalhadores, sem detalhar workflow do GitHub Actions no resumo."
+        }
+      ]
+    },
+    {
+      "name": "ClearDisk",
+      "series": "Today",
+      "episode": 26,
+      "n": 23,
+      "timestamp": "09:30",
+      "github_url": "https://github.com/bysiber/cleardisk",
+      "type": "limpeza de disco no macOS",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Procura imagens Docker esquecidas entre o lixo em disco; toca imagens de forma tangencial, como item de limpeza."
+        }
+      ]
+    },
+    {
+      "name": "Gitagent",
+      "series": "Today",
+      "episode": 27,
+      "n": 11,
+      "timestamp": "04:38",
+      "github_url": "https://github.com/open-gitagent/gitagent",
+      "type": "agente de IA versionado em repositório Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Guarda prompts, regras, memória e ferramentas num repositório Git sob controle de versão; clonar entrega o agente completo — uso prático de repositório e clone."
+        }
+      ]
+    },
+    {
+      "name": "actrun",
+      "series": "Today",
+      "episode": 27,
+      "n": 15,
+      "timestamp": "06:15",
+      "github_url": "https://github.com/mizchi/actrun",
+      "type": "executor local de pipeline do GitHub Actions",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Executa localmente todo o pipeline de CI/CD do GitHub Actions antes do push, evitando depurar workflow quebrado com commits de tentativa — conceito central da prancha."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Também roda via Docker, modo de distribuição secundário frente à execução do pipeline."
+        }
+      ]
+    },
+    {
+      "name": "Claw3D",
+      "series": "Today",
+      "episode": 27,
+      "n": 17,
+      "timestamp": "07:10",
+      "github_url": "https://github.com/iamlukethedev/claw3d",
+      "type": "escritório virtual 3D de agentes",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Ao chegar à mesa de um agente revisando um pull request, veem-se os diffs na tela; só visualiza a revisão de PR dentro do ambiente 3D."
+        }
+      ]
+    },
+    {
+      "name": "Lux",
+      "series": "Today",
+      "episode": 27,
+      "n": 25,
+      "timestamp": "10:30",
+      "github_url": "https://github.com/lux-db/lux",
+      "type": "substituto do Redis em Rust",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Destaca imagem Docker de 1 MB como forma de distribuição; não é ferramenta de Docker nem o resumo afirma auto-hospedagem."
+        }
+      ]
+    },
+    {
+      "name": "vpskit",
+      "series": "Today",
+      "episode": 27,
+      "n": 27,
+      "timestamp": "11:26",
+      "github_url": "https://github.com/mariusdjen/vpskit",
+      "type": "preparação automatizada de VPS",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Instala Docker como parte da preparação do servidor, deixando-o pronto para implantação em contêineres."
+        },
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Endurece o SSH na preparação do VPS, junto de usuário protegido e firewall — acesso remoto seguro na prática."
+        },
+        {
+          "board": "06",
+          "utility": "Alta",
+          "justification_pt": "Prepara um VPS bare-metal do zero com um comando — atualizações, firewall, Docker e proxy reverso — deixando o servidor próprio pronto para implantação; conceito central da prancha."
+        }
+      ]
+    },
+    {
+      "name": "mori",
+      "series": "Today",
+      "episode": 27,
+      "n": 35,
+      "timestamp": "14:47",
+      "github_url": "https://github.com/vaayne/mori",
+      "type": "espaços de trabalho por worktree do Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Dá a cada worktree do Git um espaço persistente próprio e permite pular entre branches sem perder o estado dos terminais — worktree e branch na prática."
+        }
+      ]
+    },
+    {
+      "name": "zeroboot",
+      "series": "Today",
+      "episode": 28,
+      "n": 1,
+      "timestamp": "00:12",
+      "github_url": "https://github.com/zerobootdev/zeroboot",
+      "type": "microVMs Firecracker via KVM",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Cria máquinas virtuais isoladas com microVMs Firecracker e fork de memória via KVM; ilustra VM/KVM, mas é virtualização para agentes, não VPS."
+        }
+      ]
+    },
+    {
+      "name": "Memoria",
+      "series": "Today",
+      "episode": 28,
+      "n": 8,
+      "timestamp": "03:19",
+      "github_url": "https://github.com/matrixorigin/memoria",
+      "type": "memória de agente com branching e rollback",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Funciona 'como um Git' para a memória do agente, com branching sem cópia, snapshots e rollback; ilustra os conceitos por analogia, sem ser Git de verdade."
+        }
+      ]
+    },
+    {
+      "name": "sonar",
+      "series": "Today",
+      "episode": 28,
+      "n": 9,
+      "timestamp": "03:41",
+      "github_url": "https://github.com/raskrebs/sonar",
+      "type": "inventário de portas escutando no localhost",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Exibe informações de contêineres Docker ao lado dos processos escutando no localhost; toca contêineres de forma tangencial."
+        }
+      ]
+    },
+    {
+      "name": "emulate",
+      "series": "Today",
+      "episode": 28,
+      "n": 11,
+      "timestamp": "04:30",
+      "github_url": "https://github.com/vercel-labs/emulate",
+      "type": "simulador local de APIs de terceiros",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Feita para CI e ambientes sem rede, simulando APIs de terceiros para as suítes de teste rodarem sem servidor externo; sem vínculo com GitHub Actions no resumo."
+        }
+      ]
+    },
+    {
+      "name": "diffity",
+      "series": "Today",
+      "episode": 28,
+      "n": 14,
+      "timestamp": "05:44",
+      "github_url": "https://github.com/kamranahmedse/diffity",
+      "type": "revisão local de diff no navegador",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Abre localmente, dentro de qualquer repositório Git, um diff com destaque de sintaxe para revisão — diff e repositório centrais e usáveis."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Comentários deixados no diff são lidos pela integração e viram correções, fechando o ciclo de revisão sem enviar ao GitHub — análogo à revisão por diff do PR, fora da plataforma."
+        }
+      ]
+    },
+    {
+      "name": "Coasts",
+      "series": "Today",
+      "episode": 29,
+      "n": 1,
+      "timestamp": "00:13",
+      "github_url": "https://github.com/coast-guard/coasts",
+      "type": "orquestrador de ambientes para agentes",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Isola agentes em Git worktrees, conceito central de árvores de trabalho paralelas do board."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Os agentes executam código em hosts conteinerizados, tocando o conceito de contêiner sem afirmar Docker."
+        }
+      ]
+    },
+    {
+      "name": "hermes-agent",
+      "series": "Today",
+      "episode": 29,
+      "n": 3,
+      "timestamp": "01:00",
+      "github_url": "https://github.com/nousresearch/hermes-agent",
+      "type": "agente autônomo",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "O resumo afirma que pode rodar numa VPS barata trabalhando em segundo plano, caso prático de uso de servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "codex-plugin-cc",
+      "series": "Today",
+      "episode": 29,
+      "n": 13,
+      "timestamp": "05:07",
+      "github_url": "https://github.com/openai/codex-plugin-cc",
+      "type": "plugin de revisão de código",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Revisa o código recém-escrito antes do merge, tocando a revisão pré-integração sem mencionar pull request."
+        }
+      ]
+    },
+    {
+      "name": "Phantom",
+      "series": "Today",
+      "episode": 29,
+      "n": 14,
+      "timestamp": "05:35",
+      "github_url": "https://github.com/ghostwright/phantom",
+      "type": "colega de IA em máquina virtual",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda continuamente em sua própria máquina virtual, ilustrando VM sem ser VPS autogerenciada."
+        }
+      ]
+    },
+    {
+      "name": "learn-docker-and-k8s",
+      "series": "Today",
+      "episode": 29,
+      "n": 16,
+      "timestamp": "06:27",
+      "github_url": "https://github.com/ericboy0224/learn-docker-and-k8s",
+      "type": "trilha de aprendizado DevOps",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Ensina Docker do zero, empacotando aplicações, conceito central do board."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Toca implantação e escala de aplicações, tangencial ao CI/CD no GitHub."
+        }
+      ]
+    },
+    {
+      "name": "AI Website Cloner Template",
+      "series": "Today",
+      "episode": 29,
+      "n": 17,
+      "timestamp": "06:53",
+      "github_url": "https://github.com/jcodesmore/ai-website-cloner-template",
+      "type": "skill de clonagem de sites",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Média",
+          "justification_pt": "Despacha agentes em Git worktrees separados para trabalho paralelo, aplicando o conceito de worktree."
+        }
+      ]
+    },
+    {
+      "name": "PrismerCloud",
+      "series": "Today",
+      "episode": 29,
+      "n": 23,
+      "timestamp": "09:21",
+      "github_url": "https://github.com/prismer-ai/prismercloud",
+      "type": "servidor de memória para agentes",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Servidor auto-hospedado de memória e mensagens para agentes, auto-hospedagem afirmada no resumo."
+        }
+      ]
+    },
+    {
+      "name": "HolyClaude",
+      "series": "Today",
+      "episode": 29,
+      "n": 27,
+      "timestamp": "11:04",
+      "github_url": "https://github.com/coderluii/holyclaude",
+      "type": "ambiente de agente em contêiner",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Um único docker compose entrega o ambiente completo dentro do contêiner, uso central de Compose."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "O compose é feito para rodar numa VPS, caso prático de servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "openclaw-auto-dream",
+      "series": "Today",
+      "episode": 29,
+      "n": 33,
+      "timestamp": "13:27",
+      "github_url": "https://github.com/leoyeai/openclaw-auto-dream",
+      "type": "executor automatizado de tarefas",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Acrescenta camada de CI à execução contínua de tarefas, sem mencionar GitHub Actions."
+        }
+      ]
+    },
+    {
+      "name": "clawchief",
+      "series": "Today",
+      "episode": 30,
+      "n": 8,
+      "timestamp": "03:19",
+      "github_url": "https://github.com/snarktank/clawchief",
+      "type": "chefe de gabinete de IA",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda continuamente no hardware do usuário, auto-hospedagem secundária ao tema."
+        }
+      ]
+    },
+    {
+      "name": "CodeIsland",
+      "series": "Today",
+      "episode": 30,
+      "n": 12,
+      "timestamp": "05:07",
+      "github_url": "https://github.com/wxtsky/codeisland",
+      "type": "centro de controle de agentes",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Mostra diffs inline dos agentes, tocando o conceito de diff de forma tangencial."
+        }
+      ]
+    },
+    {
+      "name": "revdiff",
+      "series": "Today",
+      "episode": 30,
+      "n": 28,
+      "timestamp": "12:04",
+      "github_url": "https://github.com/umputun/revdiff",
+      "type": "revisor de diff no terminal",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Sobreposição de diff com margens de blame do Git, conceitos centrais do board em uso prático."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Anotações inline nas linhas exatas para revisão do código, análogo à revisão por diff sem pull request."
+        }
+      ]
+    },
+    {
+      "name": "textual-diff-view",
+      "series": "Today",
+      "episode": 30,
+      "n": 29,
+      "timestamp": "12:31",
+      "github_url": "https://github.com/batrachianai/textual-diff-view",
+      "type": "widget de visualização de diff",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Renderiza diffs unificados ou lado a lado, tocando o conceito de diff sem mencionar Git."
+        }
+      ]
+    },
+    {
+      "name": "envradar",
+      "series": "Today",
+      "episode": 30,
+      "n": 31,
+      "timestamp": "13:24",
+      "github_url": "https://github.com/codmughees/envradar",
+      "type": "auditor de variáveis de ambiente",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Varre workflows do GitHub Actions comparando variáveis de ambiente, complementando o trabalho com workflows."
+        },
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Varre arquivos Docker Compose em busca de variáveis não documentadas, complementando o uso de Compose."
+        }
+      ]
+    },
+    {
+      "name": "openduck",
+      "series": "Today",
+      "episode": 31,
+      "n": 3,
+      "timestamp": "01:07",
+      "github_url": "https://github.com/citguru/openduck",
+      "type": "banco analítico auto-hospedado",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Reimplementação auto-hospedada na infraestrutura do próprio usuário, auto-hospedagem afirmada no resumo."
+        }
+      ]
+    },
+    {
+      "name": "GHFS",
+      "series": "Today",
+      "episode": 31,
+      "n": 8,
+      "timestamp": "03:25",
+      "github_url": "https://github.com/indragiek/ghfs",
+      "type": "sistema de arquivos de repositórios",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Monta repositórios do GitHub no Finder para navegar pelas pastas remotas, uso direto da plataforma."
+        },
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Permite abrir arquivos sem clonar, tocando a distinção entre remoto e cópia local."
+        }
+      ]
+    },
+    {
+      "name": "dockerfile-roast",
+      "series": "Today",
+      "episode": 31,
+      "n": 14,
+      "timestamp": "06:03",
+      "github_url": "https://github.com/immanuwell/dockerfile-roast",
+      "type": "linter de Dockerfile",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Critica más práticas de Dockerfile — camadas inchadas, cache mounts, root, RUN — indicando a correção."
+        },
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Pode rodar em CI comentando nos pull requests, integrando a checagem ao pipeline."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Os comentários da checagem caem nos pull requests, tocando a colaboração na plataforma."
+        }
+      ]
+    },
+    {
+      "name": "late-sh",
+      "series": "Today",
+      "episode": 31,
+      "n": 21,
+      "timestamp": "08:58",
+      "github_url": "https://github.com/mpiorowski/late-sh",
+      "type": "clube multiplayer por SSH",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Acesso por SSH com a própria chave SSH como identidade, aplicando chaves e OpenSSH na prática."
+        }
+      ]
+    },
+    {
+      "name": "TailVNC",
+      "series": "Today",
+      "episode": 31,
+      "n": 26,
+      "timestamp": "11:18",
+      "github_url": "https://github.com/wh0amitz/tailvnc",
+      "type": "acesso remoto via Tailscale",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Nó Tailscale embutido conecta à rede cifrada com WireGuard atravessando NATs sem abrir portas, conceito central do board."
+        }
+      ]
+    },
+    {
+      "name": "OpenChronicle",
+      "series": "Today",
+      "episode": 32,
+      "n": 11,
+      "timestamp": "04:29",
+      "github_url": "https://github.com/einsia/openchronicle",
+      "type": "motor de interação com LLMs",
+      "boards": [
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Motor auto-hospedado de conversas duráveis com LLMs, auto-hospedagem afirmada no resumo."
+        }
+      ]
+    },
+    {
+      "name": "moltui",
+      "series": "Today",
+      "episode": 32,
+      "n": 17,
+      "timestamp": "06:59",
+      "github_url": "https://github.com/kszenes/moltui",
+      "type": "visualizador molecular no terminal",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Baixa",
+          "justification_pt": "Feito para químicos que trabalham por SSH sem encaminhamento X11, o SSH é contexto de uso."
+        }
+      ]
+    },
+    {
+      "name": "git-newspaper",
+      "series": "Today",
+      "episode": 32,
+      "n": 18,
+      "timestamp": "07:23",
+      "github_url": "https://github.com/lordaizen1/git-newspaper",
+      "type": "jornal do histórico de commits",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Transforma o histórico de commits do repositório em jornal, tocando commits de forma lúdica."
+        }
+      ]
+    },
+    {
+      "name": "cc-statusline",
+      "series": "Today",
+      "episode": 32,
+      "n": 20,
+      "timestamp": "08:11",
+      "github_url": "https://github.com/nycu-chung/cc-statusline",
+      "type": "barra de status de sessão",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Mostra o ramo atual do git na barra de status, menção tangencial a branch."
+        }
+      ]
     }
   ],
   "per_board": {
     "01": {
       "board": "01",
       "title": "Git",
-      "total": 113,
+      "total": 140,
       "counts": {
-        "Alta": 16,
-        "Média": 45,
-        "Baixa": 52
+        "Alta": 25,
+        "Média": 51,
+        "Baixa": 64
       },
       "top_picks": [
         {
@@ -12565,16 +14108,16 @@
           "reason": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: cobre controle de versão distribuído da prancha 01 de forma exemplar."
         }
       ],
-      "note": "Top 5 mantido em 2026-12-12 (todos Alta multi-board); também Alta e fora por limite: dgit, mergeon, git-rewrite-commits e Furgit."
+      "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios. Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit."
     },
     "02": {
       "board": "02",
       "title": "GitHub",
-      "total": 75,
+      "total": 91,
       "counts": {
-        "Alta": 13,
-        "Média": 23,
-        "Baixa": 39
+        "Alta": 16,
+        "Média": 28,
+        "Baixa": 47
       },
       "top_picks": [
         {
@@ -12616,16 +14159,16 @@
           "reason": "Issue rotulada dispara estações de agentes que entregam um pull request em rascunho para merge: cobre issue, PR e merge da prancha 02."
         }
       ],
-      "note": "Top 5 recomposto em 2026-12-12: entram factory e devbox (Alta em 3 pranchas); oss-pr-reviewer e tstack (Alta em 2 pranchas) saem por limite. Também Alta e fora por limite: pr-lens e open-code-review."
+      "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios. Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review."
     },
     "03": {
       "board": "03",
       "title": "CI/CD no GitHub",
-      "total": 39,
+      "total": 50,
       "counts": {
-        "Alta": 4,
-        "Média": 22,
-        "Baixa": 13
+        "Alta": 6,
+        "Média": 25,
+        "Baixa": 19
       },
       "top_picks": [
         {
@@ -12656,18 +14199,26 @@
           "n": 1,
           "github_url": "https://github.com/hcavarsan/pipedash",
           "reason": "Reúne pipelines de CI/CD e permite disparar builds, repetir jobs e cancelar pipelines travados: cobre pipeline, job e build da prancha 03."
+        },
+        {
+          "name": "actrun",
+          "series": "Today",
+          "episode": 27,
+          "n": 15,
+          "github_url": "https://github.com/mizchi/actrun",
+          "reason": "Executa localmente todo o pipeline de CI/CD do GitHub Actions antes do push, cobrindo workflow, job e entrega contínua da prancha 03."
         }
       ],
-      "note": "Prancha mais escassa: 4 projetos Alta em 95 episódios — jactionlint, runner-up, mobile-agent-testers e, desde 2026-12-12, Pipedash (Today #5)."
+      "note": "Prancha mais escassa: 6 projetos Alta em 115 episódios — jactionlint, runner-up, mobile-agent-testers, Pipedash e, desde 2026-12-14, actrun (5º top pick) e GitHub Agentic Workflows (Alta fora por limite)."
     },
     "04": {
       "board": "04",
       "title": "Docker e Docker Desktop",
-      "total": 120,
+      "total": 137,
       "counts": {
-        "Alta": 15,
-        "Média": 28,
-        "Baixa": 77
+        "Alta": 18,
+        "Média": 32,
+        "Baixa": 87
       },
       "top_picks": [
         {
@@ -12709,16 +14260,16 @@
           "reason": "Verifica arquivos Docker Compose em busca de erros de segurança — contêineres privilegiados, portas expostas, socket Docker montado, imagens sem pin: cobre Compose e imagem, conceitos centrais da prancha 04."
         }
       ],
-      "note": "15 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-12. Também Alta e fora por limite: kern, BlockGate, DockrTUI e DockTail, além de dockge, arcane, Dockpeek e kiri."
+      "note": "18 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-14. Novas Alta fora por limite: learn-docker-and-k8s, HolyClaude e dockerfile-roast, além de kern, BlockGate, DockrTUI, DockTail, dockge, arcane, Dockpeek e kiri."
     },
     "05": {
       "board": "05",
       "title": "SSH e Tailscale",
-      "total": 70,
+      "total": 83,
       "counts": {
-        "Alta": 24,
-        "Média": 23,
-        "Baixa": 23
+        "Alta": 28,
+        "Média": 28,
+        "Baixa": 27
       },
       "top_picks": [
         {
@@ -12761,16 +14312,16 @@
           "reason": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
         }
       ],
-      "note": "24 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-12. Novas Alta fora por limite: Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20)."
+      "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20)."
     },
     "06": {
       "board": "06",
       "title": "VPS na Hostinger",
-      "total": 513,
+      "total": 544,
       "counts": {
-        "Alta": 9,
-        "Média": 252,
-        "Baixa": 252
+        "Alta": 11,
+        "Média": 270,
+        "Baixa": 263
       },
       "top_picks": [
         {
@@ -12814,7 +14365,7 @@
           "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
         }
       ],
-      "note": "9 projetos Alta na prancha. Top 5 recomposto em 2026-12-12 com prioridade a multi-board: entram panel, AgentVerse-OS e Stormkit (Alta em 3 pranchas); Jabali, Fractera e laranode saem por limite, e shipyard (Alta em 2 pranchas) também ficou fora. Sidekick (SH #5) foi o primeiro Alta da prancha."
+      "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard."
     }
   },
   "cross_board": [
@@ -16725,25 +18276,544 @@
           "justification_pt": "Montado com Docker e pronto sem configuração: contêiner como forma de entrega da prancha 04."
         }
       ]
+    },
+    {
+      "name": "GitStory",
+      "series": "Today",
+      "episode": 15,
+      "n": 15,
+      "timestamp": "06:40",
+      "github_url": "https://github.com/vishkx/gitstory",
+      "type": "Retrospectiva animada de atividade no GitHub",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Mostra total de commits e sequências de atividade, tocando o conceito de commit apenas como estatística, sem trabalhar árvore, branch ou merge."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Transforma a atividade de uma conta do GitHub em slides de commits, dias movimentados e tecnologias: complementa a leitura do perfil e da colaboração na plataforma."
+        }
+      ]
+    },
+    {
+      "name": "BackApp",
+      "series": "Today",
+      "episode": 16,
+      "n": 12,
+      "timestamp": "05:01",
+      "github_url": "https://github.com/dennis960/backapp",
+      "type": "Backup de servidores remotos via SSH",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Agenda e inspeciona backups de servidores remotos via SSH, sem scripts nem cron complicado: uso prático e central do acesso remoto seguro do board."
+        },
+        {
+          "board": "06",
+          "utility": "Alta",
+          "justification_pt": "Gerencia backups de vários servidores próprios por interface web, com perfis flexíveis: cobre na prática o tema backup de servidor/VPS do board."
+        }
+      ]
+    },
+    {
+      "name": "doom-coding",
+      "series": "Today",
+      "episode": 18,
+      "n": 6,
+      "timestamp": "02:35",
+      "github_url": "https://github.com/rberg27/doom-coding",
+      "type": "guia de programação remota pelo celular",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Alta",
+          "justification_pt": "Combina VPN Tailscale, terminal Termius e acesso SSH configurado para programar de qualquer lugar — conceitos centrais da prancha."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Depende de um computador próprio ligado em casa o tempo todo como máquina de destino, sem ser uma VPS."
+        }
+      ]
+    },
+    {
+      "name": "tuicr",
+      "series": "Today",
+      "episode": 18,
+      "n": 27,
+      "timestamp": "12:09",
+      "github_url": "https://github.com/agavra/tuicr",
+      "type": "painel de revisão de código no terminal",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "Puxa pull requests do GitHub para o terminal, com navegação por arquivos e comentários — revisão de PR é o conceito central."
+        },
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Exibe os diffs da revisão com destaque de sintaxe, tocando o conceito de diff do Git."
+        }
+      ]
+    },
+    {
+      "name": "a-to-z-of-networking",
+      "series": "Today",
+      "episode": 20,
+      "n": 16,
+      "timestamp": "06:52",
+      "github_url": "https://github.com/iam-veeramalla/a-to-z-of-networking",
+      "type": "guia de redes",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Guia de redes que cobre VPNs, firewalls e proxies entre os fundamentos, complementando os conceitos de rede privada segura."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Inclui redes em Docker e Kubernetes como etapa final do guia, tocando o tema de rede de contêineres."
+        }
+      ]
+    },
+    {
+      "name": "TAKT",
+      "series": "Today",
+      "episode": 21,
+      "n": 14,
+      "timestamp": "06:06",
+      "github_url": "https://github.com/nrslib/takt",
+      "type": "orquestrador de agentes de codificação",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Roda tarefas a partir de issues do GitHub, ligando o fluxo de agentes à colaboração na plataforma."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Integra-se ao CI, mas o resumo não detalha Actions, jobs ou runners; relação tangencial com a prancha."
+        }
+      ]
+    },
+    {
+      "name": "VortexL2",
+      "series": "Today",
+      "episode": 22,
+      "n": 22,
+      "timestamp": "09:27",
+      "github_url": "https://github.com/iliya-developer/vortexl2",
+      "type": "automação de túneis entre servidores",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Automatiza túneis Ethernet L2TPv3 entre servidores, inclusive atrás de firewall restritivo, tocando o conceito de rede privada/VPN da prancha."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Envolve um VPS remoto com HAProxy e serviços systemd para o túnel sobreviver a reinicializações, administração prática de servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "devops-interviews",
+      "series": "Today",
+      "episode": 23,
+      "n": 4,
+      "timestamp": "01:31",
+      "github_url": "https://github.com/devops-interviews/devops-interviews",
+      "type": "banco de perguntas de entrevistas DevOps",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Git é um dos temas das perguntas de entrevista, sem aprofundar conceitos da prancha."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "CI/CD aparece como tema das perguntas, sem workflow, job ou runner próprios."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Docker é um dos temas cobertos nas perguntas, de forma tangencial ao estudo da prancha."
+        }
+      ]
+    },
+    {
+      "name": "GitHub Agentic Workflows",
+      "series": "Today",
+      "episode": 23,
+      "n": 26,
+      "timestamp": "10:59",
+      "github_url": "https://github.com/github/gh-aw",
+      "type": "workflows agênticos do GitHub",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Alta",
+          "justification_pt": "O repositório cuida das próprias issues e faz revisões de código agendadas com agentes, colaboração central da plataforma."
+        },
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Converte um Markdown com front matter (quando roda, o que pode tocar) em workflow do GitHub Actions, conceito central da prancha."
+        }
+      ]
+    },
+    {
+      "name": "Clawbox",
+      "series": "Today",
+      "episode": 23,
+      "n": 32,
+      "timestamp": "13:26",
+      "github_url": "https://github.com/joshavant/clawbox",
+      "type": "instalador de OpenClaw em VM",
+      "boards": [
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Provisiona a VM com SSH configurado e flag opcional de Tailscale, acesso remoto seguro na prática."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "Roda numa VM macOS totalmente provisionada e recriável por comando; ilustra máquina virtual, mas não é VPS."
+        }
+      ]
+    },
+    {
+      "name": "Fynt",
+      "series": "Today",
+      "episode": 24,
+      "n": 21,
+      "timestamp": "08:59",
+      "github_url": "https://github.com/abhinavkale-dev/fynt",
+      "type": "plataforma de automação de fluxos",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "A autohospedagem completa sobe com um comando de docker compose, uso prático de Compose para a stack."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "Plataforma autohospedável afirmada no resumo, alternativa própria ao Zapier/n8n rodando sob controle do usuário."
+        }
+      ]
+    },
+    {
+      "name": "gitas",
+      "series": "Today",
+      "episode": 24,
+      "n": 29,
+      "timestamp": "12:36",
+      "github_url": "https://github.com/letmutex/gitas",
+      "type": "CLI de identidades do Git",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Troca entre identidades do Git (pessoal, trabalho, projeto paralelo) e roda comandos git com identidade temporária sem tocar a configuração global, evitando commit com a conta errada."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "O comando de adicionar usa login OAuth do GitHub, relação secundária com a plataforma."
+        }
+      ]
+    },
+    {
+      "name": "TerraInk",
+      "series": "Today",
+      "episode": 26,
+      "n": 1,
+      "timestamp": "00:14",
+      "github_url": "https://github.com/yousifamanuel/terraink",
+      "type": "motor de pôsteres de mapas no navegador",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Oferece suporte a Docker para auto-hospedagem, recurso secundário frente ao motor de pôsteres."
+        },
+        {
+          "board": "06",
+          "utility": "Baixa",
+          "justification_pt": "A auto-hospedagem via Docker é opção secundária de um gerador de pôsteres que roda no navegador."
+        }
+      ]
+    },
+    {
+      "name": "Symphony-ts",
+      "series": "Today",
+      "episode": 26,
+      "n": 14,
+      "timestamp": "05:43",
+      "github_url": "https://github.com/oasaistudio/symphony-ts",
+      "type": "orquestração autônoma de trabalhadores de código",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Traz geração de PRs para o ecossistema Node.js, complementando o fluxo de colaboração por pull request."
+        },
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Inclui verificação de CI na orquestração autônoma de trabalhadores, sem detalhar workflow do GitHub Actions no resumo."
+        }
+      ]
+    },
+    {
+      "name": "actrun",
+      "series": "Today",
+      "episode": 27,
+      "n": 15,
+      "timestamp": "06:15",
+      "github_url": "https://github.com/mizchi/actrun",
+      "type": "executor local de pipeline do GitHub Actions",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Alta",
+          "justification_pt": "Executa localmente todo o pipeline de CI/CD do GitHub Actions antes do push, evitando depurar workflow quebrado com commits de tentativa — conceito central da prancha."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Também roda via Docker, modo de distribuição secundário frente à execução do pipeline."
+        }
+      ]
+    },
+    {
+      "name": "vpskit",
+      "series": "Today",
+      "episode": 27,
+      "n": 27,
+      "timestamp": "11:26",
+      "github_url": "https://github.com/mariusdjen/vpskit",
+      "type": "preparação automatizada de VPS",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Instala Docker como parte da preparação do servidor, deixando-o pronto para implantação em contêineres."
+        },
+        {
+          "board": "05",
+          "utility": "Média",
+          "justification_pt": "Endurece o SSH na preparação do VPS, junto de usuário protegido e firewall — acesso remoto seguro na prática."
+        },
+        {
+          "board": "06",
+          "utility": "Alta",
+          "justification_pt": "Prepara um VPS bare-metal do zero com um comando — atualizações, firewall, Docker e proxy reverso — deixando o servidor próprio pronto para implantação; conceito central da prancha."
+        }
+      ]
+    },
+    {
+      "name": "diffity",
+      "series": "Today",
+      "episode": 28,
+      "n": 14,
+      "timestamp": "05:44",
+      "github_url": "https://github.com/kamranahmedse/diffity",
+      "type": "revisão local de diff no navegador",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Abre localmente, dentro de qualquer repositório Git, um diff com destaque de sintaxe para revisão — diff e repositório centrais e usáveis."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Comentários deixados no diff são lidos pela integração e viram correções, fechando o ciclo de revisão sem enviar ao GitHub — análogo à revisão por diff do PR, fora da plataforma."
+        }
+      ]
+    },
+    {
+      "name": "Coasts",
+      "series": "Today",
+      "episode": 29,
+      "n": 1,
+      "timestamp": "00:13",
+      "github_url": "https://github.com/coast-guard/coasts",
+      "type": "orquestrador de ambientes para agentes",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Isola agentes em Git worktrees, conceito central de árvores de trabalho paralelas do board."
+        },
+        {
+          "board": "04",
+          "utility": "Baixa",
+          "justification_pt": "Os agentes executam código em hosts conteinerizados, tocando o conceito de contêiner sem afirmar Docker."
+        }
+      ]
+    },
+    {
+      "name": "learn-docker-and-k8s",
+      "series": "Today",
+      "episode": 29,
+      "n": 16,
+      "timestamp": "06:27",
+      "github_url": "https://github.com/ericboy0224/learn-docker-and-k8s",
+      "type": "trilha de aprendizado DevOps",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Ensina Docker do zero, empacotando aplicações, conceito central do board."
+        },
+        {
+          "board": "03",
+          "utility": "Baixa",
+          "justification_pt": "Toca implantação e escala de aplicações, tangencial ao CI/CD no GitHub."
+        }
+      ]
+    },
+    {
+      "name": "HolyClaude",
+      "series": "Today",
+      "episode": 29,
+      "n": 27,
+      "timestamp": "11:04",
+      "github_url": "https://github.com/coderluii/holyclaude",
+      "type": "ambiente de agente em contêiner",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Um único docker compose entrega o ambiente completo dentro do contêiner, uso central de Compose."
+        },
+        {
+          "board": "06",
+          "utility": "Média",
+          "justification_pt": "O compose é feito para rodar numa VPS, caso prático de servidor próprio."
+        }
+      ]
+    },
+    {
+      "name": "revdiff",
+      "series": "Today",
+      "episode": 30,
+      "n": 28,
+      "timestamp": "12:04",
+      "github_url": "https://github.com/umputun/revdiff",
+      "type": "revisor de diff no terminal",
+      "boards": [
+        {
+          "board": "01",
+          "utility": "Alta",
+          "justification_pt": "Sobreposição de diff com margens de blame do Git, conceitos centrais do board em uso prático."
+        },
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Anotações inline nas linhas exatas para revisão do código, análogo à revisão por diff sem pull request."
+        }
+      ]
+    },
+    {
+      "name": "envradar",
+      "series": "Today",
+      "episode": 30,
+      "n": 31,
+      "timestamp": "13:24",
+      "github_url": "https://github.com/codmughees/envradar",
+      "type": "auditor de variáveis de ambiente",
+      "boards": [
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Varre workflows do GitHub Actions comparando variáveis de ambiente, complementando o trabalho com workflows."
+        },
+        {
+          "board": "04",
+          "utility": "Média",
+          "justification_pt": "Varre arquivos Docker Compose em busca de variáveis não documentadas, complementando o uso de Compose."
+        }
+      ]
+    },
+    {
+      "name": "GHFS",
+      "series": "Today",
+      "episode": 31,
+      "n": 8,
+      "timestamp": "03:25",
+      "github_url": "https://github.com/indragiek/ghfs",
+      "type": "sistema de arquivos de repositórios",
+      "boards": [
+        {
+          "board": "02",
+          "utility": "Média",
+          "justification_pt": "Monta repositórios do GitHub no Finder para navegar pelas pastas remotas, uso direto da plataforma."
+        },
+        {
+          "board": "01",
+          "utility": "Baixa",
+          "justification_pt": "Permite abrir arquivos sem clonar, tocando a distinção entre remoto e cópia local."
+        }
+      ]
+    },
+    {
+      "name": "dockerfile-roast",
+      "series": "Today",
+      "episode": 31,
+      "n": 14,
+      "timestamp": "06:03",
+      "github_url": "https://github.com/immanuwell/dockerfile-roast",
+      "type": "linter de Dockerfile",
+      "boards": [
+        {
+          "board": "04",
+          "utility": "Alta",
+          "justification_pt": "Critica más práticas de Dockerfile — camadas inchadas, cache mounts, root, RUN — indicando a correção."
+        },
+        {
+          "board": "03",
+          "utility": "Média",
+          "justification_pt": "Pode rodar em CI comentando nos pull requests, integrando a checagem ao pipeline."
+        },
+        {
+          "board": "02",
+          "utility": "Baixa",
+          "justification_pt": "Os comentários da checagem caem nos pull requests, tocando a colaboração na plataforma."
+        }
+      ]
     }
   ],
   "totals": {
-    "swept": 2747,
-    "relevant": 722,
+    "swept": 3329,
+    "relevant": 810,
     "per_board": {
-      "01": 113,
-      "02": 75,
-      "03": 39,
-      "04": 120,
-      "05": 70,
-      "06": 513
+      "01": 140,
+      "02": 91,
+      "03": 50,
+      "04": 137,
+      "05": 83,
+      "06": 544
     },
     "utility": {
-      "Alta": 81,
-      "Média": 393,
-      "Baixa": 456
+      "Alta": 104,
+      "Média": 434,
+      "Baixa": 507
     },
-    "multi_board": 190,
-    "episodes_swept": 95
+    "multi_board": 214,
+    "episodes_swept": 115
   }
 }
