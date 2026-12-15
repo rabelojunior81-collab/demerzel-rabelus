@@ -1,0 +1,293 @@
+{
+ "episode": 65,
+ "series": "Today",
+ "title": "GitHub Trending Today #65: context-mode, ProcThreeTree, baku, lumos-ar, VoxAuth, cloud-lab, owlr-ai",
+ "youtube_url": "https://www.youtube.com/watch?v=dJ0jGkzyATg",
+ "video_id": "dJ0jGkzyATg",
+ "page_url": "https://githubawesome.com/github-trending-today-65/",
+ "published": "2026-12-15",
+ "duration": "14:55",
+ "summary_pt": "O episódio #65 reúne 35 projetos open source em alta no GitHub, com agentes de código no centro — contexto enxuto, orquestração de CLIs, fila de merge para agentes em paralelo, telemetria local e controle do Mac pelo agente. Ao redor, há 3D e imagem procedural (árvores, nuvens volumétricas, desdobramento UV, a Sagrada Família em Blender), sistemas locais e auto-hospedados (autenticação por push, metabuscador, modelos locais, transcrição em C) e experimentos de fronteira, como macOS rodando num Raspberry Pi e um computador reconstruído dentro da GPU.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "context-mode",
+   "timestamp": "00:11",
+   "github_url": "https://github.com/mksglu/context-mode",
+   "summary_pt": "Plugin local para agentes de código que mantém as saídas de ferramentas fora da janela de contexto. Ele executa o trabalho em uma sandbox na própria máquina, indexa o resultado completo em SQLite local e entrega ao agente apenas a parte solicitada, sem enviar os dados de uso para fora.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "ProcThreeTree",
+   "timestamp": "00:35",
+   "github_url": "https://github.com/SamG-Coder/ProcThreeTree",
+   "summary_pt": "Estúdio no navegador para gerar árvores e vegetação procedurais, com malhas, níveis de detalhe e dados de vento para motores e ferramentas como Unity, Unreal, Godot, Blender e Three.js. Permite desenhar galhos, ajustar espécies e materiais e exportar o resultado, com a geração feita localmente via WebGL.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "baku",
+   "timestamp": "01:01",
+   "github_url": "https://github.com/anomalyco/baku",
+   "summary_pt": "Ambiente de Blender headless pensado para agentes de IA criarem e editarem cenas sem interface gráfica. Em vez de Python arbitrário, o agente escreve em uma linguagem confinada, com sessões mantidas aquecidas, snapshots e possibilidade de desfazer alterações com precisão.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "lumos-ar",
+   "timestamp": "01:23",
+   "github_url": "https://github.com/ardov/lumos-ar",
+   "summary_pt": "Experimento de realidade aumentada para Meta Quest que permite mover luz entre luminárias usando as mãos. O usuário marca a posição de cada lâmpada, recolhe a luz na palma e a envia para outra, podendo conectar provedores reais de iluminação além da simulação offline.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "VoxAuth",
+   "timestamp": "01:48",
+   "github_url": "https://github.com/Falknat/VoxAuth",
+   "summary_pt": "Servidor auto-hospedado de autenticação em dois fatores por notificação push, acompanhado de aplicativo autenticador. Sites, SSH e proxies pedem aprovação no telefone do usuário, que confirma ou nega com um gesto, e cada resposta é assinada pela chave do dispositivo, sem códigos temporários ou SMS.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "cloud-lab",
+   "timestamp": "02:15",
+   "github_url": "https://github.com/lovisdotio/cloud-lab",
+   "summary_pt": "Renderizador de nuvens volumétricas em tempo real para WebGL, com formações geradas por semente que podem ser atravessadas em voo. Forma e iluminação são independentes, permitindo trocar o clima de luz e ajustar vento e movimento sem perder a nuvem, e o motor pode ser embutido em outros sites.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "owlr-ai",
+   "timestamp": "02:41",
+   "github_url": "https://github.com/JJordan0C/owlr-ai",
+   "summary_pt": "Extensão para VS Code que acompanha ao vivo o trabalho de agentes de código como Claude Code e Codex. Cada arquivo editado é aberto e reproduzido conforme muda, os comandos rodam em terminal visível e as alterações ficam agrupadas por prompt para revisão posterior, tudo localmente.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "offidia",
+   "timestamp": "03:07",
+   "github_url": "https://github.com/cr545l/offidia",
+   "summary_pt": "Aplicativo completo de notas contido em um único arquivo HTML, que reúne documento, visualizador e editor. Basta abrir o arquivo no navegador para escrever, sem servidor, instalação ou conta, e as alterações são gravadas de volta no próprio arquivo, com funcionamento offline.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "droidpod",
+   "timestamp": "03:32",
+   "github_url": "https://github.com/HyunSeob/droidpod",
+   "summary_pt": "Transforma um celular Android sobressalente em servidor MCP remoto para agentes de IA, sem PC e sem root. O agente passa a abrir aplicativos nativos, ler a tela, consultar notificações e responder por elas, usando os apps e contas já presentes no aparelho.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "foil",
+   "timestamp": "03:56",
+   "github_url": "https://github.com/codepawl/foil",
+   "summary_pt": "Ferramenta em Rust que desdobra malhas tridimensionais em um atlas UV para texturização. Ela escolhe costuras discretas, achata cada peça e empacota as ilhas em uma textura quadrada, aceitando malhas imperfeitas e funcionando como biblioteca, linha de comando ou módulo WebAssembly.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "RustXNG",
+   "timestamp": "04:19",
+   "github_url": "https://github.com/sahenjp/RustXNG",
+   "summary_pt": "Infraestrutura auto-hospedada em Rust de metabuscador e extração de conteúdo web, voltada a pessoas e agentes de IA. Combina resultados de vários provedores em uma lista única, extrai páginas como texto estruturado, oferece índice local opcional e expõe ferramentas via HTTP e MCP em um único binário.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "pmd-rs",
+   "timestamp": "04:44",
+   "github_url": "https://github.com/portable-markdown/pmd-rs",
+   "summary_pt": "Implementação de referência em Rust do Portable Markdown, formato de documento portátil. Inclui parser e verificador, regras de layout e estilo, exportação para PDF e SVG e um compilador que converte Markdown comum para o formato, também disponível como módulo WebAssembly para visualizadores web.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "freemux",
+   "timestamp": "05:09",
+   "github_url": "https://github.com/adam0307a/freemux",
+   "summary_pt": "Camada de orquestração e memória compartilhada que fica acima de várias CLIs de programação, reunindo-as numa única interface de terminal. Permite rotear tarefas entre agentes, continuar sessões de um backend em outro, encadear ou paralelizar execuções com fallback e isolar edições em worktrees do Git para revisar o diff antes de aplicar. Também inclui redação automática de segredos ao transferir contexto entre agentes.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "proof-of-humanity",
+   "timestamp": "05:34",
+   "github_url": "https://github.com/soflomart/proof-of-humanity",
+   "summary_pt": "Protótipo de uma camada da web, chamada Web4, restrita a pessoas verificadas, com um beta público de busca sobre conteúdo arquivado de antes da popularização da IA generativa. O acesso exige uma prova de humanidade baseada em ritmo de interação, crawlers e agentes de IA são recusados na borda e textos novos só entram após uma checagem de como foram digitados. O protocolo completo prevê ainda passaporte humano com aval de outras pessoas, pseudônimos não vinculáveis e um arquivo com registro de transparência.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "fast-justify",
+   "timestamp": "06:01",
+   "github_url": "https://github.com/aidenybai/fast-justify",
+   "summary_pt": "Biblioteca de justificação de parágrafos para a web que, em vez de compor linha a linha como o navegador, escolhe todas as quebras do parágrafo em conjunto com o algoritmo de Knuth e Plass vindo do TeX. Ela mede as palavras uma vez e devolve, para cada linha, os espaçamentos entre palavras e entre letras para a renderização, com suporte a hifenização, capitulares e geração estática no servidor. O escopo declarado é texto da esquerda para a direita com espaços entre palavras, sem texto bidirecional nem quebra de linha CJK.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "plinth",
+   "timestamp": "06:26",
+   "github_url": "https://github.com/Scorp1o117/plinth",
+   "summary_pt": "Aplicativo desktop e linha de comando para Windows e Linux que executa modelos de linguagem locais cuidando do caminho inteiro: confere o hardware, avalia se um modelo do Hugging Face cabe na máquina antes do download completo, baixa os arquivos e sobe uma engine de inferência. Os demais programas acessam o modelo por um endereço local fixo, compatível com as APIs da OpenAI e de mensagens da Anthropic. Inclui monitoramento ao vivo de velocidade e uso de memória de vídeo, além de perfis de execução por modelo.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "Tsuki",
+   "timestamp": "06:50",
+   "github_url": "https://github.com/raspy135/Tsuki",
+   "summary_pt": "Motor de aprendizado por reforço contínuo e autodestilação em Rust com CUDA, feito para acompanhar o servidor SmallTide. Ele aproveita conversas, execuções de ferramentas, correções e ajustes do uso diurno para gerar, durante a noite, uma camada compacta de pesos que é fundida ao modelo na inicialização, sem depender de Python nem de PyTorch. O treino noturno se dimensiona à memória de vídeo disponível e, quando não cabe ao lado do servidor, pausa o atendimento e o retoma ao terminar.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "git-mq",
+   "timestamp": "07:17",
+   "github_url": "https://github.com/stefanpenner/git-mq",
+   "summary_pt": "Fila de merge nativa do Git pensada para muitos agentes de programação trabalhando em paralelo em worktrees reutilizáveis. Os commits são submetidos à fila e um processo de drenagem verifica o lote, isola falhas por bisseção e só então publica o resultado na branch principal, com um painel ao vivo acompanhando cada submissão. Há ainda opções de execução isolada em microVMs para código não confiável e uma integração com pull requests do GitHub ainda em desenvolvimento.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "watershed",
+   "timestamp": "07:42",
+   "github_url": "https://github.com/Leonxlnx/watershed",
+   "summary_pt": "Curta-metragem de paisagens gerado inteiramente por código, com um renderizador próprio em Python, ModernGL e GLSL construído com ajuda do Codex a partir de referências visuais. Cada quadro vem de uma câmera atravessando geometria procedural — terreno, rio de inverno, lago glacial, recife e ilhas ao pôr do sol — sem modelos de geração de imagem ou vídeo, sem material de arquivo e sem pacotes de texturas. O repositório traz o código editável e as instruções para reconstruir o filme.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "getfoss",
+   "timestamp": "08:09",
+   "github_url": "https://github.com/Setups-Works/getfoss",
+   "summary_pt": "Loja de aplicativos de código aberto que reúne, num só catálogo, programas para Android, iOS, Windows, macOS, Linux e web a partir de dados públicos do GitHub. Ela não hospeda arquivos: cada página mostra ícone, capturas de tela e o link direto para a release publicada pelo próprio desenvolvedor, além de comandos de instalação quando o projeto é distribuído como pacote. O catálogo é reconstruído diariamente e projetos podem entrar automaticamente ao cumprir os critérios ou mediante solicitação de listagem.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "pitch-replay",
+   "timestamp": "08:36",
+   "github_url": "https://github.com/Sujar-Henry/pitch-replay",
+   "summary_pt": "Replay interativo de futebol construído a partir de dados de rastreamento, desenhando os jogadores como pontos em movimento sobre o campo, com posse de bola, contagem de passes, trilhas, mapas de calor, forma das equipes e velocidade e distância por trajetória. O mesmo renderizador alimenta a janela interativa e a exportação em vídeo, e há importadores para fontes abertas de tracking e um extrator opcional para gerar os dados a partir de vídeo próprio. O README deixa explícitos os limites: as medidas cobrem só o que está em tela e algumas estatísticas são heurísticas, não anotações oficiais de eventos.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "mov2rig",
+   "timestamp": "09:03",
+   "github_url": "https://github.com/dextune/mov2rig",
+   "summary_pt": "Projeto de captura de movimento a partir de vídeo orientado a agentes de IA: o agente estuda a gravação, escolhe as ferramentas, decide quais correções manter e revisa a animação final contra a fonte, embora também seja possível rodar tudo pela linha de comando. Ele acompanha vários performers ao mesmo tempo, transfere o movimento para robôs ou personagens personalizados e exporta o resultado em vídeo sincronizado ou num visualizador HTML offline. Correções de torções bruscas, membros atravessando o corpo e pés deslizando são testadas e rechecadas, com relatório de qualidade para revisão.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "MacOS-on-Raspberry-Pi",
+   "timestamp": "09:29",
+   "github_url": "https://github.com/yrlmz14/MacOS-on-Raspberry-Pi",
+   "summary_pt": "Experimento que inicializa o macOS sem modificações num Raspberry Pi, executando os binários ARM64 do sistema diretamente nos núcleos da placa por meio da camada de compatibilidade do projeto iDroid, sem emulação de CPU nem hipervisor. A parte gráfica traduz Metal para Vulkan com renderização por software, e o desktop pode ser usado tanto por um visualizador HDMI em tela cheia quanto por uma página web de acesso remoto com mouse e teclado. O repositório traz patches de compatibilidade de instruções, scripts de preparo e serviços de inicialização automática, sem incluir binários da Apple.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "Sweep",
+   "timestamp": "09:54",
+   "github_url": "https://github.com/Lunarion31/Sweep",
+   "summary_pt": "Limpador e monitor de armazenamento nativo, nascido para o Mac e com versões também para Windows e Linux, que mostra o que ocupa o disco e sugere o que pode ser removido com segurança, como caches, registros e pastas geradas por ferramentas de desenvolvimento. Nada é apagado de imediato: tudo vai para a lixeira após uma confirmação deliberada, pastas sensíveis ficam protegidas e há uma lista do que nunca tocar. Traz ainda mapa de armazenamento, arquivos grandes, duplicados, histórico do que foi removido com restauração e uma interface de linha de comando.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "sagrada-familia",
+   "timestamp": "10:17",
+   "github_url": "https://github.com/krishnerkar/sagrada-familia",
+   "summary_pt": "Reconstrução animada da construção da Sagrada Família, feita em Blender e acompanhada das cenas editáveis, do código de produção e das referências históricas usadas. O repositório também traz uma versão interativa para comparar câmeras e inspecionar a geometria, deixando claro que trabalhadores, clima e o trecho final são dramatização e interpretação arquitetônica.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "problems-of-life",
+   "timestamp": "10:44",
+   "github_url": "https://github.com/tinyhumansai/problems-of-life",
+   "summary_pt": "Kit que dá a agentes de código ferramentas para investigar perguntas sobre o corpo, o mundo e problemas científicos abertos, separando o que foi verificado por um programa, o que vem de fontes e o que continua desconhecido. O trabalho pode ficar em um caderno privado na máquina do usuário, e qualquer envio público de resposta exige confirmação explícita.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "direct-screen-sharing",
+   "timestamp": "11:00",
+   "github_url": "https://github.com/jaytel0/direct-screen-sharing",
+   "summary_pt": "Aplicativo para Mac que compartilha a tela de outro Mac por uma conexão Thunderbolt direta, sem passar por dock ou hub. O Mac secundário aparece como um desktop no Mission Control do principal, que mantém o controle de tela, teclado e mouse, com reconexão automática ao entrar na sessão.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "cpp-motion-guide",
+   "timestamp": "11:35",
+   "github_url": "https://github.com/cth9191/cpp-motion-guide",
+   "summary_pt": "Ferramenta para pré-visualizar movimentos de câmera e cortes antes de gastar créditos com geração de vídeo por IA, escrevendo a cena em código com ajuda de um assistente e renderizando um MP4 silencioso localmente. O vídeo resultante serve de guia de tempo e enquadramento para o modelo de vídeo, acompanhado de imagens de referência para o visual.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "design-hillclimb",
+   "timestamp": "12:00",
+   "github_url": "https://github.com/amElnagdy/design-hillclimb",
+   "summary_pt": "Skill que melhora uma tela de interface em rodadas: um conselho de modelos de outros fabricantes avalia capturas de tela às cegas, e o agente de código corrige o que eles apontam. Correções que perdem na comparação são revertidas, e o próprio agente nunca julga o trabalho que fez.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "atel",
+   "timestamp": "12:24",
+   "github_url": "https://github.com/grahamhelton/atel",
+   "summary_pt": "Telemetria local de agentes de código, gravada em um banco SQLite dentro do próprio projeto para que o histórico acompanhe o código. Ele registra sessões, prompts e chamadas de ferramenta de harnesses suportados, permitindo rever o que o agente fez e identificar passos repetidos que merecem virar ferramenta determinística.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "a0lite",
+   "timestamp": "12:48",
+   "github_url": "https://github.com/agent0ai/a0lite",
+   "summary_pt": "Versão enxuta do Agent Zero para terminal, construída sobre a biblioteca padrão do Python e sem dependências externas de execução. Em vez de várias ferramentas, o agente opera só pelo terminal, com sistema de extensões e plugins capaz de envolver ou substituir funções do núcleo e configurações em níveis global, de pasta ou de conversa.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "GCPU",
+   "timestamp": "13:14",
+   "github_url": "https://github.com/Generated-Computers/GCPU",
+   "summary_pt": "Computador reconstruído dentro da GPU para agentes de IA: escalonador, memória da conversa, arquivos, shell e ferramentas vivem na memória da placa, e a CPU apenas inicializa o processo. Cada agente trabalha em um espaço isolado que pode ser copiado e revertido com checkpoints, e no modo criptografado os dados só são decifrados dentro da GPU.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "ui-harness",
+   "timestamp": "13:38",
+   "github_url": "https://github.com/browser-use/ui-harness",
+   "summary_pt": "Servidor MCP, escrito em Go, que dá ao agente controle sobre o Mac do usuário: o Chrome já logado e os aplicativos nativos, via árvore de acessibilidade, capturas de tela e entrada real de teclado. Ele também lida com desbloqueio do Apple Passwords e confirmação de passkeys, com senhas podendo ser fornecidas sem passar pelo modelo.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "rustjx",
+   "timestamp": "14:03",
+   "github_url": "https://github.com/RustJX/rustjx",
+   "summary_pt": "Framework em Rust para React renderizado no servidor: páginas e layouts são escritos em TSX, os dados são carregados em Rust e a aplicação é distribuída como um único executável. O servidor envia HTML já na primeira requisição e o React assume a navegação no navegador, com opção de gerar HTML estático na compilação.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "cohere-asr.c",
+   "timestamp": "14:27",
+   "github_url": "https://github.com/antirez/cohere-asr.c",
+   "summary_pt": "Implementação nativa em C da inferência dos modelos de transcrição da Cohere, lendo os pesos e o tokenizador originais sem conversão. A transcrição roda localmente, sem runtime Python, servidor ou chave de API, com backends para CPU e para GPUs de diferentes fabricantes, além de modos de streaming e marcação de tempo por palavra.",
+   "note": "Identidade confirmada em 2026-12-15: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: youtube_transcript_api bloqueou o IP e as legendas automáticas retornaram HTTP 429), sem afirmação numérica pendente."
+  }
+ ]
+}
