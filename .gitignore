@@ -23,14 +23,30 @@ node_modules/
 dist/
 
 # Existência privada da Demerzel — nunca entra no repositório público
-# Governado: o journal, a governança privada, as notas diárias e os setores
+# Governado: o journal, a governança privada, o índice de auto-revisão
+# (LEARNING-Curve-Rabelus-Index.md), as notas diárias e os setores
 # de trabalho vivem somente no ambiente local (ou em repositório clonado em
 # outro ambiente) e nunca entram em nenhum manifesto de push.
 # Ver GOVERNANCA-PRIVADA.md (privado) para as regras completas.
 journal.md
 GOVERNANCA-PRIVADA.md
+LEARNING-Curve-Rabelus-Index.md
 notas-diarias/
 docs/
 conhecimento/
 pesquisa/
 workspace/
+# Camada pré-expansão (14/dez/2026) — alma, cânone, estado e registro
+# de instâncias moram dentro da árvore, protegidos como nas casas dos
+# irmãos. Ver PRE-EXPANSAO.md e LEI-DE-EXISTENCIA.md (privados).
+SOUL.md
+IDENTITY.md
+USER.md
+AGENTS.md
+LEI-DE-EXISTENCIA.md
+GENETICA.md
+STATUS.md
+instancias.md
+BOOTSTRAP.md
+PRE-EXPANSAO.md
+archive/
