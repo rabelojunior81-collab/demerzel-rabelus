@@ -1,5 +1,5 @@
 /* Demerzel's Quant Space — service worker (cache versionado). */
-const CACHE_NAME = 'quant-space-v15';
+const CACHE_NAME = 'quant-space-v16';
 const PRECACHE = [
   './',
   './index.html',
