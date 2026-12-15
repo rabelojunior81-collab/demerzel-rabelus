@@ -434,3 +434,33 @@ indisponíveis, 141 renomeados), integridade 1:1 verificada.
 
 **Próximo dia (15/dez, dia 10): Today #33–#42** — último lote; resumo
 final e remoção do agendamento ao final.
+
+## Dia 10 (15/dez/2026): Today #33–#42 — lote final, backlog fechado
+
+Convenção da cadeia: Today das 09:30 fechou com o #65 ingerido (journal
+105), saúde do canal fora de paridade, Omarchy sem novidade; base
+levantada às 13:30 -03. 10 vídeos, 349 projetos (35 por episódio, exceto
+#41 com 34), 307 novos únicos, 42 repetições (37 com a Monthly #6–#9;
+open-design, vorssaint-utils e humanizer chegam à 3ª aparição; 1 interna:
+loopkit #39 × #41), 263 itens "A verificar" (fila 672 → 935). Wikipedia
+final do plano: **126 episódios (Today 65 completos, Weekly 27, Monthly
+13, Self-Hosted 21), 3.671 projetos únicos, 4.031 aparições, 342
+repetições (324 com 2, 18 com 3)**. Detalhes em `data/work/day10-REPORT.md`;
+dados em `episodes-today-33-42.json`.
+
+Ressalvas: `youtube_transcript_api` bloqueou #33–#36 (fallback yt-dlp
+json3); #37–#42 pela API. Today #41 anuncia 35 e lista 34 (35º narrado
+"Machine genome" sem URL na descrição — nada inventado) e tem timestamps
+~um segmento atrasados vs. narração a partir do nº 6; resumos pelo trecho
+que de fato narra cada projeto, `verify` nos afetados.
+
+**Recoleta + enriquecimento:** 0 itens "a recoletar" ao abrir o dia;
+metadados dos 307 novos únicos em 2 frentes sequenciais com pausa: 269
+ok, 38 indisponíveis, sem rate limit. Snapshot `repo-metadata.json`
+2026-12-15: 3.671 repos (3.470 ok, 201 indisponíveis, 141 renomeados),
+integridade 1:1 contra os 126 episódios.
+
+**Fim:** backlog do escopo B completo; rotina `wikipedia-ingestao-diaria`
+removida após o fechamento. Recoleta futura de metadados passa à
+`verificacao-48h` (fila hoje zerada). Episódios novos entram pela checagem
+das 09:30.
