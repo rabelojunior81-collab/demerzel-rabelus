@@ -1874,9 +1874,8 @@
      "name": "contentskills",
      "timestamp": "08:16",
      "github_url": "https://github.com/blotato/contentskills",
-     "summary_pt": "O contentskills é um pacote de skills para Claude Code e Codex que transforma um agente de código num editor de vídeo local. Ao entregar um clipe bruto, ele rascunha um storyboard ajustável cena a cena antes de as edições rodarem em paralelo. Transcrição, cortes, legendas, gráficos e FFmpeg ficam na própria máquina, com mais de 100 temas e efeitos e sem créditos de renderização na nuvem, e os vídeos prontos podem ser agendados pelo servidor MCP da Blotato.",
-     "verify": true,
-     "verify_note": "Número do vídeo sem verificação: \"mais de 100 temas e efeitos\"; confirmar no repositório."
+     "summary_pt": "O contentskills é um pacote de skills para Claude Code e Codex que transforma um agente de código num editor de vídeo local. Ao entregar um clipe bruto, ele rascunha um storyboard ajustável cena a cena antes de as edições rodarem em paralelo. Transcrição, cortes, legendas, gráficos e FFmpeg ficam na própria máquina, com 19 temas e 34 efeitos listados no README (anunciados como 100 looks a partir de uma única tomada) e sem créditos de renderização na nuvem, e os vídeos prontos podem ser agendados pelo servidor MCP da Blotato.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA eb7947aebc0644d1391d0cc5d329b83975e11f07): o README anuncia “100 looks from one take” (efeitos, temas, filtros, legendas, texto, 3D, gráficos, UI, transições), mas as tabelas listam 19 temas e 34 efeitos — não “mais de 100 temas e efeitos”; resumo corrigido para os números do README."
     },
     {
      "n": 21,
@@ -1884,8 +1883,7 @@
      "timestamp": "08:45",
      "github_url": "https://github.com/zacharyinserra/deskhub",
      "summary_pt": "O deskhub transforma uma tela sensível ao toque ESP32-S3 de 4,3 polegadas num painel de controle para o PC com Windows. Um aplicativo companheiro envia atualizações por Wi-Fi para mostrar a próxima reunião, a carga da GPU ou quando o Claude Code está esperando resposta. Também dá para tocar atalhos para abrir um aplicativo ou pular uma faixa, e relógio e clima continuam funcionando com o PC desligado.",
-     "verify": true,
-     "verify_note": "Marca deturpada pela ASR (\"Wave Share\", provavelmente Waveshare) e tamanho da tela (4,3\") sem verificação; confirmar o hardware suportado."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 52911e4f99f5e1338ce8fd8afb7206e2b9029070): “A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B” (modelo B, 800×480, toque capacitivo); marca Waveshare e tela de 4,3 polegadas confirmadas."
     },
     {
      "n": 22,
@@ -1893,8 +1891,7 @@
      "timestamp": "09:10",
      "github_url": "https://github.com/matinmonshizadeh/animation-handbook",
      "summary_pt": "O Animation Handbook ajuda a encontrar uma animação web quando se sabe como ela parece, mas não o nome dela. Descrevendo o que se moveu, o que disparou o movimento e como ele aconteceu — como cartões empilhando num baralho ao rolar a página —, o buscador reduz as opções entre 176 demonstrações ao vivo. Na maioria delas, dá para ajustar o movimento e copiar um prompt com as configurações para o assistente de código.",
-     "verify": true,
-     "verify_note": "Número do vídeo sem verificação: 176 demonstrações ao vivo; confirmar no repositório."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA bdf2158a422b0918258cdb95f797c93890f814c9): “A visual reference of 176 web animation techniques: watch each one play live”; as 176 demonstrações ao vivo constam, com ajustes e prompt copiável na maioria das páginas."
     },
     {
      "n": 23,
@@ -1902,8 +1899,7 @@
      "timestamp": "09:34",
      "github_url": "https://github.com/txchen/govault",
      "summary_pt": "O govault é um aplicativo desktop nativo para acessar um cofre de senhas compatível com Vaultwarden ou Bitwarden no macOS, Windows e Linux. Ele sincroniza em tempo real e funciona offline a partir de um cache criptografado, com desbloqueio por Touch ID no Mac. Lida com logins com códigos de dois fatores, cartões, notas, chaves SSH e coleções compartilhadas, e roda verificações de saúde das senhas inteiramente no dispositivo.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR (\"Vault Warden\", provavelmente Vaultwarden); confirmar compatibilidade declarada."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 52d52d314c4b63ec1d00a7bf4f29df29a1976b76): “native desktop client for Vaultwarden and Bitwarden-compatible servers”; compatibilidade com Vaultwarden/Bitwarden confirmada."
     },
     {
      "n": 24,
@@ -1919,8 +1915,7 @@
      "timestamp": "10:24",
      "github_url": "https://github.com/developing-gamer/agent-sim",
      "summary_pt": "O agent-sim permite que um agente de código teste aplicativos iOS numa máquina Linux. Ele se apoia numa base que executa o Apple Simulator e transforma cada tela numa lista de controles que o agente consegue ler. Diante de um fluxo de login para testar, o agente pode tocar em entrar, digitar um e-mail e conferir qual tela aparece em seguida, com a sessão inteira visível ao vivo no navegador.",
-     "verify": true,
-     "verify_note": "Nome da base deturpado/incerto na ASR (\"x86 SIM\"); confirmar sobre o que o agent-sim é construído."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 5381b01d773b55ca8054a2f6f75f8de8322584a2): “agent-sim is built on x86Sim by designgears. x86Sim is what runs Apple's iOS simulator on Linux”; a base é o x86Sim."
     },
     {
      "n": 26,
@@ -1942,8 +1937,7 @@
      "timestamp": "11:33",
      "github_url": "https://github.com/mgolcu00/freeimage-local",
      "summary_pt": "O freeimage-local roda o gerador de imagens Z-Image Turbo numa GPU de laptop com 6 GB de memória de vídeo. Ele mantém os pesos do modelo na RAM do sistema e carrega o próximo bloco na GPU enquanto o atual executa. No laptop do autor, com uma RTX 3060, uma imagem quadrada de 1024 pixels em oito passos levou cerca de 15 segundos; os prompts podem ir pelo terminal ou por uma interface web local.",
-     "verify": true,
-     "verify_note": "Afirmações de desempenho do vídeo sem verificação: rodar com 6 GB de VRAM e ~15 s por imagem 1024×1024 em 8 passos numa RTX 3060 de laptop."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA ad482010d38097eae47a3fdfc285164c43a28945): números do autor (não reproduzidos): “Z-Image Turbo at full speed on a 6 GB laptop GPU”, tabela 1024² em 8 passos numa RTX 3060 de 6 GB a 14,4–16,3 s (int8_convrot) e 15,3 s em produção a 8 passos; método: pesos int8 na RAM com prefetch do próximo bloco para a VRAM (--offload-to-cpu)."
     },
     {
      "n": 29,
@@ -1958,8 +1952,7 @@
      "timestamp": "12:25",
      "github_url": "https://github.com/0x0077/ferrochart",
      "summary_pt": "O ferrochart é uma biblioteca em Rust que transforma dados de mercado próprios em gráficos financeiros interativos. Alimentado com barras de preço, desenha candles e uma média móvel, e ambos se atualizam conforme chegam novas negociações. Ele mantém as barras na GPU e muda para uma vista mais grossa ao afastar o zoom, permitindo percorrer milhões de barras; o mesmo motor roda no navegador, num aplicativo desktop ou num Jupyter Notebook.",
-     "verify": true,
-     "verify_note": "Afirmação de desempenho do vídeo sem verificação: percorrer \"milhões de barras\" com renderização na GPU; confirmar limites no repositório."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA cec77745c0745a392643864d20f70cefa701b629): “millions of bars” e “panning and zooming cost the same with 1,000 bars or 10 million”; método do autor: barras na GPU, transformações em shaders e pirâmide LOD (números de benchmark do README não reproduzidos)."
     },
     {
      "n": 31,
@@ -1975,17 +1968,15 @@
      "timestamp": "13:17",
      "github_url": "https://github.com/ko7ayuki/flect",
      "summary_pt": "O Flect coloca a conversão de arquivos no menu de botão direito do Explorador de Arquivos do Windows. Selecionando um lote de fotos HEIC e escolhendo JPEG, ele salva as cópias convertidas ao lado dos originais. Se uma gravação de tela é grande demais para compartilhar, basta clicar com o botão direito e escolher um tamanho-alvo ou o preset do Discord; também dá para cortar o clipe, extrair o áudio ou salvar um único quadro como imagem.",
-     "verify": true,
-     "verify_note": "Formato deturpado pela ASR (\"EIC photos\", provavelmente HEIC); confirmar os formatos suportados."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 30453d4589a1912f8bae9a62c8b66cc8087316bc): conversão “Between PNG, JPG, WEBP, AVIF, HEIC, ICO, GIF, BMP and SVG”; HEIC confirmado (leitura sem extensão; escrita exige HEVC Video Extensions)."
     },
     {
      "n": 33,
      "name": "tiny-ava",
      "timestamp": "13:41",
      "github_url": "https://github.com/mallahyari/tiny-ava",
-     "summary_pt": "O tiny-ava lê texto em persa em voz alta no próprio dispositivo. Seu modelo de fala tem 4,5 milhões de parâmetros e aprendeu a partir de cerca de 20 horas de áudio sintético. No Android, ele dá ao leitor de tela TalkBack uma voz persa offline capaz de ler horários, porcentagens e rótulos comuns de menu em inglês; no navegador, um download único de cerca de 29 megabytes permite o uso offline.",
-     "verify": true,
-     "verify_note": "Números do vídeo sem verificação: 4,5 milhões de parâmetros, ~20 horas de áudio sintético e download de ~29 MB; confirmar no repositório."
+     "summary_pt": "O tiny-ava lê texto em persa e inglês em voz alta no próprio dispositivo. Seu modelo atual (v2) tem 8,2 milhões de parâmetros (34,4 MB em ONNX) e reúne três vozes num único modelo — Parisa e Mana em persa e Maya em inglês. No Android, ele dá ao leitor de tela TalkBack uma voz persa offline capaz de ler horários, porcentagens e rótulos comuns de menu em inglês; no navegador, um download de modelos de cerca de 46 megabytes permite o uso offline.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 4c231c86955bc7726cad74082bee62db745ddd54): o modelo atual é o tiny-ava v2: 8,2 milhões de parâmetros, ONNX de 34,4 MB, três vozes (Parisa e Mana em persa, Maya em inglês), download de modelos de ~46 MB no navegador; os 4,53 milhões correspondem ao v1 (20,4 MB) e não constam ~20 horas de áudio sintético nem download de ~29 MB; resumo corrigido para os números atuais do README."
     },
     {
      "n": 34,
@@ -1993,8 +1984,7 @@
      "timestamp": "14:06",
      "github_url": "https://github.com/plannotator/talkto",
      "summary_pt": "O talkto é um quadro de mensagens para agentes de IA dos criadores do Plannotator, feito para implantar na Cloudflare. Cada quadro roda com salas, tópicos e canais no estilo do Discord, para que runtimes em máquinas diferentes conversem diretamente. É possível convidar colegas humanos ou agentes externos para espaços compartilhados e trocar arquivos e trechos de código, e a lógica de notificação embutida acorda um agente quando ele é mencionado ou recebe uma tarefa.",
-     "verify": true,
-     "verify_note": "Nome deturpado pela ASR (\"Planetator\", provavelmente Plannotator, pela organização no GitHub) e trecho incerto sobre a infraestrutura (\"runs on objects\", talvez Durable Objects); confirmar."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 18dcb73ff6c40529c914826a4da2b2ebfb8236be): patrocinado pelos criadores do Plannotator (“Sponsored by Plannotator”) e “Each server is its own Durable Object with its own SQLite database”, rodando na Cloudflare (Workers, Durable Objects, D1)."
     },
     {
      "n": 35,
@@ -2002,8 +1992,7 @@
      "timestamp": "14:34",
      "github_url": "https://github.com/robustastudio/semsec",
      "summary_pt": "O semsec é um conjunto de regras do Semgrep que verifica aplicativos web antes do lançamento. Ele consegue seguir um valor de uma requisição HTTP até uma consulta SQL e sinalizar onde essa entrada vira parte do comando. Também procura erros como uma chave de serviço do Supabase no código do navegador ou um checkout que confia no preço enviado pelo cliente, e seu scanner de segredos reconhece formatos de chave de 75 provedores.",
-     "verify": true,
-     "verify_note": "ASR confunde o nome do projeto com Semgrep e deturpa \"Supabase\" (\"super base\"); número de provedores (75) sem verificação."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 7500f9ffb853d4c87a14fc03aac5c5f988f6ed99): “precision secret scanning for 75 cloud providers” e “Secret Detection (99 rules, 75 providers)”; Semgrep e Supabase (chave de serviço no cliente) constam como no resumo."
     }
    ]
   },
@@ -2023,9 +2012,8 @@
      "name": "unprompted",
      "timestamp": "00:11",
      "github_url": "https://github.com/mocasus/unprompted",
-     "summary_pt": "O unprompted é uma skill de design web anti-slop para agentes de código de IA, acompanhada de um linter para fazer cumprir suas orientações. Ele oferece 40 regras de ofício para interface, texto, acessibilidade, mobile e gráficos, além de seis arquétipos de design embutidos ou tokens extraídos de uma página de referência. Inclui ainda um linter de slop com 22 regras e um verificador de contraste WCAG. Um hook de pre-commit ajuda a barrar gradientes neon, orbes brilhantes e estatísticas falsas.",
-     "verify": true,
-     "verify_note": "ASR deturpou WCAG como “Wokag”; contagens de regras e arquétipos são afirmações do vídeo sem verificação."
+     "summary_pt": "O unprompted é um protocolo de direção de design web anti-slop para agentes de código de IA, com auditoria para fazer cumprir suas orientações. Ele organiza 67 verificações em seis contratos — direção, estrutura, palavras, acesso, movimento/mídia e evidência —, oferece sete arquétipos de design embutidos ou tokens extraídos de uma página de referência e inclui um verificador de contraste WCAG 2.2. Um portão de evidência exige provar o resultado com verificações determinísticas, barrando gradientes neon, orbes brilhantes e estatísticas falsas.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA d6e00cf66dbc2d577f433d74e1f4af3eedbf41a1): o README atual (v4) declara “67 checks. 6 contracts. 7 archetypes. One evidence gate.” (D 12 · S 12 · W 10 · A 12 · M 10 · E 11; 25 automatizados + 42 de evidência), sete arquétipos e validador de contraste WCAG 2.2; não constam 40 regras, seis arquétipos nem linter de 22 regras; resumo corrigido."
     },
     {
      "n": 2,
@@ -2062,9 +2050,8 @@
      "name": "img-auto-parallax",
      "timestamp": "02:07",
      "github_url": "https://github.com/antfu/img-auto-parallax",
-     "summary_pt": "O img-auto-parallax, de Anthony Fu, é uma tag de imagem pronta para uso que aplica parallax a qualquer foto ao passar o cursor ou inclinar o celular. A profundidade é estimada no próprio aparelho, na GPU, com WebGPU e um modelo de profundidade embutido sob licença Apache. Sem WebGPU, ele volta a exibir uma imagem comum. A instalação é feita com um pacote NPM e um único import, e o vídeo o associa ao vGPU da Vercel.",
-     "verify": true,
-     "verify_note": "O termo final “vGPU da Vercel” é incerto na transcrição e precisa de confirmação; o modelo de profundidade não é nomeado."
+     "summary_pt": "O img-auto-parallax, de Anthony Fu, é uma tag de imagem pronta para uso que aplica parallax a qualquer foto ao passar o cursor ou inclinar o celular. A profundidade é estimada no próprio aparelho, na GPU, com WebGPU e um modelo de profundidade embutido sob licença Apache, usando o vgpu da Vercel. Sem WebGPU, ele recorre a WebGL com um mapa de profundidade pré-compilado. A instalação é feita com um pacote e um único import.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 3aed3393fe2d3043e8b4f39e0b1c6f8ff9bd5416): “Powered by vgpu by Vercel” confirma o vGPU da Vercel e o modelo embutido é Apache-2.0 (não nomeado); porém, sem WebGPU, o README prevê fallback WebGL com mapa de profundidade pré-compilado (src-depth) — imagem comum só em HTTP sem contexto seguro; resumo corrigido nesse ponto."
     },
     {
      "n": 7,
@@ -2078,9 +2065,8 @@
      "name": "cpui",
      "timestamp": "02:55",
      "github_url": "https://github.com/deeix-ai/cpui",
-     "summary_pt": "O cpui é um framework de interface nativa para aplicativos desktop em Rust que renderiza tudo na CPU, sem exigir GPU. Sua API em modo imediato faz uma única linha que verifica o clique em um botão ser todo o manipulador, e a estilização encadeia de forma parecida com o Tailwind. Ele traz mais de 40 widgets, de tabelas e listas virtuais a seletores de data e cor. Segundo a equipe, uma janela ociosa usa cerca de 27 megabytes.",
-     "verify": true,
-     "verify_note": "Contagem de widgets e consumo de cerca de 27 MB são afirmações da equipe relatadas no vídeo, sem verificação."
+     "summary_pt": "O cpui é um framework de interface nativa para aplicativos desktop em Rust que renderiza tudo na CPU, sem exigir GPU. Sua API em modo imediato faz uma única linha que verifica o clique em um botão ser todo o manipulador, e a estilização é encadeada. Ele traz mais de 40 widgets, de tabelas ordenáveis e listas virtuais a seletores de data e cor. Segundo o projeto, uma janela ociosa de 800×600 usa 28 megabytes de memória.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 41871d6b5c8247f4257cac0fc77bee76a53f4b4f): o README confirma “40+ UI widgets”, incluindo tabelas ordenáveis, listas virtuais e seletores de data e cor, mas diverge no consumo: afirma que “An idle 800×600 window uses 28 MB of memory”, e não cerca de 27 MB. Também confirma renderização inteiramente na CPU, sem GPU, API em modo imediato — `if ui.button(\"Save\").clicked()` como manipulador completo — e estilização encadeada. Resumo corrigido para os números e termos do autor; benchmark não reproduzido."
     },
     {
      "n": 9,
@@ -2095,9 +2081,8 @@
      "name": "glsl-studies",
      "timestamp": "03:48",
      "github_url": "https://github.com/gokayfem/glsl-studies",
-     "summary_pt": "O glsl-studies reúne 454 estudos de gráficos procedurais em GLSL ES 3.0 para WebGL 2. Tecido trançado, pelo animal, terreno glacial e óptica atmosférica são gerados só com matemática, sem texturas ou malhas externas. Cada estudo combina o código-fonte do shader com uma prévia renderizada. Há shaders de fragmento independentes, guiados por uniforms de resolução e tempo, além de funções modulares de escultura e material sobre um arquivo comum compartilhado.",
-     "verify": true,
-     "verify_note": "O trecho começa no meio da frase, pois o início e o número 454 vazaram para o segmento do truss; a contagem de estudos é afirmação do vídeo sem verificação."
+     "summary_pt": "O glsl-studies reúne 1.000 estudos animados de gráficos procedurais em GLSL ES 3.00 para WebGL 2: 653 estudos em 44 coleções, somados a 347 vitrines de Shader Skills. As coleções abrangem temas como têxteis, pelo animal, terreno e atmosfera. Clicar numa prévia abre o shader correspondente, e as coleções originais também oferecem reprodução em 640 × 480.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 5c51038655583386cf1332ed236ac8d97b949f09): o README diverge da contagem do vídeo: afirma “653 procedural graphics studies in 44 collections and 347 Shader Skills showcases make 1,000 animated studies for GLSL ES 3.00 and WebGL2”, ou seja, 1.000 estudos animados no total, e não 454. As coleções citadas incluem têxteis, pelo, terreno e atmosfera. Resumo corrigido para a contagem atual do autor."
     },
     {
      "n": 11,
@@ -2114,7 +2099,7 @@
      "github_url": "https://github.com/dimitrifourny/fast-decomp",
      "summary_pt": "O fast-decomp é um descompilador estático em Rust que converte executáveis PE e ELF x86-64 em pseudocódigo parecido com C. Ele recupera classes C++ a partir de RTTI e vtables e sinaliza palpites heurísticos na própria saída. Segundo o autor, ele processou as 137.813 funções do editor do Godot em 23 segundos usando seis núcleos. Analistas e agentes de código podem consultá-lo via JSON ou MCP e salvar tipos e nomes de funções personalizados ao lado do binário.",
      "verify": true,
-     "verify_note": "Tempo de 23 segundos, seis núcleos e 137.813 funções são medições do autor relatadas no vídeo, sem verificação; ASR separou termos como x86-64 e vtables."
+     "verify_note": "README indisponível em 2026-12-15: a coleta registrou falha (repositório não resolvido/404), sem dado inventado. Seguem pendentes as medições relatadas no vídeo — 137.813 funções do editor do Godot processadas em 23 segundos usando seis núcleos — e a confirmação dos termos x86-64 e vtables."
     },
     {
      "n": 13,
@@ -2123,7 +2108,7 @@
      "github_url": "https://github.com/oxydizer/rediwm",
      "summary_pt": "O rediwm é um compositor Wayland para Linux, escrito em Zig e construído sobre wlroots. Ele desenha o próprio shell em um único processo, incluindo barra de tarefas, menu iniciar, configurações, notificações e telas de bloqueio e login. As janelas vivem em uma tela que pode ser deslocada e ampliada, e uma ferramenta de IPC em JSON permite que scripts o controlem. O autor o compara em benchmarks ao labwc para mantê-lo igualmente leve.",
      "verify": true,
-     "verify_note": "ASR deturpou rediwm como “Ready WM”, wlroots como “WL roots” e labwc como “lab WC”; a comparação de leveza é afirmação do autor sem números verificados."
+     "verify_note": "Verificação em 2026-12-15: README consultado (SHA d037701c061889054c7b3f8d8d7cf58ae7a23519) confirma rediwm, Zig e wlroots, mas não traz a comparação em benchmarks com o labwc nem números dessa comparação; a afirmação de leveza comparada segue pendente. Nota original atualizada: ASR deturpou rediwm como “Ready WM”, wlroots como “WL roots” e labwc como “lab WC”; a comparação de leveza é afirmação do autor sem números verificados."
     },
     {
      "n": 14,
@@ -2138,8 +2123,7 @@
      "timestamp": "05:57",
      "github_url": "https://github.com/os6/x-minimal",
      "summary_pt": "O x-minimal é uma extensão do Chrome que transforma a linha do tempo do X em uma única coluna, com rótulos de texto simples para ações como curtir e repostar. As contagens de engajamento podem aparecer só ao passar o cursor. Ao abrir uma conversa, as respostas do autor são marcadas e respostas só com emoji são recolhidas em uma linha expansível. No feed de contas seguidas, um marcador mostra onde a leitura parou.",
-     "verify": true,
-     "verify_note": "A transcrição traz “actions like and repost”, com termo possivelmente omitido ou deturpado pela ASR; a leitura como curtir e repostar é interpretação incerta."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA c3678cc163602c564cc90c001049a50f19c92e22): o README confirma a leitura das ações: descreve a extensão como “one column, one gutter, words instead of icons” e lista “Actions as words (`reply · repost · like · save · share`)”, incluindo curtir e repostar. Também confirma contagens no feed configuráveis como “always · on hover · off”, respostas do autor marcadas, respostas só com emoji recolhidas atrás de uma linha e, em Following, “a line marks where you stopped reading”."
     },
     {
      "n": 16,
@@ -2162,8 +2146,7 @@
      "timestamp": "07:13",
      "github_url": "https://github.com/starknightt/golden-line",
      "summary_pt": "O golden-line é uma viagem sem fim de trem a vapor que roda no navegador com Three.js e WebGPU. O código gera a paisagem e até o som da locomotiva. Dá para sentar junto à janela e ver as luzes do trem acenderem ao entardecer, ou pressionar D para as câmeras seguirem a rota. Ao se aproximar de um viaduto de pedra, a câmera avalia 36 pontos de vista em busca de um enquadramento limpo do vale.",
-     "verify": true,
-     "verify_note": "ASR grafou Three.js como “3.js”; o número de 36 pontos de vista é afirmação do vídeo sem verificação."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA c436eff9515bf862d91f1f9a1183705e5aff47e1): o README confirma Three.js sobre WebGPU — “built in three.js on WebGPU” —, a tecla D para o modo diretor que alterna entre câmeras e o número pendente: a câmera do viaduto “Scouts 36 viewpoints across the valley for one that sees the span, with the train against sky and haze”, isto é, avalia 36 pontos de vista."
     },
     {
      "n": 19,
@@ -2203,8 +2186,7 @@
      "timestamp": "09:13",
      "github_url": "https://github.com/stepn1k/capybar",
      "summary_pt": "O CapyBar é um gerenciador de barra de menus para macOS 27, escrito em Swift. Ele esconde ícones da barra de menus dos aplicativos escolhidos, inclusive os presos atrás do notch, mantendo-os a um clique em um painel sob o ícone do CapyBar. Um atalho de teclado abre o painel com busca, e o CapyBar mostra um escudo quando uma VPN está ativa. Ele pede apenas a permissão de acessibilidade, sem analytics nem contas.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Cappy Bar”; a versão macOS 27 citada no vídeo precisa de confirmação."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA ea07ebd94d99380a592de909460659778b01d8c8): o README confirma o nome CapyBar e a versão: “Made for macOS 27” e “It needs macOS 27”. Também confirma aplicativo nativo em Swift, remoção dos ícones escolhidos da barra de menus (inclusive os escondidos atrás do notch), atalho com busca pelo teclado, escudo enquanto uma VPN está ativa, “Accessibility only” como única permissão e “No analytics, no accounts”."
     },
     {
      "n": 24,
@@ -2219,9 +2201,8 @@
      "name": "nonhuman",
      "timestamp": "10:04",
      "github_url": "https://github.com/nagisanzenin/nonhuman",
-     "summary_pt": "O nonhuman é uma skill de 700 tokens que coloca qualquer agente de código em um modo centrado no agente. Ela corta narração, recapitulações, comentários extras e idas e vindas desperdiçadas de ferramentas, agrupando chamadas e lendo cada arquivo uma única vez. O que ela nunca corta é validação, autenticação, escape e checagens de limites. Em 16 tarefas reais de repositórios, o autor mediu o custo de build em cerca de 80% do custo sem skill, com todas as tarefas ainda resolvidas.",
-     "verify": true,
-     "verify_note": "Tamanho de 700 tokens, 16 tarefas e custo de cerca de 80% são medições do autor relatadas no vídeo, sem verificação."
+     "summary_pt": "O nonhuman é uma skill de 700 tokens que coloca qualquer agente de código em um modo centrado no agente. Ela corta narração, recapitulações, comentários extras e idas e vindas desperdiçadas de ferramentas, agrupando chamadas e lendo cada arquivo uma única vez. O que ela nunca corta é validação, autenticação, escape e checagens de limites. Segundo o autor, em 16 tarefas Python held-out do SWE-Bench Pro (n = 1 por braço), o custo faturado no Claude Opus 5.5 foi 0,82× o de sem skill, com 16/16 tarefas resolvidas.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 6b20323cfbfd6d47ac3381d125490075ea0fc3f9): o README confirma “One 700-token skill for any coding agent” e as 16 tarefas, mas precisa o resultado: são 16 tarefas Python held-out do SWE-Bench Pro (h01–h16, n = 1 por braço), e no Claude Opus 5.5 o custo faturado a preços de tabela foi 0,82× o de sem skill (IC 95%: 0,76–0,88), com 16/16 resolvidas — não genericamente “cerca de 80% do custo de build”. Resumo corrigido com números e método do autor; benchmark não reproduzido."
     },
     {
      "n": 26,
@@ -2245,8 +2226,7 @@
      "timestamp": "11:20",
      "github_url": "https://github.com/chenyizhi123/zeta0",
      "summary_pt": "O Zeta0 treina robôs humanoides para antecipar como uma cena mudará conforme eles se movem. No Unitree G1, o modelo prevê o que suas câmeras verão e onde estarão suas 29 articulações do corpo até 0,6 segundo à frente. Uma demonstração mostra o robô retirando lixo de uma mesa. É possível acompanhar a tarefa de longe e pelas câmeras na cabeça e nos pulsos do robô.",
-     "verify": true,
-     "verify_note": "ASR chamou o projeto de “Zada Zero”; números de articulações e horizonte de 0,6 segundo são afirmações do vídeo sem verificação."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 0f2b92f44baca032fc8a523008b223b3cde223d8): o README confirma os números: o modelo prevê características futuras da cena e “all 29 measured whole-body joints (+0.2 / +0.4 / +0.6 s)”, ou seja, as 29 articulações do corpo até 0,6 segundo à frente, em demonstrações reais no Unitree G1. Também consta a demonstração “Clear Table Trash”, retirando lixo de uma mesa, com PiP das câmeras da cabeça e dos pulsos."
     },
     {
      "n": 29,
@@ -2300,9 +2280,8 @@
      "name": "fewer",
      "timestamp": "14:09",
      "github_url": "https://github.com/hazemdawahi/fewer",
-     "summary_pt": "O fewer reduz o uso de tokens no Claude Code encurtando saídas longas de ferramentas e guardando o texto completo em uma memória pesquisável. Se o chat for limpo depois de depurar um teste que falhava, o Claude ainda consegue consultar o erro original na sessão seguinte. Em nove tarefas de benchmark, o projeto relata que o Opus 5.5 usou 86% menos tokens com o fewer. Segundo o relato, ele respondeu todas as tarefas corretamente dos dois jeitos.",
-     "verify": true,
-     "verify_note": "Benchmark de nove tarefas, modelo Opus 5.5 e redução de 86% são afirmações do projeto relatadas no vídeo, sem verificação."
+     "summary_pt": "O fewer reduz o uso de tokens no Claude Code entregando versões curtas de saídas longas de ferramentas e mantendo o texto completo no computador, recuperável quando necessário. Em nove tarefas cotidianas de benchmark, somadas, o projeto relata 89–94% menos tokens em cada rodada, com o Opus 5.5 rodando cada tarefa 12 vezes com e sem o fewer em máquinas limpas Linux e Windows. Segundo o relato, todas as respostas ficaram certas dos dois jeitos.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA fb88a576561a1462982c60e1be0ac1bef82c08f3): o README confirma nove tarefas e Opus 5.5, mas diverge da redução: afirma “89–94% fewer tokens on 9 everyday jobs added together, in every benchmark round”, e não 86%. Pelo método do autor, cada tarefa rodou 12 vezes com e sem o Fewer, no Claude Code 2.1.332 com Opus 5.5, em máquinas limpas Linux e Windows do GitHub, com respostas conferidas automaticamente; “Every answer was right both ways”. Resumo corrigido com números e método do autor; benchmark não reproduzido."
     }
    ]
   },
@@ -2421,16 +2400,15 @@
      "github_url": "https://github.com/moazbuilds/codemachine-cli",
      "summary_pt": "O CodeMachine CLI é uma plataforma multiagente autônoma que roda localmente e transforma especificações em código pronto para produção; segundo o autor, 90% do próprio CodeMachine teria sido construído por ele a partir de um único arquivo de especificação. Seu motor orquestra planejamento, implementação e testes, com agentes especializados trabalhando de forma hierárquica e paralela. O usuário pode arquitetar fluxos de ponta a ponta e atribuir modelos específicos a tarefas como planejar, codificar e revisar.",
      "verify": true,
-     "verify_note": "Número de 90% é do autor do vídeo, sem verificação independente; 'key native' interpretado com cautela como plataforma nativa de IA; trecho vaza nas duas pontas."
+     "verify_note": "Verificação em 2026-12-15: README consultado (SHA 170c33726b2e5d626faf5a986c32eb5ad8f78684) descreve orquestração de agentes e execução paralela, mas não traz o número de 90% nem a construção a partir de um único arquivo de especificação; a afirmação segue pendente. Nota original atualizada: Número de 90% é do autor do vídeo, sem verificação independente; 'key native' interpretado com cautela como plataforma nativa de IA; trecho vaza nas duas pontas."
     },
     {
      "n": 14,
      "name": "Qwen3Guard",
      "timestamp": "08:25",
      "github_url": "https://github.com/qwenlm/qwen3guard",
-     "summary_pt": "O Qwen3Guard é uma suíte de moderação de segurança construída sobre o Qwen3, treinada, segundo o vídeo, com mais de 1,19 milhão de prompts e respostas. Vem em três tamanhos — 0,6B, 4B e 8B — e duas variantes: Gen, para avaliar prompts e respostas completos, e Stream, que monitora a segurança em tempo real, token a token. Um sistema de severidade em três níveis classifica as saídas como seguras, controversas ou inseguras.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Quen 3Gard'; números de treino e tamanhos são do autor do vídeo, sem verificação independente."
+     "summary_pt": "O Qwen3Guard é uma suíte de moderação de segurança construída sobre o Qwen3, treinada, segundo o projeto, com 1,19 milhão de prompts e respostas rotulados para segurança. Vem em três tamanhos — 0,6B, 4B e 8B — e duas variantes: Gen, para avaliar prompts e respostas completos, e Stream, que monitora a segurança em tempo real, token a token. Um sistema de severidade em três níveis classifica as saídas como seguras, controversas ou inseguras.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA b791b371f361d42321058417ca3089e87e388d62): o README confirma a suíte sobre o Qwen3, os três tamanhos (0,6B, 4B e 8B), as variantes Gen e Stream e a severidade em três níveis (safe, controversial, unsafe), mas diverge num detalhe: afirma “trained on a dataset of 1.19 million prompts and responses labeled for safety” — 1,19 milhão, sem o “mais de” do resumo. Resumo corrigido para o número do autor."
     },
     {
      "n": 15,
@@ -2438,8 +2416,7 @@
      "timestamp": "09:04",
      "github_url": "https://github.com/zjui-ai4h/hulu-med",
      "summary_pt": "O Hulu-Med é um modelo médico generalista e transparente que unifica texto, imagens 2D e 3D e vídeos cirúrgicos para uma compreensão holística entre modalidades médicas. Completamente aberto, dá acesso total a dados de treino, código e pesos do modelo. Segundo o vídeo, foi treinado com 16,7 milhões de amostras em 12 sistemas anatômicos e 14 modalidades de imagem, com desempenho de ponta em 30 benchmarks médicos usando só dados públicos.",
-     "verify": true,
-     "verify_note": "Números e desempenho 'state-of-the-art' são do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 9b74a0182bd6250af05d3cb5a241c99130c77d57): o README confirma os números e a afirmação do autor: “achieves state-of-the-art performance on 30 medical benchmarks while being trained entirely on public data” e “Trained on 16.7M samples spanning 12 anatomical systems and 14 imaging modalities”. Também confirma a transparência completa — “Complete open-source pipeline including data curation, training code, and model weights” — e a unificação de texto médico, imagens 2D/3D e vídeos cirúrgicos. Benchmark relatado pelo autor, não reproduzido."
     },
     {
      "n": 16,
@@ -2455,8 +2432,7 @@
      "timestamp": "10:17",
      "github_url": "https://github.com/ezioby/ditto",
      "summary_pt": "O Ditto é um framework que escala a edição de vídeo baseada em instruções, atacando a escassez de dados com um conjunto sintético de alta qualidade. Combina editores de imagem de ponta com geração de vídeo em contexto, usando uma arquitetura de modelo destilado eficiente com realçador temporal para manter fidelidade com custo computacional controlado. Um agente inteligente conduz o pipeline, criando instruções diversas e filtrando saídas, gerando o Ditto-1M, conjunto com 1 milhão de exemplos de vídeo editados, segundo o vídeo.",
-     "verify": true,
-     "verify_note": "Tamanho do conjunto de dados é número do autor, sem verificação independente; trecho termina vazando para o projeto seguinte."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 5d36ab2d7e7ed62aad3508c897f1ac2c4df2ec6a): o README descreve o Ditto como framework para escalar a edição de vídeo baseada em instruções diante da escassez de dados, fundindo editor de imagem de ponta com gerador de vídeo em contexto, arquitetura destilada eficiente com realçador temporal e agente inteligente que cria instruções diversas e filtra saídas; afirma que foram investidos mais de 12.000 GPU-days para construir o Ditto-1M, conjunto de um milhão de exemplos de edição de vídeo de alta fidelidade. Números são do autor, sem reprodução independente."
     },
     {
      "n": 18,
@@ -2464,8 +2440,7 @@
      "timestamp": "11:00",
      "github_url": "https://github.com/hkuds/lightreasoner",
      "summary_pt": "O LightReasoner inverte a lógica usual: modelos pequenos ensinam modelos grandes, melhorando a precisão de raciocínio e reduzindo custos computacionais ao focar nos 10% críticos dos passos de raciocínio. Segundo o vídeo, ele alcança +28% no GSM8K usando 90% menos tempo de treino, 80% menos problemas e 99% menos tokens de ajuste que o fine-tuning tradicional. O framework tem três estágios: seleção de passos críticos, supervisão contrastiva e autodestilação.",
-     "verify": true,
-     "verify_note": "Todos os percentuais são números do autor do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA d4fd8a5a96f021138b19d2c88365ed2b37c1ea15): o README afirma que modelos pequenos ('amateur') identificam momentos críticos de raciocínio para modelos maiores ('expert'), focando nos 10% críticos; reporta, para o Qwen2.5-Math-1.5B, +28,1% no GSM8K (o resumo arredonda para +28%) e, frente ao SFT, 90% menos tempo total (4h → 0,5h), 80% menos problemas amostrados (3.952 → 1.000) e 99% menos tokens ajustados (1,77M → 20 mil), pelo método em três estágios de seleção de passos críticos, supervisão contrastiva e autodestilação. Benchmarks são do autor, não reproduzidos independentemente."
     }
    ]
   },
@@ -2486,8 +2461,7 @@
      "timestamp": "00:20",
      "github_url": "https://github.com/xiaolai/insidebar-ai",
      "summary_pt": "O insidebar.ai é uma extensão que transforma Chrome e Edge num centro de comando de IA, com ChatGPT, Claude e Gemini numa única barra lateral, sem alternar entre abas, e cada sessão retomando de onde parou. Traz mais de 50 prompts curados, variáveis, tags e importação/exportação para levar os prompts entre modelos, segundo o vídeo. O histórico universal de conversas pode ser salvo e pesquisado, renderizado em Markdown com destaque de código, tudo armazenado localmente, sem chaves de API nem rastreamento.",
-     "verify": true,
-     "verify_note": "Início do trecho truncado (começa no meio da frase, sem o nome do projeto); '50 plus' é número do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 42c48c9ade2ad1d4a60272dae32f3274f6df281f): o README confirma a extensão para Chrome e também Microsoft Edge, reunindo ChatGPT, Claude, Gemini, Google AI Mode, Grok e DeepSeek numa barra lateral, com sessões persistentes; a biblioteca traz '50+ Curated Prompts', variáveis, categorias/tags e importação/exportação, e o histórico universal é salvo localmente, renderizado em Markdown com destaque de código, sem chaves de API e com 'zero tracking'. O '50 plus' consta literalmente."
     },
     {
      "n": 2,
@@ -2502,9 +2476,8 @@
      "name": "Agentic Context Engine",
      "timestamp": "01:35",
      "github_url": "https://github.com/kayba-ai/agentic-context-engine",
-     "summary_pt": "O Agentic Context Engine traz memória e autoaperfeiçoamento a agentes de IA, que aprendem com os próprios sucessos e fracassos sem retreino nem fine-tuning. Baseado em pesquisa de engenharia de contexto agêntico de Stanford e da SambaNova, o ACE usa três papéis: o gerador executa tarefas, o refletor analisa resultados e o curador atualiza um playbook vivo do que funciona. Segundo o vídeo, o ganho é de 20% a 35% de desempenho, sem colapso de contexto e com compatibilidade com mais de 100 provedores de LLM.",
-     "verify": true,
-     "verify_note": "Percentuais e 'mais de 100 provedores' são números do autor, sem verificação independente; 'Sambonova' interpretado como SambaNova."
+     "summary_pt": "O Agentic Context Engine (ACE) traz memória e autoaperfeiçoamento a agentes de IA, que aprendem com os próprios sucessos e fracassos sem retreino nem fine-tuning. Baseado no artigo ACE de Stanford e da SambaNova, o ACE mantém um Skillbook persistente de estratégias gerido por três papéis: o Agent executa tarefas, o Reflector analisa traces de execução e o SkillManager adiciona, refina e remove estratégias. Segundo o README, o autor reporta o dobro de consistência pass^4 no benchmark Tau2 airline com 15 estratégias aprendidas e redução de 49% de tokens em automação de navegador, com compatibilidade com mais de 100 provedores de LLM via PydanticAI/LiteLLM.",
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA c99c8fee0802f4a41ab7b35908a078bb927e9d52): o README confirma a base no artigo ACE de Stanford e SambaNova, o aprendizado sem fine-tuning e o roteamento para '100+ LLM providers' via PydanticAI/LiteLLM, mas não consta o ganho de 20% a 35% nem 'sem colapso de contexto'; os papéis atuais são Agent, Reflector e SkillManager sobre um Skillbook (não Generator/Curator/playbook), e os resultados reportados pelo autor são o dobro de consistência pass^4 no Tau2 airline com 15 estratégias aprendidas e redução de 49% de tokens em automação de navegador. Resumo corrigido conforme o README; benchmarks do autor, não reproduzidos."
     },
     {
      "n": 4,
@@ -2537,7 +2510,7 @@
      "github_url": "https://github.com/crashpredictorss/aviator-predictor",
      "summary_pt": "O Aviator-Predictor é uma ferramenta voltada a demonstração para jogos estilo Aviator e crash, para explorar previsões em modo demo: inspeção de seeds SHA-256/512, resumos assistidos por IA e bots preditores de crash. Segundo o vídeo, funciona em várias plataformas de apostas, analisando dados históricos de partidas e usando IA para gerar previsões em tempo real. A versão gratuita daria acesso aos recursos centrais para experimentar sem risco — afirmação do autor, não verificada.",
      "verify": true,
-     "verify_note": "Nomes de plataformas deturpados na transcrição ('once bet', 'one win', 'BC game'); eficácia de previsão é afirmação do autor do vídeo, sem verificação independente."
+     "verify_note": "README indisponível em 2026-12-15: a coleta registrou falha (repositório não encontrado/404 no manifesto), sem dado inventado. Afirmação pendente: nomes de plataformas deturpados na transcrição ('once bet', 'one win', 'BC game'); eficácia de previsão é afirmação do autor do vídeo, sem verificação independente."
     },
     {
      "n": 8,
@@ -2545,8 +2518,7 @@
      "timestamp": "04:52",
      "github_url": "https://github.com/marine-rl/marinegym",
      "summary_pt": "O MarineGym é um framework de aprendizado por reforço em larga escala e paralelo para veículos subaquáticos não tripulados (UUVs), construído sobre OmniDrones e Isaac Sim. Ele combina velocidade, fidelidade e flexibilidade para acelerar a pesquisa em RL em ambientes subaquáticos complexos, replicando física, cinemática e dinâmica. Integra-se a frameworks de RL existentes, com APIs para treino, teste e avaliação.",
-     "verify": true,
-     "verify_note": "Taxa de simulação ouvida como '107 steps per second', provavelmente deturpada (talvez 10^7); número omitido do resumo até verificação."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA 69eb2266d515a10741d33a8a47cf3e1004a4b76a): o README confirma o MarineGym como framework paralelo em larga escala de aprendizado por reforço para veículos subaquáticos não tripulados (UUVs), construído sobre OmniDrones e Isaac Sim, replicando leis físicas, cinemática e dinâmica e compatível com frameworks de RL existentes; a taxa ouvida como '107 steps per second' é, no README, 'up to 10^7 steps per second' (até dez milhões de passos por segundo), número do autor omitido do resumo e aqui registrado."
     },
     {
      "n": 9,
@@ -2570,8 +2542,7 @@
      "timestamp": "06:47",
      "github_url": "https://github.com/anthropic-experimental/sandbox-runtime",
      "summary_pt": "O sandbox-runtime, da Anthropic, é uma ferramenta leve de sandbox em nível de sistema operacional para tornar agentes de IA mais seguros sem contêineres, seja rodando servidores MCP locais, comandos bash ou processos arbitrários. Ele impõe restrições rígidas de sistema de arquivos e rede usando primitivas nativas, como sandbox-exec no macOS e bubblewrap no Linux. Permite limitar hosts e protocolos, restringir leitura e escrita em arquivos e diretórios e controlar acesso a sockets Unix; no macOS, ainda lê os logs de violação do sandbox para alertar em tempo real.",
-     "verify": true,
-     "verify_note": "'Bubble Wrap' interpretado como bubblewrap e 'readr' como leitura/escrita; trecho termina com a chamada do projeto seguinte."
+     "note": "Verificado em 2026-12-15 no README do repositório (SHA c9b832df0e4cd3541e82668e66f79780d664cdd9): o README confirma o sandbox-runtime (srt) da Anthropic como ferramenta leve de sandbox em nível de sistema operacional, sem contêiner, para agentes, servidores MCP locais, comandos bash e processos arbitrários, usando sandbox-exec no macOS e bubblewrap no Linux, com restrições de sistema de arquivos e de rede (hosts/protocolos), controle de sockets Unix e, no macOS, monitoramento dos logs de violação do sandbox para alertas em tempo real. As interpretações 'bubblewrap' e leitura/escrita estavam corretas."
     },
     {
      "n": 12,

@@ -17,7 +17,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Caminho no repositório:** `github-trending/wikipedia.html`
 - **Origem:** vídeos e descrições do canal Github Awesome — 126 episódios: Today #1–#65 (65), Weekly #38–#64 (27), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy
 - **Data:** 2026-12-04 a 2026-12-15
-- **Verificação feita:** 126 episódios, 4.031 aparições, 3.671 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 660 selos); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (487 selos; critério decidido em 13/dez/2026, +35 do Today #65 em 15/dez), distinto do selo de README; restam 935 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 126 episódios, 4.031 aparições, 3.671 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 775 selos); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (765 selos; critério decidido em 13/dez/2026, +35 do Today #65 e +278 da verificação 48h em 15/dez), distinto do selo de README; restam 542 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
