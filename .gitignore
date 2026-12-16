@@ -51,3 +51,8 @@ instancias.md
 BOOTSTRAP.md
 PRE-EXPANSAO.md
 archive/
+# Vigia de sincronização (16/dez/2026) — detalhe da memória, pessoas,
+# grupos e definições das rotinas moram dentro da pasta, propagados pelo
+# vigia mecânico; privados, nunca em manifesto de push.
+memoria/
+rotinas/
