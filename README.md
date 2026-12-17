@@ -61,6 +61,7 @@ demerzel-rabelus/
 │   └── fontes/
 └── familia/
     ├── lars.html
+    ├── boas-vindas-robert.html
     └── fontes/
 ```
 
@@ -75,6 +76,7 @@ demerzel-rabelus/
 | [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-16 |
 | [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.1 | Fontes oficiais do Omarchy | 2026-12-05 a 2026-12-16 |
 | [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
+| [familia/boas-vindas-robert.html](familia/boas-vindas-robert.html) | Folha de Boas-Vindas — Robert: apresentação da casa (agente, Quant Protocol, três máximas) | Conversa por voz de 2026-12-17 | 2026-12-17 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 

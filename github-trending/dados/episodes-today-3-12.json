@@ -1527,17 +1527,15 @@
      "timestamp": "02:44",
      "github_url": "https://github.com/redreamality/paper-comicizer",
      "summary_pt": "O Doraemon Paper Comicizer transforma artigos acadêmicos densos em quadrinhos no estilo do Doraemon, usando, segundo o vídeo, o Gemini 3 Pro. Ao enviar o PDF, as páginas surgem em tempo real num visualizador de quadrinhos com prévia em tamanho cheio, miniaturas e navegação suave. A proposta é tornar leitura técnica pesada mais acessível e visual.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Doromon'/'Doramon'; o uso do Gemini 3 Pro é afirmação do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA d35cd991eb1bb8c6ae410154ed52b282c5463fc2): o nome é Doraemon Paper Comicizer e o README afirma “Turn dense academic PDFs into kid-friendly Doraemon comics powered by Gemini 3 Pro”, com upload de PDF, miniaturas e navegação de páginas; o uso do Gemini 3 Pro é afirmação do autor, sem verificação independente."
     },
     {
      "n": 8,
      "name": "Pulse",
      "timestamp": "03:09",
      "github_url": "https://github.com/ds-horizon/pulse",
-     "summary_pt": "O Pulse é uma plataforma de experiência digital para acompanhar em tempo real como usuários interagem com um produto. Voltado a aplicações grandes e arquiteturas de microsserviços voltadas ao cliente, ele funde análise comportamental e de negócio num único painel ao vivo. A promessa é trocar achismo por visibilidade precisa do uso.",
-     "verify": true,
-     "verify_note": "Trecho termina truncado no meio da frase ('not just what users are doing'); resumida só a parte completa."
+     "summary_pt": "O Pulse é uma plataforma aberta de observabilidade para aplicações móveis e web. Segundo o autor, traz painéis de observabilidade em tempo real, arquitetura multi-tenant com hierarquia de projetos e SDKs de instrumentação para Android, iOS e React Native. A promessa é acompanhar o comportamento do produto ao vivo num único painel.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA fbd243d9db52153aade4504efb9d74771907d7f6): o README o descreve como “Open-source observability platform for mobile and web applications”, com painéis de observabilidade em tempo real e SDKs para Android, iOS e React Native — não como plataforma de experiência digital que funde análise comportamental e de negócio; resumo corrigido pela descrição do autor. A pendência original era o trecho truncado da transcrição."
     },
     {
      "n": 9,
@@ -1569,8 +1567,7 @@
      "timestamp": "04:47",
      "github_url": "https://github.com/classicshi/web3-decoder",
      "summary_pt": "O Web3 Decoder é uma extensão do Burp Suite para analisar chamadas de blockchain em Ethereum e redes compatíveis como Polygon, Arbitrum e BSC. Ele decodifica chamadas eth_call e transações brutas via JSON-RPC, incluindo funções internas. A ideia é enxergar exatamente o que acontece por baixo das chamadas durante a análise.",
-     "verify": true,
-     "verify_note": "Transcrição deturpou termos interpretados com cautela: 'Arbitum' = Arbitrum e 'fend' possivelmente parte de eth_send; a lista exata de chamadas decodificadas é incerta."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 879fdfd1316f083e450f9d6c9133fcd9b460ec04): extensão do Burp Suite para Ethereum e redes compatíveis “including Polygon, Arbitrum, BSC, and others”, com decodificação de eth_call e de eth_sendRawTransaction incluindo funções internas — confirmando Arbitrum e que o termo deturpado era eth_sendRawTransaction."
     },
     {
      "n": 13,
@@ -1585,17 +1582,15 @@
      "timestamp": "05:32",
      "github_url": "https://github.com/rtennety/voxel4d",
      "summary_pt": "O Voxel4D é um framework de previsão e planejamento espacial 4D centrado em visão, voltado à direção autônoma. Segundo o vídeo, foi feito para funcionar de forma confiável em chuva, neve e à noite, em cenários reais de condução. As previsões 4D de alta fidelidade visam uma direção autônoma mais segura e inteligente.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Voxal 4D'; trecho final é truncado e confuso, e a robustez em qualquer condição é afirmação do autor sem verificação."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 9405e98aaf7b976c833e71f20a11d4642d81ac2b): o nome é Voxel4D, framework de previsão e planejamento espacial 4D centrado em visão para direção autônoma; o autor afirma que funciona “in multiple conditions, rain, snow, night, etc.” — robustez em qualquer condição é afirmação do autor, sem verificação independente."
     },
     {
      "n": 15,
      "name": "LatentMAS",
      "timestamp": "05:56",
      "github_url": "https://github.com/gen-verse/latentmas",
-     "summary_pt": "O LatentMAS é um framework de raciocínio multiagente que desloca a colaboração entre agentes do texto para o espaço latente do modelo. Em vez de longos rastros de raciocínio, os agentes compartilham pensamentos latentes por uma memória de trabalho, o que, segundo o vídeo, economiza tokens. Ele dispensa treino para alinhamento e funcionaria com qualquer modelo do Hugging Face, com backends de VLM opcionais.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'latent mass'; rapidez, economia de tokens e compatibilidade ampla são afirmações do autor, sem verificação independente."
+     "summary_pt": "O LatentMAS é um framework de raciocínio multiagente que desloca a colaboração entre agentes do texto para o espaço latente do modelo. Em vez de longos rastros de raciocínio, os agentes compartilham pensamentos latentes por uma memória de trabalho, o que, segundo o autor, economiza tokens. Ele dispensa treino para alinhamento e funcionaria com qualquer modelo do Hugging Face, com backends vLLM opcionais.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA ab0d135ce0d09b8adcc7ed7596786c5fbc5ae766): nome LatentMAS, colaboração no espaço latente por memória de trabalho, sem treino de alinhamento e “compatible with any HF model and optionally vLLM backends” — o resumo dizia backends de VLM, corrigido para vLLM. Rapidez e economia são números do autor (redução de ~50–80% de tokens e ~3×–7× no tempo de relógio), não reproduzidos independentemente."
     },
     {
      "n": 16,
@@ -1603,8 +1598,7 @@
      "timestamp": "06:20",
      "github_url": "https://github.com/lnh-team/dspico-hardware",
      "summary_pt": "O DSpico Hardware é um cartucho flash de Nintendo DS totalmente aberto: placa, carcaça, adesivos e até a arte da caixa são públicos, para montar em casa ou mandar fabricar. Segundo o vídeo, usa um microcontrolador RP2040, memória flash de 16 megabits, slot microSD, alimentação dupla e dois LEDs. É hardware aberto pensado para quem quer construir o próprio cartucho.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Despico'; especificações (RP2040, 16 megabits, alimentação dupla) são do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 42d76adcac08f51762fa3435517216d19e9fb94e): nome DSpico, cartucho flash de DS(i) aberto (placa, carcaça, adesivos e arte da caixa); a lista do autor confirma RP2040, “16 Mbit flash memory”, slot microSD, dois LEDs e alimentação dupla por USB e DS simultaneamente — especificações do autor, sem verificação independente."
     },
     {
      "n": 17,
@@ -1612,8 +1606,7 @@
      "timestamp": "06:43",
      "github_url": "https://github.com/mit-han-lab/fastrl",
      "summary_pt": "O FastRL é um framework de aprendizado por reforço de alta eficiência para modelos de linguagem, focado no gargalo das trajetórias longas de rollout. Ele usa decodificação especulativa adaptativa que, segundo o vídeo, mantém cada rollout matematicamente sem perdas. Um motor adaptativo ajusta as estratégias e o treino do modelo rascunho busca não desperdiçar ciclos de GPU.",
-     "verify": true,
-     "verify_note": "Eficiência e a garantia de rollout 'sem perdas' são afirmações do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 8029d8c305a22a9890a41a6205835aa5c585884a): framework de RL para modelos de raciocínio contra o gargalo dos rollouts longos, com decodificação especulativa adaptativa; o autor afirma “mathematically lossless speculative decoding that never alters rollout distributions”, com motor adaptativo e treino do modelo rascunho — eficiência e garantia sem perdas são afirmações do autor, sem verificação independente."
     },
     {
      "n": 18,
@@ -1629,7 +1622,7 @@
      "github_url": "https://github.com/1rhino2/go-memory-visualizer",
      "summary_pt": "O Go Memory Layout Visualizer é uma extensão do VS Code que mostra em tempo real bytes, alinhamento e linhas de cache de structs em Go. Ele expõe desperdício com padding, deslocamentos de campos e structs aninhadas, permitindo otimizar com um clique. Segundo o vídeo, a redução de memória pode chegar a 30%, com ganho de cache sem mudar a lógica.",
      "verify": true,
-     "verify_note": "'bite' interpretado como byte e 'strrus' como structs; a redução de até 30% é número do autor, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-17: README consultado (SHA 23c2d68e038bd1bf78280f1c62a5b26f9eb7e3e8): confirma a extensão do VS Code com bytes, padding, alinhamento e linhas de cache de structs em Go e reordenação em um clique (exemplo do autor: struct de 40B para 32B), mas não traz o número de redução de até 30% nem ganho de cache quantificado. Pendência preservada: 'bite' interpretado como byte e 'strrus' como structs; a redução de até 30% é número do autor, sem verificação independente."
     },
     {
      "n": 20,
@@ -1652,26 +1645,23 @@
      "timestamp": "08:42",
      "github_url": "https://github.com/bgibson72/start-page-v3",
      "summary_pt": "O Sip é uma página de nova aba calma e acolhedora, com temas Catppuccin em variantes escuras e claras e efeitos de vidro com brilhos ambientes. Permite buscar rapidamente no Google, GitHub ou YouTube, ver o clima e saudações dinâmicas. Também exibe uma citação inspiradora aleatória a cada abertura.",
-     "verify": true,
-     "verify_note": "'cat puchin' interpretado como Catppuccin; nomes exatos dos temas são incertos na transcrição."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 8d871a0db137528788b756b986a4c8dfa46f2e46): página de nova aba com temas Catppuccin em variantes Dark e Light (ao lado de Nord, Gruvbox, Tokyo Night, Dracula, Solarized e Kanagawa), efeitos de vidro, busca em Google, GitHub e YouTube, clima e citações — confirmando a interpretação Catppuccin e os nomes dos temas."
     },
     {
      "n": 23,
      "name": "Agent Commands",
      "timestamp": "09:07",
      "github_url": "https://github.com/mitsuhiko/agent-commands",
-     "summary_pt": "O Agent Commands reúne comandos e habilidades prontos para o Claude, de comandos globais reutilizáveis entre projetos a outros ajustados a tarefas específicas. Habilidades para Puppeteer e tmux permitiriam ao agente navegar na web e controlar o terminal. Segundo o vídeo, isso é feito dirigindo navegador e CLI com teclas e saída raspada.",
-     "verify": true,
-     "verify_note": "'T-Mux' interpretado como tmux; a transcrição diz apenas 'Claude', sem deixar claro se é o Claude Code."
+     "summary_pt": "O Agent Commands reúne comandos, habilidades, extensões e temas reutilizáveis para o Pi Coding Agent, ajustados ao fluxo de trabalho do autor entre projetos. Habilidades para navegador e tmux permitiriam ao agente automatizar o Chrome e controlar sessões de terminal interativas. Segundo o autor, isso é feito enviando teclas e raspando a saída do painel.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 08be18e045f147b2203e8158e6ba44bdeacfeff4): o README atual o apresenta como pacote pessoal para o Pi Coding Agent (“reusable skills, extensions, prompt commands, themes”), não para o Claude; confirma a habilidade /tmux, que controla sessões tmux enviando teclas e raspando a saída, e a /web-browser, que automatiza Chrome/Chromium pelo Chrome DevTools Protocol — não Puppeteer. Resumo corrigido pela descrição atual do autor."
     },
     {
      "n": 24,
      "name": "dns-honeypot",
      "timestamp": "09:32",
      "github_url": "https://github.com/tg12/dns-honeypot",
-     "summary_pt": "O dns-honeypot sobe um resolvedor DNS num IP limpo e não divulgado, sem responder nem armar truques, apenas registrando tudo que a internet manda para ele. A pilha citada inclui Unbound, Loki, Prometheus e Grafana para observar consultas ao vivo. Dá para acompanhar principais clientes, domínios populares e picos de tráfego em tempo real.",
-     "verify": true,
-     "verify_note": "'Graphana' interpretado como Grafana e 'Trey' é incerto — pode ser outra ferramenta da pilha, não identificada com segurança."
+     "summary_pt": "O dns-honeypot sobe um resolvedor DNS num IP limpo e não divulgado, sem responder nem armar truques, apenas registrando tudo que a internet manda para ele. A pilha citada inclui Unbound, Loki, Prometheus, Grafana e Traefik para observar consultas ao vivo. Dá para acompanhar principais clientes, domínios populares e picos de tráfego em tempo real.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 0e231f99635a841ac75d251afc293dad50a9a50f): confirma Grafana e identifica o termo incerto 'Trey' como Traefik — a pilha do autor é “Unbound, Loki, Prometheus, Grafana, and Traefik”, com resolvedor em IP limpo apenas registrando consultas; resumo corrigido para incluir o Traefik."
     },
     {
      "n": 25,
@@ -1679,8 +1669,7 @@
      "timestamp": "09:55",
      "github_url": "https://github.com/dpird-dma/smoothify",
      "summary_pt": "O Smoothify é um pacote Python que suaviza geometrias vetoriais ásperas vindas de dados raster, gerando formas limpas e agradáveis. Usa uma versão otimizada do algoritmo de corte de cantos de Chaikin, preservando forma e área originais. Segundo o vídeo, lida com todos os tipos de geometria, inclusive com buracos, e com conjuntos grandes via multiprocessamento.",
-     "verify": true,
-     "verify_note": "'Chakens' interpretado como Chaikin; preservação de forma/área e desempenho são afirmações do autor."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA ce5fade2842ce8093a715fe5ce645af49116dd78): pacote Python que suaviza geometrias de dados raster com “optimized implementation of Chaikin's corner-cutting algorithm”, preservando forma e área gerais, com todos os tipos de geometria do Shapely, buracos internos e multiprocessamento — preservação e desempenho são afirmações do autor, sem verificação independente."
     }
    ]
   },
@@ -1701,17 +1690,15 @@
      "timestamp": "00:13",
      "github_url": "https://github.com/rohithgilla12/data-peek",
      "summary_pt": "O data-peek é um cliente desktop minimalista para PostgreSQL, MySQL e SQL Server, feito para abrir rápido e sem a complexidade de ferramentas pesadas. Traz editor de consultas baseado no Monaco, com autocompletar, várias abas e edição inline dos dados. A proposta é consultar e ajustar dados sem abrir interfaces gráficas pesadas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Data Peak' e 'Postgra SQL'/'gooies' deturpados; abrir 'em menos de dois segundos' é afirmação do autor."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 5dbc42c1f3c2042f73cad33ba75cf2142c0cb56c): nome data-peek, cliente SQL desktop para PostgreSQL, MySQL e SQL Server (também SQLite e ClickHouse beta), editor Monaco com autocompletar, várias abas e edição inline; o autor afirma que “Opens in about two seconds” — tempo de abertura é afirmação do autor, não reproduzida independentemente."
     },
     {
      "n": 2,
      "name": "Awesome Nano Banana Pro Prompts",
      "timestamp": "00:37",
      "github_url": "https://github.com/youmind-openlab/awesome-nano-banana-pro-prompts",
-     "summary_pt": "O Awesome Nano Banana Pro Prompts reúne, segundo o vídeo, mais de 500 prompts selecionados à mão para o modelo Nano Banana Pro, do Google. A coleção traz prompts multilíngues, exemplos com imagens e uma galeria de prévia imediata para ver o resultado antes de usar. A ideia é economizar horas de tentativa e erro na geração de visuais.",
-     "verify": true,
-     "verify_note": "Quantidade de prompts é do autor, sem verificação; trecho termina vazando para a chamada do Nano PDF Editor."
+     "summary_pt": "O Awesome Nano Banana Pro Prompts reúne, segundo o README do autor, uma coleção curada de prompts para o modelo Nano Banana Pro, do Google — 15.866 prompts no total na estatística apresentada, com 9 em destaque selecionados pela equipe. A coleção traz prompts em vários idiomas, exemplos com imagens e uma galeria web de prévia para ver o resultado antes de usar. A ideia é economizar horas de tentativa e erro na geração de visuais.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA ad7b5b3d59aa55b49478ef976a0b7c2806856e23): o README diverge da quantidade/seleção resumida: apresenta uma “curated collection of creative prompts for Google's Nano Banana Pro”, mas a tabela de estatísticas do autor indica 15.866 prompts no total e apenas 9 em destaque; o selo “Hand-picked by our team” refere-se aos Featured Prompts, não a mais de 500 prompts selecionados à mão. A galeria web e o suporte a 17 idiomas são confirmados pelo autor. Números do autor, não reproduzidos independentemente; resumo corrigido por esses números."
     },
     {
      "n": 3,
@@ -1719,8 +1706,7 @@
      "timestamp": "01:04",
      "github_url": "https://github.com/gavrielc/nano-pdf",
      "summary_pt": "O Nano PDF Editor é uma ferramenta de linha de comando para editar slides em PDF com instruções em linguagem natural, usando o Nano Banana Pro. Dá para atualizar um gráfico com dados novos, trocar um gráfico de pizza por barras ou gerar slides novos no estilo da apresentação. Segundo o vídeo, a camada de texto do PDF é preservada por um processo de OCR.",
-     "verify": true,
-     "verify_note": "Trecho começa truncado, vindo do vazamento anterior; o termo 'OCR rehydration' é incerto e a preservação da camada de texto é afirmação do autor."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA e48b01ca883ce563dfb8480999bc2e8b0aca4af6): o termo é confirmado literalmente: “Preserves the searchable text layer of your PDF using OCR re-hydration”; o README explica que o Tesseract restaura a camada de texto pesquisável (“Uses Tesseract to restore searchable text layer to generated images”) e confirma edição de slides em PDF por linguagem natural, troca de gráfico e geração de novos slides no estilo do deck. É o método descrito pelo autor, sem reprodução independente."
     },
     {
      "n": 4,
@@ -1728,8 +1714,7 @@
      "timestamp": "01:32",
      "github_url": "https://github.com/seanzhang414/openadserver",
      "summary_pt": "O OpenAdServer é uma plataforma de veiculação de anúncios pronta para produção, com predição de CTR por aprendizado de máquina embutida. Suporta formatos de banners a vídeo, segmentação inteligente e ritmo de orçamento, com latências de veiculação e inferência de poucos milissegundos, segundo o vídeo. No lado de ML, cita DeepFM, regressão logística e máquinas de fatoração.",
-     "verify": true,
-     "verify_note": "Latências abaixo de 10 ms e inferência abaixo de 5 ms são números do autor, sem verificação independente."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 9bb20044495e65bf285c592058d20bcbfd9a4074): o README confirma os números como afirmações do autor: “<10ms P99 latency” na API de veiculação e “<5ms prediction latency” na inferência em tempo real, além de DeepFM, regressão logística e FM para predição de CTR. Ressalva: a própria tabela de benchmark do autor (ambiente simulado, sem I/O de rede) traz P99 de 10,02 ms a 14,13 ms conforme o modelo e estágio de predição de 3,63 ms no modelo LR; são números do autor, não reproduzidos independentemente, e o resumo só fala em poucos milissegundos."
     },
     {
      "n": 5,
@@ -1744,8 +1729,7 @@
      "timestamp": "02:25",
      "github_url": "https://github.com/steipete/mcporter",
      "summary_pt": "O MCPorter é um kit de ferramentas para quem constrói sobre o Model Context Protocol, o MCP da Anthropic. Ele permite chamar servidores MCP a partir do TypeScript como APIs tipadas simples ou transformar definições MCP em CLIs prontas com um comando. A promessa é eliminar código repetitivo, escavação de esquemas e pesadelos de configuração.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'MCorter' no início do trecho."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA ca1d0f0cf6ac5cc3e472d2a53c2a2c80e76ee572): o nome é MCPorter, não “MCorter”: o README o define como “a TypeScript runtime and command-line tool for discovering and calling Model Context Protocol servers”, com geração de CLIs (“Generate a focused CLI”) e de tipos/clientes TypeScript (“Generate TypeScript types or clients”), confirmando nome e função resumidos."
     },
     {
      "n": 7,
@@ -1797,9 +1781,8 @@
      "name": "Fara-7B",
      "timestamp": "05:39",
      "github_url": "https://github.com/microsoft/fara",
-     "summary_pt": "O Fara-7B é um modelo de linguagem pequeno e agêntico da Microsoft, com sete bilhões de parâmetros, feito especificamente para uso de computador. Segundo o vídeo, compete em eficiência com sistemas agênticos bem maiores e mais pesados. Ele interage diretamente com interfaces, percebendo páginas e clicando, rolando e digitando em coordenadas previstas, sem árvores de acessibilidade.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Farra 7b'; competir com sistemas maiores é afirmação do autor, sem verificação independente."
+     "summary_pt": "O Fara-7B é um modelo agêntico pequeno da Microsoft, com sete bilhões de parâmetros, feito para uso de computador — hoje tratado no repositório como geração anterior da família Fara. Na tabela do próprio autor, ele marca 73,5% no WebVoyager e 34,1% no Online-Mind2Web, abaixo dos agentes maiores listados, sem reproduzir esses benchmarks independentemente. Ele interage diretamente com interfaces, percebendo páginas e clicando, rolando e digitando em coordenadas previstas, sem árvores de acessibilidade.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 676fe48d9813395e28d354bbcde42b9166437475): o nome é Fara-7B (não “Farra 7b”), mas o README atual já apresenta a família Fara1.5 e trata o Fara-7B como geração anterior de 7B; a afirmação de competir com sistemas maiores não se sustenta na tabela do próprio autor, em que o Fara-7B marca 34,1% no Online-Mind2Web contra 57,3%–64,7% de agentes maiores/proprietários listados (quem supera sistemas maiores, segundo o autor, é o Fara1.5-27B). Números e benchmarks do autor, não reproduzidos independentemente; resumo corrigido pela tabela do autor."
     },
     {
      "n": 14,
@@ -1814,8 +1797,7 @@
      "timestamp": "06:32",
      "github_url": "https://github.com/aaryan-kapoor/z-image-turbo",
      "summary_pt": "O Z-Image-Turbo é uma interface web para o modelo de geração de imagens a partir de texto de mesmo nome, com seis bilhões de parâmetros segundo o vídeo. Traz interface escura com efeito de vidro, controles intuitivos e predefinições de proporção e resolução, de 480p a 1080p. Há ajustes finos de dimensões e semente, com acompanhamento do progresso em tempo real.",
-     "verify": true,
-     "verify_note": "Nome do laboratório ouvido como 'Tongi MAI', interpretação incerta; tamanho do modelo e rapidez são afirmações do autor."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 2d21f5bbfd597d69560e82d04afc6c044feb7e3b): o laboratório é Tongyi-MAI (não “Tongi MAI”): “A professional web interface for the Tongyi-MAI Z-Image-Turbo model — lightning-fast text-to-image generation with 6B parameters”. O README confirma interface escura com glassmorphism, predefinições de proporção e resolução de 480p a 1080p, controles de dimensões e semente e progresso em tempo real. Tamanho e rapidez (inclusive “sub-second latency on enterprise GPUs”) são afirmações do autor, não reproduzidas independentemente."
     },
     {
      "n": 16,
@@ -1824,7 +1806,7 @@
      "github_url": "https://github.com/xpoury4/aitranslator-extension",
      "summary_pt": "O AiTranslator é uma extensão de navegador que traduz na hora qualquer texto da web usando IA: basta selecionar o trecho e escolher o provedor entre OpenAI, Claude e Gemini. A interface tem estilo neumórfico com animações suaves e suporte a vários idiomas, como inglês, espanhol, francês, alemão e japonês. A tradução pode ser copiada com um clique.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'I translator' e 'pneumorphic' interpretado como neumórfico."
+     "verify_note": "README indisponível em 2026-12-17: a coleta registrou falha (404 Not Found ao consultar o repositório xpouy4/aitranslator-extension na API do GitHub), sem dado inventado. Pendência preservada: Nome ouvido como 'I translator' e 'pneumorphic' interpretado como neumórfico."
     },
     {
      "n": 17,
@@ -1840,8 +1822,7 @@
      "timestamp": "07:59",
      "github_url": "https://github.com/telegrammessenger/cocoon",
      "summary_pt": "O COCOON, sigla de Confidential Compute Open Network, é uma plataforma descentralizada de inferência de IA construída sobre a rede TON. Os modelos rodam em ambientes de execução confiáveis, com computação segura e privada e incentivos aos contribuintes. Donos de GPU podem ganhar criptomoeda TON servindo modelos, enquanto desenvolvedores obtêm computação verificável de baixo custo e usuários finais mantêm privacidade.",
-     "verify": true,
-     "verify_note": "'Ton' interpretado como a rede/criptomoeda TON; ganhos e baixo custo são afirmações do autor, sem verificação."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 104230c1ffec379aae02da77425cc5e135b52da2): “Ton” é mesmo a rede/criptomoeda TON: o título é “Decentralized AI Inference on TON” e o README afirma “GPU owners earn TON by serving models”, computação “low-cost, secure and verifiable” para desenvolvedores e “full privacy and confidentiality” para usuários, com modelos em ambientes de execução confiáveis. Ganhos, baixo custo e privacidade são afirmações do autor, sem verificação independente."
     },
     {
      "n": 19,
@@ -1872,9 +1853,8 @@
      "name": "Real-Time Payment Architecture & Orchestration",
      "timestamp": "09:49",
      "github_url": "https://github.com/rahulautade2288/real-time-payment-architecture-orchestration",
-     "summary_pt": "O Real-Time Payment Architecture & Orchestration é um framework modular alinhado a padrões para construir sistemas modernos de pagamento instantâneo. O repositório traz uma arquitetura de referência e implementação de orquestração ponta a ponta de transferências de crédito. Inclui modelos de dados nativos do padrão ISO citado e módulos plugáveis de validação, enriquecimento, roteamento e avaliação de fraude.",
-     "verify": true,
-     "verify_note": "Transcrição diz 'ISO 2022', provavelmente deturpação de ISO 20022; não afirmado como fato sem checar o README."
+     "summary_pt": "O Real-Time Payment Architecture & Orchestration é um framework modular alinhado a padrões para construir sistemas modernos de pagamento instantâneo. O repositório traz uma arquitetura de referência e implementação de orquestração ponta a ponta de transferências de crédito. Inclui modelos de dados nativos do padrão ISO 20022 e módulos plugáveis de validação, enriquecimento, roteamento e avaliação de fraude.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 8fe4511cef411c59af382c2eef4756582ab18794): o padrão é ISO 20022 (a transcrição “ISO 2022” era deturpação): o README descreve mapear o pagamento “to ISO 20022”, com “ISO 20022 domain model” e pipeline de validação, enriquecimento, transformação, checagem de fraude e roteamento. Resumo corrigido para nomear o ISO 20022 em vez do “padrão ISO citado”."
     },
     {
      "n": 23,
@@ -1890,17 +1870,15 @@
      "timestamp": "10:41",
      "github_url": "https://github.com/ds-horizon/odin",
      "summary_pt": "O Odin é uma plataforma de implantação pronta para produção feita para acabar com os problemas de ambientes compartilhados, onde equipes gastam mais tempo depurando configurações quebradas do que construindo. Com ele, define-se o software uma vez e implanta-se em qualquer lugar, a qualquer hora. As definições são blueprints simples em JSON, chamados de definições de serviço.",
-     "verify": true,
-     "verify_note": "Trecho termina truncado logo após apresentar as definições de serviço; detalhes seguintes não são ouvidos."
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA 077536c83f0f2f2882bcce9a0f388dd4f95ac979): o README confirma nome e função mesmo com o trecho truncado: “Production-ready deployment platform”, feita para equipes que depuram “broken shared environments instead of building features”, com “define software once and deploy it anywhere, any number of times” e “simple JSON blueprints of your application called Service Definitions”."
     },
     {
      "n": 25,
      "name": "LocalRAG",
      "timestamp": "11:04",
      "github_url": "https://github.com/2dogsandanerd/knowledge-base-self-hosting-kit",
-     "summary_pt": "O LocalRAG é um sistema de RAG auto-hospedado para código e documentação, montado com Docker e pronto sem configuração. Segundo o vídeo, os dados ficam totalmente locais e privados, sem sair da máquina. Suporta ingestão em lote de vários arquivos, estratégias de divisão diferentes para código e prosa, detecção automática de tipos e evita duplicatas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Local Rag' e 'pros' interpretado como prosa; '100% local' é afirmação do autor. Trecho termina com marcador de música."
+     "summary_pt": "O Knowledge Base Self-Hosting Kit é um sistema de RAG auto-hospedado para documentos e código, montado com Docker a partir de ChromaDB e Docling. Segundo o autor, funciona com LLMs locais via Ollama por padrão, mas também aceita provedores externos configuráveis, de modo que os dados nem sempre ficam só na máquina. Suporta ingestão de arquivos e de pastas inteiras, com divisão híbrida (vetorial + BM25) e busca semântica com citações.",
+     "note": "Verificado em 2026-12-17 no README do repositório (SHA e68368e3c8e1be65146f84cdb6e62193ea5346a9): o README diverge do resumo: o projeto se chama Knowledge Base Self-Hosting Kit (não LocalRAG), é uma “self-hosted RAG memory layer” com ChromaDB + Docling via Docker, e não afirma dados 100% locais — o padrão é Ollama local, mas há suporte a provedores externos (OpenAI, Anthropic, Gemini); também exige copiar e ajustar o .env, sem confirmar estratégias distintas para código e prosa nem eliminação de duplicatas. Resumo corrigido pelo método do autor."
     }
    ]
   }

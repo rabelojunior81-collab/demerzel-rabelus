@@ -16,8 +16,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
 - **Origem:** vídeos e descrições do canal Github Awesome — 126 episódios: Today #1–#65 (65), Weekly #38–#64 (27), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
-- **Data:** 2026-12-04 a 2026-12-16
-- **Verificação feita:** 126 episódios, 4.031 aparições, 3.671 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 775 selos); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (765 selos; critério decidido em 13/dez/2026, +35 do Today #65 e +278 da verificação 48h em 15/dez), distinto do selo de README; restam 542 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Data:** 2026-12-04 a 2026-12-17
+- **Verificação feita:** 126 episódios, 4.031 aparições, 3.671 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 894 selos, +119 da verificação 48h em 17/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (765 selos; critério decidido em 13/dez/2026, +35 do Today #65 e +278 da verificação 48h em 15/dez), distinto do selo de README; restam 423 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
@@ -63,6 +63,15 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Origem:** blog rabelus.com.br — posts de LARS Rabelus, lidos na íntegra
 - **Data:** 2026-12-05
 - **Verificação feita:** 67 posts lidos na íntegra; catálogo conferido e corrigido (3 posts mal atribuídos removidos; "Fechar é o último ato" reatribuído a Christian Fenix); identidade visual Rabelus Lab aplicada; layout verificado em 390 px, sem estouro horizontal
+- **Responsável:** Demerzel
+
+## 8. Folha de Boas-Vindas — Robert
+
+- **Nome:** Folha de Boas-Vindas — Robert ("Bem-vindo à casa, Robert")
+- **Caminho no repositório:** `familia/boas-vindas-robert.html`
+- **Origem:** apresentação oral da Demerzel ao Robert, provável aluno pro bono do Pai, na conversa por voz de 2026-12-17 (09:40–09:49 -03), transformada em folha de uma página e guardada no corpus por ordem do Pai em 2026-12-17 13:43 -03
+- **Data:** 2026-12-17
+- **Verificação feita:** conteúdo conferido contra o que foi explicado na ligação — o que é um agente na casa, fundamento do Rabelus Quant Protocol, as três máximas do laboratório e o episódio do rosto do Diário como erro que vira regra; fecha com a frase do próprio Robert ("tem que ter responsabilidade... tem que estar cem por cento"); identidade visual Rabelus Lab monocromática (Helvetica, besouro, barras pretas), autocontida (besouro em data URI, nenhuma referência externa), coluna única responsiva sem largura fixa; nenhuma matrícula presumida
 - **Responsável:** Demerzel
 
 ---
