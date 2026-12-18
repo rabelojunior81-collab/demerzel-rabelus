@@ -15,25 +15,25 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — 126 episódios: Today #1–#65 (65), Weekly #38–#64 (27), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
-- **Data:** 2026-12-04 a 2026-12-17
-- **Verificação feita:** 126 episódios, 4.031 aparições, 3.671 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 894 selos, +119 da verificação 48h em 17/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (765 selos; critério decidido em 13/dez/2026, +35 do Today #65 e +278 da verificação 48h em 15/dez), distinto do selo de README; restam 423 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** vídeos e descrições do canal Github Awesome — 127 episódios: Today #1–#65 (65), Weekly #38–#65 (28), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
+- **Data:** 2026-12-04 a 2026-12-18
+- **Verificação feita:** 127 episódios, 4.066 aparições, 3.705 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 894 selos, +119 da verificação 48h em 17/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (799 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez e +34 do Weekly #65 em 18/dez), distinto do selo de README; restam 423 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 126 de 126 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Origem:** 126 de 127 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
 - **Data:** 2026-12-04 a 2026-12-16
-- **Verificação feita:** 3.671 projetos varridos; 859 relevantes (23,4%); 1.109 marcações (Alta 113, Média 458, Baixa 538); escopo: 126 de 126 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 3.671 projetos varridos; 859 relevantes (23,4%); 1.109 marcações (Alta 113, Média 458, Baixa 538); escopo: 126 de 127 episódios (Weekly #65 aguarda a matriz-48h); contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (859 relevantes de 3.671 varridos, em 126 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-15
+- **Origem:** Matriz de Comparação Rabelus Lab (859 relevantes de 3.671 varridos, em 126 de 127 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-15
 - **Data:** 2026-12-12 a 2026-12-16
 - **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-16 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.109 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); entradas de 16/dez: rift (01), garnix-ci (03), dory e sandboxd (04), GooseRelayVPN (05); identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel
@@ -43,8 +43,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Mapa do Canal Github Awesome
 - **Caminho no repositório:** `github-trending/mapa-canal.html`
 - **Origem:** canal Github Awesome — mapeamento das séries e episódios do canal
-- **Data:** 2026-12-05 a 2026-12-16
-- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 16/dez/2026 (64,8 mil inscritos, 546 vídeos, 14.586.844 visualizações; episódio novo desde 14/dez: Today #65, de 15/dez, já ingerido na Wikipedia em 15/dez; Weekly #64, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
+- **Data:** 2026-12-05 a 2026-12-18
+- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 18/dez/2026 (64,8 mil inscritos, 547 vídeos, 14.603.026 visualizações; episódio novo desde 16/dez: Weekly #65, de 18/dez, ingerido na Wikipedia na mesma checagem; Today #65, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
 - **Responsável:** Demerzel
 
 ## 6. Pesquisa Omarchy
