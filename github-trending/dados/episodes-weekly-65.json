@@ -1,0 +1,292 @@
+{
+ "episode": 65,
+ "series": "Weekly",
+ "title": "GitHub Trending Weekly #65: humanoit, explainer-video, infinitary, omega, opensky, nanolize, popost",
+ "youtube_url": "https://www.youtube.com/watch?v=BWnXfLq4URo",
+ "video_id": "BWnXfLq4URo",
+ "page_url": "https://githubawesome.com/github-trending-weekly-65/",
+ "published": "2026-12-18",
+ "duration": "14:43",
+ "summary_pt": "O Weekly #65 reúne 35 projetos em alta no GitHub, com forte presença de agentes que operam a tela e a voz — no desktop, no iPhone e em equipes — e de criação 3D assistida: editor de personagens no navegador, reconstrução de lugares reais no Blender, física de destruição e cabelo em fios a partir de retratos. Há também infraestrutura séria: alocador de memória de baixa latência, prova formal de código em Lean 4, gêmeo digital de armazém e um telefone LTE definido por software num ESP32-S3. Entre os destaques estão humanoit, explainer-video, infinitary-apps, omega, opensky, nanolize (repetição do Today #64) e popost.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "humanoit",
+   "timestamp": "00:10",
+   "github_url": "https://github.com/azakhary/humanoit",
+   "summary_pt": "Editor 3D de personagens open-source que roda no navegador, reunindo escultura de corpo e rosto, grooming de cabelo por fios, desenho de roupas por moldes e animação num só projeto. A proposta é ajustar proporções, pentear mechas, costurar painéis de tecido e simular o caimento sem trocar de aplicativo, com exportação para formatos 3D comuns. Serve a artistas e criadores que querem prototipar personagens completos numa única aba.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "explainer-video",
+   "timestamp": "00:38",
+   "github_url": "https://github.com/doorlessai/explainer-video",
+   "summary_pt": "Skill para agentes de código que gera vídeos explicativos a partir de templates determinísticos em Three.js, WebGL e Canvas, inspirados nos estilos visuais de canais conhecidos de animação e divulgação. Em vez de gerar imagem por modelo de vídeo, ela renderiza localmente um MP4 com voz, legendas e som a partir de um prompt e do estilo escolhido. É voltada a criadores e equipes que querem vídeos explicativos editáveis e reproduzíveis em código.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "infinitary-apps",
+   "timestamp": "01:02",
+   "github_url": "https://github.com/infinitary-labs/infinitary-apps",
+   "summary_pt": "Aplicativo desktop open-source que funciona como um estúdio próprio de agentes de IA, com companheiro para iPhone e iPad. O usuário passa o pedido a um agente coordenador, por texto ou voz, e ele planeja e distribui cada tarefa a agentes que trabalham em cópias próprias, devolvendo decisões e resultados em cartões. Integra-se aos provedores de IA que o usuário já usa, servindo a quem coordena várias frentes de trabalho com agentes.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "omega",
+   "timestamp": "01:28",
+   "github_url": "https://github.com/future-agi/omega",
+   "summary_pt": "Framework open-source em TypeScript para agentes autônomos e equipes de agentes de longa duração, pensados para perseguir metas, agir proativamente em agendas e eventos e persistir entre sessões e falhas. Ele conecta ferramentas e memória, permite colaboração entre especialistas e busca autoaperfeiçoamento contínuo, com cliente Python e implantação via Docker. Serve a quem constrói sistemas agênticos que precisam viver além de uma única requisição e resposta.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "opensky",
+   "timestamp": "01:56",
+   "github_url": "https://github.com/saadkamal/opensky",
+   "summary_pt": "Agente de desktop gratuito e open-source para macOS, Windows e Linux, controlado por voz ou texto. Ele abre aplicativos, aponta botões, clica, rola e digita entre janelas, podendo usar conta ou chave própria de provedores de IA ou rodar localmente com modelos abertos e transcrição offline. É voltado a quem quer operar o computador conversando, com opção de manter o processamento na própria máquina.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "nanolize",
+   "timestamp": "02:22",
+   "github_url": "https://github.com/NVlabs/nanolize",
+   "summary_pt": "Ferramenta da NVIDIA que reescreve um repositório existente numa versão enxuta, preservando os comportamentos que o usuário quer manter. A ideia é reduzir o inchaço da base de código para que agentes de programação gastem menos contexto ao ler, editar e executar o projeto, usando o agente que o usuário já tem para fazer a reescrita. Serve a equipes cujos repositórios cresceram a ponto de encarecer o trabalho com agentes."
+  },
+  {
+   "n": 7,
+   "name": "popost",
+   "timestamp": "02:47",
+   "github_url": "https://github.com/PopostAI/popost",
+   "summary_pt": "Projeto open-source para recriar vídeos e posts de imagem virais de redes sociais como projetos editáveis, a partir do link da publicação original. Ele oferece templates prontos e funciona como skill para agentes de código, rodando localmente e gratuitamente segundo o autor. É voltado a criadores de conteúdo que querem remontar formatos virais com os próprios materiais.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "openaeo",
+   "timestamp": "03:13",
+   "github_url": "https://github.com/wespreadjam/openaeo",
+   "summary_pt": "Recurso gratuito e open-source de AEO, isto é, de otimização para ser recomendado quando compradores perguntam a assistentes de IA o que usar. Reúne uma skill que o agente de código executa para auditar o produto — perguntas de compradores, respostas dos assistentes, pontuação de menções e recomendações, precisão das informações e lista priorizada de correções — e uma base de conhecimento com método e estudos de caso. Serve a fundadores e equipes de produto que querem visibilidade nas respostas de IA sem ferramentas pagas.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "DeskDive",
+   "timestamp": "03:37",
+   "github_url": "https://github.com/lymvista/DeskDive",
+   "summary_pt": "Alternativa open-source em Rust, nativa e leve, para agentes que operam a tela do computador no Linux, Windows e macOS. Captura a tela localmente e executa cliques com baixa latência segundo o autor, aceitando diferentes modelos de IA e expondo um servidor MCP via stdio para agentes de código. É voltado a quem quer controle de desktop por agente com binário enxuto e escolha livre de modelo.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "caramel-2",
+   "timestamp": "04:04",
+   "github_url": "https://github.com/naklecha/caramel-2",
+   "summary_pt": "Modelo de texto para fala open-source que roda offline em Macs com Apple Silicon, com vozes em inglês feminina e masculina. Segundo o autor, ele produz fala com hesitações, risos, respirações e pausas controláveis no texto, em diferentes tons, e pode transmitir o áudio em streaming a partir de Python. Serve a quem quer narração local e expressiva sem enviar o texto para a nuvem.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "freefall",
+   "timestamp": "04:33",
+   "github_url": "https://github.com/walidboulanouar/freefall",
+   "summary_pt": "Agente de voz e tela open-source, principalmente para macOS, com Windows e Linux em prévia segundo o autor. Ele transmite tela e voz, começa a agir enquanto o usuário ainda fala e delega julgamentos rápidos a um modelo de decisão veloz, deixando o planejamento para o modelo maior, com suporte a vários provedores ou modelo local. É voltado a quem quer comandar o computador falando e ver o agente clicar por ele.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "blender-anything",
+   "timestamp": "04:55",
+   "github_url": "https://github.com/TiElixir/blender-anything",
+   "summary_pt": "Skill de agente que reconstrói no Blender um lugar real filmado com o celular, em tamanho real. Ela estima a posição da câmera, mede a cena a partir de uma referência conhecida, reconstrói a geometria editável, ajusta a iluminação e lista cada objeto como medido, estimado ou adivinhado. Serve a artistas 3D e arquivistas de espaços que querem transformar vídeo de telefone em cena manipulável, sabendo o que é medida e o que é palpite.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "PaperDraw",
+   "timestamp": "05:18",
+   "github_url": "https://github.com/xzx34/PaperDraw",
+   "summary_pt": "Harness operado por agentes de código para desenhar figuras e tabelas de artigos de pesquisa em LaTeX, cobrindo figura principal, figuras e tabelas de experimentos e apêndice. Vários modelos desenham a mesma figura de forma independente, o autor humano escolhe uma versão, e a escolhida é refinada, revisada e instalada no artigo, com figuras de referência definindo o padrão estético. Serve a pesquisadores que querem iterar figuras com agentes sem abrir mão do julgamento visual humano.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "nocamera",
+   "timestamp": "05:41",
+   "github_url": "https://github.com/os6/nocamera",
+   "summary_pt": "Utilitário para MacBook que lê a cor de qualquer objeto encostado na tela sem usar a câmera. Ele transforma a tela em luminária para o sensor de luz ambiente do True Tone: a tela ilumina o objeto, o sensor mede a luz refletida e um flash preto desconta a luz do ambiente, entregando a cor e copiando-a para a área de transferência. É um experimento para quem quer amostrar cores físicas com o hardware que já está no notebook.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "openwaka",
+   "timestamp": "06:08",
+   "github_url": "https://github.com/openwaka/openwaka",
+   "summary_pt": "Agente open-source apresentado como um funcionário de IA da equipe, e não um chatbot individual: habilidades, documentos, arquivos e aplicativos conectados são configurados uma vez e usados por todos os membros. As conversas de cada pessoa são privadas, ações difíceis de desfazer pedem aprovação no chat, e a equipe pode inspecionar o código e hospedar a própria cópia. Serve a times que querem um agente compartilhado conectado às suas ferramentas de trabalho.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "101-percent-of-astra-6.3",
+   "timestamp": "06:29",
+   "github_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "summary_pt": "Pacote de configuração para o Codex que, segundo o autor, reúne skills de agente, um bloco de regras para o AGENTS.md e um perfil pronto, seguindo recomendações atribuídas à documentação e a engenheiros da OpenAI. As skills cobrem tarefas como enxugar prompts antigos, planejar construções grandes, revisar com regras próprias e procurar falhas de segurança, com fontes citadas para cada regra. Serve a usuários do Codex que querem uma configuração opinativa instalada de uma vez.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "stardive",
+   "timestamp": "06:54",
+   "github_url": "https://github.com/DanielOu1208/stardive",
+   "summary_pt": "Agente de voz que roda no próprio iPhone e opera o aparelho em tempo real: o usuário fala o que quer e ele toca, digita e desliza entre aplicativos. A transcrição ao vivo permite começar antes do fim da frase, ações arriscadas esperam uma contagem regressiva com cancelamento, e a Dynamic Island mostra o que foi ouvido e o que está sendo feito. Serve a quem quer comandar o iPhone por voz, mantendo as chaves dos provedores no Keychain do aparelho.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "physika",
+   "timestamp": "07:19",
+   "github_url": "https://github.com/voyager-so/physika",
+   "summary_pt": "Motor de física open-source voltado a agentes de IA, começando pelo Blender, para corpos rígidos, fratura e destruição. O usuário descreve a cena de destruição a um agente de código, que monta a cena, faz o bake, examina os quadros e corrige o que vê; também pode ser usado pela interface do Blender, em Python puro ou por linha de comando. Segundo o autor, seus benchmarks mostram bakes mais rápidos e estáveis que o solver embutido do Blender, o que interessa a artistas de efeitos e pipelines de renderização.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "tastelab",
+   "timestamp": "07:48",
+   "github_url": "https://github.com/PostHog/tastelab",
+   "summary_pt": "Servidor local de calibração de design, movimento e texto de interface para humanos e agentes de código de IA. O agente envia esboços em HTML, variantes de texto ou perguntas via MCP, a pessoa revisa no navegador, edita ou desenha sobre o item, e o retorno estruturado volta ao agente antes da escrita do código de produção.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "SakanaCode",
+   "timestamp": "08:14",
+   "github_url": "https://github.com/SakanaAI/SakanaCode",
+   "summary_pt": "Agente de código open-source e extensível da Sakana AI, com CLI própria, núcleo em Rust independente de frontend e SDKs de plugins. Serve a desenvolvedores que querem usar ou estender um agente de programação, inclusive em ambientes headless ou via SSH.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "fibmalloc",
+   "timestamp": "08:39",
+   "github_url": "https://github.com/rfgplk/fibmalloc",
+   "summary_pt": "Alocador de memória em C++ header-only, baseado em uma estrutura de blocos de Fibonacci, voltado a baixa latência. Combina caches por classe de tamanho para objetos pequenos, arenas por worker e mapeamentos dedicados para pedidos grandes, podendo substituir malloc/free em programas C e C++ como motores de jogo, servidores e workers de computação.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "visi",
+   "timestamp": "09:01",
+   "github_url": "https://github.com/joshkim456/visi",
+   "summary_pt": "Componente React que dá um rosto animado a um agente de IA, com expressões e gestos em tempo real renderizados via WebGL. A aplicação informa o sentimento e a atividade do agente — ouvir, falar, olhar para um elemento — e o avatar reage em um canvas de fundo transparente.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "rustyard",
+   "timestamp": "09:27",
+   "github_url": "https://github.com/rustyardorg/rustyard",
+   "summary_pt": "Loja de aplicativos e gerenciador de pacotes gratuito e open-source para programas escritos em Rust. Buscando pelo nome de um programa conhecido, o usuário encontra alternativas em Rust, vê o quanto cada uma o substitui e instala com verificação de checksum; inclui app desktop, CLI, servidor MCP para agentes de IA, API pública e registro aberto.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "openpiano",
+   "timestamp": "09:50",
+   "github_url": "https://github.com/qiao/openpiano",
+   "summary_pt": "Player de piano MIDI no navegador, com renderização WebGL de um piano vertical aberto, dedilhado automático das duas mãos e controle por MCP. Arquivos MIDI ou obras clássicas embutidas são executados localmente, com teclas, martelos e mãos animados a partir da partitura, sem enviar dados para fora da máquina.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "warehouse-twin",
+   "timestamp": "10:17",
+   "github_url": "https://github.com/crateosai/warehouse-twin",
+   "summary_pt": "Framework open-source para construir gêmeos digitais de armazéns e reproduzir dados operacionais em 3D. Permite rever registros de separação, acompanhar turnos sintéticos de robôs e comparar mudanças simuladas em partes do armazém, rotulando separadamente o que é estimado.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "InSpatio-R2S2R",
+   "timestamp": "10:41",
+   "github_url": "https://github.com/inspatio/InSpatio-R2S2R",
+   "summary_pt": "Sistema open-source real-para-simulação-para-real para manipulação robótica. Reconstrói uma célula de trabalho real em simulação, gera demonstrações simuladas para treinar políticas de pegar e colocar e leva o resultado de volta ao robô real, sem demonstrações reais da tarefa-alvo segundo os autores.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "headerphant",
+   "timestamp": "11:08",
+   "github_url": "https://github.com/hoff-dot-world/headerphant",
+   "summary_pt": "Exercícios de 'construir a própria biblioteca' para programadores iniciantes em C, a partir de headers esqueleto de utilidades. Ao implementar estruturas como filas e mapas hash, o estudante monta uma biblioteca pessoal reutilizável e entende como linguagens de nível mais alto funcionam por dentro, com testes unitários e Valgrind como apoio.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "cinematic-city-blender",
+   "timestamp": "11:30",
+   "github_url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+   "summary_pt": "Curta-metragem de Manhattan construído inteiramente com código no Blender, sem modelos ou texturas baixados, acompanhado do guia completo, do código-fonte e de uma skill do Claude Code para gerar cenas semelhantes. Serve a artistas e desenvolvedores interessados em cinematografia procedural e em como câmera, luz e detalhe foram resolvidos por código.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "mesh-2-hair",
+   "timestamp": "11:55",
+   "github_url": "https://github.com/vibegameengine/mesh-2-hair",
+   "summary_pt": "Ferramenta no navegador, sobre WebGPU, que converte retratos em malha única .GLB em cabelo e pelos faciais 3D em fios. Ela separa as regiões de cabelo, reconstrói a anatomia que faltava sob a malha, gera curvas por zonas como cabeça, barba e sobrancelhas, permite esculpir e simular os fios e exporta para Blender e Unreal Engine.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "disbar",
+   "timestamp": "12:20",
+   "github_url": "https://github.com/stuible/disbar",
+   "summary_pt": "Utilitário para macOS que oculta a Live Activity de 'System & App Protection Override' e o ícone alternativo na barra de menus. Oferece controle por aplicativo, mantém os indicadores escondidos após reinícios e despertar do sono e exige Acesso Total ao Disco para editar arquivos de configuração do sistema.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "airglide",
+   "timestamp": "12:45",
+   "github_url": "https://github.com/castor639/airglide",
+   "summary_pt": "Assistente de desktop open-source para macOS, com port para Windows, que vive na barra de menus e responde por texto ou voz apontando elementos na tela e agindo nos aplicativos. O usuário escolhe o modelo — na nuvem, local ou endpoint próprio — e muitos pedidos cotidianos funcionam sem chamada a modelo algum.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "weird-silicon",
+   "timestamp": "13:08",
+   "github_url": "https://github.com/alesha-pro/weird-silicon",
+   "summary_pt": "Coleção de experimentos de IA em nível de hardware que, segundo o autor, reaproveitam blocos de silício não feitos para aprendizado de máquina, como decodificadores de vídeo, tabelas de página do sistema e caches de instrução de GPU. Cada pasta traz código-fonte reproduzível e scripts de auditoria para verificação local, incluindo um experimento abandonado por não se sustentar nos números do próprio autor.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "code-proof",
+   "timestamp": "13:31",
+   "github_url": "https://github.com/facebookresearch/code-proof",
+   "summary_pt": "Skill agêntica que usa Lean 4 para encontrar bugs em código real e provar ausência de comportamento indefinido em C. Cada relatório declara a via usada, o escopo do teorema e o que ficou sem checagem, com semânticas iniciais de várias linguagens que o agente estende conforme a necessidade.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "NoModem",
+   "timestamp": "13:52",
+   "github_url": "https://github.com/jonathanmuller/NoModem",
+   "summary_pt": "Projeto que transforma o rádio Wi-Fi de um ESP32-S3 em um telefone LTE definido por software, sem chip de modem nem cartão SIM físico. Com um perfil SoftSIM, a placa entra na rede móvel, recebe IP e expõe sockets UDP e TCP comuns via ESP-IDF; inclui ainda um scanner de células somente recepção.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "figOS",
+   "timestamp": "14:17",
+   "github_url": "https://github.com/lcoutodemos/figOS",
+   "summary_pt": "Sistema operacional open-source para dispositivos ESP32-S3 com tela redonda sensível ao toque, com simulador para rodar no computador. Traz mostrador de relógio, lançador de aplicativos, notificações, ajustes rápidos e um kit de componentes para o círculo; apps são escritos em C contra um único header ou instalados via USB como WebAssembly.",
+   "note": "Identidade confirmada em 2026-12-18: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  }
+ ]
+}
