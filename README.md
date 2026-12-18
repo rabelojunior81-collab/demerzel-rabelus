@@ -58,6 +58,7 @@ demerzel-rabelus/
 │   └── dados/
 ├── pesquisas/
 │   ├── omarchy.html
+│   ├── tts-ptbr.html
 │   └── fontes/
 └── familia/
     ├── lars.html
@@ -77,6 +78,7 @@ demerzel-rabelus/
 | [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.1 | Fontes oficiais do Omarchy | 2026-12-05 a 2026-12-16 |
 | [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
 | [familia/boas-vindas-robert.html](familia/boas-vindas-robert.html) | Folha de Boas-Vindas — Robert: apresentação da casa (agente, Quant Protocol, três máximas) | Conversa por voz de 2026-12-17 | 2026-12-17 |
+| [pesquisas/tts-ptbr.html](pesquisas/tts-ptbr.html) | Pesquisa TTS pt-BR — Qwen3-TTS × Chatterbox: comparação, método de autoprodução de voz dos irmãos e roteiro de teste | Acervo da casa + web (2026-12-18) | 2026-12-18 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 

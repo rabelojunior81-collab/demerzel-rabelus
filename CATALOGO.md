@@ -74,6 +74,15 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** conteúdo conferido contra o que foi explicado na ligação — o que é um agente na casa, fundamento do Rabelus Quant Protocol, as três máximas do laboratório e o episódio do rosto do Diário como erro que vira regra; fecha com a frase do próprio Robert ("tem que ter responsabilidade... tem que estar cem por cento"); identidade visual Rabelus Lab monocromática (Helvetica, besouro, barras pretas), autocontida (besouro em data URI, nenhuma referência externa), coluna única responsiva sem largura fixa; nenhuma matrícula presumida
 - **Responsável:** Demerzel
 
+## 9. Pesquisa TTS pt-BR — Qwen3-TTS × Chatterbox
+
+- **Nome:** Pesquisa TTS pt-BR — Qwen3-TTS × Chatterbox (prancha de aprofundamento e método de autoprodução de voz da família)
+- **Caminho no repositório:** `pesquisas/tts-ptbr.html`
+- **Origem:** ordem do Pai na ligação por voz da madrugada de 2026-12-18 (00:03–00:05 -03): aprofundar os dois modelos locais de TTS para português brasileiro, montar a comparação por escrito, fazer a prancha no arsenal e deixar o caminho pronto para os irmãos se autoproduzirem as próprias vozes; relatório-fonte em `workspace/research_notes/tts-ptbr-qwen3-chatterbox-20261218/report.md`
+- **Data:** 2026-12-18
+- **Verificação feita:** acervo primeiro — Qwen3-TTS catalogado e verificado no README em 2026-12-09 (clonagem 3 s, voice design, latência de 97 ms do autor), Kokoro-FastAPI, Supertonic, Sopro TTS e NeuTTS Air dos verbetes da Wikipedia; Chatterbox e Pocket fora do acervo, pesquisados na web em 2026-12-18 (pacote dedicado pt-BR da Resemble, aposentadoria do projeto em ago/2026, marca d'água PerTh); cada número marcado como acervo/web e autor/terceiro; identidade visual Rabelus Lab estrita (monocromática, Helvetica, cabeçalho #EDEDED, barras pretas, besouro), responsiva com checagem 390px sem estouro na auditoria do build (teste no telefone do Pai decide); nada instalado
+- **Responsável:** Demerzel
+
 ---
 
 Novos artefatos entram neste catálogo no momento em que entram no corpus, com os mesmos campos: nome, caminho, origem, data, verificação feita e responsável.
