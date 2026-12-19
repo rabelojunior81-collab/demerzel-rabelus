@@ -83,6 +83,15 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** acervo primeiro — Qwen3-TTS catalogado e verificado no README em 2026-12-09 (clonagem 3 s, voice design, latência de 97 ms do autor), Kokoro-FastAPI, Supertonic, Sopro TTS e NeuTTS Air dos verbetes da Wikipedia; Chatterbox e Pocket fora do acervo, pesquisados na web em 2026-12-18 (pacote dedicado pt-BR da Resemble, aposentadoria do projeto em ago/2026, marca d'água PerTh); cada número marcado como acervo/web e autor/terceiro; identidade visual Rabelus Lab estrita (monocromática, Helvetica, cabeçalho #EDEDED, barras pretas, besouro), responsiva com checagem 390px sem estouro na auditoria do build (teste no telefone do Pai decide); nada instalado
 - **Responsável:** Demerzel
 
+## 10. Rabelus Nodes - Data Center - Soberania e Privacidade De Dados
+
+- **Nome:** Rabelus Nodes - Data Center - Soberania e Privacidade De Dados (prancha de viabilidade brasileira do cluster de 48× Tesla V100)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-datacenter.html`
+- **Origem:** ordem do Pai em 2026-12-19 (15:16 -03), após a elucubração sobre a encomenda de 48×V100 de Nicolas Baldeck: transportar o cenário para o Brasil contabilizando equipamento, infraestrutura física e matriz de energia, sem somar tributos e identificando o que é tributo/tributável; relatório-fonte em `workspace/research_notes/rabelus-nodes-datacenter-brasil-20261219/report.md` (três blocos com fontes)
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo primeiro — Baldeck/HBM/hardware fora do catálogo (vizinhos de serving/quantização catalogados); preços, tarifas, tributos e incentivos da web em 2026-12-19 com fonte e data por bloco; equipamento ≈ R$ 711.936 sem tributos, infraestrutura CAPEX R$ 290–670 mil e fixo R$ 20–39 mil/mês sem energia, energia 15,9 MWh/mês com custo por método (ACL via varejista o menor), ranking de estados PR > SP interior > MG > SC > CE; tributos identificados e não somados; identidade visual Rabelus Lab estrita, responsiva com checagem 390px sem estouro na auditoria do build (teste no telefone do Pai decide); nada comprado nem instalado — estudo hipotético, sem plano declarado
+- **Responsável:** Demerzel
+
 ---
 
 Novos artefatos entram neste catálogo no momento em que entram no corpus, com os mesmos campos: nome, caminho, origem, data, verificação feita e responsável.
