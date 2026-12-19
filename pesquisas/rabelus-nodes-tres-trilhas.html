@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Rabelus Nodes — Três Trilhas de Hardware — Seminovo, Paraguai-Maquila e Novo</title>
+<style>
+button{min-height:2rem}body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+*{box-sizing:border-box;border-radius:0!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#191919;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 64px}
+.masthead{background:#EDEDED;border-bottom:3px solid #191919;padding:18px 20px 14px}
+.masthead-in{max-width:980px;margin:0 auto;display:flex;align-items:center;gap:16px}
+.beetle{flex:0 0 auto;width:54px;height:54px}
+.masthead .lab{font-weight:700;font-size:26px;letter-spacing:4px;line-height:1.1}
+.masthead .sub{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#444;margin-top:3px}
+.masthead .no{margin-left:auto;text-align:right;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#444;line-height:1.7}
+.masthead .no strong{color:#191919;font-size:15px}
+.titleblock{padding:34px 0 6px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:10px 0 12px;letter-spacing:-.5px}
+.lede{font-size:18px;line-height:1.5;max-width:780px;margin:0 0 18px}
+.meta-line{border-top:1px solid #191919;border-bottom:1px solid #F0F0EF;padding:10px 0;font-size:13px;color:#444;display:flex;flex-wrap:wrap;gap:6px 28px}
+.meta-line strong{color:#191919}
+.bar{background:#191919;color:#fff;font-weight:700;font-size:15px;letter-spacing:2px;text-transform:uppercase;padding:10px 14px;margin:44px 0 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bar .bar-no{font-weight:400;letter-spacing:1px}
+h2{font-size:22px;margin:30px 0 8px;line-height:1.25}h3{font-size:17px;margin:24px 0 6px}
+p{margin:0 0 12px}ul,ol{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px}
+a{color:#191919;text-decoration:underline;text-underline-offset:2px}
+.small{font-size:13.5px;color:#444}.fonte{font-size:13px;color:#555;margin-top:6px}
+.tag{display:inline-block;background:#191919;color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:1px 7px;vertical-align:2px;white-space:nowrap}
+.tag-est{background:#fff;color:#191919;border:1.5px solid #191919;padding:0 6px}
+.box{border:2px solid #191919;padding:16px 18px 6px;margin:22px 0}
+.box .box-title,.leitura .box-title{font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px;margin-bottom:8px}
+.leitura{border-left:6px solid #191919;background:#EDEDED;padding:14px 18px 4px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:14.5px}
+caption{text-align:left;font-weight:700;font-size:14px;padding:0 0 8px}
+th{background:#EDEDED;text-align:left;padding:9px 12px;border-top:3px solid #191919;border-bottom:1px solid #191919;vertical-align:bottom}
+td{padding:9px 12px;border-bottom:1px solid #F0F0EF;vertical-align:top}
+tr.total td{border-top:2px solid #191919;border-bottom:3px solid #191919;font-weight:700;background:#EDEDED}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chart{border:2px solid #191919;padding:18px;margin:20px 0}.chart h3{margin-top:0}
+.brow{margin:0 0 14px}.blab{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;margin-bottom:4px;flex-wrap:wrap}
+.blab strong{white-space:nowrap}.track{height:26px;border:1px solid #191919;background:#fff}
+.fill{height:100%;background:#191919}.fill.g1{background:#5a5a5a}.fill.g2{background:#9a9a9a}.fill.g3{background:#c9c9c9}
+.fill.hatch{background-image:repeating-linear-gradient(45deg,#191919 0 2px,#fff 2px 8px)}
+.tabs{display:flex;flex-wrap:wrap;margin:18px 0 0;border:2px solid #191919;border-bottom:none}
+.tabs button{flex:1 1 140px;background:#fff;color:#191919;border:none;border-right:1px solid #191919;font-family:inherit;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:12px 8px;cursor:pointer;min-height:44px}
+.tabs button:last-child{border-right:none}.tabs button[aria-selected="true"]{background:#191919;color:#fff}
+.tab-panel{border:2px solid #191919;padding:16px 18px 8px;margin-bottom:20px}.tab-panel[hidden]{display:none}
+.fontes{font-size:13.5px}.fontes li{margin-bottom:6px;overflow-wrap:anywhere}
+.fontes h3{font-size:14px;letter-spacing:1px;text-transform:uppercase}
+footer{background:#191919;color:#fff;margin-top:56px;padding:22px 20px 30px}
+.footer-in{max-width:980px;margin:0 auto;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+footer p{font-size:13px;margin:0 0 6px;max-width:720px}footer .maxim{font-weight:700;letter-spacing:1px}
+@media(max-width:640px){
+.wrap{padding:0 14px 48px}.masthead{padding:14px}.masthead .lab{font-size:20px;letter-spacing:3px}
+.beetle{width:42px;height:42px}.masthead .no{display:none}.lede{font-size:16.5px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack thead{display:none}table.stack tr{border-bottom:2px solid #191919;padding:8px 0}
+table.stack td{border-bottom:1px solid #F0F0EF;padding:7px 2px}
+table.stack td::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#555;margin-bottom:2px}
+table.stack td.num{text-align:left;white-space:normal}
+table.stack tr.total{background:#EDEDED;padding:8px 10px}table.stack tr.total td{background:transparent}
+table:not(.stack){font-size:13.5px}table:not(.stack) th,table:not(.stack) td{padding:8px 7px}
+.tabs button{font-size:12px;padding:12px 6px;border-bottom:1px solid #191919}
+}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="masthead-in">
+<svg class="beetle" viewBox="0 0 64 64" role="img" aria-label="Besouro preto do Rabelus Lab">
+<path d="M18 30 L6 22 M17 40 L4 40 M19 50 L8 58 M46 30 L58 22 M47 40 L60 40 M45 50 L56 58" stroke="#191919" stroke-width="3.5" fill="none"/>
+<path d="M27 10 C22 4 17 2 12 2 M37 10 C42 4 47 2 52 2" stroke="#191919" stroke-width="3" fill="none"/>
+<circle cx="32" cy="15" r="8" fill="#191919"/><ellipse cx="32" cy="40" rx="15" ry="19" fill="#191919"/>
+<path d="M32 23 L32 58" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M19 30 C25 26 39 26 45 30" stroke="#ffffff" stroke-width="2.5" fill="none"/></svg>
+<div><div class="lab">RABELUS LAB</div><div class="sub">Prancha de conhecimento · Hardware e tributação</div></div>
+<div class="no">Prancha derivada<br><strong>nº 13</strong><br>19 dez 2026</div>
+</div></header>
+
+<main class="wrap">
+<section class="titleblock">
+<div class="kicker">Rabelus Nodes · Primeiro aprofundamento de hardware</div>
+<h1>Três trilhas de hardware: seminovo, Paraguai-Maquila e novo</h1>
+<p class="lede">O mesmo serviço — inferência soberana por assinatura — pode nascer de três equipamentos postos no Brasil por três caminhos. Esta prancha compara custo total desembaraçado, desempenho e eficiência por real, vida útil, tributos e benefícios de cada rota, lado a lado.</p>
+<div class="meta-line">
+<span><strong>Ordem:</strong> Pai Adilson, ligação de 19/12/2026, 16:38 e 16:40</span>
+<span><strong>Referência:</strong> cluster seminovo 48× Tesla V100 32GB, CIF ≈US$ 125 mil</span>
+<span><strong>Câmbio:</strong> PTAX venda R$ 5,6807/US$ (18/12/2026)</span>
+<span><strong>Regras:</strong> dez/2026, salvo linha 2027</span>
+</div>
+</section>
+
+<div class="box"><div class="box-title">Ressalva — estudo, não aconselhamento fechado</div>
+<p>Isto é <strong>estudo de viabilidade, não aconselhamento legal, contábil ou aduaneiro fechado</strong>. A rota Paraguai depende de três enquadramentos formais que nenhuma prancha decide: (1) o Requisito Específico de Origem (REO) da NCM exata do produto final; (2) a aprovação do Programa de Maquila pelo CNIME com este processo produtivo concreto; (3) o tratamento brasileiro do bem final (licenciamento de usado, classificação, valoração entre relacionadas). Preços de GPU nova são de revendedores/trackers datados de dez/2026. A seção 7 nomeia item a item o que exige parecer antes de qualquer passo.</p>
+<p><span class="tag">CENÁRIO</span> = conta com tributos rotulados, nunca somada aos totais crus da prancha-mãe (equipamento ≈US$ 125 mil / R$ 712 mil sem tributos). <span class="tag tag-est">ESTIMATIVA</span> e <span class="tag tag-est">PREMISSA</span> marcam o que não é fato fechado.</p>
+</div>
+
+<div class="leitura"><div class="box-title">Acervo × web — declaração</div>
+<p>Acervo primeiro, consultado em 19/12/2026: <strong>não há material sobre Paraguai, maquila, origem Mercosul, hardware de GPU novo, ex-tarifário ou controle de exportação no acervo da casa</strong> (o catálogo Github Awesome é de software). O conteúdo jurídico-tributário e os preços novos vieram <strong>100% da web aberta</strong> (legislação paraguaia e brasileira, órgãos oficiais e análises datadas de 2025–2026), com fonte e data na seção 9. Da casa reaproveitam-se só as premissas fechadas: BOM e CIF de referência US$ 125 mil, PTAX, NCM provável 8471.50.10/.20, cascata do seminovo direto (83,7% do CIF no PR), carga de 15,9 MWh/mês e a premissa de 3.000 cadeiras a ~R$ 200/mês.</p></div>
+
+<div class="bar"><span>Números de capa</span><span class="bar-no">todos [CENÁRIO]</span></div>
+
+<table class="stack">
+<caption>As três trilhas em uma tabela — e as perguntas que decidem</caption>
+<thead><tr><th>Pergunta</th><th>Resposta curta</th></tr></thead>
+<tbody>
+<tr><td data-label="Pergunta"><strong>(1) Seminovo direto ao Brasil</strong></td><td data-label="Resposta"><span class="tag">CENÁRIO</span> Tributos ≈<strong>R$ 594 mil (83,7% do CIF)</strong>; desembaraçado ≈<strong>R$ 1,304 milhão</strong>. Mais o portão não-tributário: LPCO de bem usado com consulta pública de produção nacional (30 dias) antes do embarque.</td></tr>
+<tr><td data-label="Pergunta"><strong>(2) Via Paraguai-Maquila, origem reconhecida</strong></td><td data-label="Resposta"><span class="tag">CENÁRIO</span> Origem por salto tarifário, fatura de US$ 145 mil: tributos BR ≈<strong>R$ 482 mil (57,5% do CIF de US$ 147,5 mil)</strong> + maquila US$ 1.450 + estrutura PY <span class="tag tag-est">ESTIMATIVA</span> US$ 25–55 mil no primeiro ciclo; desembaraçado ≈<strong>R$ 1,320 milhão antes da estrutura</strong> — <strong>não ganha do direto num cluster único</strong>. Ganha se a estrutura já existir e/ou em produção repetida.</td></tr>
+<tr><td data-label="Pergunta"><strong>(2b) Via Paraguai, origem não reconhecida</strong></td><td data-label="Resposta"><span class="tag">CENÁRIO</span> Pior caso: II cheio sobre fatura maior + maquila + estrutura = tributos BR ≈<strong>R$ 697 mil (83,2% do CIF)</strong>; desembaraçado ≈<strong>R$ 1,535 milhão</strong>. É pagar a estrutura paraguaia para voltar ao ponto de partida, mais caro.</td></tr>
+<tr><td data-label="Pergunta"><strong>(3) Novo comparável mais barato</strong></td><td data-label="Resposta"><strong>1 nó 8× AMD MI300X</strong>: 1.536 GB HBM3 exatos, 42,4 TB/s agregados (≈ os 43,2 do cluster), FP8/BF16 nativos. CIF de planejamento US$ 260 mil <span class="tag tag-est">ESTIMATIVA</span> (faixa US$ 230–300 mil) → desembaraçado <span class="tag">CENÁRIO</span> ≈<strong>R$ 2,33 milhões com ex-tarifário em 2026; ≈R$ 2,04 milhões de caixa em 2027</strong>. É 1,6–1,8× o seminovo desembaraçado — não 5×.</td></tr>
+<tr><td data-label="Pergunta"><strong>(3) Novo NVIDIA de fronteira</strong></td><td data-label="Resposta"><strong>1 nó HGX B200</strong> (8×180GB = 1.440 GB, 64 TB/s): CIF ~US$ 470 mil <span class="tag tag-est">ESTIMATIVA</span> → <span class="tag">CENÁRIO</span> ≈<strong>R$ 4,22 mi com ex (2026) / R$ 3,68 mi de caixa (2027)</strong>. 2 nós H200 (2.256 GB): ≈R$ 5,83 mi / R$ 5,09 mi. DGX custa mais que HGX OEM pelo mesmo silício.</td></tr>
+<tr><td data-label="Pergunta">A Lei de Maquila ainda é a 1064/97?</td><td data-label="Resposta"><strong>Não.</strong> Desde 08/09/2025 vigora a <strong>Ley 7547/2025 «Del Régimen de Maquila»</strong>, regulamentada pelo <strong>Decreto 5714/2026</strong> (06/04/2026), que substituiu integralmente a Ley 1064/97. Idem a Ley 60/90: substituída pela <strong>Ley 7548/2025</strong>. Guia em português anterior a set/2025 descreve outra lei.</td></tr>
+<tr><td data-label="Pergunta">Quanto custa a maquila em si?</td><td data-label="Resposta"><strong>Tributo único de 1%</strong> sobre o <strong>maior</strong> entre o valor agregado no Paraguai e o <strong>valor da fatura de exportação</strong> (Ley 7547/2025, art. 37). Sobre fatura de US$ 145 mil = <strong>US$ 1.450</strong>. É o item mais barato da rota — e o menos decisivo.</td></tr>
+<tr><td data-label="Pergunta">O que a origem Mercosul economiza?</td><td data-label="Resposta"><strong>Só o II</strong> (18% + efeito cascata ≈<strong>R$ 186 mil</strong> sobre o mesmo CIF de US$ 125 mil). IPI 15%, PIS/COFINS-Importação 11,75% e ICMS-PR 19,5% por dentro <strong>continuam integrais</strong>: mesmo com origem reconhecida, a cascata brasileira é <strong>57,5% do CIF</strong> em 2026.</td></tr>
+<tr><td data-label="Pergunta">Qual o teto de substrato importado para ter origem?</td><td data-label="Resposta">Para linhas com asterisco no Apêndice II do Regime de Origem, o Paraguai pode usar até <strong>60% de material não originário</strong> sobre o FOB, até 31/12/2038 (Decisão CMC 06/23). Com substrato de US$ 125 mil, isso exige <strong>fatura FOB ≥ US$ 208,3 mil</strong> — ou seja, <strong>≥US$ 83,3 mil de valor regional real</strong>. Montagem simples de peças todas de fora <strong>não confere origem</strong> (ROM, art. 8º).</td></tr>
+<tr><td data-label="Pergunta">O novo ganha em eficiência por real?</td><td data-label="Resposta"><strong>Em memória, não</strong> (R$ 849/GB posto do seminovo contra R$ 1.519/GB do MI300X novo com ex). <strong>Em vazão e energia por token, sim, se houver ocupação:</strong> <span class="tag tag-est">ESTIMATIVA</span> ~25 mil tok/s contra ~10 mil do seminovo ⇒ ~10.700 tok/s por R$ milhão contra ~7.700, e ~0,13 kWh/Mtok contra ~0,60. Sem ocupação, essa eficiência é teórica e o seminovo ganha.</td></tr>
+<tr><td data-label="Pergunta">Qual o prêmio do novo por cadeira?</td><td data-label="Resposta">MI300X novo (2027, ex) custa ~R$ 732 mil a mais que o seminovo desembaraçado = <strong>~R$ 6,80/cadeira/mês</strong> amortizado em 36 meses a 3.000 cadeiras <span class="tag">CENÁRIO</span>. B200: ~R$ 22/cadeira/mês. Contra cadeira de ~R$ 200, o prêmio é pequeno <strong>se encher</strong>; o risco do novo é capital parado, não margem.</td></tr>
+<tr><td data-label="Pergunta">Risco novo descoberto nesta trilha</td><td data-label="Resposta"><strong>Desde 19/11/2026, exportar GPU avançada (ECCN 3A090: H100/H200/Blackwell/L40S e equivalentes) para o Brasil exige licença do BIS americano</strong>, salvo usuário final com sede nos EUA. A AI Diffusion Rule foi formalmente revogada, mas o Brasil entrou numa lista de cinco destinos com licença.</td></tr>
+</tbody></table>
+
+<div class="leitura"><div class="box-title">Frase de capa</div>
+<p><em>A maquila é barata (1%); o caro é a origem e o que o Brasil cobra depois dela. A rota Paraguai não é um atalho tributário para um cluster único — é uma decisão de onde a fábrica/operação vai morar. E o seminovo é a memória mais barata posta no Brasil; o novo MI300X é o mesmo tamanho de memória com FP8, garantia e 2,5× a vazão por 1,6× o custo posto. A decisão não é técnica nem tributária: é quanta demanda assinada existe antes de comprar.</em></p></div>
+
+<div class="chart">
+<h3>Custo desembaraçado / caixa por rota <span class="tag">CENÁRIO</span></h3>
+<p class="small">R$ milhões postos no Brasil. Paraguai com origem: antes da estrutura paraguaia (US$ 25–55 mil no 1º ciclo <span class="tag tag-est">ESTIMATIVA</span>). Novo: com ex-tarifário, caixa 2027 (CBS creditável não descontada).</p>
+<div class="brow"><div class="blab"><span>(1) Seminovo direto — 48× V100 usadas</span><strong>R$ 1,30 mi</strong></div><div class="track"><div class="fill" style="width:35.4%"></div></div></div>
+<div class="brow"><div class="blab"><span>(2) Paraguai-Maquila, origem reconhecida (salto)</span><strong>R$ 1,32 mi + estrutura</strong></div><div class="track"><div class="fill g1" style="width:35.9%"></div></div></div>
+<div class="brow"><div class="blab"><span>(2b) Paraguai, origem negada (pior caso)</span><strong>R$ 1,54 mi + estrutura</strong></div><div class="track"><div class="fill hatch" style="width:41.7%"></div></div></div>
+<div class="brow"><div class="blab"><span>(3) Novo 8× MI300X — caixa 2027 c/ ex</span><strong>R$ 2,04 mi</strong></div><div class="track"><div class="fill g2" style="width:55.4%"></div></div></div>
+<div class="brow"><div class="blab"><span>(3) Novo 8× B200 HGX — caixa 2027 c/ ex</span><strong>R$ 3,68 mi</strong></div><div class="track"><div class="fill g3" style="width:100%"></div></div></div>
+<p class="fonte">Bases: seminovo CIF US$ 125 mil, cascata 83,7% do CIF (PR, dez/2026); Paraguai fatura US$ 145 mil, cascata 57,5% com origem / 83,2% sem; MI300X CIF US$ 260 mil e B200 CIF US$ 470 mil, ambos <span class="tag tag-est">ESTIMATIVA</span> de planejamento. Detalhe nas seções 2, 3 e 5.</p>
+</div>
+
+<div class="bar"><span>1 · A referência comum</span><span class="bar-no">premissas</span></div>
+<p>Comparar as três trilhas exige uma régua comum. A referência fechada nas pranchas anteriores é o <strong>cluster seminovo de 48× Tesla V100 32GB usadas</strong>: <strong>1.536 GB de HBM2, ~43,2 TB/s agregados, 6,0 PFLOPS FP16, sem FP8/BF16 nativos</strong>, CIF de referência <strong>≈US$ 125 mil</strong> (R$ 710.088 à PTAX de 18/12/2026), NCM provável <strong>8471.50.20</strong> (II 18%, IPI 15%), destinatário no <strong>PR</strong> (ICMS-Importação 19,5% por dentro), carga de <strong>15,9 MWh/mês</strong> e premissa comercial de <strong>3.000 cadeiras a ~R$ 200/mês</strong>.</p>
+<p><span class="tag tag-est">PREMISSA</span> O CIF de referência mistura itens nacionais do BOM como se importados — simplificação mantida e declarada para comparar rotas sobre a mesma base. O contexto dado pelo Pai para a rota Paraguai: ele tem facilidade para desenvolver infraestrutura lá; importar o seminovo para lá, montar os Rabelus Nodes lá; o seminovo é só parte do substrato do equipamento que será desenvolvido e brandeado lá, registrado como fabricado no Paraguai; depois importar esse equipamento para o Brasil.</p>
+
+<div class="bar"><span>2 · Trilha 1 — Seminovo direto ao Brasil</span><span class="bar-no">bloco 5</span></div>
+<h2>O portão antes do tributo: LPCO de bem usado</h2>
+<p>Bem de capital usado <strong>não entra por licenciamento automático</strong>. Pela Portaria Secex nº 249/2023, a importação depende de <strong>licença não automática do Decex</strong> (módulo LPCO do Siscomex), autorizada só quando não houver produção nacional de bem idêntico ou capaz de atender ao mesmo fim. O Decex publica <strong>consulta pública de produção nacional</strong> e a indústria nacional tem <strong>30 dias</strong> para se manifestar. Para DGX-1/V100 SXM2 não há fabricante nacional de equivalente — o exame tende a passar —, mas o risco é de <strong>prazo e contestação oportunista</strong>. Regra operacional: <strong>não embarcar sem LPCO deferido</strong>.</p>
+<h2>A cascata completa <span class="tag">CENÁRIO</span></h2>
+<table class="stack">
+<caption>Importação cheia pelo PR, regras de dez/2026 — CIF US$ 125.000</caption>
+<thead><tr><th>Linha</th><th class="num">R$</th></tr></thead>
+<tbody>
+<tr><td data-label="Linha">CIF (valor aduaneiro) — US$ 125.000 × 5,6807</td><td class="num" data-label="R$">710.088</td></tr>
+<tr><td data-label="Linha">II 18% (8471.50.20; 16% se classificar 8471.50.10)</td><td class="num" data-label="R$">127.816</td></tr>
+<tr><td data-label="Linha">IPI 15% sobre CIF+II (zera em 01/01/2027)</td><td class="num" data-label="R$">125.685</td></tr>
+<tr><td data-label="Linha">PIS-Importação 2,1% + COFINS-Importação 9,65%</td><td class="num" data-label="R$">83.435</td></tr>
+<tr><td data-label="Linha">AFRMM 8% do frete marítimo + Taxa Siscomex</td><td class="num" data-label="R$">3.074</td></tr>
+<tr><td data-label="Linha">ICMS-PR 19,5% <strong>por dentro</strong> — o maior item; crédito CIAP preso para prestador de serviço</td><td class="num" data-label="R$">254.372</td></tr>
+<tr class="total"><td data-label="Linha">Tributos do cenário / desembaraçado</td><td class="num" data-label="R$">≈594.382 (83,7% do CIF) / ≈1.304.469</td></tr>
+</tbody></table>
+<ul>
+<li><strong>Ex-tarifário vedado ao usado</strong> (bem usado, sistema integrado e bem de consumo estão fora). Só o novo tem essa porta.</li>
+<li><strong>REDATA (Lei 15.504/2026):</strong> se cobrisse o usado, a cascata cairia para ≈R$ 176 mil (24,8% do CIF), desembaraçado ≈R$ 886 mil — economia de ~R$ 418 mil. Mas em dez/2026 o REDATA <strong>ainda não é operacional</strong> (sem ato de NCMs nem regulamento), a janela PIS/COFINS/IPI fecha em 31/12/2026, ele <strong>não cobre ICMS</strong> e a cobertura do bem usado é <strong>incerta</strong>. Upside a confirmar por escrito, nunca premissa.</li>
+<li><strong>Calendário 2027:</strong> IPI zero e PIS/COFINS-Importação viram CBS 10,4% + IBS 0,1% creditáveis; federais caem de ≈R$ 337 mil para ≈R$ 216 mil <span class="tag tag-est">ESTIMATIVA</span>. Esperar alivia — mas não resolve o II nem o ICMS por dentro.</li>
+<li><strong>Vida útil:</strong> placas de 8–9 anos, sem garantia, driver Volta até jun/2028, stack em fork/volta-forever, spares obrigatórios. Horizonte de payback além de 2028 é argumento contra, por si só.</li>
+</ul>
+
+<div class="bar"><span>3 · Trilha 2 — Paraguai / Lei de Maquila</span><span class="bar-no">bloco 6</span></div>
+<h2>3.1 A lei vigente: Ley 7547/2025 e o tributo único de 1%</h2>
+<p>A <strong>Ley 7547/2025 «Del Régimen de Maquila»</strong> (promulgada/publicada em 08/09/2025, vigente desde 09/09/2025), regulamentada pelo <strong>Decreto 5714/2026</strong> (06/04/2026), substituiu integralmente a Ley 1064/1997 — a lei histórica citada na ordem, não mais a vigente. Programas antigos migraram ao regime novo em setembro/2026. A finalidade declarada (art. 2º) é emprego formal, exportação com valor agregado nacional e investimento: <strong>não é regime de “passagem” de mercadoria</strong>.</p>
+<p>Uma <strong>matriz</strong> domiciliada no exterior contrata uma <strong>maquiladora</strong> paraguaia para transformar/elaborar/<strong>ensamblar</strong>/reparar bens importados temporariamente, incorporando mão de obra e recursos nacionais, para <strong>reexportação</strong> — ou prestar serviços aproveitados no exterior (novidade de 2025). O desenho natural aqui: empresa brasileira como matriz, maquiladora própria ou de terceiro integrando/montando/testando/brandeando o node e exportando ao Brasil. <span class="tag tag-est">PREMISSA a validar</span> Quem é a matriz e quem é dono do substrato muda o desenho societário, o preço de transferência e a tributação do lucro.</p>
+<ul>
+<li><strong>Tributo único de 1%</strong> (art. 37) sobre o <strong>maior</strong> entre valor agregado no Paraguai e <strong>valor da fatura de exportação</strong> — planejar 1% só sobre o valor agregado local é o erro clássico dos guias. Fatura de US$ 145 mil ⇒ <strong>US$ 1.450</strong>; mesmo na fatura de US$ 208,3 mil do cenário MaxMNO, US$ 2.083. <strong>A maquila em si é ruído na conta.</strong></li>
+<li><strong>Exoneração do resto:</strong> isenção dos demais tributos nacionais no programa, inclusive na importação de insumos e máquinas e na exportação; renda do programa fora de IRE, IDU e INR (art. 38). IVA de importação é creditável/devolvível como exportador; na maquila de serviços, devolução limitada a 0,5% da base maior.</li>
+<li><strong>Importação maquila</strong> = admissão temporária com <strong>suspensão dos tributos</strong>, mediante <strong>garantia à DNIT</strong>. Prazos: insumos 12 meses (+prorrogação); bens de capital, enquanto o programa vigorar. Conta corrente SIMEX/VUE: cada importação credita, cada exportação debita.</li>
+<li><strong>Programa aprovado:</strong> projeto via SIMEX/VUE, informe técnico do <strong>CNIME</strong> e resolução biministerial; o CNIME pode exigir mínimos de emprego, investimento e capacitação — piso numérico geral não localizado <strong>[a confirmar no CNIME]</strong>. Benefício por até <strong>20 anos</strong> renováveis; 18 meses para iniciar operações.</li>
+<li><strong>“Poder maquilar” ≠ “ganhar origem Mercosul”</strong> — são dois portões distintos, de dois países distintos. A maquila aprova o <em>processo</em>; a origem é regra do <em>produto</em>, conferida na fronteira brasileira. Ter programa, sozinho, não garante II zero.</li>
+<li><strong>Venda no mercado interno paraguaio:</strong> só a maquiladora pura, até 10% do volume exportado no último ano, pagando nacionalização. Para exportar ao Brasil, irrelevante.</li>
+</ul>
+
+<h2>3.2 Entrada do seminovo no Paraguai</h2>
+<p>Não foi localizada proibição geral paraguaia à importação de <strong>equipamento de capital usado</strong> — a restrição etária conhecida é de veículos (até 10 anos), que não é o caso. <strong>[A confirmar por escrito com despachante paraguaio para as NCMs exatas.]</strong> O contraste com o Brasil é o ponto: lá não há LPCO nem exame de similaridade para o seminovo entrar. Três portas:</p>
+<table class="stack">
+<caption>Portas de entrada do substrato (US$ 125 mil)</caption>
+<thead><tr><th>Porta</th><th>Tributos na entrada</th><th>Observação</th></tr></thead>
+<tbody>
+<tr><td data-label="Porta"><strong>Maquila (admissão temporária)</strong></td><td data-label="Tributos"><strong>Suspensos</strong> mediante garantia DNIT; paga-se o 1% na exportação</td><td data-label="Observação">Exige programa aprovado <strong>antes</strong> de importar como maquila; insumo 12 meses (+prorrogação)</td></tr>
+<tr><td data-label="Porta"><strong>Zona franca (Ley 523/95)</strong></td><td data-label="Tributos">Arancel <strong>0%</strong>, IVA <strong>0%</strong> dentro da zona; exportação a terceiros paga <strong>0,5%</strong> sobre a fatura</td><td data-label="Observação">Ciudad del Este/Villeta; ressalva de origem no §3.4</td></tr>
+<tr><td data-label="Porta"><strong>Importação comum (definitiva)</strong></td><td data-label="Tributos">Arancel pela NCM (pode ser <strong>0% para informática/telecom</strong> em linhas de exceção até 31/12/2030) + valoración 0,5% + IVA 10% creditável + anticipo IRE 0,4%</td><td data-label="Observação"><span class="tag">CENÁRIO</span> caixa na fronteira ≈US$ 13,7 mil (arancel 0%) a ≈US$ 38,5 mil (arancel 18%)</td></tr>
+</tbody></table>
+<p>Mesmo na porta comum, entrar no Paraguai é <strong>uma ordem de grandeza mais barato</strong> que a cascata brasileira, e o IVA é recuperável. O problema da rota nunca foi entrar — é <strong>sair para o Brasil com origem</strong> e o que o Brasil cobra de qualquer jeito. Distinção que organiza o desenho: se o node <strong>sai</strong> para o Brasil, o seminovo é <strong>insumo</strong> (12 meses em suspensão); se <strong>fica</strong> operando lá, é <strong>bem de capital</strong> e a exportação passa a ser o serviço. Misturar os dois sem desenho exige nacionalização com tributos <strong>[parecer]</strong>.</p>
+<p>Três registros que não se confundem: (1) <strong>programa CNIME</strong> autoriza o processo no Paraguai; (2) <strong>origem Mercosul (ROM)</strong> decide o II na fronteira brasileira — marca e branding <strong>não</strong> conferem origem; (3) <strong>marca/garantia no Brasil</strong> (INPI, CDC): quem vende o node aqui responde por ele.</p>
+
+<h2>3.3 Origem Mercosul e o teto de substrato</h2>
+<ul>
+<li>Base: <strong>Decisão CMC 05/23</strong> (novo ROM, Decreto brasileiro 12.058/2024) e tratamento diferencial do Paraguai pela <strong>Decisão CMC 06/23</strong> (Decreto 12.059/2024), vigentes desde 18/07/2024. <strong>Não há percentual geral de origem</strong>: vale o <strong>REO da NCM do produto final</strong> (Apêndice II) — mudança de classificação tarifária (salto), teto de material não originário (MaxMNO) e/ou processo produtivo, alternativos ou cumulativos conforme a linha.</li>
+<li><strong>Teto MaxMNO:</strong> Brasil/Argentina 45%, Uruguai 50%, <strong>Paraguai 60% — só nas linhas com asterisco (*)</strong>, até <strong>31/12/2038</strong>. Fora das linhas com asterisco, vale a regra comum. Substrato de US$ 125 mil em 60% ⇒ <strong>FOB ≥ US$ 208,3 mil</strong>, valor regional ≥US$ 83,3 mil reais.</li>
+<li><strong>Insumo em admissão temporária (maquila) conta como não originário.</strong> Insumo originário brasileiro continua originário (acumulação) — alavanca de desenho: racks, fontes, refrigeração originários contam para o conteúdo regional.</li>
+<li><strong>Operações insuficientes</strong> (ROM, art. 8º): montagem com insumos só de fora, embalagem, marcação/branding e mistura simples <strong>não conferem origem</strong>. É a regra que derruba “importa o DGX-1 pronto, troca a tampa, cola a marca Rabelus, reexporta”: mesma posição 8471, 100% não originário ⇒ sem origem.</li>
+<li><strong>Prova de origem:</strong> certificado de entidade habilitada ou autodeclaração; em 08/12/2026 não havia registro de autodeclaração para exportadores do Paraguai no ACE-18. <strong>[Confirmar qual prova sai para esta operação.]</strong></li>
+</ul>
+<p><span class="tag tag-est">PREMISSAS</span> O REO exato da NCM final não foi localizado em fonte aberta — é a pergunta nº 1 do parecer. Com o que se sabe: <strong>nó completo entra (8471.50), nó sai (8471.50)</strong> não tem salto; se o REO for só salto, não há origem por mais valor que se agregue. <strong>Importar em partes</strong> (placas, baseboard, CPUs, memória, fontes, switches) <strong>e integrar/testar/configurar</strong> no Paraguai até virar unidade 8471.50 pode gerar salto de posição — se o REO aceitar e se o processo for integração industrial de verdade (montagem, burn-in, firmware, calibração, QC documentados), não “kit assembly”. <strong>É o desenho tecnicamente mais promissor e o que mais exige parecer prévio com a lista de peças na mão.</strong> Valor regional real ajuda em qualquer MaxMNO, mas racks/UPS/splits originários (~US$ 25 mil) + integração não chegam aos US$ 83,3 mil; fechar com margem intercompany inflada esbarra em valoração e preço de transferência — e engorda a base dos tributos brasileiros restantes.</p>
+
+<h2>3.4 O que a origem economiza — e o que continua</h2>
+<table class="stack">
+<caption>Entrada brasileira de bem originário do Paraguai (2026, NCM de referência, PR)</caption>
+<thead><tr><th>Tributo</th><th>Com origem Mercosul</th></tr></thead>
+<tbody>
+<tr><td data-label="Tributo"><strong>II</strong></td><td data-label="Com origem"><strong>0%</strong> — preferência intrazona ACE-18 para mercadoria originária comprovada. Sem origem, II cheio de 18%. <strong>É a única economia.</strong> Ressalva a mercadorias de zonas francas/áreas aduaneiras especiais.</td></tr>
+<tr><td data-label="Tributo">IPI-Importação 15%</td><td data-label="Com origem"><strong>Continua integral</strong> (zera em 01/01/2027 pela reforma). Origem não toca IPI.</td></tr>
+<tr><td data-label="Tributo">PIS/COFINS-Importação 11,75%</td><td data-label="Com origem"><strong>Continuam</strong> até 31/12/2026; de 2027, CBS 10,4% + IBS 0,1% creditáveis.</td></tr>
+<tr><td data-label="Tributo">ICMS-PR 19,5% por dentro</td><td data-label="Com origem"><strong>Continua integral</strong> — maior item restante, crédito CIAP preso para prestador de serviço. Origem não toca ICMS.</td></tr>
+<tr><td data-label="Tributo">AFRMM / Siscomex-DUIMP</td><td data-label="Com origem">AFRMM não incide no rodoviário PY→PR (economia pequena e real); DUIMP continua.</td></tr>
+<tr class="total"><td data-label="Tributo">Cascata com origem</td><td data-label="Com origem"><strong>57,5% do CIF em 2026</strong>; em 2027, caixa ≈37,3% do CIF (CBS/IBS creditáveis) <span class="tag tag-est">ESTIMATIVA a validar</span></td></tr>
+</tbody></table>
+<p><strong>Ex-tarifário nesta rota:</strong> reduz só o II e não alcança bem usado nem sistema integrado; com origem o II já é zero — <strong>não contar [pergunta de parecer]</strong>. <strong>REDATA:</strong> se um dia cobrir o equipamento, atacaria os federais que a origem não ataca — origem (II) e REDATA (IPI/PIS/COFINS) seriam complementares, e o <strong>ICMS seguiria sozinho</strong> em qualquer rota.</p>
+<p><strong>Valoração e preço de transferência:</strong> matriz brasileira e maquiladora do mesmo grupo são partes relacionadas (Lei 14.596/2023, arm’s length). A fatura que sustenta a origem (FOB) é a mesma que sustenta a base tributária brasileira — <strong>inflar FOB para ganhar origem cobra pedágio em IPI/PIS/COFINS/ICMS sobre a inflação</strong>. Lucro de controlada paraguaia entra no IRPJ/CSLL da controladora brasileira mesmo sem distribuição (crédito presumido de até 9% só até 2029; Simples não pode ser sócio); sócio pessoa física paga 15%/ano (Lei 14.754/2023). <strong>Não há tratado Brasil–Paraguai contra bitributação em vigor</strong> (assinado em 2000, nunca promulgado).</p>
+
+<h2>3.5 Outros subsídios agregáveis</h2>
+<ul>
+<li><strong>Ley 7548/2025 (ex-Ley 60/90):</strong> arancel e IVA zero na importação de bens de capital do projeto aprovado; exonerações maiores só a partir de US$ 13 milhões — fora da nossa escala. Serve para nacionalizar bens da planta (bancadas, testadores, gerador); não substitui a maquila para o substrato, e cumulação no mesmo bem é pergunta de parecer.</li>
+<li><strong>Zona franca (Ley 523/95):</strong> 0%/0% dentro, 0,5% na exportação a terceiros. A lei paraguaia garante certificado de origem para produto que cumpra o ROM, <strong>mas</strong> o Siscomex ressalva bens de zonas francas do livre comércio intrazona. <strong>[Contradição aparente a resolver em parecer antes de escolher zona franca para produto destinado ao Brasil.]</strong></li>
+<li><strong>Parque industrial (Ley 4903/2013):</strong> infraestrutura pronta sem regime aduaneiro próprio — combina com maquila. Para quem já tem facilidade de infraestrutura no Paraguai <span class="tag tag-est">PREMISSA do Pai</span>, só ganha se entregar energia/fibra/galpão que a estrutura própria não entrega.</li>
+<li><strong>Energia:</strong> tarifa industrial paraguaia é a mais baixa da região; o grupo eletrointensivo de IA/datacenter da ANDE (out/2026) é US$ 48,91/MWh em 220 kV — tarifa de eletrointensivo, não de node de 25 kW. Para 15,9 MWh/mês, referência realista <span class="tag tag-est">ESTIMATIVA a cotar</span> US$ 35–48/MWh ⇒ ≈US$ 560–760/mês contra ≈US$ 1.440 no ACL/PR: economia de ~US$ 700–900/mês, real mas pequena perto do CAPEX tributário — e Alto Paraná quente piora o PUE.</li>
+<li><strong>Logística:</strong> Ciudad del Este → Foz do Iguaçu → Curitiba, ~650 km; frete+seguro do lote <span class="tag tag-est">ESTIMATIVA</span> US$ 2.500. O risco é manuseio de placa usada e prazo de fronteira, não preço.</li>
+</ul>
+
+<h2>3.6 Operar no Paraguai × importar o equipamento</h2>
+<p>Se os nodes ficarem no Paraguai (maquila de serviços, 1% sobre a fatura) e o cliente for empresa brasileira, a <strong>importação de serviço</strong> paga no Brasil: <strong>IRRF 15–25% + CIDE 10% + PIS/COFINS-Importação 9,25%</strong> (CBS de 2027) <strong>+ ISS 2–5% + IOF-câmbio 3,5%</strong> — carga da ordem de <strong>40–50% sobre a fatura</strong> <span class="tag tag-est">ESTIMATIVA conforme enquadramento</span>. <strong>A cascata muda de lugar, não some.</strong> Some-se: dado de cliente brasileiro processado no Paraguai tensiona a narrativa de soberania/privacidade e exige análise LGPD de transferência internacional. <strong>Operar lá só ganha com cliente majoritariamente fora do Brasil ou desenho de venda que não seja importação de serviço.</strong></p>
+
+<h2>3.7 Cenários da rota Paraguai <span class="tag">CENÁRIO</span></h2>
+<div class="tabs" role="tablist" aria-label="Cenários da rota Paraguai">
+<button role="button" role="tab" aria-selected="true" data-panel="p2a">2a · Origem por salto</button>
+<button role="button" role="tab" aria-selected="false" data-panel="p2b">2b · Origem só por MaxMNO</button>
+<button role="button" role="tab" aria-selected="false" data-panel="p3">3 · Origem negada</button>
+</div>
+<div class="tab-panel" id="p2a" role="tabpanel">
+<h3>Rota 2a — origem por salto tarifário</h3>
+<p>Importar em partes, integrar lá; fatura de exportação US$ 145 mil = substrato 125 + valor agregado local/margem 20 <span class="tag tag-est">PREMISSA</span>; frete PY→PR US$ 2,5 mil; CIF Brasil US$ 147,5 mil (R$ 837.903).</p>
+<table><tbody>
+<tr><td>II (origem reconhecida)</td><td class="num">0</td></tr>
+<tr><td>IPI 15% + PIS/COFINS 11,75%</td><td class="num">R$ 224.139</td></tr>
+<tr><td>ICMS-PR 19,5% por dentro</td><td class="num">R$ 257.349</td></tr>
+<tr><td><strong>Tributos BR</strong></td><td class="num"><strong>≈R$ 481.835 (57,5% do CIF)</strong></td></tr>
+<tr><td>Tributo único maquila 1% × US$ 145 mil</td><td class="num">US$ 1.450 (≈R$ 8.237)</td></tr>
+<tr class="total"><td>Desembaraçado (antes da estrutura PY)</td><td class="num">≈R$ 1.319.738 + maquila</td></tr>
+</tbody></table>
+<p><strong>Leitura honesta: desembaraçado maior que o da rota direta</strong> (R$ 1,320 mi × R$ 1,304 mi), porque os US$ 20 mil agregados lá + frete viram base de IPI/PIS/COFINS/ICMS aqui. A economia de II (≈R$ 186 mil sobre o mesmo CIF) é consumida pelo valor que se precisou agregar para merecer a origem — <strong>a menos que esse valor seja equipamento que seria comprado de qualquer jeito</strong> ou que a estrutura já exista. Em 2027, caixa BR ≈R$ 312,7 mil contra ≈R$ 440,5 mil na direta: vantagem da origem ≈R$ 128 mil <span class="tag">CENÁRIO/ESTIMATIVA</span>.</p>
+</div>
+<div class="tab-panel" id="p2b" role="tabpanel" hidden>
+<h3>Rota 2b — origem só por MaxMNO</h3>
+<p>Nó completo entra, nó sai; fatura mínima US$ 208,3 mil para o substrato de US$ 125 mil caber em 60%; CIF Brasil US$ 210,8 mil.</p>
+<table><tbody>
+<tr><td>Tributos BR (57,5% do CIF)</td><td class="num">≈R$ 688.539</td></tr>
+<tr><td>Tributo único maquila 1%</td><td class="num">US$ 2.083</td></tr>
+<tr class="total"><td>Desembaraçado</td><td class="num">≈R$ 1.886.218 + maquila</td></tr>
+</tbody></table>
+<p>Se os US$ 83,3 mil regionais forem valor real entregue, a comparação é com outro produto; se forem margem/serviço para fechar percentual, é <strong>pagar R$ 582 mil a mais que a rota direta para economizar o II</strong> — com risco de valoração/transfer pricing. <strong>MaxMNO puro, neste substrato, não fecha.</strong></p>
+</div>
+<div class="tab-panel" id="p3" role="tabpanel" hidden>
+<h3>Rota 3 — origem não reconhecida (pior caso)</h3>
+<p>Mesma fatura de US$ 145 mil da rota 2a, mas a Receita nega a preferência (REO não cumprido, prova recusada, montagem insuficiente): II 18% volta sobre CIF maior.</p>
+<table><tbody>
+<tr><td>CIF Brasil US$ 147.500</td><td class="num">R$ 837.903</td></tr>
+<tr><td>II + IPI + PIS/COFINS + Siscomex</td><td class="num">R$ 397.933</td></tr>
+<tr><td>ICMS-PR 19,5% por dentro</td><td class="num">R$ 299.364</td></tr>
+<tr><td><strong>Tributos BR</strong></td><td class="num"><strong>≈R$ 697.296 (83,2% do CIF)</strong></td></tr>
+<tr class="total"><td>Desembaraçado</td><td class="num">≈R$ 1.535.199 + maquila + estrutura</td></tr>
+</tbody></table>
+<p><strong>R$ 231 mil pior que importar direto</strong> — o custo de descobrir na fronteira que a origem não existia. Some-se o risco de negação <strong>depois</strong> do desembaraço, em verificação retroativa, com II + multa e juros. <strong>Este é o risco que o parecer prévio existe para eliminar.</strong></p>
+</div>
+
+<h3>Custo da estrutura paraguaia <span class="tag tag-est">ESTIMATIVA</span></h3>
+<table class="stack">
+<thead><tr><th>Item</th><th>Estimativa</th></tr></thead>
+<tbody>
+<tr><td data-label="Item">Constituição EAS completa + conta bancária</td><td data-label="Estimativa">US$ 1.600–2.400</td></tr>
+<tr><td data-label="Item">Contabilidade mensal</td><td data-label="Estimativa">US$ 200–500/mês</td></tr>
+<tr><td data-label="Item">Assessoria jurídica/aduaneira (programa + REO + contratos)</td><td data-label="Estimativa">US$ 5.000–15.000 — o item que não pode ser barato</td></tr>
+<tr><td data-label="Item">Garantia DNIT</td><td data-label="Estimativa">1–3% ao ano do valor garantido</td></tr>
+<tr><td data-label="Item">Galpão/sala técnica Alto Paraná (se não houver estrutura própria)</td><td data-label="Estimativa">US$ 800–2.000/mês; ~zero incremental se a facilidade do Pai já existir <span class="tag tag-est">PREMISSA</span></td></tr>
+<tr><td data-label="Item">Mão de obra de integração (3 técnicos × 3 meses)</td><td data-label="Estimativa">≈US$ 9.000–15.000</td></tr>
+<tr><td data-label="Item">Despachantes, fretes internos, viagens, burn-in</td><td data-label="Estimativa">US$ 3.000–6.000</td></tr>
+<tr class="total"><td data-label="Item">Total primeiro ciclo (cluster único)</td><td data-label="Estimativa">≈US$ 25.000–55.000</td></tr>
+</tbody></table>
+<p><strong>Ponto de equilíbrio:</strong> a economia bruta da origem sobre o mesmo CIF é ≈R$ 186 mil ≈ <strong>US$ 32,7 mil</strong> (2026). Estrutura de primeiro ciclo na faixa estimada <strong>consome a economia inteira num cluster único</strong>. A rota só ganha em dinheiro quando (a) a estrutura já existe, (b) há <strong>produção repetida</strong>, ou (c) o valor agregado lá substitui compra brasileira.</p>
+
+<div class="bar"><span>4 · Trilha 3 — Equipamento novo importado</span><span class="bar-no">bloco 7</span></div>
+<h2>4.1 O que é “novo comparável”</h2>
+<p>Há três réguas, e elas dão respostas diferentes: <strong>memória</strong> (1.536 GB — decide quantos modelos cabem; nela o seminovo é imbatível), <strong>banda agregada</strong> (~43 TB/s — decode e contexto longo) e <strong>serviço</strong> (tokens/s vendáveis, formato FP8/BF16 nativo, SLA). Pesos FP8 ocupam ~1,05 byte/parâmetro contra ~0,55 do Q4: o mesmo modelo em FP8 pede quase o dobro de memória, mas entrega qualidade de checkpoint oficial, prefill muito mais rápido e stack oficial viva.</p>
+<table class="stack">
+<caption>Opções novas reais em dez/2026, dimensionadas para a referência (preços de revendedores/trackers, consultados em 19/12/2026)</caption>
+<thead><tr><th>Opção nova</th><th>Configuração</th><th>VRAM / banda</th><th>FP8 denso</th><th>Preço / CIF de planejamento</th></tr></thead>
+<tbody>
+<tr><td data-label="Opção"><strong>AMD MI300X</strong></td><td data-label="Configuração"><strong>1 nó 8× MI300X OAM</strong></td><td data-label="VRAM / banda"><strong>1.536 GB HBM3 / 42,4 TB/s</strong></td><td data-label="FP8">20,9 PFLOPS</td><td data-label="Preço">Módulo US$ 12–18 mil; servidor completo €194–262 mil ex-VAT (Genius HPC, dez/2026) ⇒ <strong>CIF US$ 260 mil</strong> <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+<tr><td data-label="Opção">AMD MI325X</td><td data-label="Configuração">1 nó 8× MI325X</td><td data-label="VRAM / banda">2.048 GB HBM3E / 48 TB/s</td><td data-label="FP8">20,9 PFLOPS</td><td data-label="Preço">CIF ~US$ 330 mil <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+<tr><td data-label="Opção"><strong>NVIDIA B200 (HGX)</strong></td><td data-label="Configuração"><strong>1 nó 8× B200</strong></td><td data-label="VRAM / banda">1.440 GB HBM3E / <strong>64 TB/s</strong></td><td data-label="FP8"><strong>36 PFLOPS</strong> (+FP4 72)</td><td data-label="Preço">HGX US$ 390–550 mil; DGX B200 US$ 591 mil c/ suporte 3 anos (01/12/2026) ⇒ <strong>CIF ~US$ 470 mil</strong> <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+<tr><td data-label="Opção">NVIDIA H200</td><td data-label="Configuração">2 nós 8× H200</td><td data-label="VRAM / banda">2.256 GB / 76,8 TB/s</td><td data-label="FP8">31,7 PFLOPS</td><td data-label="Preço">Servidor 8× a partir de US$ 319.422 ⇒ CIF 2 nós ~US$ 650 mil <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+<tr><td data-label="Opção">NVIDIA H100</td><td data-label="Configuração">3 nós 8× H100</td><td data-label="VRAM / banda">1.920 GB / 80,4 TB/s</td><td data-label="FP8">47,5 PFLOPS</td><td data-label="Preço">CIF ~US$ 855 mil <span class="tag tag-est">ESTIMATIVA</span>. <strong>Dominado pelo B200/H200: não comprar novo em 2027.</strong></td></tr>
+<tr><td data-label="Opção">RTX PRO 6000 Blackwell</td><td data-label="Configuração">16 placas 96GB (2 servidores de 8)</td><td data-label="VRAM / banda">1.536 GB GDDR7 ECC / ~25,6 TB/s</td><td data-label="FP8">16,1 PFLOPS (+FP4)</td><td data-label="Preço">Placa US$ 16.000 lista (ago/2026) a US$ 17.999 varejo EUA ⇒ CIF ~US$ 420 mil <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+<tr><td data-label="Opção">NVIDIA L40S</td><td data-label="Configuração">32 placas 48GB</td><td data-label="VRAM / banda">1.536 GB GDDR6 ECC / 27,6 TB/s</td><td data-label="FP8">23,5 PFLOPS</td><td data-label="Preço">Placa US$ 9.692–9.970 (17/12/2026) ⇒ CIF ~US$ 400 mil <span class="tag tag-est">ESTIMATIVA</span>. Banda de V100 por placa.</td></tr>
+<tr><td data-label="Opção">RTX 5090 (varejo)</td><td data-label="Configuração">48 placas 32GB DIY</td><td data-label="VRAM / banda">1.536 GB GDDR7 sem ECC</td><td data-label="FP8">~20 PFLOPS</td><td data-label="Preço">US$ 6.499–6.995 no varejo EUA (3,3–3,5× o MSRP). <strong>Inviável como frota</strong>: sem NVLink/ECC, 575W/placa.</td></tr>
+</tbody></table>
+<p><strong>Disponibilidade</strong> <span class="tag tag-est">ESTIMATIVAS de mercado, dez/2026</span>: B200/HGX é produto de alocação — 8–16 semanas via OEM com alocação, &gt;20 semanas customizado; comprador sem relacionamento OEM espera mais. RTX PRO 6000 e L40S são canal profissional: semanas, com preço inflado pela memória. MI300X/MI325X: oferta OEM sob encomenda — cotar, não presumir prateleira. Some o prazo da licença americana (§4.2) e, se pleitear ex-tarifário, ~6 meses. <strong>O novo não é a rota rápida por padrão; é a rota previsível depois de aprovado.</strong></p>
+
+<h2>4.2 Tributação do novo: ex-tarifário, REDATA e licença BIS</h2>
+<p>A cascata é a mesma do seminovo (II 18%, IPI 15%, PIS/COFINS 11,75%, ICMS-PR 19,5% por dentro), mas o novo tem três portas que o usado não tem:</p>
+<ul>
+<li><strong>Licenciamento automático em regra</strong> — sem LPCO de similaridade, sem risco de indeferimento por produção nacional. É a maior diferença operacional.</li>
+<li><strong>Ex-tarifário BK/BIT — II a 0%</strong> para bem <strong>novo</strong>, descrito com precisão, sem produção nacional equivalente (Res. Gecex 512/2023 e alterações; concessões nas Res. 780/2025-BK e 781/2025-BIT, a 0%). Reduz <strong>só o II</strong>. O benefício é do produto descrito, não da empresa: primeiro procurar Ex já vigente para a descrição exata (atenção: Ex de GPU em 8471.80.00 exigiam saídas de vídeo — placa de datacenter sem vídeo não se enquadra). Pleito novo: ~<strong>6 meses</strong> entre protocolo e publicação <span class="tag tag-est">ESTIMATIVA de mercado</span>; cada Ex vale até 2 anos renováveis; regime autorizado pelo Mercosul até 31/12/2028. <span class="tag">CENÁRIO</span> Zerar o II derruba a cascata de <strong>83,7% para ~58,0% do CIF</strong> em 2026 — a maior alavanca tributária exclusiva do novo.</li>
+<li><strong>REDATA sem a dúvida do usado</strong> — quando regulamentado. Em dez/2026 segue não operacional (sem ato de NCMs), não cobre ICMS e a janela PIS/COFINS/IPI fecha em 31/12/2026. <span class="tag">CENÁRIO</span> Com REDATA em 2026, cascata ~24,7% do CIF. De 2027, o prêmio exclusivo do REDATA é o II — o mesmo que o ex-tarifário já entrega sem contrapartida. <strong>Para novo: ex-tarifário primeiro.</strong></li>
+<li><strong>Calendário 2027:</strong> IPI zero, CBS 10,4% + IBS 0,1% com crédito integral e imediato inclusive em bem de capital. <span class="tag">CENÁRIO</span> Novo com ex em 2027: <strong>caixa ≈37,8% do CIF</strong> (~10,5 p.p. creditáveis; custo definitivo ≈27%, quase só o ICMS preso). Sem ex em 2027: caixa ≈62,5%. <strong>Importar novo em 2027 com ex é, tributariamente, outra máquina que importar em 2026 sem ex.</strong></li>
+<li><strong>Garantia local é contrato, não automático:</strong> OEM com presença no Brasil pode vir com on-site de 3 anos; revendedor americano sem cobertura local, garantia só na origem. Exigir por escrito onde a garantia é honrada.</li>
+</ul>
+<div class="box"><div class="box-title">Licença de exportação americana — Brasil na lista (19/11/2026)</div>
+<p>A regra interina final do BIS (<em>Addressing Remote Access to Advanced Semiconductors</em>, 91 Fed. Reg. 74.970, <strong>vigente desde 19/11/2026</strong>) revogou formalmente a AI Diffusion Rule, mas <strong>estendeu a exigência de licença para itens de computação avançada (ECCN 3A090 — H100, H200, Blackwell, L40S e equivalentes, inclusive servidores que os incorporam) destinados a Indonésia, Malásia, Singapura, Tailândia e Brasil</strong>, com exceção apenas para usuário final/controladora com sede nos EUA.</p>
+<p>Consequências <strong>[a validar com exportador/integrador antes de qualquer depósito]</strong>: (i) comprar HGX/DGX/L40S novo de canal americano para o Brasil depende de <strong>licença BIS</strong> pedida pelo exportador — prazo e aprovação não estão nas fontes; (ii) o enquadramento de MI300X/MI325X e RTX PRO 6000/5090 precisa ser confirmado item a item — <strong>não presumir que AMD ou placa profissional estão fora</strong>; (iii) reexportação via terceiro país não apaga a exigência. Em princípio vale também para seminovo avançado, mas morde mais o novo, que depende de canal oficial.</p></div>
+
+<h2>4.3 Eficiência por real investido</h2>
+<p>Premissas: CIF de planejamento do §4.1; novo <strong>com ex-tarifário</strong> em 2026 e <strong>com ex + CBS</strong> em 2027 (caixa); seminovo no cenário cheio. Vazão agregada <span class="tag tag-est">ESTIMATIVA derivada</span> de banda/PFLOPS FP8 e formato servido, ancorada no seminovo (~10 mil tok/s, faixa 8–15 mil): MI300X ~25 mil, RTX PRO 6000 ~20 mil, B200 ~40 mil, H200×2 ~35 mil, L40S ~18 mil tok/s em lote cheio — <strong>ordem de grandeza para comparar, não medição</strong>.</p>
+<table class="stack">
+<caption>Custo posto e métricas por real <span class="tag">CENÁRIO</span></caption>
+<thead><tr><th>Parque</th><th class="num">Desembaraçado 2026 c/ ex</th><th class="num">Caixa 2027 c/ ex</th><th class="num">R$/GB posto</th><th class="num">R$ por GB/s</th><th class="num">R$/TFLOP FP8</th><th class="num">tok/s por R$ mi [EST.]</th><th class="num">kWh/Mtok [EST.]</th></tr></thead>
+<tbody>
+<tr><td data-label="Parque"><strong>Seminovo 48× V100</strong> (cheio, sem ex)</td><td class="num" data-label="2026"><strong>R$ 1,30 mi</strong></td><td class="num" data-label="2027">R$ 1,15 mi (sem ex)</td><td class="num" data-label="R$/GB"><strong>849</strong></td><td class="num" data-label="R$ por GB/s"><strong>30</strong></td><td class="num" data-label="R$/TFLOP FP8">— (sem FP8)</td><td class="num" data-label="tok/s por R$ mi">~7.700</td><td class="num" data-label="kWh/Mtok">~0,60</td></tr>
+<tr><td data-label="Parque"><strong>Novo 8× MI300X</strong></td><td class="num" data-label="2026">R$ 2,33 mi</td><td class="num" data-label="2027"><strong>R$ 2,04 mi</strong></td><td class="num" data-label="R$/GB">1.519</td><td class="num" data-label="R$ por GB/s">55</td><td class="num" data-label="R$/TFLOP FP8"><strong>112</strong></td><td class="num" data-label="tok/s por R$ mi"><strong>~10.700</strong></td><td class="num" data-label="kWh/Mtok">~0,13</td></tr>
+<tr><td data-label="Parque">Novo 16× RTX PRO 6000</td><td class="num" data-label="2026">R$ 3,77 mi</td><td class="num" data-label="2027">R$ 3,29 mi</td><td class="num" data-label="R$/GB">2.453</td><td class="num" data-label="R$ por GB/s">147</td><td class="num" data-label="R$/TFLOP FP8">234</td><td class="num" data-label="tok/s por R$ mi">~5.300</td><td class="num" data-label="kWh/Mtok">~0,22</td></tr>
+<tr><td data-label="Parque">Novo 8× B200 (HGX)</td><td class="num" data-label="2026">R$ 4,22 mi</td><td class="num" data-label="2027">R$ 3,68 mi</td><td class="num" data-label="R$/GB">2.929</td><td class="num" data-label="R$ por GB/s">66</td><td class="num" data-label="R$/TFLOP FP8">117</td><td class="num" data-label="tok/s por R$ mi">~9.500</td><td class="num" data-label="kWh/Mtok">~0,11</td></tr>
+<tr><td data-label="Parque">Novo 16× H200 (2 nós)</td><td class="num" data-label="2026">R$ 5,83 mi</td><td class="num" data-label="2027">R$ 5,09 mi</td><td class="num" data-label="R$/GB">2.585</td><td class="num" data-label="R$ por GB/s">76</td><td class="num" data-label="R$/TFLOP FP8">184</td><td class="num" data-label="tok/s por R$ mi">~6.000</td><td class="num" data-label="kWh/Mtok">~0,15</td></tr>
+<tr><td data-label="Parque">Novo 32× L40S</td><td class="num" data-label="2026">R$ 3,59 mi</td><td class="num" data-label="2027">R$ 3,13 mi</td><td class="num" data-label="R$/GB">2.337</td><td class="num" data-label="R$ por GB/s">130</td><td class="num" data-label="R$/TFLOP FP8">153</td><td class="num" data-label="tok/s por R$ mi">~5.000</td><td class="num" data-label="kWh/Mtok">~0,29</td></tr>
+</tbody></table>
+<ol>
+<li><strong>Memória e banda por real são do seminovo, sem contestação:</strong> R$ 849/GB e R$ 30 por GB/s contra, no melhor novo, R$ 1.519/GB e R$ 55 (MI300X). Quem compra memória compra seminovo.</li>
+<li><strong>Computação por real empata ou vira:</strong> em FP16 posto, MI300X (R$ 223/TFLOP) e B200 (R$ 234) empatam com o seminovo (R$ 217) — e entregam <strong>FP8 que o seminovo não tem</strong> a R$ 112–117/TFLOP. A placa nova não é cara pelo que computa; é cara pela memória HBM que carrega.</li>
+<li><strong>Vazão por real e energia por token são do novo — condicionadas à ocupação.</strong> Se a demanda só enche 10 mil tok/s, o novo entrega os mesmos 10 mil com o dobro do capital e a métrica inverte. Energia ~4,6× menor por token em lote cheio; em reais, porém, a economia é pequena perto do CAPEX (§4.4).</li>
+<li><strong>RTX PRO 6000 e L40S novos são dominados</strong> nesta régua (GDDR sem NVLink, banda menor que a do cluster usado, preço inflado em 2026): servem como nó FP8 complementar, não como parque principal. H200×2 entrega memória demais pelo preço.</li>
+</ol>
+<h3>Eficácia — o que o novo destrava</h3>
+<ul>
+<li><strong>Formato:</strong> FP8/BF16 nativos = checkpoint oficial sem requantização, treino/fine-tuning em BF16, FlashAttention moderno, stack oficial viva. <strong>Se o produto prometer FP8, prefill rápido ou SLA premium, o seminovo não é opção — é outra empresa.</strong></li>
+<li><strong>Modelos maiores/treino:</strong> 192GB (MI300X) ou 180GB (B200) por GPU com interconexão de 896 GB/s–1,8 TB/s: modelo de fronteira em FP8 num nó só, full fine-tuning de modelos médios, LoRA de 70B sem sharding exótico.</li>
+<li><strong>Vida útil e suporte:</strong> garantia típica de 3 anos (contratar cobertura local), driver com ~uma década à frente, mortalidade jovem. <strong>Horizonte além de 2028 é argumento do novo por si só.</strong></li>
+<li><strong>Infraestrutura menor:</strong> 1 nó novo contra 6 usados = menos rack, rede e pontos de falha; em compensação, nó B200 concentra ~14,3 kW num chassi só. O CAPEX de infraestrutura encolhe <span class="tag tag-est">ESTIMATIVA</span>, mas não some.</li>
+<li><strong>Valor residual:</strong> GPU nova de fronteira retém valor por 2–3 anos (depreciação de ~30–50% no ciclo <span class="tag tag-est">ESTIMATIVA</span>); V100 usada já está no piso — e o piso pode virar sucata quando o driver acabar.</li>
+</ul>
+
+<h2>4.4 Prêmio por cadeira</h2>
+<p><span class="tag">CENÁRIO</span> Amortização linear em 36 meses, sem juros, sobre 3.000 cadeiras a ~R$ 200/mês:</p>
+<table class="stack">
+<thead><tr><th>Parque</th><th class="num">Desembaraçado</th><th class="num">CAPEX/cadeira/mês @3.000</th><th class="num">@6.000</th><th class="num">Prêmio vs. seminovo @3.000</th></tr></thead>
+<tbody>
+<tr><td data-label="Parque">Seminovo 48× V100</td><td class="num" data-label="Desembaraçado">R$ 1,30 mi</td><td class="num" data-label="@3.000">R$ 12,10</td><td class="num" data-label="@6.000">R$ 6,00</td><td class="num" data-label="Prêmio">—</td></tr>
+<tr><td data-label="Parque">Novo MI300X (2027 c/ ex, caixa)</td><td class="num" data-label="Desembaraçado">R$ 2,04 mi</td><td class="num" data-label="@3.000">R$ 18,90</td><td class="num" data-label="@6.000">R$ 9,40</td><td class="num" data-label="Prêmio"><strong>+R$ 6,80</strong></td></tr>
+<tr><td data-label="Parque">Novo B200 (2027 c/ ex, caixa)</td><td class="num" data-label="Desembaraçado">R$ 3,68 mi</td><td class="num" data-label="@3.000">R$ 34,10</td><td class="num" data-label="@6.000">R$ 17,00</td><td class="num" data-label="Prêmio">+R$ 22,00</td></tr>
+<tr><td data-label="Parque">Novo RTX PRO 6000 ×16 (2027)</td><td class="num" data-label="Desembaraçado">R$ 3,29 mi</td><td class="num" data-label="@3.000">R$ 30,50</td><td class="num" data-label="@6.000">R$ 15,20</td><td class="num" data-label="Prêmio">+R$ 18,40</td></tr>
+</tbody></table>
+<p>E a energia <strong>não</strong> paga o prêmio sozinha: trocar ~15,9 MWh/mês por ~8–9 MWh/mês <span class="tag tag-est">ESTIMATIVA</span> economiza ~R$ 4–5 mil/mês contra ~R$ 20 mil/mês de amortização do prêmio do MI300X. <strong>Quem paga o novo é vazão vendável a mais (2–2,5× os tokens ⇒ até ~6.000–7.500 cadeiras), qualidade FP8 cobrável e vida útil — não a conta de luz.</strong></p>
+
+<div class="bar"><span>5 · As três trilhas lado a lado</span><span class="bar-no">comparação</span></div>
+<table class="stack">
+<caption>Custo posto, desempenho, eficiência, vida útil, tributos, risco e prazo — mesmo serviço, três caminhos</caption>
+<thead><tr><th>Critério</th><th>(1) Seminovo direto</th><th>(2) Paraguai / Maquila</th><th>(3) Novo importado</th></tr></thead>
+<tbody>
+<tr><td data-label="Critério"><strong>Equipamento</strong></td><td data-label="(1) Seminovo direto">48× V100 32GB usadas, 6 nós</td><td data-label="(2) Paraguai-Maquila">Mesmo seminovo como substrato, montado/brandeado no Paraguai</td><td data-label="(3) Novo">1 nó 8× MI300X (comparável barato) ou 1 nó B200 (fronteira)</td></tr>
+<tr><td data-label="Critério"><strong>Custo posto [CENÁRIO]</strong></td><td data-label="(1) Seminovo direto"><strong>≈R$ 1,30 mi</strong> desembaraçado (83,7% do CIF); R$ 886 mil se REDATA cobrir usado (não confirmado)</td><td data-label="(2) Paraguai-Maquila">≈R$ 1,32 mi com origem <strong>antes</strong> da estrutura (US$ 25–55 mil no 1º ciclo <span class="tag tag-est">EST.</span>); ≈R$ 1,54 mi sem origem</td><td data-label="(3) Novo">MI300X: <strong>R$ 2,33 mi</strong> (2026 c/ ex) / <strong>R$ 2,04 mi</strong> caixa (2027 c/ ex); B200: R$ 4,22 mi / R$ 3,68 mi</td></tr>
+<tr><td data-label="Critério"><strong>Desempenho</strong></td><td data-label="(1) Seminovo direto">1.536 GB, 43 TB/s, Q4/FP16, ~10 mil tok/s <span class="tag tag-est">PREMISSA</span></td><td data-label="(2) Paraguai-Maquila">Idêntico ao seminovo (mesmo silício)</td><td data-label="(3) Novo">MI300X: 1.536 GB, 42 TB/s, FP8, ~25 mil tok/s <span class="tag tag-est">EST.</span>; B200: 1.440 GB, 64 TB/s, FP8/FP4, ~40 mil <span class="tag tag-est">EST.</span></td></tr>
+<tr><td data-label="Critério"><strong>Eficiência</strong></td><td data-label="(1) Seminovo direto">Melhor R$/GB e R$ por GB/s; pior kWh/Mtok (~0,60)</td><td data-label="(2) Paraguai-Maquila">Igual ao seminovo, com custo de estrutura</td><td data-label="(3) Novo">Melhor tok/s por R$ e kWh/Mtok (~0,11–0,13) <strong>se ocupar</strong>; pior R$/GB</td></tr>
+<tr><td data-label="Critério"><strong>Vida útil / suporte</strong></td><td data-label="(1) Seminovo direto">Placas 8–9 anos, sem garantia, driver até jun/2028, fork</td><td data-label="(2) Paraguai-Maquila">Idem + responsabilidade de fabricante/importador no Brasil</td><td data-label="(3) Novo">Garantia 3 anos (contratar cobertura local), stack oficial, horizonte &gt;2030</td></tr>
+<tr><td data-label="Critério"><strong>Tributos / benefícios</strong></td><td data-label="(1) Seminovo direto">Cascata cheia; ex-tarifário vedado; REDATA incerto p/ usado; LPCO obrigatório</td><td data-label="(2) Paraguai-Maquila">Maquila 1% barata; origem economiza só o II e exige ≥US$ 83 mil de valor regional (MaxMNO) ou salto; IPI/PIS/COFINS/ICMS integrais</td><td data-label="(3) Novo">Licenciamento automático; <strong>ex-tarifário II→0%</strong>; REDATA desenhado p/ novo (não operacional); 2027 CBS creditável</td></tr>
+<tr><td data-label="Critério"><strong>Risco principal</strong></td><td data-label="(1) Seminovo direto">LPCO/prazo, mortalidade, fim de suporte, preço da V100 subindo</td><td data-label="(2) Paraguai-Maquila">Origem negada (retroativa), REO desconhecido, estrutura p/ um lote só não se paga</td><td data-label="(3) Novo"><strong>Licença BIS p/ o Brasil (desde 19/11/2026)</strong>, alocação/lead time, capital 1,6–3,2× maior parado se não encher</td></tr>
+<tr><td data-label="Critério"><strong>Prazo até operar [EST.]</strong></td><td data-label="(1) Seminovo direto">LPCO (consulta 30 dias + análise) empurra p/ 2027; garimpo de 6 nós iguais</td><td data-label="(2) Paraguai-Maquila">O mais longo: programa CNIME + origem + fronteira</td><td data-label="(3) Novo">Ex-tarifário ~6 meses (se pleitear) + lead time OEM 8–20 semanas + licença BIS; placa de canal é o novo mais rápido</td></tr>
+</tbody></table>
+
+<div class="bar"><span>6 · Híbrido — desenho, não compromisso</span><span class="bar-no">ponte</span></div>
+<p><strong>Núcleo seminovo</strong> (6 nós V100 servindo os modelos Q4 de volume) <strong>+ 1 nó novo FP8 pequeno</strong> — 2× RTX PRO 6000 Blackwell (192 GB FP8/FP4, CIF ~US$ 45 mil com host <span class="tag tag-est">ESTIMATIVA</span> ⇒ desembaraçado <span class="tag">CENÁRIO</span> ~R$ 404 mil com ex em 2026, ~R$ 352 mil de caixa em 2027) ou 4× Max-Q — para fine-tuning BF16, serving FP8 de modelo médio, dev/validação e fila premium. O híbrido compra a eficácia do novo onde ela importa por ~1/4 do prêmio do nó MI300X inteiro, mantém o CAPEX perto do seminovo e cria a ponte de migração: quando a receita provar ocupação, o próximo nó é novo inteiro e o parque V100 vira réplica/overflow até 2028. Ressalvas: duas stacks para operar e a mesma licença BIS a confirmar para a placa nova.</p>
+
+<div class="bar"><span>7 · Riscos e perguntas para parecer</span><span class="bar-no">antes de qualquer passo</span></div>
+<h2>Riscos nomeados</h2>
+<ol>
+<li><strong>Descaracterização da origem</strong> — mera montagem de substrato importado, sem salto nem conteúdo regional suficiente (ROM, art. 8º): rota 3, com cobrança retroativa possível.</li>
+<li><strong>REO desconhecido da NCM final</strong> — sem ler o Apêndice II na linha exata (e o asterisco), todo o desenho é hipótese. A NCM pode não ser 8471.50 se o node for vendido como sistema/rack integrado.</li>
+<li><strong>Substância econômica</strong> — programa aprovado exige emprego/investimento reais; estrutura de fachada arrisca cancelamento, nacionalização com tributos e multa, e autuação brasileira por simulação.</li>
+<li><strong>Licenciamento brasileiro do bem final</strong> — se a Receita entender que o equipamento contém bem de capital usado importado, o LPCO pode ser exigido mesmo vindo do Paraguai <strong>[pergunta expressa]</strong>. Origem zera II; não dispensa licenças.</li>
+<li><strong>Valoração / transfer pricing</strong> — fatura entre relacionadas sustentando origem e base tributária ao mesmo tempo; royalty de marca atrai IRRF/CIDE e INR conforme o fluxo.</li>
+<li><strong>Marca, garantia e suporte</strong> — INPI, CDC, garantia de placa usada sem suporte NVIDIA; cada spare usado que entrar depois enfrenta a mesma cascata/LPCO.</li>
+<li><strong>Repatriação e dono do lucro</strong> — sem tratado; lucro da controlada tributado no Brasil mesmo sem distribuição; crédito presumido de 9% só até 2029; Simples vedado como sócio.</li>
+<li><strong>Prazos que vencem</strong> — admissão temporária intrazona até 31/12/2030; MaxMNO de 60% até 31/12/2038 (só linhas com asterisco); REDATA sem regulamento; reforma muda a cascata em 2027.</li>
+<li><strong>Zona franca × preferência</strong> — a ressalva do ACE-18 pode anular o II zero justamente na porta mais barata.</li>
+<li><strong>Operação de serviço</strong> — importação de serviço tributada no tomador brasileiro e transferência internacional de dados (LGPD) se operar lá.</li>
+<li><strong>Novo: licença BIS e alocação</strong> — enquadramento ECCN por item (inclusive AMD e RTX PRO), prazo/aprovação da licença, lead time OEM e garantia honrada no Brasil.</li>
+</ol>
+<h2>Perguntas para parecer (item a item)</h2>
+<ul>
+<li><strong>Aduaneiro/origem (Brasil+Paraguai):</strong> qual o REO exato (Apêndice II) da NCM do produto final — salto, MaxMNO com/sem asterisco, processo, cumulativo? A lista de peças (em partes × nó completo) cumpre o REO com qual margem? Qual prova de origem o Paraguai emite hoje para o ACE-18? O bem final exige LPCO de usado? Como a Receita trata verificação retroativa neste setor?</li>
+<li><strong>Maquila (Paraguai):</strong> integração de equipamento de informática com substrato usado é aprovável no CNIME com quais mínimos? Substrato como insumo ou bem de capital em cada desenho? Garantia: valor e custo? Cumulação com a Ley 7548/2025 é permitida?</li>
+<li><strong>Tributário Brasil:</strong> classificação fiscal definitiva e alíquotas; crédito de IPI/PIS/COFINS/CBS e ICMS-CIAP no regime escolhido; REDATA aplicável ao bem final quando regulamentado; preço de transferência e valoração da fatura intragrupo; tributação do lucro conforme o dono (PJ lucro real × PF). Para o novo: Ex vigente ou pleito para a descrição exata; NCM final por item; ato de NCMs do REDATA.</li>
+<li><strong>Societário/regulatório:</strong> quem é matriz, dono da maquiladora e da marca; registro INPI e no Paraguai; contrato de maquila, garantia/suporte ao cliente; LGPD se houver processamento no Paraguai; conta bancária e câmbio.</li>
+<li><strong>Cotação/benchmark (novo):</strong> cotação firme e lead time de MI300X/B200 com garantia no Brasil; benchmark FP8 do checkpoint escolhido no nó candidato — a vazão desta prancha é estimativa derivada.</li>
+</ul>
+
+<div class="bar"><span>8 · Veredito</span><span class="bar-no">quando cada trilha ganha</span></div>
+<h2>Paraguai-Maquila: fábrica, não passagem</h2>
+<p><strong>A rota Paraguai não ganha como atalho tributário para trazer um cluster único ao Brasil.</strong> A maquila cobra 1% e entrar no Paraguai é barato, mas a origem — o único prêmio na fronteira brasileira — economiza <strong>só o II (≈R$ 186 mil no cenário)</strong>, enquanto IPI, PIS/COFINS (2026) e ICMS somam <strong>57,5% do CIF</strong>. Para merecer a origem é preciso agregar valor regional de verdade (ou importar em partes e integrar de verdade), e esse valor + frete + estrutura (US$ 25–55 mil <span class="tag tag-est">ESTIMATIVA</span>) consomem a economia num lote único: rota 2a ≈R$ 1,320 mi contra R$ 1,304 mi do direto; rota 2b (MaxMNO puro) é inviável; rota 3 (origem negada) é R$ 231 mil pior que o direto.</p>
+<p><strong>A rota ganha quando o Paraguai é fábrica/operação:</strong> (1) <strong>estrutura já existente</strong> (a facilidade do Pai <span class="tag tag-est">PREMISSA</span>) — custo incremental baixo e a economia do II aparece limpa; (2) <strong>produção repetida</strong> diluindo o fixo; (3) <strong>valor agregado que substitui compra brasileira</strong>; (4) <strong>operar lá para cliente fora do Brasil</strong>; (5) <strong>origem por salto confirmada por escrito</strong> com a BOM real. O que decide, em ordem: o REO da NCM final; o custo incremental da estrutura contra os ≈US$ 32,7 mil de economia bruta; o calendário (2027 encolhe o prêmio da origem); quem é o dono da maquiladora e como o lucro volta sem tratado. <strong>Sem o REO por escrito, a rota Paraguai é a rota 3 esperando acontecer.</strong></p>
+<h2>Novo: o ponto de virada é ocupação</h2>
+<p><strong>O novo ganha apesar do CAPEX quando:</strong> (1) <strong>ocupação sustentada alta é crível</strong> — demanda âncora que encha &gt;~60–70% da vazão do nó novo <span class="tag tag-est">PREMISSA de decisão</span>; abaixo de ~3.000 cadeiras vendáveis, o seminovo entrega o mesmo serviço com metade do capital; (2) o produto exige <strong>FP8/BF16, prefill rápido ou SLA</strong>; (3) o <strong>horizonte passa de 2028</strong> ou o payback precisa de valor residual e garantia; (4) o <strong>calendário tributário é usado</strong> — importar em 2027 com ex-tarifário pleiteado em 2026 e licença BIS confirmada antes do depósito (novo em 2026 sem ex é a pior versão da trilha); (5) o preço do novo cai ou o do seminovo sobe — ponto de virada aritmético <span class="tag">CENÁRIO</span>: MI300X a CIF ≤~US$ 175 mil desembaraçaria perto de R$ 1,37 mi, praticamente o preço do seminovo com FP8 e garantia; hoje está ~US$ 85 mil acima disso <span class="tag tag-est">ESTIMATIVA</span>.</p>
+<p><strong>O seminovo continua ganhando quando</strong> o capital é a restrição que decide, a demanda ainda é hipótese, o produto é Q4 soberano/barato e o payback precisa acontecer antes de 2028. Nesse mundo, pagar o dobro por vazão que não se vende é o erro — e o híbrido da seção 6 é a ponte.</p>
+<div class="leitura"><div class="box-title">Fechamento</div>
+<p><em>Sem demanda provada, seminovo (ou híbrido); com demanda provada e horizonte além de 2028, novo — importado em 2027, com ex-tarifário pleiteado em 2026 e licença BIS confirmada antes do depósito. E o Paraguai entra como decisão de onde a fábrica vai morar, não como atalho: com estrutura de pé, produção repetida e origem por salto confirmada por escrito, a maquila vira o que foi feita para ser — fábrica de verdade do outro lado da Ponte da Amizade, a 650 km de Curitiba.</em></p></div>
+
+<div class="bar"><span>9 · Fontes</span><span class="bar-no">web aberta · 19/12/2026</span></div>
+<p class="small">Acervo da casa sem material do tema (declaração no início). Fontes consultadas em 19/12/2026, com datas das publicações. Valores de cenário e estimativas estão rotulados no texto; preços de GPU nova são de revendedores/trackers, não lista de fabricante.</p>
+<div class="fontes">
+<h3>Maquila e incentivos paraguaios</h3>
+<ul>
+<li>Ley 7547/2025 «Del Régimen de Maquila» (08/09/2025) e Decreto 5714/2026 — via Desembarco Paraguay, guia atualizado 16/11/2026: <a href="https://desembarcopy.com/regimen-maquila-paraguay">desembarcopy.com/regimen-maquila-paraguay</a></li>
+<li>Expertzy, “Maquila no Paraguai e as empresas brasileiras” (09/12/2026): <a href="https://expertzy.com.br/blog/maquila-paraguai-empresas-brasileiras/">expertzy.com.br/blog/maquila-paraguai-empresas-brasileiras</a></li>
+<li>Ecovis Paraguay, “Régimen de Maquila en Paraguay” (normativa a novembro/2026): <a href="https://ecovisparaguay.com.py/regimen-de-maquila-en-paraguay/">ecovisparaguay.com.py/regimen-de-maquila-en-paraguay</a></li>
+<li>Ahendu, “Ley de maquila en Paraguay” e “Leyes para invertir en Paraguay” (Ley 7548/2025, zonas francas): <a href="https://ahendu.com.py/economia/ley-de-maquila-paraguay">ahendu.com.py/economia/ley-de-maquila-paraguay</a> · <a href="https://ahendu.com.py/economia/leyes-para-inversores-en-paraguay">ahendu.com.py/economia/leyes-para-inversores-en-paraguay</a></li>
+<li>MIC Paraguay, apresentação da nova lei de maquila (2025): <a href="https://www.mic.gov.py/wp-content/uploads/2025/10/Maquila2025.pdf">mic.gov.py — Maquila2025.pdf</a></li>
+<li>Ahendu, “Aranceles de importación en Paraguay” (dez/2026): <a href="https://ahendu.com.py/economia/aranceles-de-importacion-y-tasas-aduaneras">ahendu.com.py/economia/aranceles-de-importacion-y-tasas-aduaneras</a></li>
+<li>MEF Paraguay, Zona Franca (Ley 523/95): <a href="https://www.mef.gov.py/en/node/3041">mef.gov.py/en/node/3041</a></li>
+</ul>
+<h3>Origem Mercosul, entrada no Brasil e seminovo direto</h3>
+<ul>
+<li>Trading Comex, “Importar do Paraguai: Mercosul, prova de origem e o RTU” (atualizado 11/12/2026): <a href="https://www.tradingcomex.com.br/guias/importar-do-paraguai">tradingcomex.com.br/guias/importar-do-paraguai</a></li>
+<li>Observatório da Indústria RS, internalização do novo ROM (jun/2024; MaxMNO 45%/60%/50%): <a href="https://observatoriodaindustriars.org.br/wp-content/themes/observatorio/download.php?arquivo=/wp-content/uploads/2025/03/CT-28-Internalizacao-do-Novo-Regime-de-Origem-do-Mercosul-Observatorio-da-Industria.pdf">observatoriodaindustriars.org.br — CT-28 ROM</a></li>
+<li>Vouga Abogados, novidades impositivas (mar/2024; Decisões CMC 05/23 e 06/23): <a href="https://www.vouga.com.py/en/novedades-impositivas-marzo-2024/">vouga.com.py/en/novedades-impositivas-marzo-2024</a></li>
+<li>BCA Paraguay, “Importing into Brazil in 2026” e “Selling into Brazil from Paraguay” (out/2026): <a href="https://www.bcaparaguay.com.py/insights/importing-into-brazil-customs-duties-taxes-2026/">bcaparaguay.com.py — importing into Brazil</a> · <a href="https://www.bcaparaguay.com.py/insights/selling-into-brazil-from-paraguay-mercosur-maquila/">selling into Brazil</a></li>
+<li>Siscomex (oficial), “Material usado e similaridade” (Portaria Secex 249/2023; calendário dez/2026–jan/2027): <a href="https://www.gov.br/siscomex/pt-br/informacoes/importacao/material-usado-e-similaridade">gov.br/siscomex — material usado e similaridade</a></li>
+<li>Portaria Secex nº 390/2025 (DOU): <a href="https://www.in.gov.br/web/dou/-/portaria-secex-n-390-de-31-de-marco-de-2025-621064253">in.gov.br — Portaria Secex 390/2025</a></li>
+<li>Mattos Filho, “ReData: lei do regime tributário para data centers” (atualizado 01/12/2026): <a href="https://www.mattosfilho.com.br/unico/tributacao-data-centers/">mattosfilho.com.br/unico/tributacao-data-centers</a></li>
+</ul>
+<h3>Renda, tratado, serviços, energia e custos (Paraguai)</h3>
+<ul>
+<li>Paraguay Address, acordo de bitributação Brasil–Paraguai (atualizado 26/10/2026; assinado 2000, nunca promulgado): <a href="https://www.paraguayaddress.com/pt/blog/acordo-bitributacao-brasil-paraguai-uruguai-panama/">paraguayaddress.com — acordo de bitributação</a></li>
+<li>Ahendu, “Invertir en Paraguay 2026” (IRE/IVA/IRP, IDU, Ley 7548): <a href="https://ahendu.com.py/economia/invertir-en-paraguay-2026">ahendu.com.py/economia/invertir-en-paraguay-2026</a></li>
+<li>LegalBR, withholding tax on services in Brazil (atualizado 11/12/2026): <a href="https://legalbr.com.br/withholding-tax-brazil-services/">legalbr.com.br/withholding-tax-brazil-services</a></li>
+<li>Lei 14.596/2023, preço de transferência (DOU): <a href="https://www.in.gov.br/web/dou/-/lei-n-14.596-de-14-de-junho-de-2023-490002593">in.gov.br — Lei 14.596/2023</a></li>
+<li>Partners, tarifa ANDE para IA/datacenter (Resolução P/Nº 52552, out/2026): <a href="https://partners.com/es/paraguay/news/ande-ai-data-center-tariff-kuntur-286-mw">partners.com — ANDE AI data center tariff</a></li>
+<li>Move Paraguay, abrir empresa/EAS e custos 2026: <a href="https://www.moveparaguay.com/es/open-a-company/">moveparaguay.com/es/open-a-company</a></li>
+</ul>
+<h3>Equipamento novo — preços, especificações, ex-tarifário e BIS</h3>
+<ul>
+<li>Genius HPC, plataformas MI300X/MI325X (dez/2026): <a href="https://geniushpc.com/products/amd-instinct-mi300x">geniushpc.com/products/amd-instinct-mi300x</a></li>
+<li>Aliteq, B200 price (18/12/2026) e RTX 5090 price (14–19/12/2026): <a href="https://aliteq.com/b200-price">aliteq.com/b200-price</a> · <a href="https://aliteq.com/rtx-5090-price">aliteq.com/rtx-5090-price</a></li>
+<li>Brand Media Works, B200/H100/A100 purchase prices (07/12/2026): <a href="https://brandmediaworks.com/insights/nvidia-gpu-purchase-price">brandmediaworks.com/insights/nvidia-gpu-purchase-price</a></li>
+<li>Together AI, preço do H100 em 2026 (out–dez/2026): <a href="https://www.together.ai/blog/nvidia-h100-price">together.ai/blog/nvidia-h100-price</a> · Enzu, H100 e L40S (dez/2026): <a href="https://enzu.com/nvidia-h100.php">enzu.com/nvidia-h100.php</a> · <a href="https://enzu.com/nvidia-l40s.php">enzu.com/nvidia-l40s.php</a></li>
+<li>GPUWerk, RTX PRO 6000 specs/price (03/12/2026): <a href="https://gpuwerk.com/blog/rtx-pro-6000-blackwell-specs-price/">gpuwerk.com — RTX PRO 6000</a> · Neoxis, RTX PRO 6000 e L40S price (10–18/12/2026): <a href="https://neoxis.ai/blog/nvidia-rtx-pro-6000-price/">neoxis.ai — RTX PRO 6000</a> · <a href="https://neoxis.ai/blog/nvidia-l40s-price/">neoxis.ai — L40S</a></li>
+<li>TensorCore, B200 specs e MI300X vs H100 (dez/2026): <a href="https://tensorcore.si/nvidia-b200-specs/">tensorcore.si/nvidia-b200-specs</a> · <a href="https://tensorcore.si/mi300x-vs-h100/">tensorcore.si/mi300x-vs-h100</a></li>
+<li>Grupo IMEX, ex-tarifário: o que é/prazo e guia prático (dez/2026): <a href="https://grupoimex.log.br/conteudos/ex-tarifario-o-que-e">grupoimex.log.br — ex-tarifário, o que é</a> · <a href="https://grupoimex.log.br/conteudos/ex-tarifario-guia-completo">guia completo</a></li>
+<li>Solidy Consulting, ex-tarifário (dez/2026): <a href="https://solidy.consulting/insights/comercio-exterior-e-logistica/ex-tarifario-imposto-importacao-maquinas/">solidy.consulting — ex-tarifário</a> · IOR Services, ex-tarifário para servidores/GPU (2026): <a href="https://www.ior-services.com/blog/ex-tarifario-brazil-import-duty">ior-services.com — ex-tarifário</a></li>
+<li>Norton Rose Fulbright, BIS expande controles de computação avançada (dez/2026): <a href="https://www.nortonrosefulbright.com/en/insights/publications/2026/12/us-expands-advanced-computing-export-controls-to-address-remote-access-and-diversion-risks">nortonrosefulbright.com — BIS remote access</a></li>
+<li>Kirkland &amp; Ellis, BIS interim final rule (nov/2026): <a href="https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap">kirkland.com — BIS remote access gap</a></li>
+<li>Lexology, US export controls on advanced AI chips (dez/2026): <a href="https://www.lexology.com/library/detail.aspx?g=6a748ac2-6a2e-4993-8f43-848adbe00333">lexology.com — advanced AI chips</a></li>
+</ul>
+</div>
+</main>
+
+<footer><div class="footer-in">
+<svg class="beetle" viewBox="0 0 64 64" role="img" aria-label="Besouro do Rabelus Lab">
+<path d="M18 30 L6 22 M17 40 L4 40 M19 50 L8 58 M46 30 L58 22 M47 40 L60 40 M45 50 L56 58" stroke="#ffffff" stroke-width="3.5" fill="none"/>
+<path d="M27 10 C22 4 17 2 12 2 M37 10 C42 4 47 2 52 2" stroke="#ffffff" stroke-width="3" fill="none"/>
+<circle cx="32" cy="15" r="8" fill="#ffffff"/><ellipse cx="32" cy="40" rx="15" ry="19" fill="#ffffff"/>
+<path d="M32 23 L32 58" stroke="#191919" stroke-width="2.5"/>
+<path d="M19 30 C25 26 39 26 45 30" stroke="#191919" stroke-width="2.5" fill="none"/></svg>
+<div>
+<p class="maxim">ORGANIZAÇÃO É LINDO! · ANTES, DURANTE E DEPOIS, SEMPRE · CADA UM É UM. TODOS SÃO UM.</p>
+<p>Rabelus Lab — Prancha derivada nº 13 do Rabelus Nodes, 19/12/2026. Estudo de viabilidade com cenários rotulados [CENÁRIO] e estimativas marcadas; não é aconselhamento legal, contábil ou aduaneiro. Antes de comprar, importar ou montar estrutura: parecer de origem (REO), pré-consulta ao CNIME, desenho societário e de preço de transferência, licença BIS e cotação firme.</p>
+</div>
+</div></footer>
+
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.tabs button[data-panel]');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.setAttribute('aria-selected','false');});
+      btn.setAttribute('aria-selected','true');
+      ['p2a','p2b','p3'].forEach(function(id){
+        document.getElementById(id).hidden = (id!==btn.getAttribute('data-panel'));
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

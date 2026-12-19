@@ -92,6 +92,52 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Verificação feita:** acervo primeiro — Baldeck/HBM/hardware fora do catálogo (vizinhos de serving/quantização catalogados); preços, tarifas, tributos e incentivos da web em 2026-12-19 com fonte e data por bloco; equipamento ≈ R$ 711.936 sem tributos, infraestrutura CAPEX R$ 290–670 mil e fixo R$ 20–39 mil/mês sem energia, energia 15,9 MWh/mês com custo por método (ACL via varejista o menor), ranking de estados PR > SP interior > MG > SC > CE; tributos identificados e não somados; identidade visual Rabelus Lab estrita, responsiva com checagem 390px sem estouro na auditoria do build (teste no telefone do Pai decide); nada comprado nem instalado — estudo hipotético, sem plano declarado
 - **Responsável:** Demerzel
 
+
+## 11. Rabelus Nodes - Placas de Vídeo - Estudo Aprofundado
+
+- **Nome:** Rabelus Nodes - Placas de Vídeo - Estudo Aprofundado (prancha derivada nº 11 da série Rabelus Nodes)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-placas-de-video.html`
+- **Origem:** ordem do Pai em ligação por voz de 2026-12-19 (16:29–16:30 -03): o aprofundamento da prancha-mãe (nº 10) é a geração de pranchas especializadas derivadas, com estudo aprofundado das placas de vídeo; transcrição e mapa de assuntos em `workspace/research_notes/rabelus-nodes-datacenter-brasil-20261219/` (bloco4)
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo primeiro — hardware de GPU fora do catálogo (vizinhos de serving/quantização); web em 2026-12-19 com fonte e data; V100 32GB HBM2 900 GB/s sem BF16/FP8 nativos, mediana de usados US$ 975, fim de suporte (CUDA 13 sem Volta, driver R580 LTS até jun/2028), volta-forever avaliado, tabela de alternativas com custo por GB (V100 US$ 30/GB) e por GB/s (US$ 1,08), fine-tuning/LoRA no parque, mortalidade e escada de upgrade; estimativas marcadas, tributos só identificados; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
+- **Responsável:** Demerzel
+
+## 12. Rabelus Nodes - Tributação - O Que Incide em Cada Camada
+
+- **Nome:** Rabelus Nodes - Tributação - O Que Incide em Cada Camada (prancha derivada nº 12)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-tributacao.html`
+- **Origem:** ordem do Pai na mesma ligação (16:30 -03): "a tributação que tem que ser pesquisada"; bloco5 no mesmo diretório de pesquisa
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo sem material tributário (declarado); web em 2026-12-19 com fonte e data; LPCO/Decex do usado, NCM 8471.50 e limiar de valor, cascata de importação em cenário rotulado (≈R$ 594 mil, 83,7% do CIF), 2026 × 2027 na reforma, REDATA ainda não operacional, tributação da receita (Presumido + ISS 5% ≈ 19,2% em cenário; Simples não cabe), incentivos real × anúncio, mapa tributo × camada; ressalva de estudo, não parecer; identidade estrita, 390px sem estouro na auditoria
+- **Responsável:** Demerzel
+
+## 13. Rabelus Nodes - Três Trilhas de Hardware - Seminovo, Paraguai-Maquila e Novo
+
+- **Nome:** Rabelus Nodes - Três Trilhas de Hardware - Seminovo, Paraguai-Maquila e Novo (prancha derivada nº 13)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-tres-trilhas.html`
+- **Origem:** ordens do Pai na mesma ligação (16:38 e 16:40 -03): tributação do seminovo, rota Paraguai com Lei de Maquila (montar e brandear lá, registrado como fabricado no Paraguai) e terceira trilha de equipamento novo, comparadas lado a lado; blocos 6 e 7
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo sem material de maquila/origem (declarado); legislação paraguaia e brasileira da web em 2026-12-19 (Ley 7547/2025 vigente, tributo único de 1%; origem Mercosul economiza só o II e exige valor regional real ou salto tarifário); cenários rotulados das três trilhas (seminovo ≈R$ 1,30 mi desembaraçado; Paraguai com origem ≈R$ 1,32 mi antes da estrutura, sem origem ≈R$ 1,54 mi; novo MI300X ≈R$ 2,33 mi com ex-tarifário em 2026 / R$ 2,04 mi de caixa em 2027), eficiência por real, prêmio por cadeira, licença BIS desde 19/11/2026; o que exige parecer nomeado; identidade estrita, 390px sem estouro na auditoria
+- **Responsável:** Demerzel
+
+## 14. Rabelus Nodes - Escalabilidade Comercial - De 3.000 a 30.000 Cadeiras
+
+- **Nome:** Rabelus Nodes - Escalabilidade Comercial - De 3.000 a 30.000 Cadeiras (prancha derivada nº 14)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-escalabilidade.html`
+- **Origem:** ordens do Pai na mesma ligação (16:40–16:43 -03): escalabilidade programada/previsível/provisionada, redundância primeiro com terceiros em território nacional, crescer sem reinvestir do bolso, meta de 30.000 cadeiras; bloco8
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo com substrato de software de serving/escala catalogado, sem números comerciais (declarado); web em 2026-12-19 para provedores GPU com região brasileira e benchmarks; degraus até 30.000 cadeiras (10 clusters equivalentes, receita R$ 6,0 mi/mês em cenário), provisionamento de 15% da receita, redundância ociosa × sob demanda, captação B2B e gargalos; estimativas/cenários marcados; identidade estrita, 390px sem estouro na auditoria
+- **Responsável:** Demerzel
+
+## 15. Rabelus Nodes - Viabilidade e Projeções - Prancha Final
+
+- **Nome:** Rabelus Nodes - Viabilidade e Projeções - Prancha Final (prancha derivada nº 15, coroa a série)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-viabilidade.html`
+- **Origem:** fechamento ordenado pelo Pai na mesma ligação (16:44–16:45 -03): interpretação e análise holística de cada prancha, caso e trilha, apanhado estruturado de viabilidade e projeções com cenários positivos e negativos; bloco9
+- **Data:** 2026-12-19
+- **Verificação feita:** síntese dos blocos 1–8 sem pesquisa web nova (origem herdada declarada), contas conferidas e divergências reconciliadas; números de capa com conta aberta e premissa ao lado, projeções por degrau até 30.000 cadeiras, cenários positivo/base/negativo/ruptura com gatilhos, decisões na ordem certa; ressalva de estudo, não previsão de venda; identidade estrita, 390px sem estouro na auditoria
+- **Responsável:** Demerzel
+
 ---
 
 Novos artefatos entram neste catálogo no momento em que entram no corpus, com os mesmos campos: nome, caminho, origem, data, verificação feita e responsável.

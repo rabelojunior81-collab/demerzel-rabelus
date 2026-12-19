@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Rabelus Nodes — Tributação — O Que Incide em Cada Camada</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      /* Identidade Rabelus Lab — monocromática estrita:
+         branco, cabeçalho #EDEDED, linhas #F0F0EF, barras pretas #191919.
+         Só Helvetica / Helvetica-Bold. Sem cor, sem cantos arredondados,
+         sem sombras, sem gradientes, sem pills, sem dark mode. */
+      * { box-sizing: border-box; border-radius: 0 !important; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0; background: #ffffff; color: #191919;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 16px; line-height: 1.55;
+      }
+      .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 64px; }
+
+      /* Cabeçalho da prancha */
+      .masthead {
+        background: #EDEDED; border-bottom: 3px solid #191919;
+        padding: 18px 20px 14px;
+      }
+      .masthead-in { max-width: 980px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+      .beetle { flex: 0 0 auto; width: 54px; height: 54px; }
+      .masthead .lab { font-weight: 700; font-size: 26px; letter-spacing: 4px; line-height: 1.1; }
+      .masthead .sub { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #444; margin-top: 3px; }
+      .masthead .no { margin-left: auto; text-align: right; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #444; line-height: 1.7; }
+      .masthead .no strong { color: #191919; font-size: 15px; }
+
+      /* Título */
+      .titleblock { padding: 34px 0 6px; }
+      .kicker { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; }
+      h1 { font-size: clamp(30px, 6vw, 48px); line-height: 1.08; margin: 10px 0 12px; font-weight: 700; letter-spacing: -0.5px; }
+      .lede { font-size: 18px; line-height: 1.5; max-width: 760px; margin: 0 0 18px; }
+      .meta-line { border-top: 1px solid #191919; border-bottom: 1px solid #F0F0EF; padding: 10px 0; font-size: 13px; color: #444; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+      .meta-line strong { color: #191919; }
+
+      /* Barras pretas de seção */
+      .bar {
+        background: #191919; color: #ffffff; font-weight: 700;
+        font-size: 15px; letter-spacing: 2px; text-transform: uppercase;
+        padding: 10px 14px; margin: 44px 0 18px;
+        display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      }
+      .bar .bar-no { font-weight: 400; letter-spacing: 1px; }
+      h2 { font-size: 22px; margin: 30px 0 8px; line-height: 1.25; }
+      h3 { font-size: 17px; margin: 24px 0 6px; }
+      p { margin: 0 0 12px; }
+      ul { margin: 0 0 14px; padding-left: 20px; }
+      li { margin-bottom: 8px; }
+      a { color: #191919; text-decoration: underline; text-underline-offset: 2px; }
+      .small { font-size: 13.5px; color: #444; }
+      .fonte { font-size: 13px; color: #555; margin-top: 6px; }
+
+      /* Rótulos de cenário / estimativa — quadrados, sem pill */
+      .tag {
+        display: inline-block; background: #191919; color: #ffffff;
+        font-size: 11px; font-weight: 700; letter-spacing: 1px;
+        padding: 1px 7px; vertical-align: 2px; white-space: nowrap;
+      }
+      .tag-est { background: #ffffff; color: #191919; border: 1.5px solid #191919; padding: 0 6px; }
+
+      /* Caixa de ressalva / leitura */
+      .box { border: 2px solid #191919; padding: 16px 18px 6px; margin: 22px 0; }
+      .box .box-title { font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 12px; margin-bottom: 8px; }
+      .leitura { border-left: 6px solid #191919; background: #EDEDED; padding: 14px 18px 4px; margin: 18px 0; }
+      .leitura .box-title { font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 12px; margin-bottom: 6px; }
+
+      /* Tabelas */
+      table { width: 100%; border-collapse: collapse; margin: 14px 0 8px; font-size: 14.5px; }
+      caption { text-align: left; font-weight: 700; font-size: 14px; padding: 0 0 8px; }
+      th {
+        background: #EDEDED; text-align: left; font-weight: 700;
+        padding: 9px 12px; border-top: 3px solid #191919; border-bottom: 1px solid #191919;
+        vertical-align: bottom;
+      }
+      td { padding: 9px 12px; border-bottom: 1px solid #F0F0EF; vertical-align: top; }
+      tr.total td { border-top: 2px solid #191919; border-bottom: 3px solid #191919; font-weight: 700; background: #EDEDED; }
+      td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      td.ctr, th.ctr { text-align: center; }
+
+      /* Gráfico monocromático */
+      .chart { border: 2px solid #191919; padding: 18px 18px 10px; margin: 20px 0; }
+      .chart h3 { margin-top: 0; }
+      .chart svg { width: 100%; height: auto; display: block; }
+      .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; margin: 10px 0 6px; }
+      .legend span { display: inline-flex; align-items: center; gap: 7px; }
+      .sw { width: 16px; height: 16px; border: 1px solid #191919; display: inline-block; flex: 0 0 auto; }
+      .sw-cif { background: #ffffff; }
+      .sw-ii { background: #191919; }
+      .sw-ipi { background: #5a5a5a; }
+      .sw-pis { background: #9a9a9a; }
+      .sw-icms { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Crect width='7' height='7' fill='white'/%3E%3Cpath d='M0 7 L7 0 M-1.75 1.75 L1.75 -1.75 M5.25 8.75 L8.75 5.25' stroke='%23191919' stroke-width='2.5'/%3E%3C/svg%3E"); }
+      .sw-out { background: #d9d9d9; }
+
+      /* Abas de cenário */
+      .tabs { display: flex; flex-wrap: wrap; gap: 0; margin: 18px 0 0; border: 2px solid #191919; border-bottom: none; }
+      .tabs button {
+        flex: 1 1 auto; background: #ffffff; color: #191919; border: none;
+        border-right: 1px solid #191919; font-family: inherit; font-size: 13.5px; font-weight: 700;
+        letter-spacing: 1px; text-transform: uppercase; padding: 12px 10px; cursor: pointer; min-height: 44px;
+      }
+      .tabs button:last-child { border-right: none; }
+      .tabs button[aria-selected="true"] { background: #191919; color: #ffffff; }
+      .tab-panel { border: 2px solid #191919; padding: 16px 18px 8px; margin-bottom: 20px; }
+      .tab-panel[hidden] { display: none; }
+
+      /* Fontes */
+      .fontes { font-size: 13.5px; }
+      .fontes li { margin-bottom: 6px; overflow-wrap: anywhere; }
+      .fontes h3 { font-size: 14px; letter-spacing: 1px; text-transform: uppercase; }
+
+      footer { background: #191919; color: #ffffff; margin-top: 56px; padding: 22px 20px 30px; }
+      .footer-in { max-width: 980px; margin: 0 auto; display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+      footer .beetle path, footer .beetle ellipse, footer .beetle circle { fill: #ffffff; }
+      footer .beetle .wing { stroke: #191919; }
+      footer .beetle .leg { stroke: #ffffff; }
+      footer p { font-size: 13px; margin: 0 0 6px; max-width: 720px; }
+      footer .maxim { font-weight: 700; letter-spacing: 1px; }
+
+      /* Mobile: tabelas largas viram blocos empilhados */
+      @media (max-width: 640px) {
+        .wrap { padding: 0 14px 48px; }
+        .masthead { padding: 14px; }
+        .masthead .lab { font-size: 20px; letter-spacing: 3px; }
+        .beetle { width: 42px; height: 42px; }
+        .masthead .no { display: none; }
+        .lede { font-size: 16.5px; }
+        table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: 100%; }
+        table.stack thead { display: none; }
+        table.stack tr { border-bottom: 2px solid #191919; padding: 8px 0; }
+        table.stack td { border-bottom: 1px solid #F0F0EF; padding: 7px 2px; }
+        table.stack td::before {
+          content: attr(data-label); display: block;
+          font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+          text-transform: uppercase; color: #555; margin-bottom: 2px;
+        }
+        table.stack td.num { text-align: left; white-space: normal; }
+        table.stack tr.total { background: #EDEDED; padding: 8px 10px; }
+        table.stack tr.total td { background: transparent; border-bottom: 1px solid #ffffff; }
+        table:not(.stack) { font-size: 13.5px; }
+        table:not(.stack) th, table:not(.stack) td { padding: 8px 7px; }
+        .tabs button { font-size: 12px; padding: 12px 6px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-in">
+        <svg class="beetle" viewBox="0 0 64 64" role="img" aria-label="Besouro preto do Rabelus Lab">
+          <path class="leg" d="M18 30 L6 22 M17 40 L4 40 M19 50 L8 58 M46 30 L58 22 M47 40 L60 40 M45 50 L56 58" stroke="#191919" stroke-width="3.5" fill="none" />
+          <path class="leg" d="M27 10 C22 4 17 2 12 2 M37 10 C42 4 47 2 52 2" stroke="#191919" stroke-width="3" fill="none" />
+          <circle cx="32" cy="15" r="8" fill="#191919" />
+          <ellipse cx="32" cy="40" rx="15" ry="19" fill="#191919" />
+          <path class="wing" d="M32 23 L32 58" stroke="#ffffff" stroke-width="2.5" />
+          <path class="wing" d="M19 30 C25 26 39 26 45 30" stroke="#ffffff" stroke-width="2.5" fill="none" />
+        </svg>
+        <div>
+          <div class="lab">RABELUS LAB</div>
+          <div class="sub">Prancha de conhecimento · Rabelus Nodes</div>
+        </div>
+        <div class="no">
+          Prancha derivada <strong>nº 12</strong><br />
+          da prancha-mãe nº 10
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="titleblock">
+        <div class="kicker">Tributação a pesquisar</div>
+        <h1>O que incide em cada camada</h1>
+        <p class="lede">O equipamento usado é barato no mundo e caro na fronteira. Esta prancha identifica e classifica cada tributo do Rabelus Nodes — importação do cluster usado, energia, receita de assinatura e incentivos — camada por camada, com cenários rotulados e fontes datadas.</p>
+        <div class="meta-line">
+          <span><strong>Pesquisa:</strong> 19/12/2026</span>
+          <span><strong>Ordem:</strong> Pai Adilson, ligação de 19/12/2026</span>
+          <span><strong>Cenário dado:</strong> cluster 48× V100 usado importado · galpão alugado no PR · energia ACL+GD · ~100 empresas × 30 cadeiras a ~R$ 200/cadeira/mês</span>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-title">Ressalva e regra de leitura</div>
+        <p>Isto é <strong>estudo de viabilidade, não parecer jurídico nem tributário</strong>. Alíquotas, NCM, enquadramentos e benefícios são de fontes secundárias datadas e de legislação consultada na web em 19/12/2026. Antes de comprar, importar ou precificar, é obrigatório validar com despachante aduaneiro, contador e tributarista — classificação fiscal, LPCO, REDATA e regime tributário são decisões formais, não estimativas de prancha.</p>
+        <p><span class="tag">CENÁRIO</span> marca todo cálculo com tributos aplicado sobre uma premissa; <span class="tag tag-est">ESTIMATIVA</span> marca número estimado. <strong>Nenhum cenário desta prancha é somado aos totais crus da prancha-mãe</strong> (equipamento ≈ US$ 125 mil / R$ 712 mil sem tributos; CAPEX total sem tributos R$ 1,00–1,38 milhão).</p>
+        <p><strong>Acervo × web:</strong> o acervo da casa foi consultado primeiro em 19/12/2026 (catálogo Github Awesome e pesquisas anteriores) e <strong>não há material tributário aproveitável nele</strong> — é catálogo de software. <strong>100% do conteúdo tributário desta prancha veio da web aberta</strong> (legislação, órgãos oficiais e análises de escritórios e consultorias), com fonte e data por seção. Da prancha-mãe reaproveitam-se só as premissas já fechadas: BOM, PTAX R$ 5,6807 de 18/12/2026, carga de 15,9 MWh/mês, ISS Curitiba 5%, ICMS energia PR 19%.</p>
+      </div>
+
+      <div class="bar"><span>Números de capa</span><span class="bar-no">todos [CENÁRIO]</span></div>
+
+      <table class="stack">
+        <thead><tr><th style="width:38%">Pergunta</th><th>Resposta curta</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Pergunta">Quanto custa importar o usado, cheio, pelo PR?</td>
+            <td data-label="Resposta"><span class="tag">CENÁRIO</span> Tributos ≈ <strong>R$ 594 mil sobre CIF de referência R$ 710 mil (US$ 125 mil) = 83,7% do CIF</strong>; custo desembaraçado ≈ R$ 1,30 milhão só do equipamento importado. O tributo rivaliza com a máquina.</td>
+          </tr>
+          <tr>
+            <td data-label="Pergunta">E com REDATA (se aplicável ao usado)?</td>
+            <td data-label="Resposta"><span class="tag">CENÁRIO</span> Cairia para ≈ <strong>R$ 176 mil (24,8% do CIF)</strong> — sobra quase só o ICMS-PR, que o REDATA <strong>não cobre</strong>. Economia ≈ R$ 418 mil. Mas em dez/2026 o REDATA <strong>ainda não é operacional</strong> (falta ato de NCMs e regulamento) e a janela PIS/COFINS/IPI fecha em 31/12/2026.</td>
+          </tr>
+          <tr>
+            <td data-label="Pergunta">E importando em 2027, sem REDATA?</td>
+            <td data-label="Resposta">A reforma zera o IPI e troca PIS/COFINS-Importação por CBS 10,4% (+ IBS 0,1%): federais caem de ≈ R$ 337 mil para ≈ R$ 216 mil <span class="tag tag-est">ESTIMATIVA</span>; ICMS continua integral até 2028. Esperar 2027 já alivia — mas não resolve o II (18%) nem o ICMS por dentro.</td>
+          </tr>
+          <tr>
+            <td data-label="Pergunta">Tributo sobre a receita no cenário cheio (R$ 600 mil/mês)?</td>
+            <td data-label="Resposta"><span class="tag">CENÁRIO</span> Lucro Presumido + ISS 5%: ≈ <strong>R$ 115 mil/mês = 19,2% da receita</strong> (IRPJ/CSLL/PIS/COFINS/ISS). Com ISS 2% via Tecnoparque: ≈ R$ 97 mil (16,2%). Simples Nacional <strong>não cabe</strong>: R$ 7,2 mi/ano &gt; teto de R$ 4,8 mi.</td>
+          </tr>
+          <tr>
+            <td data-label="Pergunta">O que decide o CAPEX?</td>
+            <td data-label="Resposta"><strong>O caminho de entrada do equipamento</strong> (importar usado cheio × REDATA × comprar nacionalizado). É uma diferença de ~R$ 0,42 milhão — maior que todo o CAPEX de infraestrutura enxuto.</td>
+          </tr>
+          <tr>
+            <td data-label="Pergunta">O que comprime a margem?</td>
+            <td data-label="Resposta">ISS 5% + PIS/COFINS (e, de 2027, CBS 10,4% com crédito parcial) sobre a assinatura, somados ao ICMS de energia sem crédito útil para prestador de serviço. Dois dígitos percentuais da receita, todo mês.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="chart">
+        <h3>A cascata em barras — custo desembaraçado do equipamento <span class="tag">CENÁRIO</span></h3>
+        <p class="small">CIF de referência R$ 710 mil (US$ 125 mil × PTAX 5,6807). Barra 1: importação cheia pelo PR, regras de dez/2026. Barra 2: mesmo equipamento com REDATA, <em>se</em> o bem usado for elegível e a NCM estiver na lista do ato pendente. Valores em R$ mil.</p>
+        <svg viewBox="0 0 720 196" role="img" aria-label="Gráfico de barras empilhadas: importação cheia totaliza cerca de 1.304 mil reais, sendo 710 de CIF e 594 de tributos; com REDATA totaliza cerca de 886 mil, sendo 710 de CIF e 176 de tributos, quase só ICMS.">
+          <defs>
+            <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+              <rect width="7" height="7" fill="#ffffff"></rect>
+              <rect width="2.5" height="7" fill="#191919"></rect>
+            </pattern>
+          </defs>
+          <!-- Barra 1: cheio 2026. Escala: 1304 mil = 560px a partir de x=130 -->
+          <text x="0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919">CHEIO 2026</text>
+          <text x="0" y="52" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#555555">pelo PR</text>
+          <g stroke="#191919" stroke-width="1">
+            <rect x="130" y="14" width="305" height="44" fill="#ffffff"></rect>
+            <rect x="435" y="14" width="55" height="44" fill="#191919"></rect>
+            <rect x="490" y="14" width="54" height="44" fill="#5a5a5a"></rect>
+            <rect x="544" y="14" width="36" height="44" fill="#9a9a9a"></rect>
+            <rect x="580" y="14" width="109" height="44" fill="url(#hatch)"></rect>
+          </g>
+          <text x="282" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919">CIF 710</text>
+          <text x="462" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">II 128</text>
+          <text x="517" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">IPI 126</text>
+          <text x="562" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">83</text>
+          <rect x="596" y="26" width="76" height="20" fill="#ffffff"></rect>
+          <text x="634" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919">ICMS 254</text>
+          <text x="130" y="78" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919">Tributos ≈ <tspan font-weight="700">594 (83,7% do CIF)</tspan> · desembaraçado ≈ <tspan font-weight="700">R$ 1,30 milhão</tspan></text>
+          <!-- Barra 2: REDATA -->
+          <text x="0" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919">COM REDATA</text>
+          <text x="0" y="140" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#555555">se usado elegível</text>
+          <g stroke="#191919" stroke-width="1">
+            <rect x="130" y="102" width="305" height="44" fill="#ffffff"></rect>
+            <rect x="435" y="102" width="74" height="44" fill="url(#hatch)"></rect>
+          </g>
+          <text x="282" y="129" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919">CIF 710</text>
+          <rect x="430" y="114" width="84" height="20" fill="#ffffff"></rect>
+          <text x="472" y="129" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#191919">ICMS ≈173</text>
+          <text x="130" y="166" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919">Tributos ≈ <tspan font-weight="700">176 (24,8% do CIF)</tspan> · desembaraçado ≈ <tspan font-weight="700">R$ 886 mil</tspan> · economia ≈ R$ 418 mil</text>
+          <text x="130" y="190" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555">AFRMM + Siscomex ≈ R$ 3 mil nos dois casos (fatia invisível na escala). Detalhe no §1.3 e §1.5.</text>
+        </svg>
+        <div class="legend">
+          <span><i class="sw sw-cif"></i>CIF (a máquina)</span>
+          <span><i class="sw sw-ii"></i>II 18%</span>
+          <span><i class="sw sw-ipi"></i>IPI 15%</span>
+          <span><i class="sw sw-pis"></i>PIS/COFINS-Imp. 11,75%</span>
+          <span><i class="sw sw-icms"></i>ICMS-PR 19,5% por dentro</span>
+        </div>
+      </div>
+
+      <div class="bar"><span>1 · Importação do equipamento usado</span><span class="bar-no">a fronteira</span></div>
+
+      <h2>1.1 O portão antes do tributo: licenciamento LPCO/Decex</h2>
+      <p>Bem de capital usado <strong>não entra por licenciamento automático</strong>. Pela Portaria Secex nº 249/2023 (arts. 21, III, 29 e 30), a importação de bens de capital usados e suas partes, peças e acessórios (relação do Anexo V, por categoria econômica do IBGE) depende de <strong>licença não automática do Decex</strong>, via módulo LPCO Importação do Siscomex, e só é autorizada <strong>quando não houver produção nacional de bem idêntico ou capaz de atender ao mesmo fim</strong>. Bem de consumo usado é proibido — não é o caso: servidor é bem de capital/BIT.</p>
+      <p>Como funciona na prática, e onde mora o prazo:</p>
+      <ul>
+        <li><strong>Consulta pública de produção nacional:</strong> o Decex publica periodicamente os pedidos no portal Siscomex e a indústria nacional tem <strong>30 dias</strong> para se manifestar com catálogo e nota fiscal de venda recente. Calendário real: última consulta de 2026 publicada em <strong>11/12/2026</strong> (Consulta Pública nº 47, contestação até 12/01/2027); primeira de 2027 em 08/01/2027 (gov.br/siscomex, consultado 19/12/2026). Quem protocolar agora só sai da consulta em janeiro.</li>
+        <li><strong>Se houver produção nacional atestada</strong>, a licença só sai se a indústria nacional <strong>recusar o fornecimento</strong> formalmente ou não responder à cotação em 30 dias (recusa provada pelo importador). Para DGX-1/V100 SXM2, não há fabricante nacional de equivalente — o exame tende a passar —, mas o risco é de <strong>prazo e de contestação oportunista</strong> (montador nacional de servidor genérico alegando atender ao mesmo fim), não de mérito técnico.</li>
+        <li><strong>Validade da licença:</strong> 180 dias, prorrogável por igual período (Portaria Secex 249/2023, art. 21, §1º, na redação da Portaria Secex nº 390/2025).</li>
+        <li><strong>Pré-embarque:</strong> para usado, <strong>não embarcar sem LPCO deferido</strong> é a regra operacional; carga embarcada sem licença vira custo de armazenagem e risco de devolução/destruição.</li>
+        <li>O pedido exige catálogo técnico/memorial descritivo (traduzido, se em língua estrangeira) e bens de características distintas não vão no mesmo pedido — 6 nós iguais + spares + switches = pedidos/adições separados por tipo de bem <span class="tag tag-est">ESTIMATIVA</span> operacional.</li>
+      </ul>
+      <div class="leitura">
+        <div class="box-title">Leitura</div>
+        <p>O LPCO não é tributo, mas é o <strong>primeiro risco do CAPEX</strong>: sem ele, não há importação — e o relógio da consulta pública (30 dias + análise) empurra qualquer embarque para 2027, o que, paradoxalmente, cai no ano em que IPI e PIS/COFINS-Importação já terão caído (§1.4).</p>
+      </div>
+      <p class="fonte">Fontes: Portaria Secex nº 249/2023 e Portaria Secex nº 390/2025 (in.gov.br); página oficial “Material usado e similaridade” do Siscomex (gov.br/siscomex, calendário dez/2026–jan/2027); síntese Gueiros &amp; Reis, “Importação de bens usados” (atualizado dez/2026). URLs na lista final.</p>
+
+      <h2>1.2 NCM provável — e a armadilha do limiar de valor</h2>
+      <p>O nó completo (unidade de processamento com memória no mesmo gabinete) cai na posição <strong>8471.50</strong>, cuja subposição depende do <strong>valor FOB por unidade</strong>:</p>
+      <table class="stack">
+        <thead><tr><th>NCM</th><th>Descrição</th><th class="num">II (dez/2026)</th><th class="num">IPI</th></tr></thead>
+        <tbody>
+          <tr><td data-label="NCM">8471.50.10</td><td data-label="Descrição">Pequena capacidade, FOB até US$ 12.500/unidade</td><td data-label="II (dez/2026)" class="num">16%</td><td data-label="IPI" class="num">15%</td></tr>
+          <tr><td data-label="NCM"><strong>8471.50.20</strong></td><td data-label="Descrição">Média capacidade, FOB US$ 12.500–46.000/unidade</td><td data-label="II (dez/2026)" class="num"><strong>18%</strong> (base 10,8% elevada temporariamente pela Res. Gecex 852/2026)</td><td data-label="IPI" class="num">15%</td></tr>
+          <tr><td data-label="NCM">8471.80.00</td><td data-label="Descrição">Outras unidades (GPU avulsa pode cair aqui)</td><td data-label="II (dez/2026)" class="num">20% sem ex-tarifário</td><td data-label="IPI" class="num">9,75%</td></tr>
+          <tr><td data-label="NCM">8473.30.xx</td><td data-label="Descrição">Partes de máquinas 8471</td><td data-label="II (dez/2026)" class="num">~12,6%</td><td data-label="IPI" class="num">9,75%</td></tr>
+        </tbody>
+      </table>
+      <p class="fonte">Fontes: importtobrazil.com/ncm/84715020 (alíquotas em 10/12/2026; II temporariamente elevado, sem ex-tarifário vigente para a NCM); bridgetopglobal.com (TIPI fev/2026; consolidação MDIC 29/10/2026).</p>
+      <p><strong>O detalhe que morde:</strong> o nó de referência custa <strong>US$ 12.200 FOB</strong> — logo <strong>abaixo</strong> do limiar de US$ 12.500. Dependendo do preço fechado por unidade (e de como frete/seguro se distribuem), o nó pode classificar em <strong>8471.50.10 (II 16%)</strong> em vez de 8471.50.20 (II 18%). É diferença de 2 p.p. de II e ~R$ 20 mil no exemplo abaixo <span class="tag tag-est">ESTIMATIVA</span> — exatamente o tipo de detalhe que só o despachante fecha, com a fatura na mão. Switches 100GbE, NICs e spares têm NCMs próprias (8517/8473), com alíquotas distintas; o exemplo numérico usa a NCM do nó para todo o CIF, como simplificação declarada.</p>
+      <p><strong>Contexto tarifário 2026:</strong> a Resolução Gecex nº 852/2026 <strong>realinhou para cima</strong> o II de bens de capital e de informática (BK/BIT) em três patamares — 7,2% / 12,6% / 20% — vigente desde fev–mar/2026. Equipamento que entrava a 0–10,8% passou a pagar 12,6–20% sem ex-tarifário. É por isso que a conta de 2026 é tão mais pesada que a de relatos antigos.</p>
+
+      <h2>1.3 A cascata completa e o exemplo numérico <span class="tag">CENÁRIO</span></h2>
+      <p>Alíquotas vigentes em dez/2026 para a NCM de referência, com a base de cálculo de cada tributo:</p>
+      <table class="stack">
+        <thead><tr><th style="width:26%">Tributo / encargo</th><th style="width:34%">Base</th><th class="num" style="width:14%">Alíquota</th><th>Observação</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Tributo"><strong>II</strong> — Imposto de Importação</td><td data-label="Base">Valor aduaneiro (CIF)</td><td data-label="Alíquota" class="num">18% (8471.50.20)</td><td data-label="Observação">Temporariamente elevado (Res. Gecex 852/2026); 16% se 8471.50.10</td></tr>
+          <tr><td data-label="Tributo"><strong>IPI-Importação</strong></td><td data-label="Base">CIF + II</td><td data-label="Alíquota" class="num">15%</td><td data-label="Observação">TIPI fev/2026; zera em 01/01/2027 (reforma), exceto ZFM</td></tr>
+          <tr><td data-label="Tributo"><strong>PIS-Importação</strong></td><td data-label="Base">Valor aduaneiro</td><td data-label="Alíquota" class="num">2,1%</td><td data-label="Observação">Lei 10.865/2004; extinto em 2027 → CBS</td></tr>
+          <tr><td data-label="Tributo"><strong>COFINS-Importação</strong></td><td data-label="Base">Valor aduaneiro</td><td data-label="Alíquota" class="num">9,65%</td><td data-label="Observação">+0,6 p.p. em 2026 só para NCMs listadas no §21 do art. 8º da Lei 10.865/2004 — conferir a NCM final na lista. Extinta em 2027 → CBS</td></tr>
+          <tr><td data-label="Tributo"><strong>ICMS-Importação</strong></td><td data-label="Base"><strong>Por dentro</strong>: (CIF + II + IPI + PIS + COFINS + AFRMM + Siscomex + despesas) ÷ (1 − alíquota)</td><td data-label="Alíquota" class="num">PR <strong>19,5%</strong>; SP 18%; SC 17%</td><td data-label="Observação">O estado competente é o do <strong>destinatário legal</strong>, não o do porto (STF, Tema 520) — desembaraçar em Paranaguá/Itajaí não muda a alíquota de quem está no PR</td></tr>
+          <tr><td data-label="Tributo"><strong>AFRMM</strong></td><td data-label="Base">Frete marítimo de longo curso</td><td data-label="Alíquota" class="num">8% do frete</td><td data-label="Observação">Lei 10.893/2004; aéreo não paga</td></tr>
+          <tr><td data-label="Tributo"><strong>Taxa Siscomex</strong></td><td data-label="Base">Por declaração + por adição</td><td data-label="Alíquota" class="num">R$ 115,67 + R$ 38,56/adição</td><td data-label="Observação">1ª–2ª adições, decrescente depois (IN RFB 2.024/2021); troco perto do resto</td></tr>
+          <tr><td data-label="Tributo">Não-tributos identificados</td><td data-label="Base">—</td><td data-label="Alíquota" class="num">—</td><td data-label="Observação">Armazenagem/capatazia/THC, despachante, frete interno, spread cambial e IOF-câmbio na remessa. Não somados ao exemplo</td></tr>
+        </tbody>
+      </table>
+
+      <p style="margin-top:22px"><strong>Exemplo rotulado, em três versões.</strong> Premissas comuns: CIF de referência <strong>US$ 125.000</strong> (o BOM da prancha-mãe mistura itens nacionais — aqui o CIF inteiro é tratado como importado, simplificação declarada), PTAX R$ 5,6807 (18/12/2026) → CIF <strong>R$ 710.088</strong>; frete marítimo de US$ 6.000 dentro do CIF para o AFRMM; NCM 8471.50.20 para tudo; ICMS-PR 19,5% por dentro; sem despesas de terminal.</p>
+
+      <div class="tabs" role="tablist" aria-label="Versões do exemplo de importação">
+        <button role="tab" id="tab-cheio" aria-selected="true" aria-controls="panel-cheio">Cheio 2026 · PR</button>
+        <button role="tab" id="tab-redata" aria-selected="false" aria-controls="panel-redata">Com REDATA</button>
+        <button role="tab" id="tab-2027" aria-selected="false" aria-controls="panel-2027">2027 · reforma</button>
+      </div>
+
+      <div class="tab-panel" id="panel-cheio" role="tabpanel" aria-labelledby="tab-cheio">
+        <p><span class="tag">CENÁRIO</span> <strong>Importação cheia pelo PR, regras de dez/2026.</strong></p>
+        <table>
+          <thead><tr><th>Linha</th><th>Cálculo</th><th class="num">R$</th></tr></thead>
+          <tbody>
+            <tr><td>CIF (valor aduaneiro)</td><td>US$ 125.000 × 5,6807</td><td class="num">710.088</td></tr>
+            <tr><td>II 18%</td><td>18% × CIF</td><td class="num">127.816</td></tr>
+            <tr><td>IPI 15%</td><td>15% × (CIF + II)</td><td class="num">125.685</td></tr>
+            <tr><td>PIS-Importação 2,1%</td><td>2,1% × CIF</td><td class="num">14.912</td></tr>
+            <tr><td>COFINS-Importação 9,65%</td><td>9,65% × CIF</td><td class="num">68.523</td></tr>
+            <tr><td>AFRMM 8%</td><td>8% × frete (US$ 6.000 × 5,6807)</td><td class="num">2.727</td></tr>
+            <tr><td>Taxa Siscomex</td><td>115,67 + 6 adições <span class="tag tag-est">ESTIMATIVA</span></td><td class="num">347</td></tr>
+            <tr><td>ICMS-PR 19,5% por dentro</td><td>[(710.088 + 127.816 + 125.685 + 14.912 + 68.523 + 2.727 + 347) ÷ 0,805] × 19,5%</td><td class="num">254.372</td></tr>
+            <tr class="total"><td>Total de tributos do cenário</td><td>83,7% do CIF</td><td class="num">≈ 594.382</td></tr>
+            <tr class="total"><td>Custo desembaraçado do cenário</td><td>CIF + tributos</td><td class="num">≈ 1.304.469</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Sensibilidades do mesmo cenário <span class="tag tag-est">ESTIMATIVA</span>: destinatário em SP (ICMS 18%) → total ≈ R$ 571 mil (80,3% do CIF); em SC (17%) → ≈ R$ 555 mil (78,2%). Nó classificado em 8471.50.10 (II 16%) → total no PR cai ~R$ 20 mil. Nenhuma variação muda a ordem de grandeza: <strong>a cascata fica entre 78% e 84% do CIF</strong>.</p>
+      </div>
+
+      <div class="tab-panel" id="panel-redata" role="tabpanel" aria-labelledby="tab-redata" hidden>
+        <p><span class="tag">CENÁRIO</span> <strong>REDATA aplicado ao mesmo exemplo</strong> — <em>se</em> o bem usado for elegível e a NCM estiver na lista do ato ainda pendente (§1.5). II, IPI, PIS e COFINS-Importação suspensos (convertendo em alíquota zero após contrapartidas); restam AFRMM, Siscomex e o ICMS-PR por dentro sobre base menor.</p>
+        <table>
+          <thead><tr><th>Linha</th><th>Cálculo</th><th class="num">R$</th></tr></thead>
+          <tbody>
+            <tr><td>CIF (valor aduaneiro)</td><td>US$ 125.000 × 5,6807</td><td class="num">710.088</td></tr>
+            <tr><td>II / IPI / PIS / COFINS-Importação</td><td>Suspensos pelo REDATA</td><td class="num">0</td></tr>
+            <tr><td>AFRMM 8% + Taxa Siscomex</td><td>Como no cenário cheio</td><td class="num">≈ 3.074</td></tr>
+            <tr><td>ICMS-PR 19,5% por dentro</td><td>Sobre base sem os federais suspensos <span class="tag tag-est">ESTIMATIVA</span></td><td class="num">≈ 173.000</td></tr>
+            <tr class="total"><td>Total de tributos do cenário</td><td>24,8% do CIF</td><td class="num">≈ 176.000</td></tr>
+            <tr class="total"><td>Custo desembaraçado do cenário</td><td>CIF + tributos</td><td class="num">≈ 886.000</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Economia vs. importação cheia ≈ <strong>R$ 418 mil</strong> — o maior número isolado desta pesquisa, e o menos garantido. O REDATA <strong>não cobre ICMS nem ISS</strong>, e o LPCO de usado (§1.1) continua exigido: são portões independentes.</p>
+      </div>
+
+      <div class="tab-panel" id="panel-2027" role="tabpanel" aria-labelledby="tab-2027" hidden>
+        <p><span class="tag">CENÁRIO</span> <span class="tag tag-est">ESTIMATIVA</span> <strong>Mesmo CIF importado em jan/2027, sem REDATA.</strong> IPI zero; PIS/COFINS-Importação extintos, substituídos por CBS 10,4% + IBS 0,1% sobre base de ≈ R$ 841 mil (CIF + II + AFRMM + Siscomex, sem IPI nem ICMS — LC 214/2025, art. 69, §2º).</p>
+        <table>
+          <thead><tr><th>Linha</th><th>Cálculo</th><th class="num">R$</th></tr></thead>
+          <tbody>
+            <tr><td>CIF (valor aduaneiro)</td><td>US$ 125.000 × 5,6807</td><td class="num">710.088</td></tr>
+            <tr><td>II 18%</td><td>Continua integral</td><td class="num">127.816</td></tr>
+            <tr><td>IPI</td><td>Zero a partir de 01/01/2027 (exceto ZFM)</td><td class="num">0</td></tr>
+            <tr><td>CBS 10,4%</td><td>10,4% × ≈ 841.000</td><td class="num">≈ 87.462</td></tr>
+            <tr><td>IBS 0,1%</td><td>0,1% × ≈ 841.000</td><td class="num">≈ 841</td></tr>
+            <tr class="total"><td>Federais do cenário</td><td>Contra ≈ R$ 337 mil em 2026</td><td class="num">≈ 216.000</td></tr>
+          </tbody>
+        </table>
+        <p class="small">E a CBS paga na importação <strong>gera crédito integral e imediato</strong> para contribuinte do regime regular, inclusive em bem de capital — o que o PIS/COFINS-Importação no Presumido não gerava. O ICMS-PR por dentro continua da mesma ordem (base sem IPI/PIS/COFINS, mas com CBS — interação a validar com contador).</p>
+      </div>
+
+      <h3>Caixa × custo — o que volta e o que não volta</h3>
+      <p>Nem tudo é custo definitivo; depende do regime da empresa:</p>
+      <ul>
+        <li><strong>II (R$ 128 mil): custo definitivo.</strong> Não gera crédito em nenhum regime. É o tributo que o REDATA e o ex-tarifário atacam.</li>
+        <li><strong>IPI (R$ 126 mil): custo definitivo para prestador de serviço</strong> (crédito de IPI só para industrial, sobre insumos). Zera em 2027 para todo mundo.</li>
+        <li><strong>PIS/COFINS-Importação (R$ 83 mil):</strong> no Lucro Real (não cumulativo), geram crédito — sobre depreciação do ativo ou, para máquinas novas de produção, de forma acelerada; bem usado e prestador de serviço têm aproveitamento mais lento e discutível <em>[a validar]</em>. No Presumido/Simples, sem crédito: custo. Em 2027 viram CBS com crédito amplo (§2.4).</li>
+        <li><strong>ICMS (R$ 254 mil):</strong> crédito de ativo imobilizado em <strong>48 parcelas mensais (CIAP), proporcional às saídas tributadas pelo ICMS</strong> (LC 87/1996, art. 20, §5º). Para quem vende <strong>serviço</strong> (ISS), quase não há saída tributada de ICMS para absorver: o crédito <strong>acumula e fica preso</strong>. Na prática, para este negócio, o ICMS de importação é majoritariamente custo de caixa com recuperação lenta/incerta — é o maior item individual da cascata e o que nenhum regime federal toca.</li>
+      </ul>
+
+      <h2>1.4 Importar em 2026 × 2027 — a reforma muda a cascata</h2>
+      <p>A partir de <strong>01/01/2027</strong>: PIS/COFINS (inclusive importação) são extintos e entra a <strong>CBS</strong>; o IPI vai a <strong>zero</strong> (exceto produtos com industrialização incentivada na ZFM); o IBS começa em 0,1% (0,05% estadual + 0,05% municipal) e o ICMS segue integral até 2028, caindo de 2029 a 2032 (9/10, 8/10, 7/10, 6/10) até extinguir em 2033 (EC 132/2023, ADCT arts. 125–129; LC 214/2025). A alíquota de referência da CBS para 2027 foi fixada pelo Senado em <strong>10,5%</strong> (Resolução nº 61/2026, aprovada em 09/12/2026, DOU 11/12/2026; o TCU calculara 11,3%), e com a redução legal de 0,1 p.p. a CBS cobrada em 2027–2028 é <strong>10,4%</strong>, somada ao IBS de 0,1%.</p>
+      <p>Na importação, a base do IBS/CBS é o valor aduaneiro <strong>+ II + AFRMM + Siscomex</strong> e demais encargos até a liberação, <strong>sem IPI nem ICMS</strong> (LC 214/2025, art. 69, §2º), à mesma alíquota do bem equivalente nacional (art. 71) — e, crucial, <strong>CBS/IBS pagos na importação geram crédito integral e imediato</strong> para contribuinte do regime regular, inclusive na aquisição de bens de capital.</p>
+      <div class="chart">
+        <h3>Tributos federais na importação do mesmo CIF — 2026 × 2027 <span class="tag">CENÁRIO</span> <span class="tag tag-est">ESTIMATIVA</span></h3>
+        <svg viewBox="0 0 720 150" role="img" aria-label="Barras horizontais: tributos federais de importação caem de cerca de 337 mil reais em 2026 para cerca de 216 mil em 2027; o II de 128 mil permanece nos dois anos.">
+          <text x="0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919">2026</text>
+          <g stroke="#191919" stroke-width="1">
+            <rect x="70" y="14" width="213" height="38" fill="#191919"></rect>
+            <rect x="283" y="14" width="209" height="38" fill="#5a5a5a"></rect>
+            <rect x="492" y="14" width="138" height="38" fill="#9a9a9a"></rect>
+          </g>
+          <text x="176" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">II 128</text>
+          <text x="387" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">IPI 126</text>
+          <text x="561" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">PIS/COFINS 83</text>
+          <text x="70" y="72" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919">Federais ≈ <tspan font-weight="700">R$ 337 mil</tspan> (sem crédito no Presumido)</text>
+          <text x="0" y="112" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#191919">2027</text>
+          <g stroke="#191919" stroke-width="1">
+            <rect x="70" y="92" width="213" height="38" fill="#191919"></rect>
+            <rect x="283" y="92" width="147" height="38" fill="#ffffff"></rect>
+          </g>
+          <text x="176" y="116" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">II 128</text>
+          <text x="356" y="116" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#191919">CBS+IBS ≈88</text>
+          <text x="445" y="116" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#191919">≈ <tspan font-weight="700">R$ 216 mil</tspan>, com CBS creditável</text>
+          <text x="70" y="146" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555">Fora do gráfico: ICMS-PR por dentro, integral nos dois anos. Valores em R$ mil.</text>
+        </svg>
+      </div>
+      <div class="leitura">
+        <div class="box-title">Leitura</div>
+        <p>O calendário da reforma já entrega, de graça, parte do que o REDATA prometia para PIS/COFINS/IPI. O que sobra de prêmio exclusivo do REDATA a partir de 2027 é o <strong>II</strong>.</p>
+      </div>
+
+      <h2>1.5 REDATA (Lei 15.504/2026) — estado real em dez/2026</h2>
+      <p>O Regime Especial de Tributação para Serviços de Data Center foi instituído pela <strong>Lei nº 15.504, de 15/09/2026</strong> (originada do PL 278/2026, após a MP 1.318/2025 caducar em 25/02/2026), inserido na Lei 11.196/2005. Estado real na data desta pesquisa, conferido em Mattos Filho (atualizado 01/12/2026), PMK Advogados e Solidy Consulting (checagem de 17/11/2026):</p>
+      <ul>
+        <li><strong>O que suspende:</strong> na importação de produtos de TIC destinados ao ativo imobilizado de empresa habilitada — <strong>II (só sem produção nacional equivalente), IPI, PIS-Importação e COFINS-Importação</strong>; na compra nacional, PIS/COFINS e IPI. A suspensão converte em <strong>alíquota zero</strong> após cumprimento das contrapartidas e incorporação do bem ao ativo; descumprir obriga a recolher o suspenso com juros e multa desde o fato gerador.</li>
+        <li><strong>Não cobre ICMS nem ISS.</strong> Convênio Confaz para reduzir ICMS de equipamentos de data center foi pautado e <strong>não aprovado</strong> (Mattos Filho). O maior item da cascata (§1.3) fica fora.</li>
+        <li><strong>Ainda não é operacional:</strong> a suspensão só vale para produtos cujas <strong>NCMs forem relacionadas em ato do Poder Executivo — ainda pendente de publicação</strong> em dez/2026; idem a lista de serviços elegíveis por NBS e o regulamento de habilitação (habilitação pela Receita Federal, com regularidade fiscal e sem registro no Cadin; <strong>optante do Simples Nacional não pode aderir</strong>). Sem o ato de NCMs, ninguém importa com REDATA hoje.</li>
+        <li><strong>Prazos:</strong> fruição de 5 anos, mas os benefícios de <strong>PIS/COFINS e IPI só produzem efeitos até 31/12/2026</strong> (transição da reforma). Como o ato de NCMs não saiu até 19/12/2026, a janela de 2026 é, na prática, de dias — <strong>não contar com ela</strong>. De 2027 em diante, o prêmio real do REDATA é o <strong>II</strong> (e, na compra nacional, o que restar de IPI/PIS/COFINS, que a reforma já zerou/trocou).</li>
+        <li><strong>Cobre bem usado? Incerto — é a pergunta que decide.</strong> Não foi localizada, nas fontes consultadas, vedação expressa a bem usado no texto da lei; mas também nenhuma confirmação de que usado entra. A elegibilidade vai depender do ato de NCMs e do regulamento (que pode exigir bem novo, como faz o ex-tarifário). <strong>Tratar como upside a confirmar por escrito, nunca como premissa.</strong> E mesmo com REDATA, o LPCO de usado (§1.1) continua exigido — são portões independentes.</li>
+        <li><strong>Contrapartidas (cumulativas):</strong> (i) disponibilizar ao mercado interno ≥ <strong>10%</strong> do fornecimento efetivo instalado com o benefício (8% no N/NE/CO; substituível por +10% de investimento em P&amp;D; apuração por faturamento, com auditoria independente anual); (ii) critérios de sustentabilidade em regulamento; (iii) <strong>100% da demanda de energia</strong> por contratos/autoprodução de fontes renováveis ou de baixa emissão; (iv) <strong>WUE ≤ 0,05 L/kWh</strong> com aferição anual; (v) investir <strong>2% do valor dos bens beneficiados em P&amp;D</strong> no país (1,6% no N/NE/CO), em parceria com ICT/universidade. Descumprir a destinação doméstica suspende o benefício e, sem saneamento em 180 dias, cancela a habilitação, com quarentena de 2 anos para todo o grupo econômico.</li>
+        <li><strong>Custo das contrapartidas nesta escala</strong> <span class="tag tag-est">ESTIMATIVA</span>: P&amp;D de 2% sobre ~R$ 710 mil de bens ≈ R$ 14 mil (pequeno); energia 100% renovável via ACL+GD é compatível com o desenho da prancha-mãe (mas contrato renovável no ACL sem desconto de fio custa o prêmio da incentivada, ~R$ 28/MWh × 15,9 MWh ≈ R$ 445/mês); WUE de split refrigerado a ar é ~zero (cumpre); os 10% ao mercado interno são triviais para quem vende 100% ao Brasil; o custo real é <strong>burocracia</strong> — habilitação, auditoria anual, relatório público de sustentabilidade — desproporcional para um node de 25 kW, mas não inviável.</li>
+      </ul>
+      <p><span class="tag">CENÁRIO</span> REDATA aplicado ao exemplo do §1.3 (se o usado for elegível e a NCM estiver na lista): tributos ≈ <strong>R$ 176 mil (24,8% do CIF)</strong>, custo desembaraçado ≈ R$ 886 mil, economia ≈ <strong>R$ 418 mil</strong> — ver aba “Com REDATA” acima.</p>
+
+      <h2>1.6 Ex-tarifário — só para bem novo</h2>
+      <p>O ex-tarifário BK/BIT (Resolução Gecex nº 512/2023; concessões consolidadas nas Res. Gecex 780/2025-BK e 781/2025-BIT) reduz o <strong>II a 0%</strong> por até ~2 anos para produto descrito com precisão, sem produção nacional equivalente. Três vedações expressas: <strong>bens usados, sistemas integrados e bens de consumo estão fora</strong> (art. 2º, §2º). Logo:</p>
+      <ul>
+        <li>Para o cluster <strong>usado</strong>, ex-tarifário <strong>não existe</strong> — confirmado em três fontes de dez/2026 (IOR Services, Solidy, Grupo IMEX).</li>
+        <li>Só ajudaria numa rota de <strong>hardware novo</strong> (ex.: servidor GPU novo sem similar nacional), e mesmo assim reduz <strong>só o II</strong>: IPI/PIS/COFINS/ICMS continuam. No exemplo do §1.3, zerar só o II baixaria os tributos de R$ 594 mil para ≈ R$ 412 mil (58% do CIF) <span class="tag">CENÁRIO</span> — alívio real, mas longe de resolver.</li>
+        <li>Há ex-tarifários vigentes para GPU em 8471.80.00, mas com descrição exigindo saídas de vídeo (HDMI/USB-C/DP) — placa de datacenter sem vídeo não se enquadra. Pleito novo é possível (desde 01/10/2026 pelo Portal de Serviços), com consulta pública e prova de ausência de similar — prazo de meses, benefício do produto, não da empresa.</li>
+      </ul>
+
+      <h2>1.7 Alternativas à importação direta do usado</h2>
+      <h3>(a) Comprar usado já nacionalizado (importador local)</h3>
+      <p>O tributo não some — vem <strong>embutido no preço</strong> do importador, que já pagou a cascata (ou usou benefício próprio). Vantagens: sem LPCO, sem risco aduaneiro, nota fiscal nacional, garantia local, prazo curto. Desvantagens: preço final tende a refletir a cascata cheia mais margem; oferta nacional de V100 32GB/DGX-1 é esporádica (sem varejo regular no Brasil). É a rota de <strong>menor risco e maior preço</strong>; vale cotar contra o cenário de R$ 1,30 milhão desembaraçado — se um importador entregar o conjunto nacionalizado abaixo disso, ele venceu a conta que o Pai faria sozinho. Atenção a equipamento “nacionalizado” sem DI/NF de entrada: sem documento, o risco fiscal migra para o comprador.</p>
+      <h3>(b) Leasing / locação de equipamentos</h3>
+      <p>Transforma CAPEX em mensalidade e transfere o problema aduaneiro ao arrendador/locador (que importa ou compra nacionalizado e precifica o tributo na contraprestação). Tributação do contrato: locação de bem móvel <strong>não paga ISS</strong> (Súmula Vinculante 31 do STF); leasing <strong>financeiro</strong> paga ISS (o núcleo é financiamento — RE 547.245), leasing <strong>operacional</strong> não. Com a reforma, a LC 214/2025 incluiu locação/arrendamento/cessão temporária de bens no campo do <strong>IBS/CBS</strong> (art. 3º, §3º): de 2027 a mensalidade passa a sair com CBS (e depois IBS) destacados — que, para tomador do regime regular, <strong>geram crédito</strong>. Ou seja: a vantagem tributária histórica da locação (parcela sem ISS/ICMS) acaba na transição; a decisão volta a ser caixa × propriedade. Para equipamento usado importado, locador brasileiro dificilmente terá o ativo; leasing internacional de usado esbarra no mesmo LPCO e em regras de arrendamento mercantil externo <em>[a validar]</em>. <strong>Leitura:</strong> leasing resolve caixa, não resolve o tributo embutido.</p>
+      <h3>(c) Importar via estado com benefício de ICMS</h3>
+      <p>O ICMS é do estado do <strong>destinatário legal</strong> (Tema 520/STF): só há benefício se o <strong>estabelecimento importador</strong> estiver no estado beneficiário — abrir filial de fachada para desembaraçar e transferir ao PR atrai autuação e, na transferência interestadual, ICMS sobre a saída. Os regimes vivos em 2026 (SC TTD 409/410/411, ES Invest-ES/FUNDAP, GO Comexproduzir, PE Prodepe) foram desenhados para <strong>importador que revende</strong> (diferimento na entrada + crédito presumido na saída interestadual, carga efetiva de ~1,4% no TTD 409) — para <strong>ativo imobilizado de uso próprio</strong>, o desenho não se aplica da mesma forma, porque não há saída tributada subsequente. No PR, o Programa Paraná Competitivo (Decreto 7.721/2024) prevê diferimento/crédito presumido sobretudo para projetos industriais, e-commerce e importação de componentes para industrialização — não foi localizado benefício direto para importar servidor usado para ativo de prestador de serviço.</p>
+      <div class="leitura">
+        <div class="box-title">Leitura</div>
+        <p>Mudar de estado pelo ICMS do equipamento só faz sentido se o node inteiro for para lá (aí valem os 17% de SC contra 19,5% do PR — diferença de ~R$ 39 mil no exemplo, não os R$ 254 mil do ICMS) ou se um regime específico de ativo imobilizado for confirmado por escrito na SEFAZ. Diferimento, onde existir, <strong>posterga</strong> o ICMS — não o extingue.</p>
+      </div>
+
+      <div class="bar"><span>2 · Operação — tributação da receita</span><span class="bar-no">a assinatura</span></div>
+      <p><span class="tag">CENÁRIO</span> <strong>de referência desta seção:</strong> 3.000 cadeiras × R$ 200 = <strong>R$ 600.000/mês = R$ 7,2 milhões/ano</strong> de receita bruta (100 empresas × 30 cadeiras). É cenário de dimensionamento, não previsão de venda. Todos os valores abaixo são sobre essa receita.</p>
+
+      <h2>2.1 ISS — o tributo municipal da assinatura</h2>
+      <ul>
+        <li><strong>Incidência:</strong> licenciamento/cessão de uso de software, inclusive por assinatura (SaaS), paga <strong>ISS e não ICMS</strong> — STF, ADIs 1.945 e 5.659; item <strong>1.05</strong> da lista da LC 116/2003. Se o serviço for enquadrado como hospedagem/processamento de dados, é o item <strong>1.03</strong>. Inferência por API/assinatura transita entre 1.03 e 1.05 conforme o contrato <em>[enquadramento a validar]</em> — em Curitiba, ambos pagam 5% na regra geral, então a alíquota não muda; muda a descrição da nota.</li>
+        <li><strong>Onde incide:</strong> regra geral do art. 3º da LC 116/2003 — <strong>município do estabelecimento prestador</strong> (os itens do grupo 1 não estão nas exceções dos incisos II–XXV). Vendendo de Curitiba para empresas de todo o Brasil, o ISS é de <strong>Curitiba</strong>, sem retenção automática pelo tomador. Isso muda com o IBS: no novo sistema, o local da operação de serviço é o <strong>domicílio do adquirente</strong> (LC 214/2025, art. 11, X) — de 2029 em diante, o imposto migra para a cidade do cliente, à alíquota de lá.</li>
+        <li><strong>Alíquota Curitiba:</strong> <strong>5%</strong> para informática (LC municipal 40/2001, art. 4º; confirmado no cadastro nacional da NFS-e em 17/12/2026: 1.05 e 1.07 a 5%). Faixa legal nacional: 2–5%.</li>
+        <li><strong>Tecnoparque:</strong> o Programa Curitiba Tecnoparque (LC 64/2007, alterada pela LC 135/2022, Decreto 2.028/2025) reduz o ISS de <strong>5% para 2%</strong> para empresa de base tecnológica com projeto de P&amp;D&amp;I aprovado (até 36 meses, renovável), CNPJ e notas em Curitiba — <strong>e fora do Simples Nacional</strong>. No cenário: ISS cai de R$ 30.000 para <strong>R$ 12.000/mês</strong> (economia de R$ 216 mil/ano). Ressalva de dez/2026: tramita na Câmara a Mensagem nº 084/2026, que endurece o programa (permanência pelo dobro do período incentivado, devolução integral em caso de saída) — a Assespro-PR protestou em 12/12/2026; municípios vizinhos (Pinhais, São José dos Pinhais) já praticam 2% sem contrapartida equivalente, segundo a entidade. <strong>Acompanhar antes de assinar contrapartida.</strong></li>
+        <li>No cenário cheio, ISS 5% = <strong>R$ 30.000/mês</strong>; é o tributo sobre receita mais visível e o que o Tecnoparque (ou sede em município de 2%) corta pela metade ou mais — sem mudar o galpão de lugar, se a sede fiscal puder ficar onde o ISS é 2% <em>[planejamento a validar; estabelecimento prestador precisa ser real]</em>.</li>
+      </ul>
+
+      <h2>2.2 PIS/COFINS — cumulativo × não cumulativo (até 31/12/2026)</h2>
+      <table class="stack">
+        <thead><tr><th>Regime</th><th>Alíquotas</th><th>Crédito</th><th>No cenário (R$ 600 mil/mês)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Regime">Cumulativo (Lucro Presumido)</td>
+            <td data-label="Alíquotas">PIS 0,65% + COFINS 3% = <strong>3,65%</strong></td>
+            <td data-label="Crédito">Nenhum</td>
+            <td data-label="No cenário"><strong>R$ 21.900/mês</strong></td>
+          </tr>
+          <tr>
+            <td data-label="Regime">Não cumulativo (Lucro Real)</td>
+            <td data-label="Alíquotas">PIS 1,65% + COFINS 7,6% = <strong>9,25%</strong></td>
+            <td data-label="Crédito">Sobre insumos essenciais/relevantes (STJ, REsp 1.221.170), energia elétrica, aluguel PJ, depreciação de ativo usado na prestação</td>
+            <td data-label="No cenário">Bruto R$ 55.500/mês, menos créditos <span class="tag tag-est">ESTIMATIVA</span>: base creditável de R$ 80–120 mil/mês (energia + aluguel + links + depreciação) → crédito de R$ 7,4–11,1 mil → líquido ≈ <strong>R$ 44–48 mil/mês</strong></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Para este negócio — receita alta, custo de insumo tributado baixo (o maior custo é energia e folha; folha não credita) — o <strong>cumulativo de 3,65% é estruturalmente mais barato</strong> que o não cumulativo líquido. É a aritmética típica de serviço intensivo em capital próprio e mão de obra. Em 2027 os dois regimes convergem para a CBS (§2.4).</p>
+
+      <h2>2.3 Simples × Presumido × Real para esse faturamento</h2>
+      <h3>Simples Nacional — não cabe no cenário cheio</h3>
+      <p>Teto da EPP: <strong>R$ 4,8 milhões/ano</strong> (LC 123/2006, art. 3º, II); sublimite de <strong>R$ 3,6 milhões</strong> para recolher ISS/ICMS dentro do DAS (acima dele, o ISS sai do DAS e é pago por fora, à alíquota municipal cheia). O cenário de R$ 7,2 mi/ano estoura os dois: exclusão do Simples (mês seguinte se o excesso passar de 20% do teto — R$ 5,76 mi —, senão no ano seguinte). O Simples só serve à <strong>rampa</strong> (até ~2.000 cadeiras a R$ 200 = R$ 4,8 mi/ano, no limite).</p>
+      <p>Na rampa, o enquadramento de TI é Anexo V por padrão, migrando ao <strong>Anexo III se o Fator R (folha 12 meses ÷ receita 12 meses) for ≥ 28%</strong>. Alíquotas efetivas <span class="tag">CENÁRIO</span>, fórmula da LC 123:</p>
+      <table class="stack">
+        <thead><tr><th class="num">Receita 12 meses</th><th class="num">Anexo III (Fator R ≥ 28%)</th><th class="num">Anexo V (Fator R &lt; 28%)</th><th>Observação</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Receita 12 meses" class="num">R$ 1,8 mi</td><td data-label="Anexo III" class="num">14,0%</td><td data-label="Anexo V" class="num">19,6%</td><td data-label="Observação">DAS inclui IRPJ/CSLL/PIS/COFINS/ISS/CPP</td></tr>
+          <tr><td data-label="Receita 12 meses" class="num">R$ 3,6 mi</td><td data-label="Anexo III" class="num">17,5%</td><td data-label="Anexo V" class="num">21,3%</td><td data-label="Observação">No sublimite; Fator R exige folha de ~R$ 84 mil/mês</td></tr>
+          <tr><td data-label="Receita 12 meses" class="num">R$ 4,8 mi</td><td data-label="Anexo III" class="num">19,5%*</td><td data-label="Anexo V" class="num">19,3%*</td><td data-label="Observação">*Sem ISS no DAS (acima do sublimite): somar ISS 5% por fora → ~24% efetivo. O Simples fica <strong>mais caro</strong> que o Presumido no topo da rampa</td></tr>
+        </tbody>
+      </table>
+      <p>Detalhe que morde: Fator R de 28% sobre receita de R$ 300 mil/mês exige folha (salários + encargos + pró-labore) de R$ 84 mil/mês — muito acima da folha enxuta da prancha-mãe (técnico residente + limpeza). Sem inflar folha/pró-labore, a empresa de inferência cai no <strong>Anexo V</strong> e o Simples perde o encanto já na rampa. E quem está no Simples <strong>não pode aderir ao REDATA</strong> nem ao Tecnoparque — três portas que se fecham juntas.</p>
+
+      <h3>Lucro Presumido — o regime natural do cenário <span class="tag">CENÁRIO</span></h3>
+      <p>Serviços: presunção de <strong>32%</strong> da receita para IRPJ e CSLL (Lei 9.249/1995, arts. 15 e 20); IRPJ 15% + adicional de 10% sobre a base que passar de R$ 60 mil/trimestre; CSLL 9%; PIS/COFINS cumulativos 3,65%; ISS por fora. Limite do Presumido: R$ 78 mi/ano — folgado.</p>
+      <table>
+        <thead><tr><th>Linha</th><th>Cálculo sobre R$ 600 mil/mês</th><th class="num">R$/mês</th><th class="num">% receita</th></tr></thead>
+        <tbody>
+          <tr><td>Base presumida</td><td>32% × 600.000</td><td class="num">192.000</td><td class="num">—</td></tr>
+          <tr><td>IRPJ</td><td>15% × 192.000 + 10% × (192.000 − 20.000)</td><td class="num">46.000</td><td class="num">7,67%</td></tr>
+          <tr><td>CSLL</td><td>9% × 192.000</td><td class="num">17.280</td><td class="num">2,88%</td></tr>
+          <tr><td>PIS/COFINS</td><td>3,65% × 600.000</td><td class="num">21.900</td><td class="num">3,65%</td></tr>
+          <tr><td>ISS Curitiba 5%</td><td>5% × 600.000</td><td class="num">30.000</td><td class="num">5,00%</td></tr>
+          <tr class="total"><td>Total do cenário</td><td></td><td class="num">115.180</td><td class="num">19,2%</td></tr>
+          <tr class="total"><td>Idem com ISS 2% (Tecnoparque)</td><td></td><td class="num">97.180</td><td class="num">16,2%</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Ajuste fino: desde 2026, a LC 224/2025 eleva a presunção em 10% (32% → 35,2%) <strong>só sobre a parcela da receita anual acima de R$ 5 milhões</strong>; a LC 239/2026 amplia para 20% (→ 38,4%) a partir de 2027. No cenário (excedente de R$ 2,2 mi/ano), o custo extra é de ≈ R$ 2 mil/mês em 2026 e ≈ R$ 4 mil/mês em 2027 <span class="tag tag-est">ESTIMATIVA</span> — registrado para não sumir, não muda a decisão.</p>
+
+      <h3>Lucro Real — só se a margem real for baixa</h3>
+      <p>IRPJ/CSLL incidem sobre o lucro contábil ajustado (15% + 10% adicional; CSLL 9% → até 34% do lucro), e PIS/COFINS não cumulativos líquidos de ~7,4–8,0% da receita <span class="tag tag-est">ESTIMATIVA</span> do §2.2. Ponto de equilíbrio contra o Presumido: margem de lucro real em torno de <strong>32%</strong> (a presunção) — abaixo disso o Real ganha no IRPJ/CSLL, mas perde no PIS/COFINS; acima, o Presumido ganha nos dois. No desenho da prancha-mãe (custo mensal sem tributos de R$ 28–47 mil contra receita de cenário de R$ 600 mil), a margem operacional é altíssima — <strong>o Real seria o regime mais caro</strong>, tributando lucro de verdade a 34%. O Real volta a interessar se a receita for baixa e o custo fixo comer a margem (cenário conservador), ou para aproveitar créditos grandes de CBS/ativo na transição <em>[a simular ano a ano com contador; troca de regime é anual]</em>.</p>
+
+      <h2>2.4 IBS/CBS da reforma — transição, alíquota e crédito</h2>
+      <table class="stack">
+        <thead><tr><th>Período</th><th>CBS (federal)</th><th>IBS (estados/municípios)</th><th>O que acontece com os antigos</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Período">2026 (teste)</td><td data-label="CBS">0,9% destacado, compensável/dispensado se cumprir obrigações acessórias</td><td data-label="IBS">0,1% idem</td><td data-label="Antigos">PIS/COFINS, ISS, ICMS normais</td></tr>
+          <tr><td data-label="Período">2027–2028</td><td data-label="CBS"><strong>10,4%</strong> (referência 10,5% − 0,1 p.p.)</td><td data-label="IBS">0,1% (0,05 + 0,05)</td><td data-label="Antigos">PIS/COFINS extintos; IPI zero; <strong>ISS e ICMS integrais</strong></td></tr>
+          <tr><td data-label="Período">2029–2032</td><td data-label="CBS">Alíquota fixada em lei/referência</td><td data-label="IBS">Cresce para compensar</td><td data-label="Antigos">ISS/ICMS a 9/10, 8/10, 7/10, 6/10</td></tr>
+          <tr><td data-label="Período">2033</td><td data-label="CBS">Regime pleno</td><td data-label="IBS">Regime pleno</td><td data-label="Antigos">ISS/ICMS extintos</td></tr>
+        </tbody>
+      </table>
+      <p>Alíquota total de referência estimada: <strong>26,5%</strong> na estimativa inicial da SERT/Ministério da Fazenda (CBS 8,8% + IBS 17,7%), com atualização do Comitê Gestor apontando <strong>27,91%</strong> (IBS ~18,7%) — número final depende de leis de cada ente. <strong>TI/SaaS não tem redução setorial</strong> na LC 214/2025: tributação integral. Crédito: <strong>amplo</strong> — tudo que a empresa compra com CBS/IBS destacado gera crédito (energia, aluguel PJ, links, equipamentos com crédito integral e imediato), exceto folha de pagamento e uso pessoal. O tributo é <strong>por fora</strong> da base (não integra o próprio cálculo, ao contrário do ICMS por dentro).</p>
+      <p><span class="tag">CENÁRIO</span> <span class="tag tag-est">ESTIMATIVA</span> <strong>Efeito em 2027 sobre os R$ 600 mil/mês:</strong> CBS 10,4% + IBS 0,1% = R$ 63.000 brutos, menos créditos sobre compras tributadas (energia ~R$ 10 mil, aluguel, links, manutenção — base <span class="tag tag-est">ESTIMATIVA</span> de R$ 60–100 mil/mês → crédito de R$ 6,3–10,5 mil) → líquido ≈ <strong>R$ 52–57 mil/mês</strong>, contra R$ 21.900 de PIS/COFINS cumulativo em 2026. Somando IRPJ/CSLL do Presumido (R$ 63.280) e ISS ainda integral (R$ 30.000 a 5%), o total sobre a receita sobe de 19,2% para <strong>~24–25%</strong> em 2027 <span class="tag tag-est">ESTIMATIVA</span> — <strong>se o preço de R$ 200/cadeira for mantido com tributo embutido</strong>.</p>
+      <div class="chart">
+        <h3>Carga sobre a receita no cenário de R$ 600 mil/mês <span class="tag">CENÁRIO</span></h3>
+        <svg viewBox="0 0 720 168" role="img" aria-label="Barras horizontais da carga tributária sobre a receita: 19,2 por cento em 2026 com ISS de 5 por cento; 16,2 por cento com ISS de 2 por cento via Tecnoparque; cerca de 24 a 25 por cento em 2027 com a CBS cheia e ISS integral.">
+          <text x="0" y="32" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#191919">2026 · ISS 5%</text>
+          <rect x="150" y="12" width="346" height="34" fill="#191919"></rect>
+          <text x="506" y="35" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919">19,2%</text>
+          <text x="0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#191919">2026 · ISS 2%</text>
+          <rect x="150" y="64" width="292" height="34" fill="#5a5a5a"></rect>
+          <text x="452" y="87" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919">16,2%</text>
+          <text x="0" y="136" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#191919">2027 · CBS+ISS</text>
+          <rect x="150" y="116" width="432" height="34" fill="#ffffff" stroke="#191919" stroke-width="2"></rect>
+          <rect x="564" y="116" width="18" height="34" fill="#ffffff" stroke="#191919" stroke-width="2" stroke-dasharray="4 3"></rect>
+          <text x="592" y="139" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#191919">~24–25%</text>
+          <text x="150" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555">Presumido nos três casos. 2027: estimativa, preço mantido, tributo embutido.</text>
+        </svg>
+      </div>
+      <p>A defesa é contratual e comercial, não fiscal: no B2B, o cliente do regime regular <strong>toma crédito</strong> da CBS/IBS destacados na nota — o tributo vira custo neutro para ele, e o preço pode ser negociado <strong>líquido + tributo por fora</strong>, como já se faz com ICMS entre empresas. Quem sofre é cliente do Simples ou consumidor final, que não credita. Como o cenário é 100 empresas, a transição pede <strong>cláusula de repasse/gross-up nos contratos</strong> desde o primeiro dia e preço de tabela declarado sem CBS/IBS. No regime pleno (2033), com IVA total de ~26,5–27,9% creditável dos dois lados, a carga efetiva sobre o valor agregado tende à neutralidade para B2B — o problema é a <strong>travessia 2027–2032</strong>, quando a CBS cheia convive com ISS/ICMS ainda altos.</p>
+      <p class="small">Nota de calendário: destaque de IBS/CBS na NFS-e para licenciamento (1.05) e hospedagem/processamento (1.03) torna-se obrigatório em <strong>01/03/2027</strong> (Ato Conjunto RFB/CGIBS nº 4/2026, adiado pelo nº 7/2026). O Simples pode optar pelo regime regular de IBS/CBS (gerando crédito ao cliente B2B) ou recolher dentro do DAS (sem crédito ao cliente) — decisão comercial relevante na rampa.</p>
+
+      <h2>2.5 ICMS de energia (ACL + GD) e demais tributos da operação</h2>
+      <ul>
+        <li><strong>ICMS sobre energia:</strong> PR <strong>19%</strong> sobre a fatura (Lei 21.850/2023; alíquota geral do estado é 19,5%, energia tem 19%). Incide no cativo e no ACL — no mercado livre, sobre a energia contratada e sobre a TUSD, conforme a estrutura de faturamento (distribuidora × comercializadora). No custo de referência da prancha-mãe (ACL/PR ≈ R$ 8.165/mês sem tributos → ~R$ 10,6 mil com tributos), o ICMS é a maior fatia do gross-up. <strong>Crédito de ICMS sobre energia</strong> é restrito (processo de industrialização, exportação, hipóteses estaduais) — prestador de serviço, em regra, <strong>não credita</strong>: é custo. No PIS/COFINS não cumulativo, energia credita; no Presumido, não. De 2027, a CBS sobre energia credita para o regime regular.</li>
+        <li><strong>GD solar:</strong> energia gerada e autoconsumida no instante <strong>não passa pela rede</strong> — sem ICMS, sem fio B. O excedente compensado tem isenção de ICMS sobre a parcela de energia (TE) pelo Convênio ICMS 16/2015, ao qual o PR aderiu (Conv. 42/2018) — isenção que <strong>não alcança</strong> demanda, custo de disponibilidade, encargos de conexão nem a TUSD/fio B. Vigência e limites no PR a confirmar na fatura/SEFAZ <em>[a validar]</em>. PIS/COFINS sobre energia de GD tem isenção federal própria (Lei 13.169/2015) nas modalidades junto à carga.</li>
+        <li><strong>Encargos de folha:</strong> fora do Simples (Anexos III/V já incluem a CPP no DAS), custo empresa CLT ≈ <strong>+65–67% sobre o salário</strong> (INSS patronal 20%, RAT 1–3%, terceiros 5,8%, FGTS 8%, provisões de 13º e férias+1/3), antes de benefícios — já refletido no “custo empresa” da prancha-mãe. No Presumido/Real, folha é o segundo maior custo depois da energia e <strong>não gera crédito</strong> de PIS/COFINS nem de CBS/IBS — é o custo que a reforma não alivia.</li>
+        <li><strong>Imóvel e licenças</strong> (da prancha-mãe, aqui classificados): <strong>IPTU</strong> repassado ao locatário (anúncios RMC: R$ 74–2.781/mês conforme o imóvel); <strong>TFE/alvará</strong> Curitiba ~R$ 339–2.398/ano (2025), com dispensa para baixo risco desde fev/2026 (Decreto 2.350/2025) — gerador e carga elétrica tendem a tirar do baixo risco; <strong>AVCB/CLCB</strong> taxa estadual típica R$ 300–2.500 + projeto PPCI à parte; <strong>COSIP</strong> na fatura de energia, ordem de dezenas a ~R$ 100/mês em Curitiba — irrelevante perto da conta do cluster. Todos pequenos; o custo real é <strong>prazo de licenciamento</strong> (zoneamento, bombeiros, ambiental do gerador), não a taxa.</li>
+        <li><strong>Telecom:</strong> PIS/COFINS + FUST/FUNTTEL embutidos na mensalidade dos links dedicados — de 2027, CBS creditável.</li>
+      </ul>
+
+      <div class="bar"><span>3 · Incentivos por camada e estado</span><span class="bar-no">real × anúncio</span></div>
+
+      <table class="stack">
+        <thead><tr><th style="width:20%">Incentivo</th><th style="width:12%">Camada</th><th>Estado real em dez/2026</th><th style="width:26%">Serve a este node?</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Incentivo"><strong>REDATA</strong> (Lei 15.504/2026)</td>
+            <td data-label="Camada">Federal</td>
+            <td data-label="Estado real">Lei vigente desde 15/09/2026; <strong>sem ato de NCMs, sem lista NBS, sem regulamento de habilitação</strong>; janela PIS/COFINS/IPI até 31/12/2026 praticamente perdida; de 2027, prêmio = II. Não cobre ICMS. Simples fora.</td>
+            <td data-label="Serve?"><strong>Potencialmente decisivo</strong> (≈ R$ 418 mil no cenário), se usado for elegível — <strong>não confirmado</strong></td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>Ex-tarifário BK/BIT</strong></td>
+            <td data-label="Camada">Federal</td>
+            <td data-label="Estado real">Vigente e operacional; II → 0% por até 2 anos</td>
+            <td data-label="Serve?"><strong>Não</strong> para usado (vedação expressa); só rota de hardware novo</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>PR — Lei 23.557/2026</strong> (03/12/2026)</td>
+            <td data-label="Camada">Estadual</td>
+            <td data-label="Estado real">Lei de <strong>diretrizes</strong>: autoriza o Executivo a classificar data centers como interesse estratégico, priorizar administrativamente e <strong>regulamentar</strong> benefícios fiscais. O texto original (PRODATA-PR, com suspensão/isenção/redução de ICMS) foi <strong>esvaziado no substitutivo da CCJ</strong> — nenhum benefício direto concedido, nenhuma regulamentação localizada até 19/12/2026</td>
+            <td data-label="Serve?"><strong>Hoje: zero benefício fiscal.</strong> É anúncio com força de lei-diretriz; acompanhar regulamentação</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>CE — Lei 19.849/2026</strong> (16/07/2026)</td>
+            <td data-label="Camada">Estadual</td>
+            <td data-label="Estado real">Política estadual com licenciamento ambiental escalonado por porte (microporte até 20 MW — nosso node é 0,025 MW, nem entra na régua) e <strong>autorização</strong> para o Executivo conceder diferimento/desoneração de ICMS em máquinas/equipamentos do ativo, dependente de legislação, Confaz e responsabilidade fiscal</td>
+            <td data-label="Serve?"><strong>Autorização, não benefício concedido.</strong> Desenhada para hyperscale no Pecém; para 25 kW, custo de distância/clima não se paga</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>ZPE Pecém (CE)</strong></td>
+            <td data-label="Camada">Federal/estadual</td>
+            <td data-label="Estado real">Regime real e operante: suspensão de II/IPI/PIS/COFINS/AFRMM em equipamentos e insumos por até 20 anos (Lei 11.508/2007, modernizada pela Lei 14.184/2021, que <strong>revogou o compromisso de exportar 80%</strong> da receita). Venda ao mercado interno paga os tributos suspensos com acréscimos</td>
+            <td data-label="Serve?"><strong>Não para este desenho:</strong> o benefício se consolida na exportação; vendendo assinatura para empresas brasileiras, os tributos suspensos voltam. Só faria sentido com receita de exportação de inferência — outro negócio</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>Paraná Competitivo</strong> (Decreto 7.721/2024)</td>
+            <td data-label="Camada">Estadual</td>
+            <td data-label="Estado real">Programa real: diferimento, crédito presumido, parcelamento de ICMS incremental — foco em projeto industrial, e-commerce, componentes para industrialização</td>
+            <td data-label="Serve?">Não localizado enquadramento para ativo de prestador de serviço <em>[a pleitear/validar na SEFAZ-PR, sem presumir]</em></td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>TTD 409 SC / regimes de importação</strong></td>
+            <td data-label="Camada">Estadual</td>
+            <td data-label="Estado real">Reais e usados por importadores-revendedores (carga efetiva ~1,4% na saída interestadual)</td>
+            <td data-label="Serve?">Não se aplica a ativo de uso próprio sem saída tributada (§1.7c)</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>Curitiba Tecnoparque</strong></td>
+            <td data-label="Camada">Municipal</td>
+            <td data-label="Estado real"><strong>Real e operante:</strong> ISS 5% → 2% com projeto aprovado, fora do Simples; 123 empresas beneficiadas. Risco: Mensagem 084/2026 endurecendo contrapartidas (dez/2026)</td>
+            <td data-label="Serve?"><strong>Sim — o incentivo mais concreto ao alcance:</strong> R$ 216 mil/ano no cenário, se aprovado e se a regra não piorar</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>Lei de Informática / PADIS</strong></td>
+            <td data-label="Camada">Federal</td>
+            <td data-label="Estado real">Reais, para quem <strong>fabrica</strong> no Brasil com PPB/P&amp;D</td>
+            <td data-label="Serve?">Não: aqui não se fabrica, opera-se</td>
+          </tr>
+          <tr>
+            <td data-label="Incentivo"><strong>Convênio Confaz ICMS data center</strong></td>
+            <td data-label="Camada">Estados</td>
+            <td data-label="Estado real">Pautado e <strong>não aprovado</strong></td>
+            <td data-label="Serve?">Não existe</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="leitura">
+        <div class="box-title">Leitura da camada</div>
+        <p>Em dez/2026, o mapa de incentivos para data center no Brasil é <strong>muito anúncio e pouca fruição</strong> para um node pequeno. O que está de pé e alcançável é municipal (Tecnoparque, ISS 2%) e o calendário da reforma (IPI zero + CBS creditável em 2027). O REDATA é a promessa grande — lei sancionada, benefício ainda não fruível, e com a janela federal de 2026 expirando antes da regulamentação. As leis estaduais do PR e do CE são, hoje, <strong>autorizações para regulamentar</strong>, não benefícios: quem montar a conta contando com ICMS estadual zerado está contando com anúncio.</p>
+      </div>
+
+      <div class="bar"><span>4 · Mapa final</span><span class="bar-no">tributo × camada</span></div>
+
+      <h2>4.1 Tributo × camada × quem paga × ordem de grandeza</h2>
+      <p class="small">Ordens de grandeza sobre os cenários rotulados: importação CIF R$ 710 mil; receita R$ 600 mil/mês; energia ACL/PR ~R$ 8,2 mil/mês sem tributos.</p>
+      <table class="stack">
+        <thead><tr><th style="width:28%">Tributo</th><th style="width:24%">Camada</th><th>Quem paga (econômico)</th><th style="width:26%">Ordem de grandeza</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Tributo">II 18%</td><td data-label="Camada">Importação (federal)</td><td data-label="Quem paga">Empresa (custo definitivo)</td><td data-label="Ordem de grandeza">R$ 128 mil único</td></tr>
+          <tr><td data-label="Tributo">IPI-Imp. 15%</td><td data-label="Camada">Importação (federal)</td><td data-label="Quem paga">Empresa (sem crédito p/ serviço)</td><td data-label="Ordem de grandeza">R$ 126 mil único; zero em 2027</td></tr>
+          <tr><td data-label="Tributo">PIS/COFINS-Imp. 11,75%</td><td data-label="Camada">Importação (federal)</td><td data-label="Quem paga">Empresa (crédito só no Real, lento)</td><td data-label="Ordem de grandeza">R$ 83 mil único; vira CBS creditável em 2027</td></tr>
+          <tr><td data-label="Tributo">ICMS-Imp. PR 19,5% por dentro</td><td data-label="Camada">Importação (estadual)</td><td data-label="Quem paga">Empresa (crédito CIAP preso p/ serviço)</td><td data-label="Ordem de grandeza"><strong>R$ 254 mil único — o maior item</strong></td></tr>
+          <tr><td data-label="Tributo">AFRMM 8% frete + Siscomex</td><td data-label="Camada">Importação</td><td data-label="Quem paga">Empresa</td><td data-label="Ordem de grandeza">~R$ 3 mil único</td></tr>
+          <tr><td data-label="Tributo">ISS 5% (2% Tecnoparque)</td><td data-label="Camada">Receita (municipal)</td><td data-label="Quem paga">Empresa, repassável no preço</td><td data-label="Ordem de grandeza">R$ 30 mil/mês (12 mil) no cenário</td></tr>
+          <tr><td data-label="Tributo">PIS/COFINS 3,65% cumulativo</td><td data-label="Camada">Receita (federal)</td><td data-label="Quem paga">Empresa</td><td data-label="Ordem de grandeza">R$ 21,9 mil/mês até 2026</td></tr>
+          <tr><td data-label="Tributo">CBS 10,4% + IBS 0,1% (2027)</td><td data-label="Camada">Receita (federal/estadual-municipal)</td><td data-label="Quem paga">Empresa, com crédito parcial; cliente B2B credita</td><td data-label="Ordem de grandeza">~R$ 52–57 mil/mês líquidos <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+          <tr><td data-label="Tributo">IRPJ+CSLL Presumido</td><td data-label="Camada">Lucro presumido (federal)</td><td data-label="Quem paga">Empresa</td><td data-label="Ordem de grandeza">R$ 63,3 mil/mês no cenário (10,5% da receita)</td></tr>
+          <tr><td data-label="Tributo">ICMS energia PR 19%</td><td data-label="Camada">Energia (estadual)</td><td data-label="Quem paga">Empresa (sem crédito útil)</td><td data-label="Ordem de grandeza">~R$ 1,9 mil/mês dentro da fatura ACL <span class="tag tag-est">ESTIMATIVA</span></td></tr>
+          <tr><td data-label="Tributo">Encargos de folha ~65–67%</td><td data-label="Camada">Folha (federal)</td><td data-label="Quem paga">Empresa</td><td data-label="Ordem de grandeza">Já no custo empresa da prancha-mãe</td></tr>
+          <tr><td data-label="Tributo">IPTU/TFE/AVCB/COSIP</td><td data-label="Camada">Imóvel (municipal/estadual)</td><td data-label="Quem paga">Empresa (IPTU via aluguel)</td><td data-label="Ordem de grandeza">Centenas a poucos mil R$/mês — ruído</td></tr>
+        </tbody>
+      </table>
+
+      <h2>4.2 Os três caminhos tributários do equipamento</h2>
+      <table class="stack">
+        <thead><tr><th style="width:24%">Caminho</th><th style="width:26%">Custo tributário [CENÁRIO]</th><th>Prós</th><th>Contras</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Caminho"><strong>1. Importar usado direto (cheio)</strong></td>
+            <td data-label="Custo tributário">≈ R$ 594 mil (83,7% do CIF) em 2026; federais caem ~R$ 121 mil importando em 2027</td>
+            <td data-label="Prós">Controle total do ativo; preço de aquisição mínimo; sem depender de regulamentação alheia</td>
+            <td data-label="Contras">LPCO com consulta pública (prazo/risco); cascata quase dobra o equipamento; ICMS preso; caixa sai todo no desembaraço</td>
+          </tr>
+          <tr>
+            <td data-label="Caminho"><strong>2. Comprar nacionalizado / locar</strong></td>
+            <td data-label="Custo tributário">Embutido no preço/mensalidade do fornecedor (tende à cascata cheia + margem)</td>
+            <td data-label="Prós">Sem LPCO nem risco aduaneiro; NF nacional; prazo curto; locação preserva caixa</td>
+            <td data-label="Contras">Preço final maior; oferta escassa de DGX-1/V100 no Brasil; locação perde a vantagem tributária na reforma (IBS/CBS sobre a mensalidade, ainda que creditável)</td>
+          </tr>
+          <tr>
+            <td data-label="Caminho"><strong>3. REDATA</strong> (se usado elegível)</td>
+            <td data-label="Custo tributário">≈ R$ 176 mil (24,8% do CIF) — sobra ICMS + AFRMM</td>
+            <td data-label="Prós">Economia de ~R$ 418 mil; contrapartidas compatíveis com o desenho (mercado interno, renovável, WUE)</td>
+            <td data-label="Contras"><strong>Não operacional em dez/2026</strong> (sem ato de NCMs/regulamento); janela PIS/COFINS/IPI expira 31/12/2026; usado não confirmado; não cobre ICMS; burocracia de habilitação/auditoria; Simples vedado</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4.3 Veredito — o que decide o CAPEX, o que comprime a margem</h2>
+      <p><strong>O tributo decide o CAPEX, e dentro dele um único número: o caminho de entrada do equipamento.</strong> Entre importar usado cheio (R$ 1,30 milhão desembaraçado no cenário) e o mesmo equipamento com REDATA (R$ 886 mil), vão ~R$ 418 mil — mais que o CAPEX de infraestrutura enxuto inteiro (R$ 290–670 mil) e quase 60% do preço da máquina. Nenhuma otimização de galpão, UPS ou split chega perto. E o maior item individual não é federal: é o <strong>ICMS por dentro (R$ 254 mil)</strong>, que nenhum regime federal toca, que as leis estaduais do PR/CE ainda não aliviam de fato, e cujo crédito fica preso numa empresa que vende serviço. Quem quiser atacar o CAPEX tem três alavancas reais, nesta ordem: (1) confirmar por escrito se o REDATA cobre usado e quando o ato de NCMs sai — e, se cobrir, esperar por ele; (2) importar já em 2027, colhendo IPI zero e CBS creditável de graça; (3) cotar o conjunto nacionalizado contra o cenário desembaraçado, porque o importador pode ter benefício que o Pai não tem. Ex-tarifário, ZPE e benefício estadual de ICMS, para este desenho, são becos sem saída documentados acima.</p>
+      <p><strong>A margem é comprimida todo mês por dois dígitos percentuais da receita.</strong> No cenário de R$ 600 mil/mês: 19,2% em 2026 no Presumido com ISS 5% (16,2% com Tecnoparque), subindo para ~24–25% em 2027 com a CBS cheia convivendo com o ISS integral — antes de energia, folha e aluguel. O Simples não é refúgio (teto de R$ 4,8 mi, Anexo V sem Fator R, e fecha REDATA e Tecnoparque). A defesa da margem é desenho comercial: preço B2B com tributo por fora e cláusula de repasse da reforma, ISS de 2% via Tecnoparque ou sede em município de 2%, e Presumido enquanto a margem real for alta. Com essas três peças, o tributo sobre receita fica administrável; sem elas, ele come um quarto da assinatura.</p>
+      <div class="box">
+        <div class="box-title">Frase de fechamento</div>
+        <p><em>O equipamento usado é barato no mundo e caro na fronteira — a cascata de importação (83,7% do CIF no cenário) é o CAPEX oculto; o REDATA promete cortar dois terços dela, mas em dezembro de 2026 ainda é lei sem regulamento, e não toca o ICMS, que é o maior item. Na operação, o desenho que fecha é Lucro Presumido + ISS de 2% + preço B2B com tributo por fora; o resto é anúncio.</em></p>
+      </div>
+      <h3>Pendências que só profissional fecha (antes de comprar)</h3>
+      <ul>
+        <li>Classificação NCM definitiva por item e o limiar 8471.50.10/.20;</li>
+        <li>Viabilidade e prazo do LPCO para os modelos exatos;</li>
+        <li>Ato de NCMs e regulamento do REDATA — e a pergunta do bem usado;</li>
+        <li>Enquadramento ISS 1.03 × 1.05 e aprovação no Tecnoparque (e o destino da Mensagem 084/2026);</li>
+        <li>Simulação Presumido × Real ano a ano na travessia 2027–2032;</li>
+        <li>Crédito de ICMS/CBS sobre ativo e energia na estrutura escolhida.</li>
+      </ul>
+
+      <div class="bar"><span>Fontes</span><span class="bar-no">web aberta · 19/12/2026</span></div>
+      <p class="small">Acervo da casa sem material tributário aproveitável — declaração completa na caixa de ressalva, no topo. Todas as fontes abaixo foram consultadas em 19/12/2026; as datas entre parênteses são as das próprias fontes.</p>
+      <div class="fontes">
+        <h3>Importação e licenciamento</h3>
+        <ul>
+          <li>Portaria Secex nº 249/2023 e Portaria Secex nº 390/2025 — <a href="https://www.in.gov.br/web/dou/-/portaria-secex-n-390-de-31-de-marco-de-2025-621064253">in.gov.br</a></li>
+          <li>Siscomex (oficial), “Material usado e similaridade” e calendário de consultas públicas dez/2026–jan/2027 — <a href="https://www.gov.br/siscomex/pt-br/informacoes/importacao/material-usado-e-similaridade">gov.br/siscomex</a></li>
+          <li>Gueiros &amp; Reis, “Importação de bens usados” (atualizado dez/2026) — <a href="https://gueirosereis.com.br/enciclopedia/importacao-de-bens-usados/">gueirosereis.com.br</a></li>
+          <li>NCM 8471.50.20, alíquotas em 10/12/2026 — <a href="https://importtobrazil.com/ncm/84715020">importtobrazil.com/ncm/84715020</a> · posição 8471.50 — <a href="https://importtobrazil.com/hs/847150">importtobrazil.com/hs/847150</a></li>
+          <li>Bridgetop, tributos de importação e TIPI fev/2026 (dez/2026) — <a href="https://bridgetopglobal.com/journal/import-from-china-to-brazil/">bridgetopglobal.com</a></li>
+          <li>HeadSoft, calculadora e fórmulas — AFRMM, Siscomex, ICMS por dentro (consulta 08/11/2026) — <a href="https://headsoft.com.br/calculadora-impostos-importacao/">headsoft.com.br</a></li>
+          <li>Intime Logística, ICMS-importação por estado e Tema 520/STF (24/08/2026) — <a href="https://intimelogistica.com.br/inteligencia-aduaneira/tributos-e-icms/icms-importacao-por-estado">intimelogistica.com.br</a></li>
+        </ul>
+        <h3>REDATA e ex-tarifário</h3>
+        <ul>
+          <li>Mattos Filho, “ReData: lei do regime tributário para data centers” (atualizado 01/12/2026) — <a href="https://www.mattosfilho.com.br/unico/tributacao-data-centers/">mattosfilho.com.br</a></li>
+          <li>PMK Advogados, “REDATA: sancionado, mas ainda depende de regulamentação” (dez/2026) — <a href="https://www.pmkadvogados.com.br/pmk-informacao/redata-novo-regime-para-datacenters-e-sancionado-mas-ainda-depende-de-regulamentacao">pmkadvogados.com.br</a></li>
+          <li>Solidy Consulting, “REDATA explained” (checagem 17/11/2026) — <a href="https://solidy.consulting/en/insights/redata-brazil-data-center-tax-regime/">solidy.consulting</a></li>
+          <li>IOR Services, ex-tarifário para servidores/GPU (2026) — <a href="https://www.ior-services.com/blog/ex-tarifario-brazil-import-duty">ior-services.com</a></li>
+          <li>Solidy Consulting, ex-tarifário (dez/2026) — <a href="https://solidy.consulting/insights/comercio-exterior-e-logistica/ex-tarifario-imposto-importacao-maquinas/">solidy.consulting</a></li>
+          <li>Grupo IMEX, ex-tarifário na prática (2026) — <a href="https://grupoimex.log.br/conteudos/ex-tarifario-guia-completo">grupoimex.log.br</a></li>
+        </ul>
+        <h3>Receita, regimes e reforma</h3>
+        <ul>
+          <li>Audicor, ISS sobre licença de software, LC 116 item 1.05 e local de incidência (dez/2026) — <a href="https://audicor.com.br/iss-sobre-licenca-de-software/">audicor.com.br</a></li>
+          <li>ClassTrib, SaaS na reforma, local no domicílio do cliente (dez/2026) — <a href="https://classtrib.com/blog/software-saas-ti-reforma-tributaria-sem-desconto-local-incidencia-cliente">classtrib.com</a></li>
+          <li>Soluzzi, reforma para SaaS, destaque IBS/CBS em 01/03/2027 (dez/2026) — <a href="https://soluzzi.com.br/reforma-tributaria-para-saas/">soluzzi.com.br</a></li>
+          <li>Uphold Contabilidade, ISS Curitiba LC 40/2001 e Tecnoparque 5%→2% (dez/2026) — <a href="https://upholdcontabilidade.com.br/contabilidade-em-curitiba/">upholdcontabilidade.com.br</a></li>
+          <li>Prefeitura de Curitiba, Tecnoparque (2025) — <a href="https://www.curitiba.pr.gov.br/noticias/mais-16-empresas-serao-beneficiadas-com-incentivos-fiscais-pelo-tecnoparque/76641">curitiba.pr.gov.br</a></li>
+          <li>Assespro-PR, Mensagem 084/2026 e Tecnoparque (12/12/2026) — <a href="https://assespropr.org.br/projeto-de-lei-da-prefeitura-de-curitiba-ameaca-ecossistema-de-inovacao-empregos-e-pequenas-empresas-de-ti-assespro-parana-cobra-dialogo-e-mobiliza-setor/">assespropr.org.br</a></li>
+          <li>Buscador NCM, ISS Curitiba conferido 17/12/2026 — <a href="https://buscadorncm.com.br/iss/pr/curitiba">buscadorncm.com.br</a></li>
+          <li>Agilize, Simples para software, Anexos III/V e Fator R (2026) — <a href="https://agilize.com.br/artigos/simples-nacional-para-software/">agilize.com.br</a></li>
+          <li>TaxUp / SC Martins, limite R$ 4,8 mi e sublimite R$ 3,6 mi do Simples (out–nov/2026) — <a href="https://taxup.com.br/solucoes/planejamento-tributario/saida-do-simples-nacional/">taxup.com.br</a> · <a href="https://scmartinscontabilidade.com.br/limite-simples-nacional/">scmartinscontabilidade.com.br</a></li>
+          <li>Exatio / Finanter / Calcula Impostos, Lucro Presumido serviços 32%, LC 224/2025 e LC 239/2026 (nov–dez/2026) — <a href="https://exatio.com.br/lucro-presumido-para-prestadores-de-servico/">exatio.com.br</a> · <a href="https://finanter.com.br/lucro-presumido/">finanter.com.br</a> · <a href="https://calculaimpostos.com.br/blog/lucro-presumido-tabela-aliquotas-2027">calculaimpostos.com.br</a></li>
+          <li>Minuzzo Advogados, IBS/CBS para serviços e CBS de referência 10,5% (10/12/2026) — <a href="https://minuzzoadvogados.com.br/2026/12/ibs-cbs-prestadores-de-servicos-2027/">minuzzoadvogados.com.br</a></li>
+          <li>Benway / Solidy, cronograma IBS/CBS e Resolução do Senado 61/2026 (dez/2026) — <a href="https://benway.com.br/blog/ibs-e-cbs">benway.com.br</a> · <a href="https://solidy.consulting/en/insights/services-pricing-cbs-ibs-brazil-subsidiary/">solidy.consulting</a></li>
+          <li>DHL / PegaXML, IBS/CBS na importação, base e crédito (dez/2026) — <a href="https://www.dhl.com/discover/pt-br/assuntos-regulatorios/reforma-tributaria-importacao">dhl.com</a> · <a href="https://pegaxml.com.br/reforma-tributaria/importacao-ibs-cbs">pegaxml.com.br</a></li>
+          <li>Grupo Ciatos / Protechno, créditos ICMS CIAP 1/48, PIS/COFINS e IBS/CBS sobre ativo (dez/2026) — <a href="https://www.grupociatos.com.br/biblioteca/credito-de-icms-pis-e-cofins-que-fica-na-mesa">grupociatos.com.br</a> · <a href="https://www.protechno.com.br/reforma-tributaria-ativo-imobilizado.html">protechno.com.br</a></li>
+        </ul>
+        <h3>Estados, ZPE, energia e leasing</h3>
+        <ul>
+          <li>Lei PR 23.557/2026, texto oficial (03/12/2026) — <a href="https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&amp;codAto=413011">legislacao.pr.gov.br</a></li>
+          <li>G1 via Gigantum, substitutivo esvaziou o PRODATA-PR (nov/2026) — <a href="https://gigantum.net/article/news/world/125d8ae4d23a3b">gigantum.net</a></li>
+          <li>Madrona Advogados, Lei CE 19.849/2026 (jul/2026) — <a href="https://madronaadvogados.com.br/publicacoes/conhecimento-em-foco/ceara-institui-politica-de-incentivo-e-regras-especificas-para-o-licenciamento-ambiental-de-data-centers/">madronaadvogados.com.br</a></li>
+          <li>Cenário Energia, marco cearense e Pecém (15/07/2026) — <a href="https://cenarioenergia.com.br/2026/07/15/ceara-aprova-marco-para-data-centers-e-baterias-e-acelera-disputa-por-investimentos-bilionarios-no-pecem/">cenarioenergia.com.br</a></li>
+          <li>Lei 14.184/2021 (modernização das ZPEs, fim dos 80%) — <a href="https://www.in.gov.br/web/dou/-/lei-n-14.184-de-14-de-julho-de-2021-332152312">in.gov.br</a> · síntese APSV (2024) — <a href="https://apsv.com.br/a-validacao-pelo-supremo-tribunal-federal-do-marco-regulatorio-das-zpes-pela-adi-no-7174/">apsv.com.br</a></li>
+          <li>Invest Paraná, Cartilha Paraná Competitivo (jul/2026) — <a href="https://investparana.org.br/wp-content/uploads/2026/07/Cartilha-Parana-Competitivo-Julho-2026.pdf">investparana.org.br</a></li>
+          <li>MV Consultores / Guelcos, regimes especiais de ICMS e TTD 409 (2026) — <a href="https://mvconsultores.com.br/regime-especial-de-icms/">mvconsultores.com.br</a> · <a href="https://guelcos.com.br/conteudo/importacao/o-que-e-icms-diferido-e-como-gerar-folego-financeiro-nas-importacoes/">guelcos.com.br</a></li>
+          <li>Convênio ICMS 16/2015 (isenção GD, adesão PR) — <a href="https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/07fa81bed2760c6b84256710004d3940/678427f63501840c84257e34004b91e8?OpenDocument">sefaz.mt.gov.br</a></li>
+          <li>Weback / Conjur, locação de TI e leasing na reforma, SV 31 (2026) — <a href="https://webackloc.com.br/reformatributaria/">webackloc.com.br</a> · <a href="https://conjur.com.br/2026-jun-14/tributacao-da-locacao-redefine-o-equipment-as-a-service-2/">conjur.com.br</a></li>
+        </ul>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-in">
+        <svg class="beetle" viewBox="0 0 64 64" role="img" aria-label="Besouro do Rabelus Lab">
+          <path class="leg" d="M18 30 L6 22 M17 40 L4 40 M19 50 L8 58 M46 30 L58 22 M47 40 L60 40 M45 50 L56 58" stroke="#ffffff" stroke-width="3.5" fill="none" />
+          <path class="leg" d="M27 10 C22 4 17 2 12 2 M37 10 C42 4 47 2 52 2" stroke="#ffffff" stroke-width="3" fill="none" />
+          <circle cx="32" cy="15" r="8" fill="#ffffff" />
+          <ellipse cx="32" cy="40" rx="15" ry="19" fill="#ffffff" />
+          <path class="wing" d="M32 23 L32 58" stroke="#191919" stroke-width="2.5" />
+          <path class="wing" d="M19 30 C25 26 39 26 45 30" stroke="#191919" stroke-width="2.5" fill="none" />
+        </svg>
+        <div>
+          <p class="maxim">RABELUS LAB · PRANCHA DERIVADA Nº 12 — TRIBUTAÇÃO</p>
+          <p>Derivada da prancha-mãe Rabelus Nodes (nº 10): o aprofundamento é a geração de mais pranchas. Estudo de viabilidade de 19/12/2026 — não é parecer jurídico nem tributário. Cenários com tributos rotulados, nunca somados aos totais crus da prancha-mãe.</p>
+          <p>Organização é lindo! · Antes, durante e depois, sempre · Cada um é UM. Todos são UM.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
+        function select(tab) {
+          tabs.forEach(function (t) {
+            var panel = document.getElementById(t.getAttribute('aria-controls'));
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (panel) panel.hidden = !active;
+          });
+        }
+        tabs.forEach(function (tab, i) {
+          tab.addEventListener('click', function () { select(tab); });
+          tab.addEventListener('keydown', function (e) {
+            var next = null;
+            if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+            if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+            if (next) { next.focus(); select(next); }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

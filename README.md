@@ -60,6 +60,11 @@ demerzel-rabelus/
 │   ├── omarchy.html
 │   ├── tts-ptbr.html
 │   ├── rabelus-nodes-datacenter.html
+│   ├── rabelus-nodes-placas-de-video.html
+│   ├── rabelus-nodes-tributacao.html
+│   ├── rabelus-nodes-tres-trilhas.html
+│   ├── rabelus-nodes-escalabilidade.html
+│   ├── rabelus-nodes-viabilidade.html
 │   └── fontes/
 └── familia/
     ├── lars.html
@@ -81,6 +86,11 @@ demerzel-rabelus/
 | [familia/boas-vindas-robert.html](familia/boas-vindas-robert.html) | Folha de Boas-Vindas — Robert: apresentação da casa (agente, Quant Protocol, três máximas) | Conversa por voz de 2026-12-17 | 2026-12-17 |
 | [pesquisas/tts-ptbr.html](pesquisas/tts-ptbr.html) | Pesquisa TTS pt-BR — Qwen3-TTS × Chatterbox: comparação, método de autoprodução de voz dos irmãos e roteiro de teste | Acervo da casa + web (2026-12-18) | 2026-12-18 |
 | [pesquisas/rabelus-nodes-datacenter.html](pesquisas/rabelus-nodes-datacenter.html) | Rabelus Nodes - Data Center - Soberania e Privacidade De Dados: viabilidade brasileira do cluster de 48× V100 (equipamento, infraestrutura, energia, estados) | Acervo da casa + web (2026-12-19) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-placas-de-video.html](pesquisas/rabelus-nodes-placas-de-video.html) | Rabelus Nodes - Placas de Vídeo - Estudo Aprofundado (derivada nº 11) | Acervo da casa + web 2026-12-19 (bloco4) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-tributacao.html](pesquisas/rabelus-nodes-tributacao.html) | Rabelus Nodes - Tributação - O Que Incide em Cada Camada (derivada nº 12) | Web 2026-12-19 (bloco5) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-tres-trilhas.html](pesquisas/rabelus-nodes-tres-trilhas.html) | Rabelus Nodes - Três Trilhas de Hardware: seminovo, Paraguai/Maquila e novo (derivada nº 13) | Web 2026-12-19 (blocos 6–7) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-escalabilidade.html](pesquisas/rabelus-nodes-escalabilidade.html) | Rabelus Nodes - Escalabilidade Comercial: 3.000 a 30.000 cadeiras (derivada nº 14) | Acervo da casa + web 2026-12-19 (bloco8) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-viabilidade.html](pesquisas/rabelus-nodes-viabilidade.html) | Rabelus Nodes - Viabilidade e Projeções - Prancha Final (derivada nº 15) | Síntese dos blocos 1–8 (bloco9) | 2026-12-19 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 
