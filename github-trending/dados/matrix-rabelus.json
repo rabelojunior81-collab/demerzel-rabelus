@@ -14916,6 +14916,54 @@
      "justification_pt": "Catálogo montado a partir de dados públicos do GitHub, com link direto para a release publicada pelo desenvolvedor — usa releases do GitHub como canal de distribuição, sem pull request, issue ou revisão."
     }
    ]
+  },
+  {
+   "name": "omega",
+   "series": "Weekly",
+   "episode": 65,
+   "n": 4,
+   "timestamp": "01:28",
+   "github_url": "https://github.com/future-agi/omega",
+   "type": "framework de agentes autônomos de longa duração",
+   "boards": [
+    {
+     "board": "04",
+     "utility": "Baixa",
+     "justification_pt": "Implanta-se via Docker, tocando o contêiner da prancha 04 só como empacotamento; o resumo não afirma auto-hospedagem."
+    }
+   ]
+  },
+  {
+   "name": "openwaka",
+   "series": "Weekly",
+   "episode": 65,
+   "n": 15,
+   "timestamp": "06:08",
+   "github_url": "https://github.com/openwaka/openwaka",
+   "type": "agente de IA compartilhado da equipe",
+   "boards": [
+    {
+     "board": "06",
+     "utility": "Baixa",
+     "justification_pt": "A equipe pode inspecionar o código e hospedar a própria cópia: auto-hospedagem secundária, fora de VPS afirmada, da prancha 06."
+    }
+   ]
+  },
+  {
+   "name": "SakanaCode",
+   "series": "Weekly",
+   "episode": 65,
+   "n": 20,
+   "timestamp": "08:14",
+   "github_url": "https://github.com/SakanaAI/SakanaCode",
+   "type": "agente de código extensível",
+   "boards": [
+    {
+     "board": "05",
+     "utility": "Baixa",
+     "justification_pt": "Pode ser usado em ambientes headless ou via SSH: o SSH da prancha 05 aparece como modo de acesso secundário, não como tema central."
+    }
+   ]
   }
  ],
  "per_board": {
@@ -14967,7 +15015,7 @@
      "reason": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: cobre controle de versão distribuído da prancha 01 de forma exemplar."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq."
+   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq. Atualização 2026-12-18: top 5 mantido; 30 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   },
   "02": {
    "board": "02",
@@ -15018,7 +15066,7 @@
      "reason": "Issue rotulada dispara estações de agentes que entregam um pull request em rascunho para merge: cobre issue, PR e merge da prancha 02."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada."
+   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 16 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   },
   "03": {
    "board": "03",
@@ -15068,16 +15116,16 @@
      "reason": "Executa localmente todo o pipeline de CI/CD do GitHub Actions antes do push, cobrindo workflow, job e entrega contínua da prancha 03."
     }
    ],
-   "note": "Prancha mais escassa: 6 projetos Alta em 115 episódios (14/dez) — jactionlint, runner-up, mobile-agent-testers, Pipedash e, desde 2026-12-14, actrun (5º top pick) e GitHub Agentic Workflows (Alta fora por limite). Atualização 2026-12-16: top 5 mantido; 7 projetos Alta em 126 episódios; novas Alta fora por limite: garnix-ci."
+   "note": "Prancha mais escassa: 6 projetos Alta em 115 episódios (14/dez) — jactionlint, runner-up, mobile-agent-testers, Pipedash e, desde 2026-12-14, actrun (5º top pick) e GitHub Agentic Workflows (Alta fora por limite). Atualização 2026-12-16: top 5 mantido; 7 projetos Alta em 126 episódios; novas Alta fora por limite: garnix-ci. Atualização 2026-12-18: top 5 mantido; 7 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   },
   "04": {
    "board": "04",
    "title": "Docker e Docker Desktop",
-   "total": 146,
+   "total": 147,
    "counts": {
     "Alta": 20,
     "Média": 33,
-    "Baixa": 93
+    "Baixa": 94
    },
    "top_picks": [
     {
@@ -15119,16 +15167,16 @@
      "reason": "Verifica arquivos Docker Compose em busca de erros de segurança — contêineres privilegiados, portas expostas, socket Docker montado, imagens sem pin: cobre Compose e imagem, conceitos centrais da prancha 04."
     }
    ],
-   "note": "18 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-14. Novas Alta fora por limite: learn-docker-and-k8s, HolyClaude e dockerfile-roast, além de kern, BlockGate, DockrTUI, DockTail, dockge, arcane, Dockpeek e kiri. Atualização 2026-12-16: top 5 mantido; 20 projetos Alta em 126 episódios; novas Alta fora por limite: sandboxd, dory."
+   "note": "18 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-14. Novas Alta fora por limite: learn-docker-and-k8s, HolyClaude e dockerfile-roast, além de kern, BlockGate, DockrTUI, DockTail, dockge, arcane, Dockpeek e kiri. Atualização 2026-12-16: top 5 mantido; 20 projetos Alta em 126 episódios; novas Alta fora por limite: sandboxd, dory. Atualização 2026-12-18: top 5 mantido; 20 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   },
   "05": {
    "board": "05",
    "title": "SSH e Tailscale",
-   "total": 90,
+   "total": 91,
    "counts": {
     "Alta": 29,
     "Média": 31,
-    "Baixa": 30
+    "Baixa": 31
    },
    "top_picks": [
     {
@@ -15171,16 +15219,16 @@
      "reason": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
     }
    ],
-   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN."
+   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   },
   "06": {
    "board": "06",
    "title": "VPS na Hostinger",
-   "total": 562,
+   "total": 563,
    "counts": {
     "Alta": 11,
     "Média": 280,
-    "Baixa": 271
+    "Baixa": 272
    },
    "top_picks": [
     {
@@ -15224,7 +15272,7 @@
      "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
     }
    ],
-   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada."
+   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
   }
  },
  "cross_board": [
@@ -19956,22 +20004,22 @@
   }
  ],
  "totals": {
-  "swept": 3671,
-  "relevant": 859,
+  "swept": 3705,
+  "relevant": 862,
   "per_board": {
    "01": 156,
    "02": 98,
    "03": 57,
-   "04": 146,
-   "05": 90,
-   "06": 562
+   "04": 147,
+   "05": 91,
+   "06": 563
   },
   "utility": {
    "Alta": 113,
    "Média": 458,
-   "Baixa": 538
+   "Baixa": 541
   },
   "multi_board": 228,
-  "episodes_swept": 126
+  "episodes_swept": 127
  }
 }

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16",
-  "snapshot_date": "2026-12-15",
-  "episodes": 126,
-  "unique": 3671,
-  "relevant": 859,
-  "markings": 1109,
+  "generated": "2026-12-18",
+  "snapshot_date": "2026-12-18",
+  "episodes": 127,
+  "unique": 3705,
+  "relevant": 862,
+  "markings": 1112,
   "utility_totals": {
     "Alta": 113,
     "Média": 458,
-    "Baixa": 538
+    "Baixa": 541
   },
   "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
   "pending_metadata": 0,
@@ -452,11 +452,11 @@
       "id": "04",
       "title": "Docker e Docker Desktop",
       "concepts": "Dockerfile, build, imagem, contêiner, registry, camada gravável vs volume, Compose, Docker Desktop vs Engine em servidor.",
-      "markings": 146,
+      "markings": 147,
       "counts": {
         "Alta": 20,
         "Média": 33,
-        "Baixa": 93
+        "Baixa": 94
       },
       "top10": [
         {
@@ -597,11 +597,11 @@
       "id": "05",
       "title": "SSH e Tailscale",
       "concepts": "Rede privada (tailnet, WireGuard), chave de usuário vs chave de host, OpenSSH vs Tailscale SSH, acesso remoto seguro.",
-      "markings": 90,
+      "markings": 91,
       "counts": {
         "Alta": 29,
         "Média": 31,
-        "Baixa": 30
+        "Baixa": 31
       },
       "top10": [
         {
@@ -638,8 +638,8 @@
           "forks": 788,
           "tags": [
             "Self-Hosted #20",
-            "Self-Hosted #12",
-            "Self-Hosted #1"
+            "Self-Hosted #1",
+            "Self-Hosted #12"
           ],
           "summary": "Centraliza conexões de servidor, credenciais e ferramentas de gerenciamento num espaço de trabalho auto-hospedado. Abre sessões SSH em abas de tela dividida, move arquivos entre servidores e gerencia contêineres Docker sem sair do aplicativo. As ferramentas chegam como plugins, para escolher o que rodar; funciona no navegador e tem aplicativos de desktop e celular com hosts compartilhados e controles de acesso para equipes.",
           "justification": "Centraliza conexões de servidor e abre sessões SSH em abas de tela dividida, com transferência de arquivos entre servidores: cobre acesso remoto por SSH, conceito central da prancha 05.",
@@ -742,11 +742,11 @@
       "id": "06",
       "title": "VPS na Hostinger",
       "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
-      "markings": 562,
+      "markings": 563,
       "counts": {
         "Alta": 11,
         "Média": 280,
-        "Baixa": 271
+        "Baixa": 272
       },
       "top10": [
         {
