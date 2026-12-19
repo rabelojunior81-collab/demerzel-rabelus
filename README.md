@@ -91,6 +91,8 @@ demerzel-rabelus/
 | [pesquisas/rabelus-nodes-tres-trilhas.html](pesquisas/rabelus-nodes-tres-trilhas.html) | Rabelus Nodes - Três Trilhas de Hardware: seminovo, Paraguai/Maquila e novo (derivada nº 13) | Web 2026-12-19 (blocos 6–7) | 2026-12-19 |
 | [pesquisas/rabelus-nodes-escalabilidade.html](pesquisas/rabelus-nodes-escalabilidade.html) | Rabelus Nodes - Escalabilidade Comercial: 3.000 a 30.000 cadeiras (derivada nº 14) | Acervo da casa + web 2026-12-19 (bloco8) | 2026-12-19 |
 | [pesquisas/rabelus-nodes-viabilidade.html](pesquisas/rabelus-nodes-viabilidade.html) | Rabelus Nodes - Viabilidade e Projeções - Prancha Final (derivada nº 15) | Síntese dos blocos 1–8 (bloco9) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-modelos-pequenos.html](pesquisas/rabelus-nodes-modelos-pequenos.html) | Rabelus Nodes - Modelos Pequenos, Fine-Tuning e Edge (derivada nº 16, lote 2) | Acervo da casa + web 2026-12-19 (bloco10) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-nichos-loja.html](pesquisas/rabelus-nodes-nichos-loja.html) | Rabelus Nodes - Nichos e Loja de Conveniência (derivada nº 17, lote 2) | Acervo da casa + web 2026-12-19 (bloco11) | 2026-12-19 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 

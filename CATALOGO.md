@@ -144,4 +144,22 @@ Novos artefatos entram neste catálogo no momento em que entram no corpus, com o
 
 ---
 
+## 16. Rabelus Nodes - Modelos Pequenos, Fine-Tuning e Edge
+
+- **Nome:** Rabelus Nodes - Modelos Pequenos, Fine-Tuning e Edge (prancha derivada nº 16, lote 2)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-modelos-pequenos.html`
+- **Origem:** ordem do Pai em 2026-12-19 (17:09 -03), disparando o lote 2 das derivadas do Rabelus Nodes; assunto 5 do mapa (modelos pequenos/fine-tuning/edge, da ligação das 16:14–16:30); bloco10 em `workspace/research_notes/rabelus-nodes-datacenter-brasil-20261219/`
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo primeiro — 137 itens vizinhos catalogados (inferência local/edge, modelos pequenos, quantização/GGUF, LoRA/fine-tuning), declarados; web em 2026-12-19 só para lacunas (licenças oficiais lidas no texto, fichas 2026, benchmarks de celular, preço de fine-tuning como serviço); Gemma 4 em Apache 2.0 permite vender o modelo afinado como ativo do cliente (Llama/Gemma≤3 só para acesso hospedado); LoRA 8B com 50 mil exemplos ≈19,5 h numa V100, energia ≈R$ 4,40, custo real é oportunidade; edge medido e teto prático 0,8–2B em aparelho antigo; risco pt-BR declarado; estimativas marcadas com conta aberta; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
+- **Responsável:** Demerzel
+
+## 17. Rabelus Nodes - Nichos e Loja de Conveniência
+
+- **Nome:** Rabelus Nodes - Nichos e Loja de Conveniência (prancha derivada nº 17, lote 2)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-nichos-loja.html`
+- **Origem:** ordem do Pai em 2026-12-19 (17:09 -03), lote 2; assuntos 1–4 do mapa (posto + loja, nichos, preço em duas camadas, aquisição B2B 100×30); bloco11 no mesmo diretório de pesquisa
+- **Data:** 2026-12-19
+- **Verificação feita:** acervo primeiro — agentes/automação e back office catalogados declarados, medicina com zero peças no acervo; web em 2026-12-19 para preços, ANVISA/CFM, LGPD/ANPD e CAC; empresa de 30 cadeiras ≈R$ 5.970/mês em duas camadas (~R$ 99 + ~R$ 100), segunda camada paga com ~2 h/mês de analista; medicina fácil na dor/ticket e difícil na entrega (SaMD/CFM/LGPD), ordem recomendada começa por back office com LGPD transversal; riscos regulatórios declarados, sem aconselhamento jurídico fechado; estimativas com conta aberta; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
+- **Responsável:** Demerzel
+
 **Verificação deste catálogo:** os contadores acima são conferidos por `scripts/check-catalogo.cjs` contra os dados em `github-trending/dados/` (episódios, aparições, projetos únicos, matriz, metadados, Omarchy e LARS). A publicação é reprovada se o catálogo divergir dos dados — ver [GOVERNANCE.md](GOVERNANCE.md) §13. Rodar antes de cada push: `node scripts/check-catalogo.cjs` (a partir da raiz do repositório).
