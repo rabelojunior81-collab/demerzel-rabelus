@@ -1850,9 +1850,8 @@
      "name": "SystemPulse",
      "timestamp": "09:01",
      "github_url": "https://github.com/bluewave-labs/systempulse",
-     "summary_pt": "Monitor de sistema leve que vive na barra de menus do macOS, com gráficos e estatísticas em tempo real de CPU, memória, temperaturas da GPU, rede e espaço em disco. Sem abrir o Monitor de Atividade, um clique nos ícones mostra o que está consumindo recursos, com minigráficos sempre à vista.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da chamada e termina vazando para o seguinte; transcrição garba trechos ('memor', 'network work')."
+     "summary_pt": "Monitor de sistema leve — intitulado DodoPulse no README atual do repositório catalogado como SystemPulse — que vive na barra de menus do macOS, com gráficos e estatísticas em tempo real de CPU, memória, temperaturas da GPU, rede e espaço em disco. Sem abrir o Monitor de Atividade, um clique nos ícones mostra o que está consumindo recursos, com minigráficos sempre à vista.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 15d32225896485b9e8cb6a3c1a333148de11bd47): o README confirma um app leve e nativo de barra de menus do macOS com minigráficos e métricas em tempo real de CPU, memória, GPU (utilização e temperatura), rede e disco, mas diverge no nome — o título atual é 'DodoPulse' e 'SystemPulse' não aparece no texto. Resumo corrigido para registrar o nome atual sem afirmar histórico de renomeação."
     },
     {
      "n": 22,
@@ -1861,7 +1860,7 @@
      "github_url": "https://github.com/cloudai-x/threejs-skills",
      "summary_pt": "Pacote de skills que dá ao Claude Code e a outros agentes uma base de conhecimento estruturada de Three.js, forçando o boilerplate correto de renderer, cena e loop de animação. Assim, pedir uma cidade cyberpunk girando ou um sistema de partículas renderizaria uma cena 3D funcional já na primeira tentativa.",
      "verify": true,
-     "verify_note": "Trecho começa no meio da chamada; transcrição deturpa Three.js ('3JS'); 'funciona na primeira tentativa' é afirmação do autor sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA a20a35bbb9c4d2cff145b55df2f8fc15d0d550c9) confirma o nome Three.js (não '3JS') e skills para o Claude Code cobrindo renderer, cena e loop de animação (threejs-fundamentals), mas não afirma que uma cena funcional saia já na primeira tentativa, nem traz os exemplos do vídeo. Pendência preservada: Trecho começa no meio da chamada; transcrição deturpa Three.js ('3JS'); 'funciona na primeira tentativa' é afirmação do autor sem verificação independente."
     },
     {
      "n": 23,
@@ -1894,7 +1893,7 @@
      "github_url": "https://github.com/cvlab-kaist/videomama",
      "summary_pt": "Modelo aberto que recebe máscaras de segmentação grosseiras e gera mattes alfa limpos usando difusão de vídeo, com bordas suaves e consistência entre quadros mesmo em filmagens reais bagunçadas. Segundo o vídeo, os pesquisadores montaram um conjunto de dados com mais de 50 mil vídeos e ajustaram o SAM 2 numa variante própria, lidando com clipes tremidos e fundos complexos.",
      "verify": true,
-     "verify_note": "Trecho começa no meio da chamada; transcrição deturpa 'alpha mattes' como 'alpha mats' e o nome da variante do SAM 2; tamanho do conjunto de dados é afirmação do autor sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 67b72559335e5bfe1b406ac84f0c044737e2ca4d) confirma o VideoMaMa como framework de video matting guiado por máscaras com prior generativo de vídeo (Stable Video Diffusion) e menciona o treino de 'sam2-matte' a partir do SAM 2, mas não informa o tamanho do conjunto de dados (o dataset MA-V consta apenas como lançamento pendente), de modo que os 'mais de 50 mil vídeos' não se confirmam nele. Pendência preservada: Trecho começa no meio da chamada; transcrição deturpa 'alpha mattes' como 'alpha mats' e o nome da variante do SAM 2; tamanho do conjunto de dados é afirmação do autor sem verificação independente."
     },
     {
      "n": 27,
@@ -1909,9 +1908,8 @@
      "name": "ballin",
      "timestamp": "11:56",
      "github_url": "https://github.com/minimaxir/ballin",
-     "summary_pt": "Sandbox de física em Rust que roda no terminal, simulando até 3.000 bolas quicando com o motor Rapier 2D, desenhadas com caracteres Braille Unicode. Dá para repelir as bolas com cliques, ajustar gravidade e atrito, gerar mais objetos e soltar formas como obstáculos, com resposta ao mouse em tempo real.",
-     "verify": true,
-     "verify_note": "Trecho começa no meio da chamada e termina vazando para o seguinte; teto de 3.000 bolas é afirmação do autor sem verificação independente."
+     "summary_pt": "Sandbox de física em Rust que roda no terminal, simulando bolas quicando com o motor Rapier 2D, desenhadas com caracteres Braille Unicode — segundo o autor, com teto de 15.000 bolas. Dá para repelir as bolas com cliques, ajustar gravidade e atrito, gerar mais objetos e soltar formas como obstáculos, com resposta ao mouse em tempo real.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 6fed5285f296be9b355567ec9604dfa2eedeaa66): o README confirma o sandbox de física em Rust no terminal com o motor Rapier 2D e caracteres Braille Unicode, mas diverge do teto de 3.000 bolas do resumo — o autor afirma teto rígido de 15.000 bolas e desempenho de 10.000 bolas a 120+ FPS efetivos; são afirmações de desempenho do autor, sem verificação independente. Resumo corrigido com os números atribuídos ao autor."
     },
     {
      "n": 29,
@@ -1920,7 +1918,7 @@
      "github_url": "https://github.com/dadbodgeoff/drift",
      "summary_pt": "Motor de inteligência de código que mapeia como a base realmente funciona: analisa o projeto inteiro em grafos de chamadas, indexa padrões, estrutura de testes e convenções do framework, e serve esse contexto a agentes de IA por um servidor MCP local. Assim, o código gerado combinaria com a arquitetura e o estilo existentes, em vez de boilerplate genérico.",
      "verify": true,
-     "verify_note": "Trecho começa no meio da chamada e termina vazando para o seguinte; transcrição garba a descrição dos grafos ('based call graphs'), termo exato incerto."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 70aec31d7d3606384313600a24ff733dc23a46c8) confirma o Drift como ferramenta que minera convenções do código, mapeia práticas (incluindo testes) e serve contexto a agentes via MCP local, mas não menciona grafos de chamadas — só um grafo de dependências no comando 'drift map' —, de modo que o termo garbado da transcrição não se confirma nele. Pendência preservada: Trecho começa no meio da chamada e termina vazando para o seguinte; transcrição garba a descrição dos grafos ('based call graphs'), termo exato incerto."
     },
     {
      "n": 30,
@@ -1958,7 +1956,7 @@
      "github_url": "https://github.com/wesm/msgvault",
      "summary_pt": "Baixa o histórico do Gmail para o computador e usa DuckDB para consultar grandes volumes de mensagens e anexos localmente. Inclui interface de terminal e busca textual offline com sintaxe semelhante à do Gmail.",
      "verify": true,
-     "verify_note": "Afirmações de escala e desempenho — centenas de milhares de mensagens em milissegundos — são do vídeo, sem verificação independente; o nome do criador saiu deturpado na transcrição automática."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 6eb8e631176c7eddec71abda87d60bb35fc5aed5) confirma a sincronização do Gmail para um arquivo local, o DuckDB incluído nos downloads diretos, a interface de terminal (TUI) e a busca no arquivo, mas não traz as afirmações de escala/desempenho (centenas de milhares de mensagens em milissegundos), nem a sintaxe de busca semelhante à do Gmail, nem o nome do criador. Pendência preservada: Afirmações de escala e desempenho — centenas de milhares de mensagens em milissegundos — são do vídeo, sem verificação independente; o nome do criador saiu deturpado na transcrição automática."
     },
     {
      "n": 2,
@@ -1967,7 +1965,7 @@
      "github_url": "https://github.com/openclaw/clawhub",
      "summary_pt": "É um registro do ecossistema OpenClaw para publicar, versionar e descobrir skills de agentes em arquivos SKILL.md. A busca vetorial com embeddings da OpenAI ajuda a encontrar skills relevantes, e agentes podem sincronizar diretamente do registro; há ainda um espaço para compartilhar arquivos de personalidade.",
      "verify": true,
-     "verify_note": "Nome do projeto e termos como o site de compartilhamento e o arquivo de personalidade saíram deturpados na transcrição automática ('Clawub', 'only crabs.ai', 'sold imd'); interpretados a partir do contexto, a confirmar no README."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 7d0dbabf99ebb91101a6060d8b3ce019d9ecb241) confirma o nome ClawHub, o site clawhub.ai e o registro público do OpenClaw para publicar, versionar e buscar skills em SKILL.md, com busca vetorial por embeddings da OpenAI (text-embedding-3-small); porém não menciona o espaço de compartilhamento de arquivos de personalidade (o 'sold imd' interpretado) nem o site deturpado como 'only crabs.ai'. Pendência preservada: Nome do projeto e termos como o site de compartilhamento e o arquivo de personalidade saíram deturpados na transcrição automática ('Clawub', 'only crabs.ai', 'sold imd'); interpretados a partir do contexto, a confirmar no README."
     },
     {
      "n": 3,
@@ -1982,8 +1980,7 @@
      "timestamp": "01:35",
      "github_url": "https://github.com/ygwyg/mahoraga",
      "summary_pt": "Agente de negociação que acompanha o sentimento social no StockTwits e no Reddit e executa operações via Alpaca em ações e cripto. Roda continuamente em Cloudflare Workers, com painel das decisões, stop-loss, limites de posição e um interruptor de emergência.",
-     "verify": true,
-     "verify_note": "Descrição de operação contínua e dos controles de risco é do vídeo, sem verificação independente; o nome saiu deturpado ('Maharaga') na transcrição automática."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 58063db949991cddba5b1976611295b170b665d4): o README confirma o nome MAHORAGA (não 'Maharaga') e descreve, segundo o autor, um agente de negociação autônomo rodando 24/7 em Cloudflare Workers, monitorando sentimento no StockTwits e no Reddit (4 subreddits) e executando operações via Alpaca em ações e cripto, com painel, stop-loss padrão de 5%, limites de posição (máx. 5 posições) e interruptor de emergência (kill switch) — descrição do autor, sem verificação independente da operação."
     },
     {
      "n": 5,
@@ -2006,8 +2003,7 @@
      "timestamp": "02:56",
      "github_url": "https://github.com/agno-agi/dash",
      "summary_pt": "Agente autoaprendente voltado a responder perguntas sobre bancos de dados com base em camadas de contexto, como esquema, lógica de negócio e consultas anteriores. Ele registra consultas passadas e erros para melhorar as respostas com o uso.",
-     "verify": true,
-     "verify_note": "O número de camadas de contexto (seis) é afirmação do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 02bfe1fb4eebfc03094cb4db320edc110f476ffc): o autor afirma que o Dash é um agente de dados autoaprendente ancorado em 6 camadas de contexto — uso das tabelas (esquema), anotações humanas (regras de negócio), padrões de consulta, conhecimento institucional, aprendizados (padrões de erro e correções) e contexto de execução — melhorando a cada consulta; é afirmação do autor, sem verificação independente."
     },
     {
      "n": 8,
@@ -2016,7 +2012,7 @@
      "github_url": "https://github.com/gavrielc/nanoclaw",
      "summary_pt": "Reimplementação enxuta, em cerca de 500 linhas de TypeScript, de um assistente com agentes Claude rodando em sandboxes de contêiner da Apple. Cada grupo de WhatsApp tem contexto isolado e só acessa arquivos montados explicitamente.",
      "verify": true,
-     "verify_note": "O trecho começa no meio da apresentação (fronteira com o projeto anterior); os números de linhas e de tempo de leitura são do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 615d857c42777a82ff02ceafbfaf277c58805012) confirma um assistente com agentes em contêineres Linux/Docker isolados, acesso apenas a montagens explícitas e WhatsApp entre os canais, mas não informa os números de linhas nem o tempo de leitura do vídeo (e a descrição atual já não fala em cerca de 500 linhas de TypeScript nem em sandboxes de contêiner da Apple). Pendência preservada: O trecho começa no meio da apresentação (fronteira com o projeto anterior); os números de linhas e de tempo de leitura são do vídeo, sem verificação independente."
     },
     {
      "n": 9,
@@ -2025,7 +2021,7 @@
      "github_url": "https://github.com/cursor/agent-trace",
      "summary_pt": "Especificação aberta para registrar a proveniência do código escrito por IA, marcando linha a linha de qual conversa e modelo cada trecho veio. Funciona junto ao Git e pode ser lida por qualquer ferramenta.",
      "verify": true,
-     "verify_note": "A afirmação de que a IA já escreve metade do código é do vídeo, sem verificação independente."
+     "verify_note": "README indisponível em 2026-12-19: a coleta registrou falha (404 Not Found ao consultar o repositório cursor/agent-trace na API do GitHub), sem dado inventado. Pendência preservada: A afirmação de que a IA já escreve metade do código é do vídeo, sem verificação independente."
     },
     {
      "n": 10,
@@ -2033,8 +2029,7 @@
      "timestamp": "04:16",
      "github_url": "https://github.com/openmoss/mova",
      "summary_pt": "Modelo aberto que gera vídeo e áudio ao mesmo tempo, já sincronizados, em vez de acrescentar o som depois. Segundo o vídeo, lida com vários falantes e sons do ambiente, com pesos, código de treino e scripts abertos, em 720p e clipes de 8 segundos.",
-     "verify": true,
-     "verify_note": "Afirmações de qualidade ('state-of-the-art' em lip sync), resolução e duração são do vídeo, sem verificação independente; o fim do trecho vaza para o projeto seguinte e 'Laura scripts' foi interpretado como scripts de LoRA."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA f9096a22e6ec0484fdcda77348a89cadb1fce67c): o README confirma o MOVA como modelo aberto de geração sincronizada de vídeo e áudio num único modelo, com pesos, código de treino e scripts de fine-tuning LoRA (confirmando a interpretação de 'Laura scripts'), variantes 360p e 720p e exemplos de 193 quadros a 24 fps (cerca de 8 segundos); o autor afirma desempenho 'state-of-the-art' em lip sync multilíngue e efeitos sonoros cientes do ambiente — afirmação de desempenho do autor, sem verificação independente."
     },
     {
      "n": 11,
@@ -2051,7 +2046,7 @@
      "github_url": "https://github.com/hkuds/nanobot",
      "summary_pt": "Assistente pessoal de IA em cerca de 4.000 linhas de Python, proposto como alternativa bem menor ao OpenClaw, com memória persistente, busca na web e agentes em segundo plano. Roda em Telegram ou WhatsApp e é pequeno o bastante para ser lido e personalizado.",
      "verify": true,
-     "verify_note": "Os números de linhas (4.000 contra 430.000) são afirmações do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA c434394fbed5de82b0227f5c4dc6029275ddc3dc) confirma um assistente/workspace leve em Python, com memória, automações e Telegram e WhatsApp entre os aplicativos de chat suportados, mas não traz os números de linhas (4.000 contra 430.000) nem a comparação de tamanho com o OpenClaw. Pendência preservada: Os números de linhas (4.000 contra 430.000) são afirmações do vídeo, sem verificação independente."
     },
     {
      "n": 13,
@@ -2060,7 +2055,7 @@
      "github_url": "https://github.com/imxv/pretty-mermaid-skills",
      "summary_pt": "Skill que permite a ferramentas de codificação com IA gerar diagramas Mermaid de verdade, em SVG ou arte ASCII para terminal. Suporta fluxogramas, diagramas de sequência e de entidade-relacionamento e máquinas de estado, com instalação em um comando e renderização em lote.",
      "verify": true,
-     "verify_note": "'Ask art' foi interpretado como arte ASCII; a afirmação de renderizar centenas de diagramas em paralelo é do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 7faea2ca356bdf756c55121ae4fd66742636b513) confirma a skill Pretty Mermaid para agentes de IA, com saídas SVG, PNG e ASCII/Unicode para terminal, seis tipos de diagrama (fluxograma, sequência, estado, classe, ER e XY), instalação em um comando e renderização em lote em paralelo segundo o autor; porém não consta nele a afirmação de renderizar centenas de diagramas em paralelo. Pendência preservada: 'Ask art' foi interpretado como arte ASCII; a afirmação de renderizar centenas de diagramas em paralelo é do vídeo, sem verificação independente."
     },
     {
      "n": 14,
@@ -2084,7 +2079,7 @@
      "github_url": "https://github.com/iad1tya/net-bar",
      "summary_pt": "Aplicativo pequeno de barra de menu que mostra velocidades reais de download e upload em tempo real. Um clique abre diagnósticos como força do sinal e latência, e a exibição é personalizável em fontes e unidades.",
      "verify": true,
-     "verify_note": "O tempo de instalação citado (cerca de 15 segundos) é afirmação do vídeo, sem verificação independente."
+     "verify_note": "README indisponível em 2026-12-19: a coleta registrou falha (404 Not Found ao consultar o repositório iad1tya/net-bar na API do GitHub), sem dado inventado. Pendência preservada: O tempo de instalação citado (cerca de 15 segundos) é afirmação do vídeo, sem verificação independente."
     },
     {
      "n": 17,
@@ -2100,8 +2095,7 @@
      "timestamp": "07:49",
      "github_url": "https://github.com/robbyant/lingbot-vla",
      "summary_pt": "Modelo visão-linguagem-ação para robótica, treinado com dados reais de robôs e capaz de seguir instruções em linguagem natural em várias plataformas. Tem módulo opcional de percepção de profundidade e pode ser ajustado com dados próprios de tarefa.",
-     "verify": true,
-     "verify_note": "Números e desempenho citados — 20.000 horas de dados, nove plataformas, treino duas vezes mais rápido e superioridade em benchmarks — são afirmações do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA b8474cfaeebba45c22bdf400a21432e6f13fe4bf): o autor afirma pré-treino com 20.000 horas de dados reais de 9 configurações populares de robôs de braço duplo, superioridade clara sobre concorrentes em benchmarks de simulação e do mundo real e aceleração de treino de 1,5 a 2,8× sobre bases de código VLA existentes, conforme o modelo VLM de base; são afirmações do autor, sem verificação independente, e não devem ser reproduzidas como fato. O README também confirma versões com e sem profundidade (depth-distilled e depth-free) e pós-treino com dados próprios."
     },
     {
      "n": 19,
@@ -2118,7 +2112,7 @@
      "github_url": "https://github.com/lynaghk/vibe",
      "summary_pt": "Máquina virtual Linux leve, em Rust, para rodar agentes de codificação com isolamento real, sem Docker. A pasta do projeto é montada na VM, caches de pacotes persistem entre sessões e o agente não acessa nada fora dela.",
      "verify": true,
-     "verify_note": "O trecho começa no meio da frase (fronteira com o anterior); números citados — cerca de 10 segundos para subir, menos de 1 MB, cerca de 1.200 linhas — são do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA e295f9f98a662679e8d0f5653d0c360b99442104) confirma a VM Linux em Rust para sandbox de agentes em Mac ARM, com pasta do projeto e caches compartilhados, e o autor afirma cerca de 10 segundos para subir em seu MacBook Air M1; porém não consta o tamanho abaixo de 1 MB e a implementação é descrita pelo autor como cerca de 2.000 linhas de Rust, não cerca de 1.200. Pendência preservada: O trecho começa no meio da frase (fronteira com o anterior); números citados — cerca de 10 segundos para subir, menos de 1 MB, cerca de 1.200 linhas — são do vídeo, sem verificação independente."
     },
     {
      "n": 21,
@@ -2127,7 +2121,7 @@
      "github_url": "https://github.com/xullexer/pydns-scanner",
      "summary_pt": "Procura servidores DNS funcionais testando faixas de IP, com subdomínios aleatórios para evitar cache e opção de testá-los como proxies. As varreduras podem ser pausadas e retomadas, com progresso salvo, em Python assíncrono com interface de terminal multiplataforma.",
      "verify": true,
-     "verify_note": "'Seedar file' foi interpretado como arquivo de faixas CIDR e a taxa de cerca de 500 consultas por segundo é afirmação do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 45885d6967f3f08ba901cd0e1261487f51554c9f) confirma o arquivo de faixas CIDR (uma faixa por linha), subdomínios aleatórios para evitar cache, teste como proxies, pausa/retomada com progresso e interface de terminal multiplataforma; os valores 100–500 e 300–500 citados referem-se a concorrência recomendada, e não consta taxa de cerca de 500 consultas por segundo. Pendência preservada: 'Seedar file' foi interpretado como arquivo de faixas CIDR e a taxa de cerca de 500 consultas por segundo é afirmação do vídeo, sem verificação independente."
     },
     {
      "n": 22,
@@ -2143,8 +2137,7 @@
      "timestamp": "10:02",
      "github_url": "https://github.com/sheeki03/tirith",
      "summary_pt": "Hook de shell que examina comandos antes da execução em busca de problemas de segurança, como caracteres homógrafos Unicode em URLs, injeção ANSI, padrões de pipe para shell e alterações em dotfiles. Roda offline, sem telemetria, bloqueando comandos suspeitos e explicando o motivo.",
-     "verify": true,
-     "verify_note": "Nome do projeto e termos técnicos saíram deturpados ('Tth', 'cerillic', 'Ansie'); a sobrecarga abaixo de um milissegundo é afirmação do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA cb2df084ee0618e954d2b7a5d6b16bb879d8fc0f): o nome é tirith e o README confirma a detecção de homógrafos como o cirílico 'і' (U+0456) em URLs, injeção por escapes ANSI, pipe para shell e sobrescrita de dotfiles, sem telemetria; o modo daemon opcional é descrito pelo autor como de latência sub-milissegundo, afirmação do autor sem verificação independente."
     },
     {
      "n": 24,
@@ -2182,7 +2175,7 @@
      "github_url": "https://github.com/zuckermanai/zuckerman",
      "summary_pt": "Agente pessoal de IA que reescreve o próprio código: ao aprender novas skills, edita seus arquivos TypeScript e recarrega as mudanças em execução, sem rebuild nem reinício. Começa pequeno e permite compartilhar melhorias com outros usuários.",
      "verify": true,
-     "verify_note": "O tamanho inicial citado (algumas centenas de linhas) é afirmação do vídeo, sem verificação independente."
+     "verify_note": "README indisponível em 2026-12-19: a coleta registrou falha (404 Not Found ao consultar o repositório zuckermanai/zuckerman na API do GitHub), sem dado inventado. Pendência preservada: O tamanho inicial citado (algumas centenas de linhas) é afirmação do vídeo, sem verificação independente."
     },
     {
      "n": 29,
@@ -2190,8 +2183,7 @@
      "timestamp": "12:28",
      "github_url": "https://github.com/asimovinc/asimov-v0",
      "summary_pt": "Projeto aberto de perna robótica bípede para construir com peças de prateleira e impressora 3D, com arquivos CAD, especificações de atuadores e modelos de simulação. As pernas têm seis graus de liberdade, com tornozelos e dedos articulados, sob licença de hardware aberto.",
-     "verify": true,
-     "verify_note": "Nome saiu deturpado ('Asimoth V0') na transcrição automática; os detalhes de graus de liberdade são do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 8e4cdc3952f0535546dca4a5f08ff7bbb7e3d784): o título é 'Asimov v0, an open-source bipedal robotic legs', perna bípede completa com componentes de prateleira e compatível com impressão 3D MJF, com 12 graus de liberdade no total e 6 por perna segundo o autor, dedo articulado e mecanismo de tornozelo RSU, além de tabelas de articulações e motores."
     },
     {
      "n": 30,
@@ -2216,7 +2208,7 @@
      "github_url": "https://github.com/mrdoob/three-quake",
      "summary_pt": "Port de Quake para o navegador feito com Three.js, rodando os níveis BSP originais, armas, IA dos monstros, física de colisão e áudio espacial em WebGL. Joga-se com teclado e mouse direto por uma URL, sem instalador nem emulador.",
      "verify": true,
-     "verify_note": "Números citados — oito armas e os 30 anos do jogo — são do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 5f6b38997dc79c1e68327c5fc21ded09fb787fd8) é curto e confirma apenas o port de Quake para Three.js, o link para jogar, o pak0.pak shareware do Episódio 1 incluído e a licença GPL v2 do código; não constam as oito armas, os 30 anos do jogo nem os detalhes de níveis BSP, IA, física e áudio do resumo. Pendência preservada: Números citados — oito armas e os 30 anos do jogo — são do vídeo, sem verificação independente."
     }
    ]
   },
@@ -2244,8 +2236,7 @@
      "timestamp": "00:42",
      "github_url": "https://github.com/sseanliu/visionclaw",
      "summary_pt": "Conecta óculos Meta Ray-Ban ao Gemini para visão e voz de IA em tempo real: ao falar, o modelo enxerga pela câmera o que o usuário está vendo. Pode adicionar itens a listas, enviar mensagens, buscar na web e controlar dispositivos da casa via gateway OpenClaw, transmitindo vídeo e áudio bidirecional por WebSocket.",
-     "verify": true,
-     "verify_note": "Nome do projeto e do gateway saíram deturpados ('Vision Clock', 'open Clock'); a taxa de 1 FPS da câmera é afirmação do vídeo, sem verificação independente, e o fim do trecho vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 0f34760cf272c45dfab475f96c26538d31a6b56b): o nome é VisionClaw e o gateway é o OpenClaw (opcional); o autor afirma que a câmera dos óculos Meta Ray-Ban transmite a cerca de 1 fps para o Gemini Live, com áudio bidirecional em tempo real por WebSocket, e que via OpenClaw o assistente adiciona itens a listas, envia mensagens, busca na web e controla dispositivos da casa. A taxa de 1 FPS é afirmação do autor, sem verificação independente."
     },
     {
      "n": 3,
@@ -2253,8 +2244,7 @@
      "timestamp": "01:08",
      "github_url": "https://github.com/claytonfarr/ralph-playbook",
      "summary_pt": "Guia prático para usar o método Ralph com agentes de codificação, a partir da pesquisa de Geoff Huntley, com fluxo em fases de definição, especificação, planejamento e construção. Recomenda manter a utilização de contexto em faixa moderada, usar subagentes como extensão de memória e guiar o agente por padrões e contrapressão.",
-     "verify": true,
-     "verify_note": "O trecho começa no meio da frase (fronteira com o anterior); a faixa de 40–60% de contexto e o nome do pesquisador são do vídeo, com o nome possivelmente deturpado na transcrição."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA fe4e297d3ba32f881ef137ae1a7597c7a31745de): o guia se baseia no método Ralph de Geoffrey Huntley (Geoff), com fases de definição de requisitos/JTBD, especificações, planejamento e loop de construção; o autor recomenda utilização de contexto de 40–60% para a 'smart zone', subagentes como extensão de memória e orientação por padrões e contrapressão (backpressure)."
     },
     {
      "n": 4,
@@ -2262,8 +2252,7 @@
      "timestamp": "01:37",
      "github_url": "https://github.com/antonpk1/excalidraw-mcp-app",
      "summary_pt": "Servidor MCP que permite a uma IA criar diagramas no Excalidraw a partir de pedidos em linguagem natural, abrindo um editor interativo. O modelo pode capturar imagens do diagrama e iterar com base no retorno, com pan, zoom e animações de desenho.",
-     "verify": true,
-     "verify_note": "O fim do trecho vaza para a chamada do projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA ad0080fdcaa63d06caa7d58cae71c4bac46756de): é o 'Excalidraw MCP App Server', servidor MCP que transmite diagramas Excalidraw desenhados à mão a partir de pedidos em linguagem natural, com controle suave de câmera do viewport e edição interativa em tela cheia, para clientes com suporte a MCP Apps como Claude, ChatGPT e VS Code."
     },
     {
      "n": 5,
@@ -2285,9 +2274,8 @@
      "name": "LocalGPT",
      "timestamp": "02:59",
      "github_url": "https://github.com/localgpt-app/localgpt",
-     "summary_pt": "Assistente local de IA com memória persistente guardada em arquivos Markdown simples, editáveis diretamente pelo usuário. Inclui um daemon em segundo plano que executa tarefas agendadas descritas em um arquivo de heartbeat, mesmo sem supervisão.",
-     "verify": true,
-     "verify_note": "O tamanho do aplicativo citado (27 MB) é afirmação do vídeo, sem verificação independente."
+     "summary_pt": "Aplicativo desktop local em que um documento, música, roteiro ou prompt vira um pacote '.world' que se pode percorrer, com os agentes de codificação do próprio usuário em terminais ao lado. Segundo o autor, não roda modelo, não chama serviço e não guarda chave; cada mudança no mundo é registrada, atribuída, desfazível e ramificável.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 28a8ae82669924031488c084602618e6e262c3df): o projeto divergiu do resumo atual — o README atual descreve um aplicativo desktop em que um documento, música, roteiro ou prompt vira um pacote '.world' navegável, com agentes de codificação próprios do usuário em terminais ao lado, sem rodar modelo, chamar serviço ou guardar chave; não constam memória persistente em Markdown, daemon com arquivo de heartbeat nem o tamanho de 27 MB citado no vídeo (o único tamanho citado é um pacote de assets CC0 de 522 MB, segundo o autor). O resumo foi reescrito conforme o README atual."
     },
     {
      "n": 8,
@@ -2304,7 +2292,7 @@
      "github_url": "https://github.com/the-vibe-company/claude-code-controller",
      "summary_pt": "Dá controle programático sobre o Claude Code implementando seu protocolo interno de sistema de arquivos, com caixa de entrada e arquivos de tarefa usados pelos agentes. Permite disparar processos com o conjunto completo de ferramentas, fluxos multiagente e filas de tarefas.",
      "verify": true,
-     "verify_note": "O trecho começa no meio da frase (fronteira com o anterior) e o fim já introduz o projeto seguinte."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA bc1b5d562df617e18d7b2655252ca34f22c9bb10) — o repositório já não se apresenta como claude-code-controller: o título atual é companions.build, descrito como companheiros de IA persistentes com computador próprio (harness Pi, runtime Bun, PostgreSQL), com notas de migração de repositório; não consta o controle programático do Claude Code pelo protocolo interno de sistema de arquivos, caixa de entrada e arquivos de tarefa descrito no resumo, nem o nome catalogado. Pendência preservada: O trecho começa no meio da frase (fronteira com o anterior) e o fim já introduz o projeto seguinte."
     },
     {
      "n": 10,
@@ -2313,16 +2301,15 @@
      "github_url": "https://github.com/meleantonio/chernycode",
      "summary_pt": "Repositório-template que reúne as dicas de produtividade de Boris Cherny, criador do Claude Code, extraídas de suas threads. Traz arquivos de memória persistentes, regras de projeto e pessoais em CLAUDE.md e skills acionadas por comandos de barra para fluxos repetidos.",
      "verify": true,
-     "verify_note": "A afirmação de reproduzir a configuração exata usada por Cherny e sua equipe é do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA fa0af78339de37acfcde00a71dbbe00bb0e59470) — confirma o template ChernyCode que implementa as dicas de produtividade de Boris Cherny, criador do Claude Code, sintetizando recomendações de duas threads sobre como ele e a equipe usam a ferramenta, com CLAUDE.md/AGENTS.md de memória de projeto e pessoal e skills acionadas por comandos de barra (também para Cursor); porém o README não afirma reproduzir a configuração exata de Cherny e sua equipe — fala em síntese e configurações prontas para uso. Pendência preservada: A afirmação de reproduzir a configuração exata usada por Cherny e sua equipe é do vídeo, sem verificação independente."
     },
     {
      "n": 11,
      "name": "ReMemory",
      "timestamp": "04:46",
      "github_url": "https://github.com/eljojo/rememory",
-     "summary_pt": "Interruptor de homem morto criptográfico baseado no compartilhamento de segredo de Shamir: arquivos são cifrados e a chave é dividida em cinco partes distribuídas a amigos. Quaisquer três partes recuperam o conteúdo, e cada parte é um arquivo HTML offline, sem servidores nem internet.",
-     "verify": true,
-     "verify_note": "Os parâmetros citados — cinco partes, limiar de três e funcionamento por décadas — são afirmações do vídeo, sem verificação independente."
+     "summary_pt": "Interruptor de homem morto criptográfico baseado no compartilhamento de segredo de Shamir: arquivos são cifrados e a chave é dividida entre pessoas de confiança, em número e limiar configuráveis — no exemplo do autor, cinco partes, das quais quaisquer três recuperam o conteúdo. Cada parte acompanha um arquivo HTML de recuperação offline, sem servidores nem internet.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA cda91a616991be98778506ff8fbb185238b0d1d3): o autor descreve o ReMemory como cofre digital com compartilhamento de segredo de Shamir, em que o usuário decide quantas pessoas e qual o limiar — o exemplo do README divide a chave em 5 partes e qualquer 3 de 5 a reconstroem (também cita 2-de-3 e 2-de-2), logo cinco/três não são parâmetros fixos como o resumo sugeria; cada pessoa recebe um recover.html autossuficiente que funciona offline, sem servidores (arquivos com trava temporal são exceção e pedem conexão breve na recuperação). Sobre duração, o README apenas exemplifica que, se o projeto desaparecer em 10 anos, o recover.html continua funcionando — afirmação do autor, sem verificação independente e sem garantia de funcionamento por décadas. Resumo corrigido para refletir a configurabilidade."
     },
     {
      "n": 12,
@@ -2330,8 +2317,7 @@
      "timestamp": "05:13",
      "github_url": "https://github.com/eval-exec/neomacs",
      "summary_pt": "Reescrita do Emacs em Rust, substituindo o motor de exibição antigo, voltado a terminais de texto, por renderização acelerada por GPU com wgpu. A proposta é superar as limitações de CPU do original, como imagens grandes e falta de animações suaves.",
-     "verify": true,
-     "verify_note": "Números citados — 40 anos do Emacs, 50.000 linhas de C contra 4.000 de código GPU — são do vídeo, sem verificação independente; o fim do trecho vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA a775835ae13c8afc81cd416442f2ac90b11733e6): o autor apresenta o neomacs (NEO Emacs) como o Emacs reescrito em Rust e liberado na GPU, corrigindo o que, segundo ele, 40 anos de C não puderam; afirma que o motor de exibição roda na GPU via wgpu (Vulkan, Metal, DX12, GL), com cerca de 4.000 linhas de Rust substituindo cerca de 50.000 linhas do xdisp.c, além de imagens 4K inline e animações de cursor, troca de buffer e rolagem renderizadas na GPU. Os números de linhas e os 40 anos são afirmações do autor, sem verificação independente."
     },
     {
      "n": 13,
@@ -2347,8 +2333,7 @@
      "timestamp": "06:04",
      "github_url": "https://github.com/memovai/mimiclaw",
      "summary_pt": "Coloca um agente completo estilo OpenClaw em um microcontrolador ESP32-S3 barato, em C puro, sem Linux nem Node.js. É acionado por Telegram ao ser ligado via USB, com loop de agente ReAct usando Claude, ferramentas de busca e memória local em flash e Markdown.",
-     "verify": true,
-     "verify_note": "Preço do chip (US$ 5) e a descrição das capacidades são afirmações do vídeo, sem verificação independente; o fim do trecho vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 02f590d2533f2aa2799300b0967199ad6b979420): o autor intitula o MimiClaw assistente de IA (estilo OpenClaw) em um chip de US$ 5, sem Linux nem Node.js, em C puro sobre ESP32-S3, acionado por Telegram ao ligar via USB, com loop de agente ReAct e ferramentas (incluindo busca web), memória local em flash/Markdown e modelos remotos Anthropic, OpenAI ou Gemini; o próprio README ressalva que uma placa de desenvolvimento ESP32-S3 de exemplo custa cerca de US$ 10. Preço e capacidades são afirmações do autor, sem verificação independente."
     },
     {
      "n": 15,
@@ -2356,8 +2341,7 @@
      "timestamp": "06:29",
      "github_url": "https://github.com/jingkaihe/matchlock",
      "summary_pt": "Ferramenta de linha de comando que sobe VMs Linux efêmeras para executar código de agentes em sandbox, com isolamento total e sistemas de arquivos descartáveis. As credenciais reais são injetadas em trânsito por um proxy transparente, sem ficarem expostas ao agente.",
-     "verify": true,
-     "verify_note": "O tempo de subida citado (menos de 1 segundo) é afirmação do vídeo, sem verificação independente; o fim do trecho vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA d7552e016b8f23258c316c6282a375b75b4fd672): o autor descreve o Matchlock como CLI que sobe microVMs Linux efêmeras e descartáveis para agentes, afirmando que o ambiente Linux sobe em menos de um segundo; as credenciais reais são injetadas em trânsito pelo host via proxy MITM (transparente no Linux), e o sandbox só vê um placeholder, sem os segredos entrarem na VM. O tempo de subida é afirmação de desempenho do autor, sem verificação independente."
     },
     {
      "n": 16,
@@ -2366,7 +2350,7 @@
      "github_url": "https://github.com/strongdm/attractor",
      "summary_pt": "Sistema da equipe de IA da StrongDM em que nenhum humano lê o código produzido, nem para revisão ou depuração. O repositório não teria código, apenas arquivos Markdown com especificações em linguagem natural que guiam os agentes.",
      "verify": true,
-     "verify_note": "Afirmações sobre gasto diário por engenheiro, tamanho da equipe e zero linhas de código são do vídeo, sem verificação independente; o trecho começa no meio da frase (fronteira com o anterior)."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA f6db0fb68dffdd8f5ba850ed4a9019f3418a9566) — é um texto curto que confirma apenas que o repositório contém especificações em linguagem natural (NLSpecs: Attractor, Coding Agent Loop e Unified LLM Client) para construir a própria versão do Attractor/fábrica de software com um agente de código; não constam gasto diário por engenheiro, tamanho da equipe, zero linhas de código nem a regra de nenhum humano ler o código produzido. Pendência preservada: Afirmações sobre gasto diário por engenheiro, tamanho da equipe e zero linhas de código são do vídeo, sem verificação independente; o trecho começa no meio da frase (fronteira com o anterior)."
     },
     {
      "n": 17,
@@ -2389,16 +2373,15 @@
      "github_url": "https://github.com/earendil-works/gondolin",
      "summary_pt": "Sandbox de Armin Ronacher, criador do Flask, que sobe microVMs rapidamente para isolar código de agentes sem expor chaves de API reais. Segundo o vídeo, a pilha de rede é escrita em JavaScript, indo além do isolamento típico de contêineres.",
      "verify": true,
-     "verify_note": "O tempo de subida citado (milissegundos) é afirmação do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-19: README consultado (SHA 81b8e358d22c5c089895f4420a6968db1182cb5a) — confirma microVMs Linux locais rápidas (libkrun onde disponível, QEMU caso contrário) para isolar código de agentes, com segredo real injetado pelo host e apenas placeholder visível ao guest, e camada de políticas/rede e sistema de arquivos programável via JavaScript; porém não consta tempo de subida em milissegundos (só 'fast'), nem Armin Ronacher/Flask, nem pilha de rede escrita em JavaScript como afirmado. Pendência preservada: O tempo de subida citado (milissegundos) é afirmação do vídeo, sem verificação independente."
     },
     {
      "n": 20,
      "name": "TinyClaw",
      "timestamp": "08:35",
      "github_url": "https://github.com/jlia0/tinyclaw",
-     "summary_pt": "Conecta o Claude Code ao WhatsApp: escaneia-se um QR code e conversa-se pelo celular, com contexto persistente. Usa fila baseada em arquivos para processar mensagens em ordem e roda em tmux com painéis de cliente, fila, monitoramento e logs.",
-     "verify": true,
-     "verify_note": "O fim do trecho vaza para a chamada do projeto seguinte."
+     "summary_pt": "Hoje apresentado no README como TinyAGI: assistente multiagente e multiequipe que conecta agentes a Discord, WhatsApp e Telegram — no WhatsApp, escaneia-se um QR code e conversa-se pelo celular, com sessões e contexto persistentes. Usa fila SQLite para processar mensagens e traz portal web e dashboard em terminal para agentes, equipes, tarefas e logs.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 66e4acb0eb9a7b2e12c62b107bfe82bc17211045): o projeto hoje se apresenta no README como TinyAGI (nome divergente do catalogado TinyClaw), assistente multiagente, multiequipe e multicanal (Discord, WhatsApp e Telegram) com sessões persistentes; a conexão ao WhatsApp é por QR code, mas a fila atual é SQLite (transações atômicas, retentativas, dead-letter), não fila baseada em arquivos, e não consta a operação em tmux com painéis descrita no resumo — há portal web TinyOffice e dashboard TUI. Resumo corrigido para o nome e a arquitetura atuais do README."
     },
     {
      "n": 21,
@@ -2421,8 +2404,7 @@
      "timestamp": "09:55",
      "github_url": "https://github.com/0xmassi/stik_app",
      "summary_pt": "Aplicativo de notas rápidas: um atalho abre, digita-se a ideia e fecha, salvando em arquivos Markdown na pasta de documentos, sem conta nem configuração de sincronização. IA no dispositivo sugere pastas, a busca é semântica e notas podem virar lembretes fixos na área de trabalho.",
-     "verify": true,
-     "verify_note": "O tempo de captura citado (menos de 3 segundos) é afirmação do vídeo, sem verificação independente; o trecho começa no meio da frase e o fim vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 4dc7aa72c41323b25fc8ee832d9adc166cc2fae4): o autor apresenta o Stik como captura instantânea de pensamentos para macOS — atalho global, digitar e fechar, salvando Markdown em ~/Documents/Stik/, sem conta nem configuração de sincronização — afirmando captura em menos de 3 segundos; confirma ainda IA no dispositivo (busca semântica, sugestões de pasta e embeddings via framework NaturalLanguage da Apple) e fixar nota na área de trabalho como lembrete flutuante. O tempo de captura é afirmação de desempenho do autor, sem verificação independente."
     },
     {
      "n": 24,
@@ -2438,26 +2420,23 @@
      "timestamp": "10:46",
      "github_url": "https://github.com/dayflow-js/blossomcolorpicker",
      "summary_pt": "Seletor de cores em forma de flor, com pétalas ordenadas por matiz em dois anéis e controle deslizante em arco para a saturação. Reposiciona-se automaticamente perto das bordas da janela e tem versões para React, Vue, Svelte e Angular com a mesma API.",
-     "verify": true,
-     "verify_note": "O número de pétalas citado (18) é afirmação do vídeo, sem verificação independente; o trecho começa no meio da frase e o fim vaza para o projeto seguinte."
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 921eb3e5047919efe9f67edfee6235d8cf544261): o autor descreve o Blossom Color Picker como seletor de cores em flor para web, com conjunto padrão de 18 cores ordenado e distribuído em camadas/pétalas interna e externa, controle deslizante em arco, posicionamento adaptativo que desloca o seletor para permanecer na janela e versões vanilla JS e wrappers para React, Vue, Svelte e Angular compartilhando as mesmas opções. O número 18 consta como conjunto padrão de cores do autor, sem verificação independente."
     },
     {
      "n": 26,
      "name": "Picobot",
      "timestamp": "11:14",
      "github_url": "https://github.com/louisho5/picobot",
-     "summary_pt": "Framework leve de agente de IA com memória persistente e chamada de ferramentas, incluindo sistema de skills, integração com Telegram e agendador heartbeat. Traz ferramentas embutidas de arquivos, shell, busca na web e criação de subagentes e skills em Markdown.",
-     "verify": true,
-     "verify_note": "Números citados — binário de 12 MB e 20 MB de RAM — são afirmações do vídeo, sem verificação independente."
+     "summary_pt": "Framework leve de agente de IA — segundo o autor, em um binário único de cerca de 9 MB e cerca de 10 MB de RAM em repouso — com memória persistente e chamada de ferramentas, incluindo sistema de skills, integração com Telegram e agendador heartbeat. Traz ferramentas embutidas de arquivos, shell, busca na web e criação de subagentes e skills em Markdown.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA ca68b2166aba48b4cc6a4eb8932c0f9c9f60a02e): o autor confirma o Picobot como framework leve de agente de IA em Go, com memória persistente, chamada de ferramentas, skills em Markdown, integração com Telegram (e Discord, Slack e WhatsApp), heartbeat agendável, ferramentas embutidas de arquivos, shell e web e criação de subagentes e skills; porém os números atuais do README divergem dos do vídeo — binário único de cerca de 9 MB e uso de cerca de 10 MB de RAM em repouso, não 12 MB e 20 MB. São afirmações do autor, sem verificação independente. Resumo corrigido com os números do README atribuídos ao autor."
     },
     {
      "n": 27,
      "name": "paperbanana",
      "timestamp": "11:40",
      "github_url": "https://github.com/llmsresearch/paperbanana",
-     "summary_pt": "Gera diagramas de qualidade de publicação a partir de descrições textuais de metodologia e legenda, com um pipeline de vários agentes que recupera exemplos, planeja, refina a estética, renderiza e critica iterativamente. Serve para diagramas de metodologia e gráficos estatísticos, usando o nível gratuito do Gemini.",
-     "verify": true,
-     "verify_note": "Números citados — pipeline de cinco agentes e 13 exemplos — são afirmações do vídeo, sem verificação independente; o fim do trecho vaza para o projeto seguinte."
+     "summary_pt": "Implementação aberta não oficial, da comunidade, que gera diagramas de qualidade de publicação a partir de descrições textuais de metodologia e legenda, com um pipeline de vários agentes (até sete, segundo o autor) que recupera exemplos, planeja, refina a estética, renderiza e critica iterativamente. Serve para diagramas de metodologia e gráficos estatísticos, com Gemini — inclusive nível gratuito — entre os provedores suportados.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA 5b939db97c389a7f61109bbe3c55caa845381ca0): o autor confirma a geração de diagramas acadêmicos e gráficos estatísticos a partir de descrições textuais, com pipeline multiagente cujas cinco etapas centrais são Retriever (seleciona exemplos de um conjunto curado de 13 diagramas de metodologia), Planner, Stylist, Visualizer e Critic em refinamento iterativo — o README ressalva que são até 7 agentes especializados contando etapas de otimização de contexto, e que se trata de implementação aberta não oficial, da comunidade, sem afiliação com os autores originais do PaperBanana nem com o Google Research, suportando Gemini (inclusive chave gratuita) e outros provedores. Resumo corrigido para registrar o caráter não oficial e o total de agentes."
     },
     {
      "n": 28,
@@ -2472,9 +2451,8 @@
      "name": "claude-pulse",
      "timestamp": "12:30",
      "github_url": "https://github.com/noobygains/claude-pulse",
-     "summary_pt": "Barra de status de terminal que mostra os limites de uso do Claude Code: sessão com contagem regressiva, total semanal móvel e nível do plano, com barras que mudam de cor perto do limite. Busca os dados na API OAuth da Anthropic, com cache curto para não exceder chamadas.",
-     "verify": true,
-     "verify_note": "Números citados — janela de 5 horas, cache de 30 segundos e 10 temas — são afirmações do vídeo, sem verificação independente; o trecho começa no meio da frase (fronteira com o anterior)."
+     "summary_pt": "Barra de status de terminal — antes claude-pulse, hoje Usage Pulse, segundo o README — que mostra os limites de uso do Claude Code: sessão de 5 horas com contagem regressiva, janela semanal de 7 dias e nível do plano, com 10 temas e barras que mudam de cor perto do limite. Segundo o autor, as barras principais vêm dos dados que o próprio Claude Code passa à status line, sem chamadas à API; a API de uso via OAuth só entra em recursos opcionais, atualizada a cada 300 segundos por padrão.",
+     "note": "Verificado em 2026-12-19 no README do repositório (SHA df2f7fcfcc334c05ad36bfe20a90c4f6bbfa28b2): o README confirma a janela de sessão de 5 horas, a janela semanal de 7 dias e os 10 temas, mas diverge do resumo atual no método e no nome — o projeto foi renomeado de claude-pulse para Usage Pulse em outubro de 2026 (o endereço antigo redireciona), as barras principais vêm dos dados que o Claude Code já passa à status line, sem chamadas à API nem polling, e a API de uso via OAuth só entra em recursos opcionais (créditos extras, tetos por modelo e outras contas), com atualização a cada 300 segundos por padrão e mínimo de 60 segundos; o cache de 30 segundos citado no vídeo não consta no README atual. Resumo corrigido conforme o método descrito pelo autor."
     },
     {
      "n": 30,
