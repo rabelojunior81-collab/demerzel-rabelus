@@ -8,6 +8,8 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ### Adicionado
 
+- Saúde do canal Github Awesome (20/dez): checagem de 48h conferiu canal e site ao vivo — 64,9 mil inscritos (eram 64,8 mil em 18/dez), 547 vídeos (inalterado), 14.617.946 visualizações acumuladas (+14.920 desde 18/dez); nenhum vídeo longo novo (Weekly #65 segue o último, agora 7,7 mil visualizações; Today #65 8,2 mil; Monthly #13 7,4 mil; Self-Hosted de 8/dez 10 mil), site inalterado no topo, playlists inalteradas e nenhuma série nova ou parada nova. Mapa do Canal atualizado com a leitura de 20/dez; cache do service worker v35 → v36.
+
 - Série derivada Rabelus Nodes, lote 3 (20/dez, ordem das 07:36): nº 18 Fundamento Agente Não É LLM (`pesquisas/rabelus-nodes-fundamento.html`, bloco12) e nº 19 Modelos de Fronteira e Serving (`pesquisas/rabelus-nodes-fronteira-serving.html`, bloco13); índice das derivadas na prancha-mãe atualizado (fila restante: só infraestrutura física aprofundada, se o Pai confirmar), cards 18–19 na landing (17 → 19 artefatos; contador do topo corrigido de 15 para 19), cache v34 → v35. Acervo primeiro declarado nas duas; estimativas e cenários rotulados.
 
 - Série derivada Rabelus Nodes, lote 2 (19/dez, ordem das 17:09): nº 16 Modelos Pequenos, Fine-Tuning e Edge (`pesquisas/rabelus-nodes-modelos-pequenos.html`, bloco10) e nº 17 Nichos e Loja de Conveniência (`pesquisas/rabelus-nodes-nichos-loja.html`, bloco11); índice das derivadas na prancha-mãe atualizado, cards 16–17 na landing (15 → 17 artefatos), cache v33 → v34.

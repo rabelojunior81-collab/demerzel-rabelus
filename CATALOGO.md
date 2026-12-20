@@ -43,8 +43,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Mapa do Canal Github Awesome
 - **Caminho no repositório:** `github-trending/mapa-canal.html`
 - **Origem:** canal Github Awesome — mapeamento das séries e episódios do canal
-- **Data:** 2026-12-05 a 2026-12-18
-- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 18/dez/2026 (64,8 mil inscritos, 547 vídeos, 14.603.026 visualizações; episódio novo desde 16/dez: Weekly #65, de 18/dez, ingerido na Wikipedia na mesma checagem; Today #65, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
+- **Data:** 2026-12-05 a 2026-12-20
+- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 20/dez/2026 (64,9 mil inscritos, 547 vídeos, 14.617.946 visualizações, +14.920 desde 18/dez; nenhum vídeo longo novo — Weekly #65 de 18/dez segue o último, Today #65, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova ou parada nova; site e playlists inalterados); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
 - **Responsável:** Demerzel
 
 ## 6. Pesquisa Omarchy

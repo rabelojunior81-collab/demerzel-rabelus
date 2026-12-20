@@ -80,7 +80,7 @@ demerzel-rabelus/
 | [github-trending/wikipedia.html](github-trending/wikipedia.html) | Wikipedia GitHub Trending Today — 127 episódios, 3.705 projetos únicos, + seção Omarchy (4.6.1) | Vídeos e descrições do canal Github Awesome | 2026-12-04 a 2026-12-18 |
 | [github-trending/matriz.html](github-trending/matriz.html) | Matriz de Comparação Rabelus Lab — 3.705 projetos varridos, 862 relevantes (127 de 127 episódios) | Episódios do GitHub Trending Today | 2026-12-04 a 2026-12-18 |
 | [github-trending/top-10-pranchas.html](github-trending/top-10-pranchas.html) | Top 10 por prancha — Rabelus Lab — 60 vagas, 862 relevantes de 3.705 varridos (127 de 127 episódios) | Matriz de Comparação Rabelus Lab + metadados do GitHub | 2026-12-12 a 2026-12-18 |
-| [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-18 |
+| [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-20 |
 | [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.1 | Fontes oficiais do Omarchy | 2026-12-05 a 2026-12-16 |
 | [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
 | [familia/boas-vindas-robert.html](familia/boas-vindas-robert.html) | Folha de Boas-Vindas — Robert: apresentação da casa (agente, Quant Protocol, três máximas) | Conversa por voz de 2026-12-17 | 2026-12-17 |
