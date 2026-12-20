@@ -162,4 +162,22 @@ Novos artefatos entram neste catálogo no momento em que entram no corpus, com o
 - **Verificação feita:** acervo primeiro — agentes/automação e back office catalogados declarados, medicina com zero peças no acervo; web em 2026-12-19 para preços, ANVISA/CFM, LGPD/ANPD e CAC; empresa de 30 cadeiras ≈R$ 5.970/mês em duas camadas (~R$ 99 + ~R$ 100), segunda camada paga com ~2 h/mês de analista; medicina fácil na dor/ticket e difícil na entrega (SaMD/CFM/LGPD), ordem recomendada começa por back office com LGPD transversal; riscos regulatórios declarados, sem aconselhamento jurídico fechado; estimativas com conta aberta; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
 - **Responsável:** Demerzel
 
+## 18. Rabelus Nodes - Fundamento Agente Não É LLM
+
+- **Nome:** Rabelus Nodes - Fundamento Agente Não É LLM (prancha derivada nº 18, lote 3)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-fundamento.html`
+- **Origem:** ordem do Pai em 2026-12-20 (07:36 -03), disparando o lote 3 das derivadas do Rabelus Nodes; assunto 6 do mapa (fundamento desde 2023, da ligação de 2026-12-19); bloco12 em `workspace/research_notes/rabelus-nodes-datacenter-brasil-20261219/`
+- **Data:** 2026-12-20
+- **Verificação feita:** acervo primeiro — 1.085 de 3.533 itens medidos (30,7%) vizinhos de agente/harness/MCP/swarm pelo método declarado (harness 45, roteamento 54: a escassez está onde o Pai pôs o valor), corpus da família como prova viva com limites; web em 2026-12-20 só para lacunas (MCP/A2A sob a Agentic AI Foundation, memória em arquivos versionados, literatura de roteamento 35–85% e de harness nos dois sentidos, MAST, OWASP/NIST, LGPD/CLT); cenário rotulado: rotear 70% ao modelo pequeno ≈2,1× cadeiras por cluster; telemetria defensável medindo agente/tarefa, não tela/tecla; estimativas marcadas com conta aberta; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
+- **Responsável:** Demerzel
+
+## 19. Rabelus Nodes - Modelos de Fronteira e Serving
+
+- **Nome:** Rabelus Nodes - Modelos de Fronteira e Serving (prancha derivada nº 19, lote 3)
+- **Caminho no repositório:** `pesquisas/rabelus-nodes-fronteira-serving.html`
+- **Origem:** ordem do Pai em 2026-12-20 (07:36 -03), lote 3; assunto 10 do mapa (modelos de fronteira e inferência); bloco13 no mesmo diretório de pesquisa
+- **Data:** 2026-12-20
+- **Verificação feita:** acervo primeiro — 69 vizinhos de serving/quantização entre os 3.705 projetos pelo método declarado (llama.cpp/Ollama 31, vLLM 14, SGLang 4; engines de referência não catalogados como projetos); web em 2026-12-20 para fichas, licenças, benchmarks em V100 e preços; correção à premissa da mãe: a fronteira partiu em flagship trilionário que não cabe e classe Flash MIT/Apache de poucos ativos que cabe, 1 réplica por nó de 8 V100 em pack calibrado de 2–3,125 bpw (V100 sem FP8/BF16 exclui o checkpoint oficial); vazão estimada ~7.400–13.700 tok/s de saída, contexto vendável 128K/256K, custo R$ 8,6–13,1/Mtok a 25% de ocupação contra API dos fabricantes 3–10× mais barata no token puro; estimativas e cenários rotulados; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
+- **Responsável:** Demerzel
+
 **Verificação deste catálogo:** os contadores acima são conferidos por `scripts/check-catalogo.cjs` contra os dados em `github-trending/dados/` (episódios, aparições, projetos únicos, matriz, metadados, Omarchy e LARS). A publicação é reprovada se o catálogo divergir dos dados — ver [GOVERNANCE.md](GOVERNANCE.md) §13. Rodar antes de cada push: `node scripts/check-catalogo.cjs` (a partir da raiz do repositório).

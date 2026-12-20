@@ -93,6 +93,8 @@ demerzel-rabelus/
 | [pesquisas/rabelus-nodes-viabilidade.html](pesquisas/rabelus-nodes-viabilidade.html) | Rabelus Nodes - Viabilidade e Projeções - Prancha Final (derivada nº 15) | Síntese dos blocos 1–8 (bloco9) | 2026-12-19 |
 | [pesquisas/rabelus-nodes-modelos-pequenos.html](pesquisas/rabelus-nodes-modelos-pequenos.html) | Rabelus Nodes - Modelos Pequenos, Fine-Tuning e Edge (derivada nº 16, lote 2) | Acervo da casa + web 2026-12-19 (bloco10) | 2026-12-19 |
 | [pesquisas/rabelus-nodes-nichos-loja.html](pesquisas/rabelus-nodes-nichos-loja.html) | Rabelus Nodes - Nichos e Loja de Conveniência (derivada nº 17, lote 2) | Acervo da casa + web 2026-12-19 (bloco11) | 2026-12-19 |
+| [pesquisas/rabelus-nodes-fundamento.html](pesquisas/rabelus-nodes-fundamento.html) | Rabelus Nodes - Fundamento Agente Não É LLM (derivada nº 18, lote 3) | Acervo da casa + web 2026-12-20 (bloco12) | 2026-12-20 |
+| [pesquisas/rabelus-nodes-fronteira-serving.html](pesquisas/rabelus-nodes-fronteira-serving.html) | Rabelus Nodes - Modelos de Fronteira e Serving (derivada nº 19, lote 3) | Acervo da casa + web 2026-12-20 (bloco13) | 2026-12-20 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 
