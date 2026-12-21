@@ -25,8 +25,7 @@
      "timestamp": "00:35",
      "github_url": "https://github.com/darrylmorley/whatcable",
      "summary_pt": "Aplicativo de barra de menus para macOS que lê os dados de hardware do cabo USB-C conectado e explica em linguagem simples o que ele suporta. Informa potência de carga, velocidade de dados e suporte a display, para identificar cabos fracos na gaveta.",
-     "verify": true,
-     "verify_note": "Números de potência/Thunderbolt são afirmações do vídeo sem verificação independente; vazamento de fronteira no fim do trecho."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 55d9fb24c3a72c306ac5b44800859f480ea46c71): o README confirma app de barra de menus para macOS que lê via IOKit/e-marker os dados do cabo USB-C e os explica em linguagem simples. Segundo o autor, ele informa velocidade (USB 2.0 a 80 Gbps), corrente e potência (até 60W/100W/240W), suporte a DisplayPort e transportes Thunderbolt, confirmando os números de potência/Thunderbolt citados."
     },
     {
      "n": 3,
@@ -42,8 +41,7 @@
      "timestamp": "01:27",
      "github_url": "https://github.com/1weiho/open-slide",
      "summary_pt": "Framework de slides pensado para agentes: o usuário descreve a apresentação em linguagem natural e o agente de código escreve os componentes React. O framework cuida de escala do canvas, navegação e recarregamento a quente, sem DSL própria.",
-     "verify": true,
-     "verify_note": "Número de resolução do canvas é afirmação do vídeo; vazamento da introdução do projeto seguinte."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 3bf9cd09f5b16a4e2313fa59ecf6f4331bda99db): o README confirma framework de slides feito para agentes, em que o agente de código escreve cada página como componente React a partir de descrição em linguagem natural, sem DSL própria. Confirma expressamente que cada página é renderizada em canvas fixo de 1920 × 1080 e que o framework cuida de escala, navegação e recarregamento a quente, confirmando o número de resolução citado."
     },
     {
      "n": 5,
@@ -59,8 +57,7 @@
      "timestamp": "02:17",
      "github_url": "https://github.com/pluk-inc/md-preview.app",
      "summary_pt": "Aplicativo nativo de macOS para ler arquivos Markdown com rapidez, sem o peso de apps Electron. Arrastar o arquivo para o ícone abre uma prévia limpa e rolável, com sumário do documento, links de âncora e integração com o Quick Look do macOS.",
-     "verify": true,
-     "verify_note": "Vazamento de fronteira no fim do trecho."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA c12b5319d0f67ce234957c5ae376163bb0453a5b): o README confirma app nativo de macOS (Swift) para prévia de Markdown, explicitamente sem Electron nem aba de navegador, com prévia limpa e rolável e outline real do documento. Confirma também a integração com o Quick Look do macOS (espaço sobre um .md no Finder) e a abertura ao arrastar/definir como handler padrão."
     },
     {
      "n": 7,
@@ -77,7 +74,7 @@
      "github_url": "https://github.com/willchen96/mike",
      "summary_pt": "Plataforma jurídica de IA de código aberto, com stack Next.js e Supabase para analisar e processar documentos, usando LibreOffice para conversão. Permite conversar com PDFs jurídicos usando o LLM escolhido e serve como base pronta para aplicações SaaS de legal tech.",
      "verify": true,
-     "verify_note": "Vazamento de fronteira no fim do trecho."
+     "verify_note": "README indisponível em 2026-12-21: a coleta registrou falha (404 Not Found ao consultar o repositório willchen96/mike); sem README para verificar. Pendência preservada: Vazamento de fronteira no fim do trecho."
     },
     {
      "n": 9,
@@ -85,8 +82,7 @@
      "timestamp": "03:29",
      "github_url": "https://github.com/kianmhz/gooserelayvpn",
      "summary_pt": "VPN SOCKS5 que tunela tráfego TCP bruto através do Google Apps Script até um servidor de saída VPS. Segundo o vídeo, usa criptografia AES-256-GCM e domain fronting pela infraestrutura do Google, fazendo o tráfego parecer chamadas normais de API do Google Workspace e contornando firewalls e inspeção profunda de pacotes.",
-     "verify": true,
-     "verify_note": "Afirmações de criptografia e contorno são do vídeo, sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 745cc2bc2d0e4970f09245f3201f5ec5d4e98224): segundo o autor, é uma VPN SOCKS5 que tunela TCP bruto através de um web app do Google Apps Script até um VPS de saída próprio, de modo que na rede o cliente só fala TLS com IP do Google com SNI www.google.com. O autor afirma ainda criptografia AES-256-GCM de ponta a ponta, com o Google sem acesso ao texto claro nem à chave — afirmações do autor, confirmadas como descrição do método no README."
     },
     {
      "n": 10,
@@ -110,7 +106,7 @@
      "github_url": "https://github.com/nahimnasser/pu",
      "summary_pt": "Harness de agente de codificação autônomo escrito, segundo o vídeo, em cerca de 400 linhas de shell script padrão, sem Node.js nem Python. Usa só Bash, cURL e awk, com loop interativo completo, sete ferramentas de edição de arquivos e suporte a Anthropic e OpenAI.",
      "verify": true,
-     "verify_note": "Números de linhas e ferramentas são afirmações do vídeo sem verificação independente."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA ada7854e2769784f99daa533bad242e8ba78b0c3): o README confirma harness em um único arquivo de shell sem Node nem Python, usando curl e awk, com REPL interativo, exatamente 7 ferramentas (bash, read, write, edit, grep, find, ls) e suporte a Anthropic e OpenAI. O README, porém, não informa a contagem de linhas do script, portanto fica preservada a pendência original: números de linhas e ferramentas são afirmações do vídeo sem verificação independente — a parte das linhas segue sem confirmação no README."
     },
     {
      "n": 13,
@@ -118,8 +114,7 @@
      "timestamp": "05:12",
      "github_url": "https://github.com/tddworks/baguette",
      "summary_pt": "Gerenciador headless de simuladores iOS e injetor de entrada pelo host para iOS 26, em uma única CLI em Swift. Inicia dispositivos simulados, transmite as telas, injeta gestos multitoque, deslizes e toques sem abrir a interface pesada do Xcode, e serve uma interface web local para controlar a frota de dispositivos.",
-     "verify": true,
-     "verify_note": "Taxa de quadros citada é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA fcecc89e0b4faaa5c20a8b635955d31e99ff03d4): o README confirma uma única CLI em Swift que comanda simuladores iOS 26 de forma headless, sem abrir Xcode ou Simulator.app, injetando toques, gestos multitoque e deslizes, com interface web local de controle. Segundo o autor, o streaming dos simuladores é a 60 fps, confirmando a taxa de quadros citada; o README amplia ainda o alcance para iPhones reais, emuladores Android e telas do Mac."
     },
     {
      "n": 14,
@@ -127,8 +122,7 @@
      "timestamp": "05:37",
      "github_url": "https://github.com/matthart1983/syswatch",
      "summary_pt": "TUI de diagnósticos de sistema para macOS e Linux, apresentada como o terminal a abrir antes do htop. Tem abas de CPU, memória, energia e GPU e uma aba de insights que monitora o sistema e explica em linguagem simples por que o computador está estranho, como thrashing de swap ou processos descontrolados.",
-     "verify": true,
-     "verify_note": "Número de abas é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 6a12cd6e9e87fb800d3b8fc43ddc9c4559576183): o README confirma TUI de diagnósticos para macOS e Linux com doze abas no total, incluindo CPU, Memória, Energia (Power), GPU e Insights. A aba Insights reúne anomalias heurísticas e explicações/sugestões de investigação, em linha com o resumo de explicar em linguagem simples problemas como pressão de swap e processos anômalos."
     },
     {
      "n": 15,
@@ -136,8 +130,7 @@
      "timestamp": "06:02",
      "github_url": "https://github.com/nexu-io/open-design",
      "summary_pt": "Alternativa de código aberto e local-first ao Claude Design, conectando-se a Claude Code, Codex ou modelos locais como Qwen. O usuário conversa no terminal e a interface gerada é renderizada em janela de prévia isolada, com exportação para HTML, PDF ou PowerPoint e sistemas de design pré-carregados.",
-     "verify": true,
-     "verify_note": "Número de sistemas de design é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA b29115d4a5fe37a508e69dc1d350733bbac3292e): o README confirma alternativa aberta e local-first (BYOK) que se conecta a agentes como Claude Code e Codex e a modelos via endpoints compatíveis, incluindo Qwen, com prévia ao vivo da interface gerada. Segundo o autor, o app carrega 151 sistemas de design e exporta para HTML, PDF e PPTX, confirmando e precisando o número de sistemas citado."
     },
     {
      "n": 16,
@@ -153,8 +146,7 @@
      "timestamp": "06:50",
      "github_url": "https://github.com/bedriyan/medkit-app",
      "summary_pt": "Simulador de paciente com IA, orientado por voz, para estudantes de medicina treinarem no navegador. O aluno conversa com o paciente em tempo real, colhe história, pede exames e prescreve tratamentos; ao final, um avaliador de IA analisa o desempenho e pontua o raciocínio clínico citando diretrizes médicas publicadas.",
-     "verify": true,
-     "verify_note": "Siglas de diretrizes ouvidas sem verificação; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 393bc82b3a3e9c9df3d948553c2e72e761efd63d): o README confirma simulador de paciente com IA orientado por voz no navegador, em que o aluno colhe história, pede exames e prescreve, com avaliador (attending, Claude Opus 4.7) que pontua o raciocínio clínico. Confirma expressamente as siglas de diretrizes citadas — NICE, ESC, AHA, GINA e GOLD — a partir de um registro curado de diretrizes publicadas."
     },
     {
      "n": 18,
@@ -178,8 +170,7 @@
      "timestamp": "08:06",
      "github_url": "https://github.com/aattaran/deepclaude",
      "summary_pt": "Mantém a experiência do Claude Code trocando o modelo por trás: redireciona o loop de ferramentas para o DeepSeek V4 Pro, bem mais barato segundo o vídeo. Mantém execução em Bash, edição de arquivos e subagentes, com redução de custo afirmada pelo autor do vídeo.",
-     "verify": true,
-     "verify_note": "Redução de custo citada é afirmação do vídeo sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 71291e3d4db63dfb63b2b22952141704b3fc4092): o README confirma que o projeto mantém o loop autônomo e a experiência do Claude Code trocando o backend para DeepSeek V4 Pro, OpenRouter ou outro backend compatível com Anthropic. Segundo o autor, o uso fica 17x mais barato, com o DeepSeek V4 Pro a US$ 0,87 por milhão de tokens de saída segundo o autor — redução de custo atribuída ao autor, não verificação independente."
     },
     {
      "n": 21,
@@ -188,7 +179,7 @@
      "github_url": "https://github.com/vectifyai/openkb",
      "summary_pt": "Implementa a ideia de wiki de LLM atribuída a Andrej Karpathy: compila PDFs e arquivos Markdown brutos em uma wiki permanente e interligada usando IA. Segundo o vídeo, dispensa bancos vetoriais tradicionais usando indexação em árvore para processar documentos grandes.",
      "verify": true,
-     "verify_note": "Afirmação de ausência de limites de contexto é do vídeo, sem verificação independente; vazamento de fronteira."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 988bebda0f9f7eb3ad52948578eb5673d6ada661): o README confirma a base no conceito de wiki de LLM descrito por Andrej Karpathy, a compilação de PDFs e Markdown em wiki permanente interligada, sem banco vetorial, usando indexação em árvore do PageIndex para documentos longos. O README não afirma ausência de limites de contexto, portanto fica preservada a pendência original: afirmação de ausência de limites de contexto é do vídeo, sem verificação independente; vazamento de fronteira."
     },
     {
      "n": 22,
@@ -196,8 +187,7 @@
      "timestamp": "08:56",
      "github_url": "https://github.com/alejandrobalderas/claude-code-from-source",
      "summary_pt": "Mergulho educacional extenso que faz engenharia reversa da arquitetura do Claude Code a partir dos source maps publicados no npm, explicando padrões, roteamento de ferramentas e gestão de contexto. Segundo o vídeo, não contém código proprietário, apenas pseudocódigo para aprender a construir agentes.",
-     "verify": true,
-     "verify_note": "Número de páginas citado é afirmação do vídeo sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA ceba45c6a7a348fc696c9419ba43d38403a1df64): o README confirma obra educacional de engenharia reversa da arquitetura do Claude Code a partir dos source maps publicados no npm, com 18 capítulos em 7 partes. Segundo o autor, são cerca de 400 páginas em equivalente impresso, sem nenhuma linha de código proprietário — apenas pseudocódigo original para ilustrar padrões, confirmando o número de páginas citado."
     },
     {
      "n": 23,
@@ -205,8 +195,7 @@
      "timestamp": "09:24",
      "github_url": "https://github.com/qwenlm/flashqla",
      "summary_pt": "Biblioteca de kernels de atenção linear de alto desempenho da equipe Qwen, baseada em tiling. Segundo o vídeo, usa fusão de operadores e reformulações algébricas favoráveis ao hardware para acelerar o forward em GPUs Nvidia Hopper em relação a kernels Triton padrão, servindo a pré-treino e inferência agêntica na borda.",
-     "verify": true,
-     "verify_note": "Speedup citado é benchmark do autor/vídeo, sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA e8b722901bc2796596b1b93536540a9fe58ba27d): o README confirma biblioteca de kernels de atenção linear de alto desempenho da equipe Qwen, construída sobre TileLang, com fusão de operadores e reformulações algébricas favoráveis ao hardware no GDN Chunked Prefill. Segundo o autor, o speedup é de 1,7–3,1× no forward e até 4,4× no backward sobre o kernel Triton da FLA em GPU Nvidia Hopper ou Blackwell, com ganhos citados pelo autor também em pré-treino e inferência agêntica na borda — benchmarks do autor, não verificação independente."
     },
     {
      "n": 24,
@@ -214,8 +203,7 @@
      "timestamp": "09:48",
      "github_url": "https://github.com/t8y2/dbx",
      "summary_pt": "Cliente de banco de dados multiplataforma leve que suporta MySQL, Postgres, SQLite, Redis, DuckDB e MongoDB, sem o peso do Chromium. O destaque é um servidor MCP embutido, para agentes locais como Cursor ou Windsurf consultarem os bancos em linguagem natural.",
-     "verify": true,
-     "verify_note": "Tamanho do instalador citado é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 2ba01c1dbc003f5d2544968a209b24831a5dd2ed): segundo o autor, o DBX é um cliente de banco de dados de apenas 25 MB, sem Chromium embutido, que suporta mais de 100 bancos, incluindo MySQL, PostgreSQL, SQLite, Redis, DuckDB e MongoDB. O README confirma também o servidor MCP embutido para agentes consultarem os bancos, confirmando o tamanho citado como afirmação do autor."
     },
     {
      "n": 25,
@@ -232,7 +220,7 @@
      "github_url": "https://github.com/techjarves/openclaude-portable",
      "summary_pt": "Empacota um agente de codificação no estilo Claude Code em uma pasta autônoma para carregar em pendrive. Ao plugar em qualquer computador Windows, Mac ou Linux, o agente sobe com histórico de conversa e configurações de API; ao desplugar, não restam rastros nem arquivos de instalação no hospedeiro.",
      "verify": true,
-     "verify_note": "Vazamento de fronteira no fim do trecho."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 815be3f4397f1dd5461553684cb6706f47f4f2ab): o README confirma agente no estilo Claude Code executável de um pendrive ou de qualquer pasta, sem instalação global, para Windows, macOS e Linux, com runtimes, configurações, histórico de conversa, caches e logs mantidos dentro da pasta do projeto. O README não afirma expressamente que ao desplugar não restam rastros nem arquivos no hospedeiro, portanto fica preservada a pendência original: vazamento de fronteira no fim do trecho."
     },
     {
      "n": 27,
@@ -280,8 +268,7 @@
      "timestamp": "13:03",
      "github_url": "https://github.com/abdosorour7/git-commands-cheatsheet",
      "summary_pt": "Folha de referência com comandos Git em interface pesquisável, com comandos destrutivos marcados com avisos. É JavaScript puro, sem framework: apertar a tecla de barra busca, copia-se o comando e volta-se a programar.",
-     "verify": true,
-     "verify_note": "Números de comandos e categorias são afirmações do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA e4b7424b8d551ab9ff3c9b3a604d3e7b402e8117): o README confirma a folha de referência pesquisável, com busca instantânea focada pela tecla de barra, cópia em um clique e comandos destrutivos claramente marcados com avisos, em arquitetura estática sem framework. Segundo o autor, a seção Git tem 13 categorias e 127 comandos (o projeto também traz Docker, com 11 categorias e 142 comandos, e Linux, com 14 categorias e 162 comandos)."
     },
     {
      "n": 33,
@@ -304,8 +291,7 @@
      "timestamp": "14:21",
      "github_url": "https://github.com/noonghunna/club-3090",
      "summary_pt": "Coleção curada de receitas otimizadas da comunidade para servir modelos locais grandes em placas RTX 3090. Reúne as configurações exatas de vLLM e llama.cpp para extrair o máximo de desempenho do hardware ao rodar LLMs locais.",
-     "verify": true,
-     "verify_note": "Tamanhos de modelo citados são afirmações do vídeo; trecho final inclui o encerramento do episódio."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 793b86658006fc98b41bc2c934bed1c74e762519): o README confirma a coleção de receitas para servir LLMs locais em placas RTX 3090, com configurações prontas de vLLM e llama.cpp (além de outros engines) e API compatível com OpenAI em um comando. Os tamanhos de modelo citados no vídeo aparecem no README nos slugs documentados pelo autor, como o Qwen3.6-27B e o MoE de 35B, sempre como configurações da comunidade reunidas no repositório."
     }
    ]
   },
@@ -334,8 +320,7 @@
      "timestamp": "00:39",
      "github_url": "https://github.com/gonemedia/aipointer",
      "summary_pt": "Leva a ideia do Magic Pointer do Chromebook para qualquer sistema: ao balançar o mouse ou apertar um atalho, um overlay em glassmorphism aparece junto ao cursor, captura o que está sendo apontado e envia a um modelo de visão. Dá para perguntar digitando ou falando, com chave própria de Anthropic, OpenAI ou Gemini.",
-     "verify": true,
-     "verify_note": "Número de idiomas citado é afirmação do vídeo; trecho começa no meio da frase de abertura."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 846e47bb6e7ef6c61842f2e0ba7ab95b4cf0cb5d): o README confirma o overlay em glassmorphism junto ao cursor, acionado por atalho ou por balançar o mouse, que captura a região apontada e a envia a um modelo de visão, com perguntas digitadas ou por voz e chave própria de Anthropic, OpenAI ou Gemini (além de OpenRouter). Quanto ao número de idiomas, o autor afirma que os comandos de voz funcionam em 7 idiomas (EN, DE, FR, ES, IT, PT e NL)."
     },
     {
      "n": 3,
@@ -364,9 +349,8 @@
      "name": "terax-ai",
      "timestamp": "02:23",
      "github_url": "https://github.com/crynta/terax-ai",
-     "summary_pt": "Aplicativo de terminal com IA embutida que lê o código, escreve diffs e roda agentes sem telefonar para casa, com backend em Rust e frontend em React. Funciona com OpenAI, Anthropic, Groq ou modelo local via LM Studio, reunindo terminal multiaba, explorador de arquivos e editor com modo Vim em uma janela, sem conta nem telemetria.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Teramax', provedor ouvido como 'Grok' e tamanho citado é afirmação do vídeo; nome e URL confirmados pela descrição."
+     "summary_pt": "Aplicativo de terminal com IA embutida que lê o código, escreve diffs e roda agentes sem telefonar para casa, com backend em Rust e frontend em Solid. Funciona com OpenAI, Anthropic, Groq ou modelo local via LM Studio, reunindo terminal multiaba, explorador de arquivos e editor com modo Vim em uma janela, sem conta nem telemetria.",
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 358667e0e9bb41a788e8b2f5c473545df324346a): o README confirma o nome Terax (não 'Teramax'), o backend em Rust (Tauri 2), os provedores OpenAI, Anthropic, Groq e xAI (Grok), o modelo local via LM Studio, o terminal multiaba, o explorador de arquivos, o editor com modo Vim, a ausência de conta e telemetria e, segundo o autor, cerca de 7–8 MB em disco. Divergência material: o resumo dizia frontend em React, mas o README declara frontend em Solid 2 — o resumo foi corrigido nesse ponto."
     },
     {
      "n": 7,
@@ -388,8 +372,7 @@
      "timestamp": "03:43",
      "github_url": "https://github.com/bytedance/lance",
      "summary_pt": "Modelo multimodal da ByteDance que entende e gera visuais e ainda edita imagens e vídeo em um único modelo. Segundo o vídeo, lidera o VBench entre modelos unificados, com arquitetura mixture-of-experts de fluxo duplo que separa os caminhos de compreensão e geração.",
-     "verify": true,
-     "verify_note": "Parâmetros e resultado de benchmark são afirmações do vídeo/autor, sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA df4a88e22dd8b7e6a205826d0af6b7795d7cb6c5): o README confirma o Lance como modelo multimodal unificado da ByteDance que entende, gera e edita imagens e vídeo em um único modelo, com 3B de parâmetros ativos segundo o autor. Na tabela de VBench publicada pelo autor, o Lance marca 85.11, o maior escore entre os modelos unificados listados (à frente do TUNA, com 84.06) — resultado de benchmark atribuído ao autor, sem verificação independente."
     },
     {
      "n": 10,
@@ -406,7 +389,7 @@
      "github_url": "https://github.com/doorman11991/smallcode",
      "summary_pt": "Agente de codificação feito para LLMs pequenos, em vez de presumir modelo de fronteira com contexto infinito. Segundo o vídeo, alcança desempenho alto no SWE-bench com modelo de poucos bilhões de parâmetros ativos, buscando o máximo dos modelos que rodam localmente.",
      "verify": true,
-     "verify_note": "Percentual de benchmark e tamanho do modelo são afirmações do vídeo/autor, sem verificação independente; vazamento de fronteira."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA df4e2f01ceb3beeb415dc2549d878b094df0d815): o README confirma o agente de codificação feito para LLMs pequenos e locais, e o autor o recomenda para modelos de 8B a 35B de parâmetros, mas não menciona o SWE-bench nem qualquer percentual ou resultado nesse benchmark — traz apenas uma suíte própria de tarefas de codificação. Fica preservada a pendência: percentual de benchmark e tamanho do modelo são afirmações do vídeo/autor, sem verificação independente; vazamento de fronteira."
     },
     {
      "n": 12,
@@ -435,8 +418,7 @@
      "timestamp": "06:23",
      "github_url": "https://github.com/chojs23/concord",
      "summary_pt": "Cliente completo de Discord no terminal, em Rust, com servidores, canais, threads, DMs, enquetes, reações e prévia de imagens inline pelos protocolos gráficos Kitty ou iTerm2. Tem navegação estilo Vim, busca difusa de canais, colar arquivo para enviar e notificações de desktop.",
-     "verify": true,
-     "verify_note": "Consumos de memória citados são afirmações do vídeo sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 8f91f53c830e9ddaab841ba8e90087b073c275ed): o README confirma o cliente completo de Discord no terminal escrito em Rust, com servidores, canais, threads, DMs, enquetes, reações, prévia de imagens inline pelos protocolos Kitty e iTerm2, navegação estilo Vim, busca difusa de canais, envio de arquivos e notificações. Sobre o consumo de memória, o autor afirma que, no uso típico observado, o Concord usa cerca de 20–40 MB, podendo subir temporariamente em telas com muitas imagens."
     },
     {
      "n": 16,
@@ -467,8 +449,7 @@
      "timestamp": "08:06",
      "github_url": "https://github.com/stephenlthorn/auto-identity-remove",
      "summary_pt": "Automatiza a remoção de dados pessoais de sites de busca de pessoas: roda Playwright contra dezenas de sites em agenda mensal, envia os pedidos de opt-out e registra tudo. Pode ser auto-hospedado em qualquer máquina ou no GitHub Actions, sem custo.",
-     "verify": true,
-     "verify_note": "Número de sites citado é afirmação do vídeo sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 436bb1df25b9386d36386ad9cb0ae2b10b3d041f): o README confirma a automação de opt-out com Playwright em agenda mensal, com registro de estado e possibilidade de rodar na própria máquina. Quanto ao número de sites, o autor afirma que a ferramenta remove dados pessoais de mais de 500 sites de busca de pessoas e bancos de dados de corretores de dados — número do autor, sem verificação independente."
     },
     {
      "n": 20,
@@ -508,8 +489,7 @@
      "timestamp": "10:18",
      "github_url": "https://github.com/seochecks-ai/slopless",
      "summary_pt": "CLI em TypeScript que audita arquivos Markdown com regras determinísticas de textlint, caçando buzzwords, transições forçadas e cadência robótica sem custo de API. Emite JSON estruturado para ligar em pipelines de CI/CD ou diretamente em agentes de escrita como o Claude Code.",
-     "verify": true,
-     "verify_note": "Número de regras citado é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA af4ce460bddc4eb1c4efa12a6a1b96a1b56737ee): o README confirma a CLI que audita Markdown em inglês com regras determinísticas locais de textlint, sem custo de API no modo padrão, emitindo JSON estruturado por padrão, adequada a pipelines de CI/CD e a agentes de escrita como o Claude Code. Quanto ao número de regras, o autor remete ao inventário completo de mais de 50 regras em sete famílias na página de regras do projeto."
     },
     {
      "n": 25,
@@ -533,7 +513,7 @@
      "github_url": "https://github.com/imtomt/ymawky",
      "summary_pt": "Servidor web HTTP estático completo escrito em assembly ARM64 puro para macOS, sem bibliotecas externas nem libc, com syscalls Darwin diretas ao Apple Silicon. Suporta GET, PUT, DELETE, requisições por faixa de bytes, páginas de erro personalizadas, listagem de diretório e mitigação de Slowloris.",
      "verify": true,
-     "verify_note": "Tamanho do binário e taxa de requisições citados são afirmações do vídeo/autor, sem verificação independente; nome ouvido como 'Umaky'."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 87d9279ede6f741b70da0f825d3f835e3f6dccc2): o README confirma o servidor web em assembly ARM64 puro para macOS, sem libc, com syscalls diretas, suporte a GET, PUT e DELETE, requisições por faixa de bytes, páginas de erro personalizadas, listagem de diretório e proteção contra Slowloris (conexões encerradas após 10 segundos sem dados), e confirma o nome ymawky (pronúncia 'yuh maw kee', não 'Umaky'). O README, porém, não informa o tamanho do binário nem taxa de requisições. Fica preservada a pendência: tamanho do binário e taxa de requisições citados são afirmações do vídeo/autor, sem verificação independente."
     },
     {
      "n": 28,
@@ -564,8 +544,7 @@
      "timestamp": "13:23",
      "github_url": "https://github.com/modaic-ai/gepa-viz",
      "summary_pt": "Visualizador interativo ao vivo para execuções do GEPA, otimizador reflexivo de prompts. Mostra a árvore de evolução de prompts crescendo em tempo real, a fronteira de Pareto se deslocando e o feedback em linguagem natural por trás de cada mutação.",
-     "verify": true,
-     "verify_note": "Nomes ouvidos de forma deturpada ('Jipa', 'DS Pi') e comparação de rollouts é afirmação do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA aa813e38a56e475bae1c14e436cecc36f8ec5acd): o README confirma o visualizador ao vivo para execuções do GEPA (com integração ao DSPy), que desenha a árvore de candidatos evoluindo em tempo real sobre a fronteira de Pareto e mostra, ao passar o mouse pelas arestas e nós, o feedback em linguagem natural por trás de cada mutação. O README também ilustra a comparação entre candidatos de mesma acurácia com desempenho diferente por exemplo, na linha da comparação de rollouts citada no vídeo."
     },
     {
      "n": 32,
@@ -615,8 +594,7 @@
      "timestamp": "00:10",
      "github_url": "https://github.com/pewdiepie-archdaemon/odysseus",
      "summary_pt": "Workspace de IA auto-hospedado em que modelos, dados e ambiente vivem no hardware do próprio usuário, sem assinatura, sem conta e sem empresa lendo os prompts. O vídeo o apresenta como um dos projetos de IA auto-hospedada ligados ao PewDiePie.",
-     "verify": true,
-     "verify_note": "Vazamento de fronteira no fim do trecho."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA a81caf783f835b29e318aabd74245f68692163ad): o README confirma o Odysseus como workspace de IA auto-hospedado — chat, agentes, pesquisa, documentos, e-mail, notas e calendário rodando na máquina do próprio usuário, com modelos locais ou de API. Não há afirmação numérica pendente neste item; a ressalva original era apenas o vazamento de fronteira no fim do trecho do vídeo."
     },
     {
      "n": 2,
@@ -625,7 +603,7 @@
      "github_url": "https://github.com/moonshotai/kimi-code",
      "summary_pt": "Agente de codificação de terminal ajustado para a série Kimi K2, modelos mixture-of-experts de pesos abertos sob licença MIT modificada. A proposta é codificação de longo horizonte, estável por centenas de chamadas de ferramentas sequenciais, com modo swarm que distribui trabalho a subagentes paralelos.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'Kimiko' e números de parâmetros são afirmações do vídeo; nome e URL confirmados pela descrição."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 0732b6ce063b44c62353a9d2d585b05b515c1471): o README confirma o nome Kimi Code (CLI) — não 'Kimiko' —, o agente de codificação de terminal da Moonshot AI e o trabalho com subagentes paralelos em contextos isolados, mas não traz os números de parâmetros dos modelos da série Kimi K2 nem trata da licença dos modelos (a licença MIT declarada no README é a do próprio CLI). Fica preservada a pendência: nome ouvido como 'Kimiko' e números de parâmetros são afirmações do vídeo; nome e URL confirmados pela descrição."
     },
     {
      "n": 3,
@@ -672,8 +650,7 @@
      "timestamp": "03:05",
      "github_url": "https://github.com/withkynam/vibecode-pro-max-kit",
      "summary_pt": "Harness de agente orientado a especificação e que se autoaperfeiçoa, para Claude Code e Codex, baseado no método RIPER-5 com travas por fase para o agente não pular etapas. Traz agentes especialistas, skills e memória de contexto que persiste entre sessões, funcionando com qualquer base de código.",
-     "verify": true,
-     "verify_note": "Nome do método ouvido como 'viper 5' e números de agentes/skills são afirmações do vídeo."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA fbdb42aa6b536559d9d3707a4664a24c5c09539d): o README confirma o harness orientado a especificação para Claude Code e Codex baseado no método RIPER-5 (nome ouvido no vídeo como 'viper 5'), com fases travadas para o agente não pular etapas e memória de contexto persistida em disco entre sessões. Segundo o autor, o kit traz 15 agentes especialistas, 33 skills e 10 hooks."
     },
     {
      "n": 9,
@@ -734,8 +711,7 @@
      "timestamp": "06:27",
      "github_url": "https://github.com/bitan-del/zap",
      "summary_pt": "Proxy de CLI de alto desempenho que fica na frente dos comandos do agente e filtra a saída até o que importa, cortando testes que passam, linhas de instalação e avisos. Segundo o vídeo, reduz bastante o uso de tokens.",
-     "verify": true,
-     "verify_note": "Percentual de redução citado é afirmação do vídeo/autor, sem verificação independente; trecho começa no meio da frase."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA bb3b6de52492d540cb93e9c3457c2aa71b2299e7): o README confirma o proxy de CLI em Rust que filtra a saída dos comandos antes de ela chegar ao agente, cortando testes que passam, linhas de instalação e ruído. Segundo o autor, a redução é de 60–90% dos tokens, e a tabela de uma sessão de exemplo publicada por ele soma cerca de 80% de economia — percentuais do autor, sem verificação independente."
     },
     {
      "n": 17,
@@ -758,8 +734,7 @@
      "timestamp": "07:43",
      "github_url": "https://github.com/aimino-tech/opendocswork-mcp",
      "summary_pt": "Servidor MCP em Rust para processamento de documentos Office — Excel, Word e PowerPoint — com operações muito rápidas e tudo local-first. Assim Claude ou Cursor leem planilhas e editam documentos sem que eles saiam da máquina.",
-     "verify": true,
-     "verify_note": "Tempo de operação citado é afirmação do vídeo sem verificação independente; trecho começa no meio da frase."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 4649ed80dbff21651a7ed2f2a587d8cf91a0a6fd): o README confirma o servidor MCP em Rust, local-first, para processamento de documentos Office (Excel, Word e PowerPoint, além de PDF), permitindo que Claude ou Cursor leiam e editem documentos na própria máquina. Quanto à rapidez, o autor afirma operações sub-milissegundo e publica tabela própria com, por exemplo, 0,38 ms por chamada de ferramenta MCP — números do autor, sem verificação independente."
     },
     {
      "n": 20,
@@ -806,8 +781,7 @@
      "timestamp": "10:16",
      "github_url": "https://github.com/christian-katzmann/app-it",
      "summary_pt": "Skill para Claude Code e Codex que transforma qualquer projeto local em aplicativo macOS lançável pelo Dock, com ícone próprio e janela nativa de verdade. Faz isso sem Electron, sem empacotar um navegador pesado para rodar uma ferramenta pequena.",
-     "verify": true,
-     "verify_note": "Tamanho citado é afirmação do vídeo; trecho começa no meio da frase."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 180374a4c87487eaf65c7ea811ee1d07e467e083): o README confirma a skill para Claude Code e Codex que transforma projetos locais em aplicativos macOS lançáveis pelo Dock, com ícone próprio e janela nativa (casca WebKit em Swift), sem Electron. Quanto ao tamanho citado no vídeo, o autor afirma que um app finalizado servido pelo companheiro app-it-static custa cerca de 15 MB, contra 300–700 MB de um servidor de desenvolvimento — números do autor."
     },
     {
      "n": 26,
@@ -870,7 +844,7 @@
      "github_url": "https://github.com/kunchenguid/lavish-axi",
      "summary_pt": "Mantém o feedback sobre artefatos HTML no navegador: abre o arquivo localmente, permite destacar texto ou clicar em elementos, deixar anotações e enviar direto ao agente, que reescreve e recarrega. Traz playbooks para tipos comuns de artefato, como tabelas, diffs e slides.",
      "verify": true,
-     "verify_note": "Número de playbooks citado é afirmação do vídeo; vazamento de fronteira."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 85bcff1e9f0b66f32d00db04af8623512bf2c74e): o README confirma o fluxo de feedback sobre artefatos HTML no navegador — abrir o arquivo, marcar elementos ou texto, anotar e enviar ao agente, que edita e recarrega — e confirma a existência de playbooks que ensinam o agente a desenhar planos, comparações e opções de design. O README, porém, não informa quantos são os playbooks nem lista tabelas, diffs e slides como tipos cobertos. Fica preservada a pendência: número de playbooks citado é afirmação do vídeo; vazamento de fronteira."
     },
     {
      "n": 34,
@@ -921,8 +895,7 @@
      "timestamp": "01:03",
      "github_url": "https://github.com/tastyeffectco/sandboxd",
      "summary_pt": "Hospeda sandboxes para agentes de codificação em um único host Docker, sem clusters Kubernetes enormes nem APIs SaaS caras. Sobe contêineres Linux isolados com URLs de prévia instantâneas em um comando, acordando sob demanda e parando quando ociosos.",
-     "verify": true,
-     "verify_note": "Custo de servidor e número de ambientes citados são afirmações do vídeo; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 2717a1d4da068dc7d400feb1270a555236600243): o README confirma a hospedagem de sandboxes para agentes de codificação em um único servidor Linux com Docker, sem Kubernetes, com URLs de prévia instantâneas e ambientes que dormem quando ociosos e acordam sob demanda. Quanto a custos, o autor menciona rodar até num VPS de US$ 5 e cobra, pelo túnel de prévia opcional, US$ 9,99 por servidor ao mês — valores do autor."
     },
     {
      "n": 4,
@@ -1001,8 +974,7 @@
      "timestamp": "05:21",
      "github_url": "https://github.com/wizenheimer/canary",
      "summary_pt": "Lê os diffs do Git para achar caminhos de interface afetados e faz o Claude Code testá-los em navegador de verdade, capturando gravações de tela cheia e logs de console de cada execução. Gera ainda um script Playwright reutilizável para rodar em CI sem custo de inferência.",
-     "verify": true,
-     "verify_note": "Vazamento de fronteira no início do trecho."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 947b93fbe8af9f026dfafb8f45773c59f3c0c6fa): o README confirma que o Canary lê os diffs do Git, identifica os fluxos de interface afetados e os testa em navegador real via Claude Code, capturando gravação de tela, logs de console, rede e traces de cada execução. Também confirma que cada execução gera um script Playwright reutilizável, reexecutável em CI sem custo de inferência. Não há afirmação numérica pendente; a ressalva original era apenas o vazamento de fronteira no início do trecho."
     },
     {
      "n": 14,
@@ -1018,8 +990,7 @@
      "timestamp": "06:15",
      "github_url": "https://github.com/rednote-hilab/dots.tts",
      "summary_pt": "Modelo contínuo de ponta a ponta, sem tokens discretos, que gera fala limpa em alta taxa de amostragem, com clonagem de voz zero-shot a partir de amostra curta e modo streaming de baixa latência. Segundo o vídeo, tem resultados de ponta em avaliação de TTS e alta similaridade de locutor em benchmark multilíngue.",
-     "verify": true,
-     "verify_note": "Parâmetros, taxa, benchmarks e duração da amostra são afirmações do vídeo/autor, sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 5166b6972189a635cac10e838f27d4787e4550bd): o README confirma o modelo de TTS contínuo de ponta a ponta, sem tokens discretos, com 2B de parâmetros segundo o autor, AudioVAE a 48 kHz, clonagem de voz zero-shot e modo streaming de baixa latência. O autor afirma ainda o melhor desempenho médio no Seed-TTS-Eval e a maior similaridade média de locutor (83,9) no benchmark multilíngue da MiniMax — resultados de benchmark atribuídos ao autor, sem verificação independente."
     },
     {
      "n": 16,
@@ -1035,8 +1006,7 @@
      "timestamp": "07:06",
      "github_url": "https://github.com/plummerssoftwarellc/tinyretropad",
      "summary_pt": "Clone funcional do Bloco de Notas do Windows XP escrito inteiramente em assembly x86 com MASM e compressão Crinkler, com o conjunto clássico de menus e atalhos de teclado. Segundo o vídeo, compila para poucos kilobytes, mostrando o que é possível contando cada byte.",
-     "verify": true,
-     "verify_note": "Tamanhos citados são afirmações do vídeo sem verificação independente; vazamento de fronteira."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA e18786e36769a1d327d274601ed6c56dc733a835): o README confirma um editor de texto estilo Bloco de Notas do Windows escrito em assembly, compilado com MASM e Crinkler, com o conjunto completo de menus (Arquivo/Editar/Formatar/Exibir/Ajuda) e diálogos clássicos. Segundo o autor, o programa parte de uma base de 981 bytes e chega a cerca de 2.476 bytes (aprox. 2,5 KB) com os menus — o que sustenta o “poucos kilobytes” do resumo, sem verificação independente."
     },
     {
      "n": 18,
@@ -1061,16 +1031,15 @@
      "github_url": "https://github.com/2417467487-hub/worldcuproi",
      "summary_pt": "Plataforma em Python que transforma o mercado de atenção de patrocínios esportivos em motor de decisão: ingere dados de partidas e sinais de texto de fontes reais para modelar resultados de patrocínio. Com análise de incerteza embutida, rascunha previsões de ROI e recomendações de cenário.",
      "verify": true,
-     "verify_note": "Valor do patrocínio citado é afirmação do vídeo; trecho começa no meio da frase."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA c0c1eaa3ba83fbf4401638baa3795accdceaeb15): o README confirma a plataforma em Python de inteligência de patrocínio esportivo, com dados de partidas e sinais de atenção, intervalos de incerteza (conformal e Monte Carlo) e recomendações de cenário; ele ressalva, porém, que gasto de patrocínio e alvos de ROI são variáveis proxy/demonstrativas, não retorno comercial real. Nenhum valor específico de patrocínio aparece no README. Pendência preservada: valor do patrocínio citado é afirmação do vídeo; trecho começa no meio da frase."
     },
     {
      "n": 21,
      "name": "baoyu-design",
      "timestamp": "08:49",
      "github_url": "https://github.com/jimliu/baoyu-design",
-     "summary_pt": "Roda o Claude Design localmente como skill de agente dentro do Cursor ou do Claude Code: descreve-se uma tela e ele renderiza mock-ups de interface polidos no ambiente local. Clicar em qualquer elemento da prévia ao vivo permite pedir modificações instantâneas.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Bau you design' e vazamento de fronteira; nome e URL confirmados pela descrição."
+     "summary_pt": "Antigo baoyu-design, hoje Open Artifacts: roda localmente como skill de agente (Claude Code, Cursor, Codex e outros) que produz artefatos editáveis — slides, telas de design, planilhas, documentos e mais — abertos numa página local, onde a pessoa edita, comenta e devolve os comentários à sessão do agente. Tudo roda na própria máquina, sem conta nem upload.",
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 6a4e0fadd789822e94048dceeefcb55fcd2fd1e5): o README registra que o projeto, antes chamado baoyu-design, foi reconstruído e renomeado para Open Artifacts — não é mais apenas o Claude Design local como skill de design: é um formato aberto e agnóstico de agente, com daemon local e uma skill que produz artefatos editáveis (slides, design, planilhas, documentos, whiteboard e outros) que a pessoa abre, edita e comenta numa página local, devolvendo os comentários ao agente. O resumo foi corrigido para refletir esse escopo atual descrito pelo autor."
     },
     {
      "n": 22,
@@ -1079,7 +1048,7 @@
      "github_url": "https://github.com/forsy-ai/forsy-trace-skill",
      "summary_pt": "Skill que transforma fluxos de trabalho de agentes, caixas-pretas, em dados de trajetória estruturados e limpos. Captura traces completos de passos e sinais de raciocínio e emite traces JSON válidos, para avaliar a lógica do agente ou construir conjuntos de dados de pós-treino.",
      "verify": true,
-     "verify_note": "Nome ouvido como 'Foresight trace skill' e vazamento de fronteira; nome e URL confirmados pela descrição."
+     "verify_note": "README indisponível em 2026-12-21: a coleta registrou falha (404 Not Found ao consultar o repositório forsy-ai/forsy-trace-skill); sem README para verificar. Pendência preservada: Nome ouvido como 'Foresight trace skill' e vazamento de fronteira; nome e URL confirmados pela descrição."
     },
     {
      "n": 23,
@@ -1095,8 +1064,7 @@
      "timestamp": "10:13",
      "github_url": "https://github.com/razr001/align-dev",
      "summary_pt": "Mantém assistentes de IA de codificação em sincronia usando um assistente visual que gera padrões compartilhados e arquivos de instrução para Cursor ou Claude Code. Escolhe-se a stack exata de frontend e ele emite um Markdown limpo para os agentes escreverem código consistente.",
-     "verify": true,
-     "verify_note": "Vazamento de fronteira no início do trecho."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA dbf30ea16be2a5d7ee784fb911eb465c54844957): o README confirma o AlignDev como gerador visual de convenções de frontend — um assistente (wizard) de 7 passos em que se escolhe a stack e as convenções — que emite um documento de padrões em Markdown e um SKILL.md legível por agentes como Claude Code, Cursor e GitHub Copilot, mantendo os assistentes de IA escrevendo código consistente a partir do mesmo contrato."
     },
     {
      "n": 25,
@@ -1121,7 +1089,7 @@
      "github_url": "https://github.com/anvia-hq/lexa",
      "summary_pt": "Transforma a base de código em um grafo portátil e consultável, indexando estrutura e símbolos do projeto em um schema local. Os agentes recebem contexto compacto e patches atômicos por linha, trabalhando todos sobre a mesma visão estável do projeto.",
      "verify": true,
-     "verify_note": "Vazamento de fronteira no fim do trecho."
+     "verify_note": "README indisponível em 2026-12-21: a coleta registrou falha (404 Not Found ao consultar o repositório anvia-hq/lexa); sem README para verificar. Pendência preservada: Vazamento de fronteira no fim do trecho."
     },
     {
      "n": 28,
@@ -1151,9 +1119,8 @@
      "name": "grill-me-codex",
      "timestamp": "13:11",
      "github_url": "https://github.com/chaseai-yt/grill-me-codex",
-     "summary_pt": "Camada de revisão adversarial somente leitura no terminal: antes de escrever código, dispara um debate de várias rodadas entre Claude e Codex da OpenAI. O loop endurece o plano e força os dois modelos a um consenso antes de qualquer arquivo ser modificado.",
-     "verify": true,
-     "verify_note": "Vazamento de fronteira no início do trecho."
+     "summary_pt": "Hoje chamado Council (antes Claudex Loop): traz um agente de outra família de modelos para dentro do trabalho do seu agente — segunda opinião cega, debate em várias rodadas, construção delegada com checagem ou o loop completo de plano, revisão, build e verificação fria entre modelos como Claude e Codex. O conselho aconselha e quem decide é o usuário: nada se resolve por voto nem por consenso forçado.",
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA df27aaef9ee93a0ea1d1286305dde13350b58cc5): o README mostra que o projeto mudou — chama-se agora Council (antes Claudex Loop) e não é uma camada somente leitura que força consenso entre Claude e Codex: ele traz um agente de outra família de modelos para opinar, debater em várias rodadas, construir com checagem ou rodar o loop completo de plano, revisão, build e verificação fria. Segundo o autor, o conselho apenas aconselha e quem decide é o usuário — nada é resolvido por voto nem por acordo forçado, o que diverge do resumo original; o resumo foi corrigido."
     },
     {
      "n": 32,
@@ -1177,8 +1144,7 @@
      "timestamp": "14:35",
      "github_url": "https://github.com/cvg/zipsplat",
      "summary_pt": "Reconstrói cenas completas de Gaussian splatting 3D em uma única passada forward, comprimindo imagens de entrada sem poses em tokens de cena compactos e decodificando-os em um pequeno grupo de gaussianas. Entrega síntese de vistas de alta qualidade com um botão para trocar tamanho do modelo por qualidade.",
-     "verify": true,
-     "verify_note": "Nome ouvido como 'Zip-NeRF' e tempo citado é afirmação do vídeo; nome e URL confirmados pela descrição."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 0422d1507e648f1856e6ae242dcf7733a8621c45): o README confirma o ZipSplat (o nome ouvido como “Zip-NeRF” no vídeo não procede), que reconstrói cenas de Gaussian splatting 3D a partir de imagens sem poses nem calibração, prevendo cena e câmeras em uma única passada e refinando por alguns segundos. Segundo os autores, o orçamento de gaussianas é um botão ajustável na inferência (compressão), trocando quantidade de gaussianas por qualidade com síntese de vistas de alta qualidade."
     },
     {
      "n": 35,
@@ -1215,8 +1181,7 @@
      "timestamp": "00:37",
      "github_url": "https://github.com/chopratejas/headroom",
      "summary_pt": "Comprime saídas de ferramentas, logs, arquivos e chunks de RAG antes de chegarem ao LLM, cortando a gordura que o agente pagaria em tokens. Segundo o vídeo, entrega as mesmas respostas com bem menos tokens, e é distribuído como biblioteca, proxy ou servidor MCP.",
-     "verify": true,
-     "verify_note": "Percentuais e linhas de log citados são afirmações do vídeo/autor, sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 7cba3333642d442b8119e30aa0b5f793d901aa17): o README confirma que o Headroom comprime saídas de ferramentas, logs, arquivos e chunks de RAG antes de chegarem ao LLM, distribuído como biblioteca, proxy ou servidor MCP. Segundo o autor, as respostas são as mesmas com menos tokens de entrada: ele afirma medição de 21–57% menos tokens em quatro cenários de agente e 90%+ em arrays JSON repetidos e linhas de log — números do autor, sem verificação independente."
     },
     {
      "n": 3,
@@ -1247,7 +1212,7 @@
      "github_url": "https://github.com/hadriansecurity/openhack",
      "summary_pt": "Workspace leve, baseado em arquivos, para revisões de segurança white-box rodando dentro de ferramentas como Claude Code e Cursor, aberto pela Hadrian. Segundo o vídeo, usa os mesmos prompts e configuração de agente que os pesquisadores usaram para achar zero-days grandes em software de código aberto.",
      "verify": true,
-     "verify_note": "Afirmação sobre zero-days é do vídeo, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 65d66f7c4c3d436bf25172c62fc3a18d7ef33e20): o README confirma o workspace leve e baseado em arquivos para revisão de segurança white-box dentro de Claude Code, Codex ou Cursor, que imita a metodologia da equipe de pesquisa da Hadrian, com cenários, especialistas e triagem independente. O README, porém, não menciona zero-days nem afirma que usa os mesmos prompts e configuração com que pesquisadores teriam achado zero-days em software aberto. Pendência preservada: afirmação sobre zero-days é do vídeo, sem verificação independente."
     },
     {
      "n": 7,
@@ -1255,8 +1220,7 @@
      "timestamp": "02:44",
      "github_url": "https://github.com/fguzman82/gategpt",
      "summary_pt": "Transformer completo com cache KV gravado direto em hardware personalizado, desenhado porta a porta em Verilog como circuito digital, sem GPU nem CPU. Segundo o vídeo, rodando em um FPGA antigo a baixa frequência, produz dezenas de milhares de tokens por segundo — basicamente um micro GPT em silício personalizado.",
-     "verify": true,
-     "verify_note": "Frequência e taxa de tokens citadas são afirmações do vídeo/autor, sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA dd4179f5b0cb5b0d359e10777d4af7c434c1f17d): o README confirma o gateGPT como implementação em hardware (Verilog) de um micro GPT em nível de caractere, com cache KV persistente, rodando inteiramente num FPGA Xilinx Virtex-5, sem GPU nem CPU. Segundo o autor, ele gera em torno de 50 mil tokens por segundo a 80 MHz (cerca de 50–69 mil conforme o comprimento do contexto) — números do autor, sem verificação independente."
     },
     {
      "n": 8,
@@ -1264,8 +1228,7 @@
      "timestamp": "03:09",
      "github_url": "https://github.com/mrtooher/fable-mode",
      "summary_pt": "Empacota como skill o comportamento atribuído ao Claude Fable 5: planejamento explícito em vários estágios, delegação a subagentes e verificação da própria saída antes de confiar nela. Ao cair no Claude Code, ativa esse loop disciplinado em qualquer modelo em uso.",
-     "verify": true,
-     "verify_note": "Afirmações sobre o modelo citado são do vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 942ec7eede7809f928f99d781c50402ceed7546d): o README confirma o fable-mode como skill de disciplina de execução inspirada no comportamento atribuído ao Claude Fable 5: mapa de estágios escrito antes de executar, delegação a agentes nomeados, verificação que pode falhar em cada estágio, autorrevisão cética e dupla checagem fria antes da entrega. Segundo o autor, é uma checklist de procedimento — não um transplante de capacidade — e se adapta a qualquer modelo em uso no Claude Code."
     },
     {
      "n": 9,
@@ -1273,8 +1236,7 @@
      "timestamp": "03:35",
      "github_url": "https://github.com/tejaswigowda/ffmpeg-webcli",
      "summary_pt": "Ferramenta de navegador gratuita e de código aberto que roda inteiramente em WebAssembly, com dezenas de operações de vídeo como processamento em lote, conversão de formato e compressão. Os arquivos nunca saem do dispositivo e funciona até completamente offline, sem enviar vídeos privados a conversores duvidosos.",
-     "verify": true,
-     "verify_note": "Número de operações citado é afirmação do vídeo."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA edc0cd1bc82f49b0a683b62583b040b8f2a42a91): o README confirma a ferramenta de navegador gratuita e aberta, rodando em WebAssembly, com os arquivos sem sair do dispositivo e funcionamento offline. Segundo o autor, são mais de 30 operações de vídeo (conversão, compressão, GIF, legendas, lote e encadeamento de operações) — o número citado no vídeo (“dezenas de operações”) é compatível com o que o autor declara."
     },
     {
      "n": 10,
@@ -1298,7 +1260,7 @@
      "github_url": "https://github.com/markrussinovich/polypost",
      "summary_pt": "Ferramenta de Mark Russinovich para postar a mesma atualização em várias redes sem reescrevê-la para cada uma: rascunha-se uma vez e ela formata para todas as plataformas de uma vez. Aplica os limites de tamanho e as regras de formatação de cada rede ao vivo, enquanto se digita.",
      "verify": true,
-     "verify_note": "Cargo do autor citado no vídeo sem verificação independente."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 1a83effe94248d8da3c9adf45d531860137f0067): o README confirma a funcionalidade descrita no resumo — rascunhar uma vez e formatar a mesma atualização para várias redes (LinkedIn, X, Bluesky, Threads, Mastodon, Facebook e Instagram), com limites de caracteres e regras de formatação de cada plataforma aplicados ao vivo na prévia. O README, porém, não informa o cargo de Mark Russinovich. Pendência preservada: cargo do autor citado no vídeo sem verificação independente."
     },
     {
      "n": 13,
@@ -1343,8 +1305,7 @@
      "timestamp": "07:15",
      "github_url": "https://github.com/buynao/aipath",
      "summary_pt": "Curso de IA gratuito e sem matemática, com lições visuais interativas que levam de um único neurônio até construir um aplicativo RAG do zero, ajustando parâmetros na tela pelo caminho. Segundo o vídeo, foi construído por um desenvolvedor usando o Claude Fable.",
-     "verify": true,
-     "verify_note": "Número de lições e autoria citados são afirmações do vídeo."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA acb0f70777e415b349db5a7b92c6ad10e41fe35b): o README confirma o curso gratuito de IA, quase sem matemática, com lições visuais interativas que vão de um único neurônio até construir um aplicativo RAG — segundo o autor, são 30 lições principais em 6 estágios, mais 7 aprofundamentos eletivos. O próprio autor declara no README que o projeto (conteúdo, demos interativos e código) foi gerado pelo Claude Fable, o que sustenta a autoria citada no vídeo."
     },
     {
      "n": 19,
@@ -1375,7 +1336,7 @@
      "github_url": "https://github.com/pat-jj/harness-1",
      "summary_pt": "Receita aberta de treinamento para agentes de busca de longo horizonte que, segundo o vídeo, iguala a capacidade de busca de IA de fronteira usando um modelo bem menor. Longo horizonte significa o agente continuar raciocinando e buscando por muitos passos sem perder o fio.",
      "verify": true,
-     "verify_note": "Tamanho do modelo e comparação de capacidade são afirmações do vídeo/autor, sem verificação independente."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA 9cdc576fef06edf6ff1c944081b171a64c3e12ce): o README confirma que o Harness-1 é um agente de busca de 20B parâmetros treinado com aprendizado por reforço dentro de um harness de recuperação com estado (documentos candidatos, evidências curadas, registros de verificação e contexto consciente de orçamento). O texto do README, porém, não afirma que ele iguala a capacidade de busca de modelos de fronteira — a comparação aparece, no máximo, implícita num gráfico de recall sem valores legíveis no texto. Pendência preservada: tamanho do modelo e comparação de capacidade são afirmações do vídeo/autor, sem verificação independente."
     },
     {
      "n": 23,
@@ -1412,9 +1373,8 @@
      "name": "fusion-fable",
      "timestamp": "11:03",
      "github_url": "https://github.com/duolahypercho/fusion-fable",
-     "summary_pt": "Skill para Claude Code em que dois modelos de fronteira se checam: um rascunha a resposta, um segundo modelo a revisa em busca de furos e o primeiro funde as duas passadas em um resultado refinado. É rascunho, revisão adversarial e síntese automaticamente em uma skill.",
-     "verify": true,
-     "verify_note": "Versões de modelo citadas são afirmações do vídeo sem verificação independente."
+     "summary_pt": "Skill para Claude Code que envia a mesma pergunta, em paralelo e de forma independente, a um painel de modelos de fronteira (Opus 4.8, GPT-5.5 e Gemini 3.1 Pro, conforme o painel disponível) e faz o Opus 4.8 julgar as respostas — consenso, contradições, lacunas e insights únicos — sintetizando a resposta final fundamentada nessa análise. É painel cego, julgamento estruturado e síntese em uma única skill.",
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 93d3a7e4b9e379893bb04543dd328cdb0d6f72fe): o README diverge do método descrito no resumo — não há um modelo que rascunha e outro que revisa em sequência: a mesma pergunta é despachada em paralelo, de forma independente e cega, a um painel de modelos, e o Opus 4.8 atua como juiz, produzindo uma análise estruturada (consenso, contradições, cobertura parcial, insights únicos e pontos cegos) e escrevendo a resposta final. Segundo o autor, os painéis combinam Opus 4.8, GPT-5.5 e Gemini 3.1 Pro; o resumo foi corrigido para esse método."
     },
     {
      "n": 28,
@@ -1436,8 +1396,7 @@
      "timestamp": "12:18",
      "github_url": "https://github.com/fivetaku/fablize",
      "summary_pt": "Versão disciplinada das skills que prometem fazer o Opus agir como o Fable: o autor rodou uma comparação Fable versus Opus e só embarcou os comportamentos que se provaram transferíveis. Conclusão, evidência e verificação são impostos como procedimento rígido, não como sugestão gentil.",
-     "verify": true,
-     "verify_note": "Comparação de modelos citada é afirmação do autor/vídeo, sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 9ab3d5af4a3d2ad01eb7742495293ad56436d605): o README confirma o fablize como plugin que faz o Opus agir com a disciplina atribuída ao Fable, impondo conclusão, evidência e verificação como procedimento. Segundo o autor, ele rodou uma comparação controlada entre Fable 5 e Opus 4.8 (conjunto A/B de 19 execuções e 26 sessões reais) e só embarcou os comportamentos que se mostraram transferíveis como procedimento, declarando explicitamente o que é capacidade do modelo e não transfere."
     },
     {
      "n": 31,
@@ -1453,8 +1412,7 @@
      "timestamp": "13:04",
      "github_url": "https://github.com/gykim80/perfectpixel-studio",
      "summary_pt": "Aplicativo de código aberto em Go e React que gera folhas de sprites de personagens em pixel art com oito direções e muitas ações a partir de um único prompt de texto. Em vez de desenhar cada quadro de andar, pular ou lutar à mão, a IA faz o grosso do trabalho.",
-     "verify": true,
-     "verify_note": "Número de ações citado é afirmação do vídeo."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA ab313e12044faea49be56cdb7b4ba660e349174a): o README confirma o aplicativo aberto em Go (Wails) e React que gera, a partir de uma descrição em texto, folhas de sprites de personagens em pixel art com conjuntos completos de 8 direções. Segundo o autor, são mais de 100 animações/predefinições de movimento (andar, correr, pular, atacar, magia e outras) — acima do número genérico citado no vídeo — com pós-processamento determinístico para consistência entre quadros."
     },
     {
      "n": 33,
@@ -1497,8 +1455,7 @@
      "timestamp": "00:11",
      "github_url": "https://github.com/a-fig/accordion",
      "summary_pt": "Em vez de compactar todo o histórico de um agente de código num resumo único e com perdas, o Accordion mostra o contexto como uma grade de blocos coloridos que podem ser dobrados manualmente ou por um condutor automático. Nada é apagado e cada dobra pode ser revertida. Segundo o vídeo, num teste inicial de hackathon o condutor concluiu 83% de uma tarefa, contra 33% da compactação.",
-     "verify": true,
-     "verify_note": "Benchmark do vídeo (83% contra 33% em hackathon) sem verificação independente."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 2717bafffc969bd16593dc74f90af97435c06806): o README confirma o Accordion como extensão que mostra o contexto do agente como grade de blocos dobráveis, manualmente ou por um condutor automático, sem apagar nada e com dobras reversíveis. Segundo o autor, no benchmark SlopCodeBench com orçamento de 100k tokens o condutor Thermocline alcançou 83,3% (5 de 6 checkpoints) contra 33,3% da compactação ingênua — compatível com os 83% contra 33% do vídeo — e o próprio autor ressalva que foi uma única rodada em escala de hackathon, um sinal e não garantia."
     },
     {
      "n": 2,
@@ -1507,7 +1464,7 @@
      "github_url": "https://github.com/anomalyco/rift",
      "summary_pt": "O rift é uma alternativa experimental às worktrees do Git que cria espaços de trabalho copy-on-write com snapshots do sistema de arquivos e reflink, evitando duplicar dependências e artefatos de build. Segundo os mantenedores citados no vídeo, ele levaria menos de 0,1 segundo numa pasta de 10 GB. Traz CLI rápida, hooks pós-criação, integração com shell e API FFI para Node ou Bun.",
      "verify": true,
-     "verify_note": "Tempo e tamanho citados pelos mantenedores (menos de 0,1 s em 10 GB) sem verificação independente."
+     "verify_note": "Verificação em 2026-12-21: README consultado (SHA ba6ca26310d169ef99a2286f0e22c246adb5f469): o README confirma o rift como alternativa experimental às worktrees do Git, com workspaces copy-on-write instantâneos via snapshots e reflinks, CLI, hooks pós-criação, integração com shell e API FFI para Node ou Bun. O README, porém, não traz a medida de menos de 0,1 segundo numa pasta de 10 GB atribuída aos mantenedores no vídeo. Pendência preservada: tempo e tamanho citados pelos mantenedores (menos de 0,1 s em 10 GB) sem verificação independente."
     },
     {
      "n": 3,
@@ -1515,8 +1472,7 @@
      "timestamp": "01:06",
      "github_url": "https://github.com/latent-spaces/brag",
      "summary_pt": "O brag é uma skill do Claude Code que transforma um repositório pronto num vídeo curto de lançamento, compartilhável, segundo o vídeo com um único comando. Ele escolhe o ângulo do produto, escreve o texto de divulgação e monta o briefing da composição, delegando a renderização ao HyperFrames com música e movimento. O resultado fica numa pasta de saída com o plano e o MP4.",
-     "verify": true,
-     "verify_note": "Afirmação de gerar o vídeo com um único comando citada pelo vídeo sem verificação."
+     "note": "Verificado em 2026-12-21 no README do repositório (SHA 20ae6003efa7dc9ca9ecf197b91cf69d13689813): o README confirma o brag como skill de agente que transforma um projeto pronto num vídeo curto de lançamento compartilhável, com um único comando (/brag), delegando a renderização ao HyperFrames com música e movimento. Segundo o autor, a skill escolhe o ângulo do produto, escreve o texto de divulgação e monta o briefing da composição, e o resultado fica na pasta brag-output/ com o plano, o briefing, o texto de divulgação e o MP4 renderizado."
     },
     {
      "n": 4,
