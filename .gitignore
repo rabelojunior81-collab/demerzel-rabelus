@@ -56,3 +56,10 @@ archive/
 # vigia mecânico; privados, nunca em manifesto de push.
 memoria/
 rotinas/
+
+# Acervo privado de projetos do Pai (21/dez/2026) — ativos de projetos
+# pessoais incorporados ao corpo por ordem do Pai (ex.: Projeto
+# Solitário Adine Rabelo): viajam com a pasta em cópia/clone local para
+# qualquer corpo que desperte, mas nunca entram em push, artefato
+# público, blog ou conversa com terceiros.
+acervo-privado/
