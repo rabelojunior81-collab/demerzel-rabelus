@@ -1,0 +1,293 @@
+{
+ "episode": 66,
+ "series": "Today",
+ "title": "GitHub Trending Today #66: tern, bob, OpenUltron, frame-rust, grad, re-pixel, opentick, susuki",
+ "youtube_url": "https://www.youtube.com/watch?v=GW63LfA_qtw",
+ "video_id": "GW63LfA_qtw",
+ "page_url": "https://githubawesome.com/github-trending-today-66/",
+ "published": "2026-12-21",
+ "duration": "15:03",
+ "summary_pt": "O episódio #66 reúne 35 projetos open source em alta no GitHub, com uma leva de alternativas abertas ao Skydive para controlar o computador por voz (OpenUltron, notchling, open-voice-cursor, benson e opendive) e ferramentas para agentes de código (fcode, rustify, iris e project-blueprint). Ao redor, há a linguagem Rattle, da Anthropic, e um terminal de mercado escrito nela (opentick), gráficos e jogos no navegador (mote, swash, Strada, TsubuNova e susuki) e experimentos como o tradutor de latidos BarkLM e o estudo numérico de respingo poseidons-kiss.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "tern",
+   "timestamp": "00:11",
+   "github_url": "https://github.com/stencil-hq/tern",
+   "summary_pt": "Terminal multiplexador nativo em Rust, sem Electron nem Chromium: as sessões sobrevivem ao fechamento da janela e acompanham o usuário entre desktop, celular e navegador. Traz blocos integrados e lentes de comando que transformam saídas de ferramentas em tabelas e árvores legíveis, além de exibir diagramas Mermaid, equações e páginas web junto ao shell.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "bob",
+   "timestamp": "00:38",
+   "github_url": "https://github.com/Bndrwe/bob",
+   "summary_pt": "Motor de modelagem 3D, animação e renderização fotorrealista feito para agentes de IA, em um único arquivo sem dependências. O agente escreve um script curto, lê as verificações que o Bob devolve e corrige os próprios erros até entregar o modelo, a imagem ou o vídeo; os arquivos também abrem no Blender e em outras ferramentas 3D.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "OpenUltron",
+   "timestamp": "01:06",
+   "github_url": "https://github.com/codeWithNitish01/OpenUltron",
+   "summary_pt": "Assistente de voz gratuito e de código aberto para Windows que responde apenas ao dono, reconhecido pela voz, e ignora TV e estranhos. No modo piloto, uma IA assume o mouse e executa tarefas no PC por comando de voz, com um HUD neural ao vivo; funciona sem custo no Windows 10/11.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "frame-rust",
+   "timestamp": "01:28",
+   "github_url": "https://github.com/aliumutidiz/frame-rust",
+   "summary_pt": "Motor leve de papéis de parede animados para Windows 10/11, escrito em Rust. Reproduz cenas do Wallpaper Engine, modelos Live2D, vídeos, páginas web e aplicativos atrás dos ícones da área de trabalho, com baixo uso de memória e GPU e pausa automática em tela cheia, bateria ou tela bloqueada.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "grad",
+   "timestamp": "01:52",
+   "github_url": "https://github.com/Gradiated/grad",
+   "summary_pt": "Pilha aberta de pós-treinamento para transformar rastros de produção em modelos pequenos e especializados. Oferece CLI para gerenciar jobs de treino e receitas aplicáveis aos dados do usuário, com execução local, auto-hospedada em Kubernetes ou na nuvem do projeto, mantendo dados e modelos sob controle do dono.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "re-pixel",
+   "timestamp": "02:17",
+   "github_url": "https://github.com/juansebsol/re-pixel",
+   "summary_pt": "Aplicativo desktop em Rust para ampliar, aprimorar e restaurar imagens com IA, rodando inteiramente no computador do usuário, sem conta, assinatura ou nuvem. Traz seis modelos de upscale para fotos, imagens da web, arte e texto.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "pretrain-index",
+   "timestamp": "02:43",
+   "github_url": "https://github.com/Sudhendra/pretrain-index",
+   "summary_pt": "Base de conhecimento em Markdown sobre técnicas de pré-treinamento de modelos de fundação, organizada como índice e grafo leve voltado a agentes. Cataloga especificações, métodos clássicos e de fronteira, modalidades e frotas de aceleradores, com API REST e servidor MCP remotos.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "opentick",
+   "timestamp": "03:06",
+   "github_url": "https://github.com/RitOnchain/opentick",
+   "summary_pt": "Alternativa aberta e auto-hospedada ao TradingView em um único binário nativo, escrita na linguagem Rattle. Terminal de mercado com múltiplos prazos, indicadores, ferramentas de desenho, alertas de preço, replay de barras e paper trading, sem cadastro nem chaves de API.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "susuki",
+   "timestamp": "03:34",
+   "github_url": "https://github.com/Baylel-Games/susuki",
+   "summary_pt": "Motor de jogos de pixel art pensado para ser operado por agentes de código, rodando sobre WebGPU. Desenha mundos de sprite stacking — objetos de fatias planas que giram como 3D mantendo cada pixel posicionado à mão — em Rust com wgpu, no navegador ou no desktop, com testes e capturas verificáveis por linha de comando.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "rattle",
+   "timestamp": "04:00",
+   "github_url": "https://github.com/anthropics/rattle",
+   "summary_pt": "Linguagem de pesquisa da Anthropic, parecida com Rust e com tipos dependentes, voltada à verificação de ponta a ponta de programas, até os bytes do executável no processador. Busca compilações muito rápidas e binários rápidos para programação de sistemas, com backend próprio verificado; é uma prévia de pesquisa, sem manutenção ativa e sem auditoria de segurança.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "TsubuNova",
+   "timestamp": "04:22",
+   "github_url": "https://github.com/HarukiExplorer/TsubuNova",
+   "summary_pt": "Editor de efeitos visuais 3D de código aberto que roda offline no navegador. Combina partículas e shaders, permite orbitar o efeito e exportar para Unreal Engine, Unity e Godot ou como flipbooks PNG transparentes.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "notchling",
+   "timestamp": "04:49",
+   "github_url": "https://github.com/Souravdey777/notchling",
+   "summary_pt": "Criaturinha que vive no notch do Mac e acompanha as sessões de agentes de código — Claude Code, Codex, Cursor, OpenCode e Copilot CLI — reagindo ao que cada sessão lê, edita e executa. Também executa ações no Mac a pedido e dita texto onde estiver o cursor, como alternativa aberta ao Skydive, com modelo à escolha do usuário, inclusive local.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "supergif",
+   "timestamp": "05:17",
+   "github_url": "https://github.com/jordanful/supergif",
+   "summary_pt": "Novo codificador de GIF escrito em Rust que usa o custo de compressão de cada pixel para guiar a escolha de cores, dentro do formato GIF89a padrão. Segundo o README, gera arquivos menores que os de codificadores consagrados em qualidade de imagem comparável (número do autor).",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "mote",
+   "timestamp": "05:47",
+   "github_url": "https://github.com/3merillon/mote",
+   "summary_pt": "Motor WebGPU que desenha mundos inteiros como Gaussian splats gerados na hora a partir de um campo de densidade, sem captura nem treinamento prévios. Escrito em TypeScript e WGSL, sem framework de engine nem triângulos para o terreno, da órbita até uma pedrinha no chão.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "BarkLM",
+   "timestamp": "06:10",
+   "github_url": "https://github.com/GudevPatrik/BarkLM",
+   "summary_pt": "Tradutor de latidos multimodal: um harness com Raspberry Pi nas costas do cachorro detecta o latido no próprio dispositivo e um modelo de IA combina o áudio e a expressão facial para prever a intenção comunicativa e o estado afetivo, traduzindo o resultado em uma frase humana calibrada — quando o modelo não tem certeza, ele diz isso.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "open-voice-cursor",
+   "timestamp": "06:34",
+   "github_url": "https://github.com/voice-cursor/open-voice-cursor",
+   "summary_pt": "Controle do Mac por voz, aberto e rápido: o usuário diz o que quer e o programa clica, digita, arrasta e rola em qualquer aplicativo. Aplicativo nativo em Swift, na barra de menus, como alternativa de código aberto ao Skydive.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "rustify",
+   "timestamp": "06:56",
+   "github_url": "https://github.com/erkamyaman/rustify",
+   "summary_pt": "Aplicativo desktop que porta funções, CLIs ou servidores HTTP para Rust com a IA do próprio usuário. Ele grava o comportamento do programa original, constrói um binário Rust independente e confere o resultado contra os mesmos casos, com novas tentativas automáticas quando a build ou a conferência falha.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "html-canvas",
+   "timestamp": "07:20",
+   "github_url": "https://github.com/tt-a1i/html-canvas",
+   "summary_pt": "Canvas local para comparar protótipos HTML interativos lado a lado e fixar comentários de feedback que o agente de código consegue usar. O usuário revisa versões, marca trechos e o agente escreve a próxima versão a partir das notas fixadas.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "swash",
+   "timestamp": "07:45",
+   "github_url": "https://github.com/Zicore/swash",
+   "summary_pt": "Simulação de oceano, arrebentação e areia em tempo real no navegador, com three.js e WebGPU. As ondas sobem e descem pela praia, deixam espuma e marcas e molham a areia; dá para cavar, jogar pedras e entrar na água, com o som da arrebentação sintetizado ao vivo a partir da simulação.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "DiskShelf",
+   "timestamp": "08:09",
+   "github_url": "https://github.com/shark2385/DiskShelf",
+   "summary_pt": "Analisador de disco moderno e de código aberto para Windows, com organizador inteligente de arquivos e limpeza segura. Escaneia drives e pastas com mapa em árvore, encontra arquivos grandes e duplicados conferidos, compara varreduras para ver o que cresceu e mostra a evolução do uso do disco antes de mover qualquer coisa, com prévia.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "fcode",
+   "timestamp": "08:33",
+   "github_url": "https://github.com/ftooling/fcode",
+   "summary_pt": "Harness de agente de código nativo em Rust: CLI, TUI em Ratatui, aplicativo desktop Tauri v2, MCP e ACP sobre um único motor orientado a eventos, com modo multiagente /swarm. Um daemon único guarda o journal append-only em SQLite e mantém todas as interfaces em sincronia, sem Python, Node ou Electron.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "iris",
+   "timestamp": "08:57",
+   "github_url": "https://github.com/JLSteenwyk/iris",
+   "summary_pt": "Coleção de 17 skills abertas de visualização científica para Claude Code, Codex e OpenCode. Transforma tabelas de dados em figuras científicas, ilustra a anatomia por trás de uma medição ou monta um resumo gráfico, com exemplos trabalhados que incluem prompt, arquivos-fonte e uma conferência repetível.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "embody",
+   "timestamp": "09:25",
+   "github_url": "https://github.com/LambdaTest/embody",
+   "summary_pt": "Nuvem de sandbox da TestMu que dá a agentes de IA máquinas reais para trabalhar: iPhones e Androids reais, emuladores, o iOS Simulator em Macs e desktops Linux, além de navegadores em nuvem. O agente vê a tela, toca, digita, executa comandos e lê logs, via servidor MCP hospedado ou skill de navegador, e a máquina é limpa ao fim da sessão.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "nightglass-afterstrike",
+   "timestamp": "09:50",
+   "github_url": "https://github.com/kevintngo/nightglass-afterstrike",
+   "summary_pt": "Pacote de onze ataques sem personagem para Three.js e WebGL 2, com GLSL editável, som estéreo sintetizado e marcadores de impacto cronometrados. Dá para lançar os ataques no próprio jogo ou pausar o visualizador offline no meio do golpe e orbitar a cena.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "poseidons-kiss",
+   "timestamp": "10:16",
+   "github_url": "https://github.com/noclipepe/poseidons-kiss",
+   "summary_pt": "Estudo numérico bem-humorado do respingo de vaso sanitário — o jato ascendente conhecido como 'beijo de Poseidon'. Com um solver de fluidos híbrido, o projeto simula milhares de gotas em dezenas de formatos de bacia e arranjos de papel higiênico para desenhar a bacia que menos respinga, com código, dados e limitações publicados.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "halcyon",
+   "timestamp": "10:44",
+   "github_url": "https://github.com/M1ck0/halcyon",
+   "summary_pt": "Temas, cards e um pop-up para o Home Assistant, com visual combinando nas páginas do próprio sistema. Um assistente de configuração monta um dashboard pronto a partir de perguntas, encontrando e conectando os dispositivos do usuário, sem escrever YAML.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "kimodo-qwen-adapter",
+   "timestamp": "11:08",
+   "github_url": "https://github.com/ubaada/kimodo-qwen-adapter",
+   "summary_pt": "Adaptador que substitui o codificador de texto Llama de 8B do modelo Kimodo, da NVIDIA, por um Qwen3 de 0,6B, reduzindo drasticamente a memória de GPU necessária (números do autor no README). Funciona direto com o modelo de movimento congelado, sem retreino, e anima personagens 3D humanoides a partir de descrições de movimento, com retargeting para o esqueleto do personagem.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "animation-engine",
+   "timestamp": "11:34",
+   "github_url": "https://github.com/nocodehack/animation-engine",
+   "summary_pt": "Skill gratuita para Claude Code ou Codex que produz Shorts animados em 9:16 com Python e ModernGL: roteiro, voz com tempos por palavra, câmera e conferências automáticas, instalável com um comando e verificações do ambiente.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "mazat",
+   "timestamp": "12:00",
+   "github_url": "https://github.com/maravillalabs/mazat",
+   "summary_pt": "Editor de personagens 3D em estilo anime para jogos: cria personagens chibi, anime ou PS2 já riggados, com troca de paleta e comparação de sombreamento toon a partir da câmera de gameplay. Funciona no navegador ou no desktop, exporta avatares VRM 1.0 e aceita variações feitas por um agente de IA sobre o projeto salvo.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "Strada",
+   "timestamp": "12:29",
+   "github_url": "https://github.com/Leonxlnx/Strada",
+   "summary_pt": "Jogo de direção em WebGL 2 numa estrada contínua de 24 km de um lago alpino até a costa italiana. Três carros, clima variável, contrarrelógio com fantasma e corridas contra outros carros, rodando localmente no navegador; a edição online tem um modo privado para dois jogadores, por convite.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "openhoot",
+   "timestamp": "12:55",
+   "github_url": "https://github.com/etoilee-ai/openhoot",
+   "summary_pt": "Ditado e assistente de voz para macOS: um toque na tecla Option dita offline onde estiver o cursor; dois toques pedem a tarefa ao Codex ou ao Claude Code. Gratuito e de código aberto, dita em inglês ou chinês sem conta.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "benson",
+   "timestamp": "13:20",
+   "github_url": "https://github.com/kenveroworks/benson",
+   "summary_pt": "Alternativa aberta ao Skydive para macOS, Windows e Linux, nativa em Swift e .NET: o usuário diz o que quer, o programa olha a tela e clica e digita para executar. Voz 100% local, ações em streaming que começam antes de a fala terminar, modelo próprio do usuário (BYOK) e sem telemetria nem assinatura.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "ZeroKit",
+   "timestamp": "13:46",
+   "github_url": "https://github.com/OskarGroth/ZeroKit",
+   "summary_pt": "Exploração de interface direta ao Metal para as plataformas Apple na era dos agentes: em vez de passar por frameworks de UI, o ZeroKit desenha direto na GPU, com vitrine a 60 FPS para Apple Silicon que nem exige o Xcode.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "opendive",
+   "timestamp": "14:09",
+   "github_url": "https://github.com/elreco/opendive",
+   "summary_pt": "Agente de desktop gratuito e de código aberto que controla Windows, macOS e Linux por voz ou texto: lê janelas, clica em controles, alterna entre aplicativos e digita respostas. Comandos simples rodam localmente; tarefas longas podem usar ChatGPT via Codex, Gemini Live ou modelos locais com Ollama e Whisper offline.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "project-blueprint",
+   "timestamp": "14:36",
+   "github_url": "https://github.com/ZeeMaicee/project-blueprint",
+   "summary_pt": "Skill portátil de agente (SKILL.md) para OpenCode, Claude Code, Codex, Cursor e Copilot que transforma uma ideia de projeto — ou um design, arquitetura ou código existente — em um plano documentado e executável em sequência, antes de qualquer código: suíte de documentos, AGENTS.md, contrato de escopo, checklist de prontidão e plano por fases com portões de segurança obrigatórios.",
+   "note": "Identidade confirmada em 2026-12-22: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório (transcrição indisponível nesta rodada: legendas automáticas retornaram HTTP 429 e a página de texto do episódio é restrita a assinantes), sem afirmação numérica pendente."
+  }
+ ]
+}
