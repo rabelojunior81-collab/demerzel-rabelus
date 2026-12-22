@@ -14964,6 +14964,38 @@
      "justification_pt": "Pode ser usado em ambientes headless ou via SSH: o SSH da prancha 05 aparece como modo de acesso secundário, não como tema central."
     }
    ]
+  },
+  {
+   "name": "grad",
+   "series": "Today",
+   "episode": 66,
+   "n": 5,
+   "timestamp": "01:52",
+   "github_url": "https://github.com/Gradiated/grad",
+   "type": "pilha de pós-treinamento auto-hospedável",
+   "boards": [
+    {
+     "board": "06",
+     "utility": "Baixa",
+     "justification_pt": "Execução local ou auto-hospedada em Kubernetes, mantendo dados e modelos sob controle do dono: a auto-hospedagem da prancha 06 aparece como modo de execução, sem cobrir VPS, KVM ou hPanel."
+    }
+   ]
+  },
+  {
+   "name": "opentick",
+   "series": "Today",
+   "episode": 66,
+   "n": 8,
+   "timestamp": "03:06",
+   "github_url": "https://github.com/RitOnchain/opentick",
+   "type": "terminal de mercado auto-hospedado",
+   "boards": [
+    {
+     "board": "06",
+     "utility": "Média",
+     "justification_pt": "Alternativa aberta e auto-hospedada ao TradingView em um único binário, sem cadastro nem chaves de API: rodar o terminal no próprio servidor complementa a auto-hospedagem da prancha 06."
+    }
+   ]
   }
  ],
  "per_board": {
@@ -15224,11 +15256,11 @@
   "06": {
    "board": "06",
    "title": "VPS na Hostinger",
-   "total": 563,
+   "total": 565,
    "counts": {
     "Alta": 11,
-    "Média": 280,
-    "Baixa": 272
+    "Média": 281,
+    "Baixa": 273
    },
    "top_picks": [
     {
@@ -15272,7 +15304,7 @@
      "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
     }
    ],
-   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova."
   }
  },
  "cross_board": [
@@ -20004,22 +20036,22 @@
   }
  ],
  "totals": {
-  "swept": 3705,
-  "relevant": 862,
+  "swept": 3740,
+  "relevant": 864,
   "per_board": {
    "01": 156,
    "02": 98,
    "03": 57,
    "04": 147,
    "05": 91,
-   "06": 563
+   "06": 565
   },
   "utility": {
-   "Alta": 113,
-   "Média": 458,
-   "Baixa": 541
+   "Baixa": 542,
+   "Média": 459,
+   "Alta": 113
   },
   "multi_board": 228,
-  "episodes_swept": 127
+  "episodes_swept": 128
  }
 }
