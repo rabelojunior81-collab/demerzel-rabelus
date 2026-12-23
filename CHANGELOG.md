@@ -8,6 +8,8 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ### Adicionado
 
+- Backstop de sincronização das 19:00 (23/dez): publicação completada da Omarchy 4.6.2 — a página `pesquisas/omarchy.html`, o card da landing (`index.html`) e o `README.md` (versão 4.6.2) que haviam ficado no staging após o push interrompido da rotina das 13:00 foram publicados sobre o head da verificação 48h; a seção Omarchy da Wikipedia e as linhas compartilhadas de catálogo/changelog já haviam viajado naquele fechamento; cache do service worker v44 → v45.
+
 - Verificação 48h (23/dez): fila "A verificar" da Wikipedia caiu de 231 para 172 — os 67 itens que restavam sem conferência de README (Today #38 ao #42) foram decididos contra os READMEs dos autores (64 baixados, 2 repositórios indisponíveis com 404): 45 confirmados e 14 corrigidos ganharam o selo "Verificado" (total 1.145), 6 mantidos e 2 indisponíveis seguem na fila com a ressalva atualizada; não resta nenhum item sem conferência de README no acervo e os selos "Identidade confirmada" seguem em 834; cache do service worker v43 → v44.
 
 - Omarchy 4.6.2 na seção Omarchy da Wikipedia e na pesquisa-omarchy (`pesquisas/omarchy.html`, 23/dez): patch release publicada no GitHub em 22/dez/2026 por omarchybot — mais de cem correções desde a 4.6.1, kernel linux-omarchy 7.3.10-5 no x86_64 (7.3.8-26 no aarch64), suporte ao Microsoft Surface Pro 12th Edition e às placas Radxa Orion O6/O6N, correções de sono, energia e Wi-Fi, cor correta em monitores Apple Silicon e desktop mais resistente sob pressão de memória; novo bloco nas duas superfícies e entrada no Registro de cada uma; noticiário oficial sem post novo (último: 4/dez) e manual sem alteração datada identificada; cache do service worker v42 → v43.
