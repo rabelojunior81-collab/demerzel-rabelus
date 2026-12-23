@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-18",
-  "snapshot_date": "2026-12-18",
-  "episodes": 127,
-  "unique": 3705,
-  "relevant": 862,
-  "markings": 1112,
+  "generated": "2026-12-22",
+  "snapshot_date": "2026-12-22",
+  "episodes": 128,
+  "unique": 3740,
+  "relevant": 864,
+  "markings": 1114,
   "utility_totals": {
-    "Alta": 113,
-    "Média": 458,
-    "Baixa": 541
+    "Baixa": 542,
+    "Média": 459,
+    "Alta": 113
   },
   "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
   "pending_metadata": 0,
@@ -113,7 +113,7 @@
           "tags": [
             "Today #26"
           ],
-          "summary": "Orquestrador que executa uma equipe de agentes a partir de uma única sessão de código: cria trabalhadores em worktrees isolados do Git usando tmux, coordena-os por um sistema de mensagens em SQLite e funde o trabalho de volta com resolução de conflitos em camadas. Segundo o vídeo, suporta Claude Code, Pi e Gemini CLI.",
+          "summary": "Orquestrador que executa uma equipe de agentes a partir de uma única sessão de código: cria trabalhadores em worktrees isolados do Git (headless por padrão, com tmux opcional), coordena-os por um sistema de mensagens em SQLite e funde o trabalho de volta com resolução de conflitos em camadas. Segundo o autor, as consultas de mensagens levam cerca de 1–5 ms e há 11 runtimes suportados, incluindo Claude Code, Pi e Gemini CLI; o repositório está arquivado e sem manutenção ativa.",
           "justification": "Cria trabalhadores em worktrees isolados do Git e funde o trabalho de volta com resolução de conflitos em camadas — worktree, merge e conflito centrais e usáveis.",
           "position": 7
         },
@@ -742,11 +742,11 @@
       "id": "06",
       "title": "VPS na Hostinger",
       "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
-      "markings": 563,
+      "markings": 565,
       "counts": {
         "Alta": 11,
-        "Média": 280,
-        "Baixa": 272
+        "Média": 281,
+        "Baixa": 273
       },
       "top10": [
         {

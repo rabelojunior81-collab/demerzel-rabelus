@@ -33,9 +33,9 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (864 relevantes de 3.740 varridos, em 128 de 128 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-18
-- **Data:** 2026-12-12 a 2026-12-18
-- **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-18 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.114 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 18/dez, com a matriz completa em 127 de 127 episódios, nenhuma entrada, saída ou reordenação nas 6 pranchas (os 3 relevantes novos do Weekly #65 são Baixa: omega/04, openwaka/06, SakanaCode/05); ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
+- **Origem:** Matriz de Comparação Rabelus Lab (864 relevantes de 3.740 varridos, em 128 de 128 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-22
+- **Data:** 2026-12-12 a 2026-12-22
+- **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-22 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.114 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 22/dez, com a matriz completa em 128 de 128 episódios, nenhuma entrada, saída ou reordenação nas 6 pranchas (os 2 relevantes novos do Today #66 são da prancha 06: opentick/Média e grad/Baixa; nenhuma Alta nova); ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel
 
 ## 5. Mapa do Canal Github Awesome
