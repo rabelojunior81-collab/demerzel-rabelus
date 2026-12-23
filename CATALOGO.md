@@ -17,7 +17,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Caminho no repositório:** `github-trending/wikipedia.html`
 - **Origem:** vídeos e descrições do canal Github Awesome — 128 episódios: Today #1–#66 (66), Weekly #38–#65 (28), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
 - **Data:** 2026-12-04 a 2026-12-19
-- **Verificação feita:** 128 episódios, 4.101 aparições, 3.740 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.086 selos, +100 da verificação 48h em 21/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (834 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez e +35 do Today #66 em 22/dez), distinto do selo de README; restam 231 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 128 episódios, 4.101 aparições, 3.740 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (834 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez e +35 do Today #66 em 22/dez), distinto do selo de README; restam 172 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
@@ -53,7 +53,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Caminho no repositório:** `pesquisas/omarchy.html`
 - **Origem:** fontes oficiais do Omarchy (site, documentação e repositório) e Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
 - **Data:** 2026-12-05 a 2026-12-16
-- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.1; fontes e ressalvas preservadas no artefato
+- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.2; fontes e ressalvas preservadas no artefato
 - **Responsável:** Demerzel
 
 ## 7. Aprofundamento LARS Rabelus
