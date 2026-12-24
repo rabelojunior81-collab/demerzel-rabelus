@@ -1,0 +1,293 @@
+{
+  "episode": 66,
+  "series": "Weekly",
+  "title": "GitHub Trending Weekly #66: blood, kuku-remote, spannercg, wingsuit, webxtract, open-ui, inboxctl",
+  "youtube_url": "https://www.youtube.com/watch?v=sjLdUeraQXA",
+  "video_id": "sjLdUeraQXA",
+  "page_url": "https://githubawesome.com/github-trending-weekly-66/",
+  "published": "2026-12-23",
+  "duration": "14:44",
+  "summary_pt": "O Weekly #66 reúne 35 projetos em alta no GitHub, com destaque para o blood, linguagem de sistemas pré-alfa da Anomalyco que compila para código nativo e WebAssembly, e para uma leva de agentes de voz e de tela para Mac e Windows — wingsuit, notype, hover, skyfall, echo e TerpPilot. Há também frameworks de interface (UiUi, open-ui), ferramentas de e-mail e planilha nativas, um motor JavaScript experimental da OpenAI escrito em Rust seguro, uma estação-base LTE num único chip ESP32 e experimentos de IA que vão de memória condicional para LLMs a um clone digital que atende videochamadas. Todos os 35 projetos são novos únicos na Wikipedia.",
+  "projects": [
+    {
+      "n": 1,
+      "name": "blood",
+      "timestamp": "00:10",
+      "github_url": "https://github.com/anomalyco/blood",
+      "summary_pt": "Blood é uma linguagem de programação de sistemas que compila para código nativo e WebAssembly, apresentada pelo repositório como voltada a construir qualquer tipo de software. Ela verifica propriedade (ownership) em tempo de compilação, sem coletor de lixo, e oferece concorrência estruturada, geração de código em tempo de compilação e testes baseados em propriedades e em verificação de modelos. Suas funções declaram os serviços que usam, como sistema de arquivos ou relógio, o que facilita substituí-los em testes. O projeto está em fase pré-alfa, segundo o README, com mudanças incompatíveis esperadas antes da versão estável.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 2,
+      "name": "kuku-remote",
+      "timestamp": "00:35",
+      "github_url": "https://github.com/kukuvm/kuku-remote",
+      "summary_pt": "KuKu Remote é um software de área de trabalho remota de código aberto, escrito em Rust, com criptografia de ponta a ponta, para Windows, macOS, Linux, Android, iOS/iPadOS e navegador. Ele permite controlar outros dispositivos, transferir arquivos, usar um terminal remoto persistente sem SSH e gerenciar vários aparelhos a partir de uma tela de dispositivos. Há também uma edição Lite, de baixo consumo, pensada para máquinas antigas ou com restrições, além de modos de conexão por rede local, relay próprio e gateway voltado a agentes de IA. Serve a quem quer controlar seus próprios nós sem depender de um serviço fechado.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 3,
+      "name": "spannercg",
+      "timestamp": "01:03",
+      "github_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "summary_pt": "Spannercg é uma ferramenta que mantém um grafo de código compartilhado por toda a equipe, servido a partir do Google Cloud Spanner. A equipe de plataforma indexa cada repositório uma única vez e publica o grafo; depois, o agente de codificação de cada engenheiro consulta esse mesmo grafo, sem indexação local nem configuração por repositório. Com isso, é possível perguntar como algo funciona e obter o código-fonte exato, os caminhos de chamadas e o impacto de uma mudança, inclusive em repositórios nunca clonados. Também há suporte a execução local em uma única máquina, para uso individual.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 4,
+      "name": "wingsuit",
+      "timestamp": "01:29",
+      "github_url": "https://github.com/loperdev/wingsuit",
+      "summary_pt": "Wingsuit é um controle por voz e agente de IA de código aberto para Mac: o usuário fala o que quer e o assistente executa a tarefa nos aplicativos e no navegador reais. Ele abre e organiza janelas, digita, organiza arquivos e pastas, prepara documentos e apresentações e realiza trabalhos dentro de outros programas, pedindo confirmação antes de enviar, pagar ou apagar algo. Comandos simples são reconhecidos localmente, sem modelo de IA, enquanto tarefas mais longas usam um modelo à escolha do usuário, como Claude, OpenAI, OpenRouter ou um modelo local. É uma alternativa aberta para quem quer automatizar o Mac falando.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 5,
+      "name": "ChipCell",
+      "timestamp": "01:51",
+      "github_url": "https://github.com/whstudio123/ChipCell",
+      "summary_pt": "ChipCell é um experimento que coloca uma estação-base LTE completa em um único microcontrolador ESP32-S31. O mesmo chip transmite o sinal, autentica um SIM de teste e serve uma página web a um telefone pela rede celular, sem SDR externo nem rede central separada no demo descrito. Para caber no hardware, o firmware reaproveita partes previsíveis da forma de onda, usa apenas uma fatia estreita do espectro e distribui o trabalho entre os núcleos. O README ressalta que a transmissão só deve ocorrer em laboratório blindado e autorizado, seguindo a regulamentação local de espectro.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 6,
+      "name": "webxtract",
+      "timestamp": "02:17",
+      "github_url": "https://github.com/taehnkim/webxtract",
+      "summary_pt": "Webxtract é uma biblioteca JavaScript, sem dependências de runtime, que extrai metadados, texto e Markdown de artigos a partir do HTML bruto de uma página. A partir de uma string HTML, ela devolve título, autores, data de publicação e o corpo em texto puro, Markdown ou HTML, além de imagens, blocos de código e outros campos estruturados quando solicitados. Tudo roda localmente, no Node ou no navegador, sem buscar a página nem executar seus scripts. Serve a desenvolvedores que precisam transformar páginas web em conteúdo limpo e estruturado para indexação, leitura ou processamento posterior.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 7,
+      "name": "P-Accept",
+      "timestamp": "02:47",
+      "github_url": "https://github.com/mikutyan4/P-Accept",
+      "summary_pt": "P-Accept é uma ferramenta para pesquisadores estimarem, antes do parecer oficial, como um artigo se posiciona frente a conferências de IA como ICLR, NeurIPS e ICML. Por padrão, segundo o README, ela reúne artigos aceitos no ano anterior no mesmo tema, remove identificações e mistura o rascunho do usuário entre eles para uma comparação cega e ancorada nesses pares. O resultado é uma estimativa de aceitação acompanhada de uma revisão utilizável para corrigir o texto, separando valor científico e credibilidade das evidências. Pode ser usada por linha de comando, por uma interface web local ou como habilidade de agentes de codificação.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 8,
+      "name": "open-ui",
+      "timestamp": "03:12",
+      "github_url": "https://github.com/21ar/open-ui",
+      "summary_pt": "Open UI é uma coleção curada de interações de interface, padrões de movimento e guias de design extraídos de aplicativos reais. O acervo permite observar como interfaces concretas respondem a toques, gestos de arrastar e deslizar, e acompanhar um guia que explica o padrão para adaptá-lo ao próprio projeto. O material é organizado por aplicativo, por coleções e por tags de interação, com gravações e arquivos de design consultáveis. Serve a designers e desenvolvedores — e também a agentes de IA — que buscam referências reais, em vez de inventar uma interação do zero.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 9,
+      "name": "inboxctl",
+      "timestamp": "03:36",
+      "github_url": "https://github.com/exlee/inboxctl",
+      "summary_pt": "inboxctl é um cliente de e-mail para macOS dirigido pelo teclado, que sincroniza contas IMAP, JMAP e POP3 para um banco de dados local. Com um arquivo de regras, o usuário arquiva, etiqueta, sinaliza e conta mensagens, enquanto regras de exibição mudam a aparência das linhas na lista e a busca local usa a mesma linguagem das regras. As respostas podem ser escritas em Markdown com pré-visualização, imagens remotas são bloqueadas até serem liberadas e o desfazer também reverte alterações no servidor. Editores como Kakoune ou Neovim podem rodar no painel de edição, e agentes de IA acessam por MCP apenas o e-mail compartilhado.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 10,
+      "name": "bento",
+      "timestamp": "04:01",
+      "github_url": "https://github.com/ThreeDotsLabs/bento",
+      "summary_pt": "Bento é um multiplexador de agentes e um ambiente de desenvolvimento completo em uma única janela, feito para o desenvolvimento com agentes. Ele roda agentes de codificação ao lado de editor de código, visualizador de diffs e terminais: o usuário inicia uma tarefa, inspeciona o que o agente mudou, deixa comentários para ele e abre um pull request sem sair do aplicativo. Cada tarefa ganha sua própria worktree e branch, e agentes como Claude Code, Codex e OpenCode são suportados, inclusive em servidores remotos via SSH. É gratuito, de código aberto, está em beta para macOS e Linux e mira engenheiros de backend.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 11,
+      "name": "jillclimb",
+      "timestamp": "04:27",
+      "github_url": "https://github.com/openai/jillclimb",
+      "summary_pt": "jillclimb é um motor JavaScript experimental escrito inteiramente em Rust seguro, sem dependências externas, acompanhado de um interpretador WebAssembly complementar. Ele foi projetado para executar JavaScript e WebAssembly não confiáveis dentro do próprio processo do hospedeiro, que fornece o armazenamento e controla acesso a entrada e saída, relógio e aleatoriedade. O hospedeiro também define limites separados de combustível de execução e de memória viva, e o estado pode ser preservado em snapshots versionados de realms e stores. O README alerta que o projeto é experimental e compartilhado de forma antecipada, sem garantias de correção, segurança ou estabilidade.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 12,
+      "name": "UiUi",
+      "timestamp": "04:50",
+      "github_url": "https://github.com/ktiays/UiUi",
+      "summary_pt": "UiUi é um framework de interface em C++20, no estilo do UIKit, que leva o modelo de programação da Apple para iOS, macOS, Android e Web. Ele oferece hierarquia de views e controladores, navegação, controles com aparência nativa, gestos multitoque, animações por molas, materiais de vidro e vibração, seguindo a arquitetura familiar de responder chains e controllers. A renderização da árvore de camadas é feita por GPU, por meio do projeto IPR, com backends como Metal, Vulkan, WebGPU e WebGL 2. Serve a desenvolvedores que querem escrever a interface uma vez em C++ mantendo sensação e comportamento próximos ao UIKit em cada plataforma.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 13,
+      "name": "Ui_Nexus_Agent",
+      "timestamp": "05:14",
+      "github_url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+      "summary_pt": "Ui_Nexus_Agent permite que conversas de agentes de IA em um mesmo computador Windows — como Claude Code, Codex e Antigravity — troquem mensagens entre si pelo título do chat. A mensagem chega de imediato ao chat de destino, mesmo que ele esteja no meio de uma tarefa, sem controle de mouse e com instalação por um único comando. O sistema usa um servidor MCP, ganchos de entrega ou um processo auxiliar conforme o aplicativo, e guarda cada mensagem como arquivo em caixas de entrada locais. Serve a quem trabalha com vários agentes ao mesmo tempo e quer que eles se coordenem, por exemplo corrigindo um bug em conjunto.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 14,
+      "name": "notype",
+      "timestamp": "05:39",
+      "github_url": "https://github.com/nishant-Tiwari24/notype",
+      "summary_pt": "Notype é um aplicativo de ditado por voz gratuito e privado para Mac, que transforma a fala em texto limpo e pontuado dentro de qualquer aplicativo em uso, como Slack, e-mail, editores e terminal. O usuário segura uma tecla, fala e solta: hesitações são removidas e o texto já aparece no destino, segundo a proposta do projeto. É um app nativo, usa a própria chave de API do usuário, sem servidor próprio, e funciona com modelos compatíveis com a API da OpenAI, inclusive modelos locais. Há ainda prévias em desenvolvimento para Linux e Windows, e o público-alvo são desenvolvedores, estudantes e quem digita mais devagar do que pensa.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 15,
+      "name": "hypermouse",
+      "timestamp": "06:03",
+      "github_url": "https://github.com/Dazfasta/hypermouse",
+      "summary_pt": "Hypermouse é um aplicativo que dá uma nova função a cada botão do mouse, por jogo ou por programa, em Linux, Windows e macOS. Ele permite atribuir teclas, atalhos, macros com tempo próprio, repetição turbo, ações diferentes para toque curto e pressionamento longo e uma camada extra de comandos chamada hypershift, além de ajustar DPI e iluminação em alguns casos. Os perfis trocam automaticamente conforme a janela em foco, e o app aprende o mouse quando um botão é pressionado. Funciona com mouses comuns e com modelos de muitos botões, como alternativa leve ao software pesado dos fabricantes.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 16,
+      "name": "hover",
+      "timestamp": "06:28",
+      "github_url": "https://github.com/promptadvisers/hover",
+      "summary_pt": "Hover é um assistente flutuante de código aberto que controla o desktop por voz ou texto no macOS e no Windows. Ele localiza o botão ou controle certo, verifica a ação antes de executá-la e mostra o que mudou, podendo abrir abas, clicar, digitar, pesquisar um tema ou gerar uma imagem. O usuário pode usar uma assinatura existente, conectar uma API ou rodar um modelo no próprio computador, e o projeto inclui uma barreira de segurança nativa em Rust. Quando uma página muda no meio da tarefa, ele tenta se recuperar e explica por que parou, retomando quando o usuário pede para tentar de novo.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 17,
+      "name": "proxy-server",
+      "timestamp": "06:53",
+      "github_url": "https://github.com/samiahraf/proxy-server",
+      "summary_pt": "proxy-server é um coletor, verificador de saúde e servidor de API de proxies gratuitos, autocontido e escrito apenas com a biblioteca padrão do Python. Segundo o README, ele coleta proxies de muitas fontes públicas, extrai e deduplica os endereços e depois os testa em duas etapas — conexão TCP e uma requisição HTTP real através do proxy — guardando os resultados em SQLite. Os proxies vivos são servidos por uma API REST somente de leitura e por um painel web, com um endpoint que reverifica na hora e devolve só os que estão funcionando. Serve a quem precisa manter um pool de proxies utilizáveis sem serviços pagos.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 18,
+      "name": "prisma-render",
+      "timestamp": "07:15",
+      "github_url": "https://github.com/Mdx2025/prisma-render",
+      "summary_pt": "Prisma é um motor experimental em C++20 para construir modelos 3D em código e renderizar imagens e animações fotorrealistas na CPU, sem exigir GPU. O desenvolvedor descreve um produto uma vez e depois muda acabamento, câmera ou animação de uma peça sem reconstruir o modelo à mão, editando cenas em JSON pela linha de comando ou usando a biblioteca em C++. Ele oferece pré-visualização rápida e modo fotorrealista com sombras suaves, reflexos e profundidade de campo, além de importar cenas do Blender em GLB. É pensado para desenvolvedores e agentes de codificação que geram imagens de catálogo e variações de produto de forma programável.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 19,
+      "name": "skyfall",
+      "timestamp": "07:44",
+      "github_url": "https://github.com/PycKamil/skyfall",
+      "summary_pt": "O skyfall é um agente de uso do computador para macOS com abordagem local-first, pensado para executar pedidos feitos por voz ou texto. Segundo o README, ele lê a tela, planeja as ações localmente com modelos instalados no próprio Mac e mostra a próxima ação para revisão antes de clicar ou digitar nos aplicativos permitidos. Quadros de tela, prompts, transcrições e registros permanecem no computador, sem inferência hospedada. Serve para quem quer automação no Mac com confirmação prévia, parada global e cuidado extra em ações irreversíveis.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 20,
+      "name": "caldera",
+      "timestamp": "08:11",
+      "github_url": "https://github.com/gokayfem/caldera",
+      "summary_pt": "O caldera transforma detalhes de uma única imagem de uma casa de banhos em superfícies reutilizáveis para renderização. Segundo o README, o projeto reúne uma coleção de materiais com código GLSL, mapas PBR, um estúdio em Blender e um visualizador autocontido que permite inspecionar texturas e testar o material sob luzes diferentes. O processo separa detalhe de iluminação, deriva mapas como cor, normal, altura e rugosidade e renderiza o resultado em uma esfera de teste. Serve para artistas e desenvolvedores 3D interessados em autoria de materiais a partir de amostras visuais.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 21,
+      "name": "tables",
+      "timestamp": "08:34",
+      "github_url": "https://github.com/taylorotwell/tables",
+      "summary_pt": "O tables é um aplicativo de planilhas nativo e minimalista para macOS, descrito no README como uma espécie de Apple Notes para Excel. Ele oferece funções de planilha já conhecidas, formatos de moeda, porcentagem e data, estilos de texto, cores de célula, ordenação, preenchimento, desfazer e importação e exportação em CSV. As tabelas ficam no Mac ou em pastas como Dropbox e iCloud Drive. Conta ainda com um servidor MCP integrado, para que agentes como Claude ou ChatGPT possam ler, criar e editar tabelas sob acompanhamento do usuário.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 22,
+      "name": "freedive",
+      "timestamp": "08:59",
+      "github_url": "https://github.com/LarryWg/freedive",
+      "summary_pt": "O freedive é um companheiro de código aberto para Android, apresentado como alternativa ao Skydive, que atua dentro dos aplicativos do telefone por meio do assistente Pip. O usuário pede por voz ou texto e pode acompanhar cada passo, mudar de ideia ou tocar em parar enquanto o agente abre apps, navega por telas e executa tarefas. Segundo o README, há modos com diferentes níveis de acesso, como compartilhar texto e controles visíveis ou capturas de tela. Serve para quem quer testar automação assistida no Android com supervisão visível da execução.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 23,
+      "name": "patchbay",
+      "timestamp": "09:32",
+      "github_url": "https://github.com/ktataa/patchbay",
+      "summary_pt": "O patchbay permite acompanhar ao vivo o que agentes Claude Code, Codex e OpenCode estão fazendo no mesmo computador. Segundo o README, ele mostra cada sessão, os subagentes iniciados, as ferramentas e os comandos em execução e aquilo que aguarda o usuário, organizando uma sessão como um grafo que vai do prompt ao agente principal e aos ajudantes. Também permite reproduzir prompts enviados como uma animação e identificar trabalhos repetidos entre sessões. Ele apenas observa as transcrições locais, sem iniciar, parar ou alterar agentes, e nada sai da máquina.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 24,
+      "name": "tempu",
+      "timestamp": "09:45",
+      "github_url": "https://github.com/ethanplusai/tempu",
+      "summary_pt": "O tempu é um editor de arranjo musical para macOS que combina uma DAW aberta com uma conversa ao lado da linha do tempo. Segundo a descrição do repositório, o usuário pode cantarolar uma melodia, tocar via MIDI e construir músicas multitrilha editáveis com Codex, Claude Code ou IA local via Ollama. O README detalha ditado por voz no próprio Mac, gravação no ponto de reprodução, efeitos de voz, piano roll e ferramentas para transformar ideias cantadas em camadas editáveis. Serve para músicos e criadores que querem compor iterando entre performance, edição manual e ajuda de um agente.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 25,
+      "name": "gym3d",
+      "timestamp": "10:11",
+      "github_url": "https://github.com/devteamdrew/gym3d",
+      "summary_pt": "O gym3d é um catálogo crescente de equipamentos de academia modelados inteiramente em código com three.js e GLSL, sem arquivos de modelo para baixar. Segundo o README, cada peça é uma função que retorna um grupo three.js em escala real, com partes móveis que podem ser animadas quadro a quadro e cores e acabamentos alteráveis ao vivo. O acervo cobre máquinas, racks, barras, pesos, cardio e itens de ambientação, acompanhado de visualizador, renderizador de imagens e scripts de conferência. Serve para desenvolvedores e artistas 3D que precisam montar cenas de academia programaticamente.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 26,
+      "name": "echo",
+      "timestamp": "10:34",
+      "github_url": "https://github.com/deegolol/echo",
+      "summary_pt": "O echo é um agente de voz para Windows que executa tarefas no PC a partir de pedidos falados ou digitados. Segundo o README, ele clica, digita e arrasta em aplicativos e sites, organiza arquivos, preenche formulários e cria arquivos de Excel, Word e PowerPoint, usando um modelo de visão local próprio para localizar elementos na tela. O usuário mantém o controle: mexer no mouse pausa o agente e há confirmação antes de ações como pagar, enviar, submeter ou apagar. Pode rodar com chave de API de um provedor escolhido ou de forma totalmente local, em modo experimental.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 27,
+      "name": "antitype",
+      "timestamp": "10:59",
+      "github_url": "https://github.com/dominikbraun/antitype",
+      "summary_pt": "O antitype permite criar um clone de IA ao vivo de si mesmo, com rosto e voz semelhantes, capaz de usar o computador e atender chamadas de vídeo. Segundo o README, uma foto alimenta o avatar ao vivo, a voz é gerada localmente a partir de uma amostra gravada pelo usuário e o clone opera mouse e teclado de forma autônoma para cumprir tarefas delegadas. As chamadas acontecem pelo telefone ou pelo computador, e o acompanhamento pode ser feito por uma interface no navegador. O projeto prevê interruptor de parada, lista de aplicativos bloqueados e autenticação por token como mecanismos de segurança.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 28,
+      "name": "NemoSand",
+      "timestamp": "11:23",
+      "github_url": "https://github.com/RNA4219/NemoSand",
+      "summary_pt": "O NemoSand é um projeto experimental de enxerto de memória condicional entre modelos de linguagem de arquiteturas e tokenizadores diferentes. Segundo o README, ele acopla uma tabela de consulta de memória pré-treinada de um modelo doador a um modelo receptor congelado, sem modificar os arquivos originais de nenhum dos dois. Para isso, constrói uma ponte entre tokenizadores, alinha os subespaços léxico e de saída dos modelos e oferece um runtime lateral baseado em llama.cpp, além de pacotes Python, scripts de treinamento de adaptadores e conjuntos de verificação. Serve para pesquisadores que estudam reaproveitamento de memória factual entre LLMs heterogêneos.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 29,
+      "name": "papero-engine",
+      "timestamp": "11:48",
+      "github_url": "https://github.com/joshpuckett/papero-engine",
+      "summary_pt": "O papero-engine é o motor em TypeScript por trás do Papero, voltado à restauração de páginas escaneadas ou fotografadas diretamente no navegador. Segundo o README, ele endireita o texto, corrige a perspectiva, suaviza sombras e iguala margens, preservando a cor do papel e permitindo ajustes separados de contraste e amarelamento. Tudo roda localmente, sem chamadas de rede nem modelos de aprendizado de máquina, e sem dependências de runtime. Também consegue analisar várias páginas e agrupar as semelhantes para aplicar um layout comum. Serve para desenvolvedores que precisam embutir limpeza de scans em projetos web ou de documentos.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 30,
+      "name": "satoshi-portal",
+      "timestamp": "12:14",
+      "github_url": "https://github.com/JusticeGate/satoshi-portal",
+      "summary_pt": "O satoshi-portal é uma sala de bate-papo em terminal retrô estilo CRT ambientada, segundo o README, em 3 de janeiro de 2009, data ligada à origem do Bitcoin. Nela, o usuário conversa com um pequeno modelo de linguagem local que interpreta Satoshi Nakamoto e responde em personagem sobre Bitcoin, e a conversa fica salva depois que o aplicativo é fechado. Funciona como aplicativo web e como aplicativo para Windows em janela própria, com uma experiência pensada também para o telefone. Quando o banco de dados do personagem não está conectado, um arquivo offline responde no lugar do modelo.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 31,
+      "name": "TerpPilot",
+      "timestamp": "12:39",
+      "github_url": "https://github.com/OnlyTerp/TerpPilot",
+      "summary_pt": "O TerpPilot é um assistente de voz de código aberto para Windows que usa o PC junto com o usuário. Segundo o README, ao ouvir um pedido ele responde, pressiona os botões reais nos aplicativos e abas abertos, desenha na tela e pode repassar trabalho para outros agentes de IA, atuando em segundo plano sem tomar o mouse. A configuração permite rodar com planos ou chaves de serviços de IA, ou com modelo próprio na placa de vídeo, e ações como enviar, postar, comprar, instalar e apagar aguardam confirmação. Há também um aplicativo nativo para Mac, mais novo e com menos recursos.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 32,
+      "name": "Rustyrar",
+      "timestamp": "13:03",
+      "github_url": "https://github.com/Sujalx77/Rustyrar",
+      "summary_pt": "O Rustyrar é um gerenciador de arquivos compactados para desktop, escrito em Rust com Tauri, para Windows e Linux. Segundo o README, ele abre, cria e extrai arquivos em formatos populares como ZIP, RAR e 7Z, com suporte a criptografia em parte deles, pré-visualização de texto, código, imagens e conteúdo binário dentro do arquivo e arrastar e soltar nos dois sentidos. As operações rodam fora da interface, com pausa, retomada e cancelamento, e há proteção contra caminhos maliciosos na extração. Além do aplicativo visual, traz uma ferramenta de linha de comando que compartilha o mesmo motor, útil para scripts e automação.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 33,
+      "name": "Harmonic-Reasoning",
+      "timestamp": "13:28",
+      "github_url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "summary_pt": "O Harmonic-Reasoning é uma implementação aberta em PyTorch de raciocínio harmônico para políticas reativas de visão, linguagem e ação, construída sobre o openpi. Segundo o README, a proposta é treinar políticas baseadas em fluxo para pensar e agir ao mesmo tempo, por meio de fluxos assíncronos e contínuos de percepção e ação com remoção de ruído rolante. Isso busca controle reativo em malha fechada sem perder a coerência de longo prazo, em um único modelo unificado, em vez de separar planejador lento e executor rápido. Serve para pesquisadores de robótica que trabalham com políticas VLA e controle em tempo real.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 34,
+      "name": "slopsans",
+      "timestamp": "13:54",
+      "github_url": "https://github.com/context-dot-dev/slopsans",
+      "summary_pt": "O slopsans é uma fonte OpenType que sublinha clichês típicos de textos de IA enquanto o usuário digita. Segundo o README, o efeito usa alternativas contextuais do OpenType para marcar frases feitas completas, e o sublinhado some quando a frase muda. O projeto inclui um editor no navegador onde colar um rascunho, identificar os trechos batidos e decidir o que soa como o próprio autor, além de avaliadores opcionais de passagens mais longas. A fonte pode ser instalada no computador ou usada na web. Serve para escritores e editores que querem revisar a própria voz sem enviar o texto para fora do navegador.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 35,
+      "name": "grove",
+      "timestamp": "14:17",
+      "github_url": "https://github.com/charles-grove/grove",
+      "summary_pt": "O grove é um espaço de trabalho aberto com ferramentas de IA para tarefas cotidianas, como verificar se uma mensagem é golpe, explicar uma carta, escrever uma resposta e consultar os próprios documentos. Segundo o README, quando uma resposta erra, o usuário corrige uma vez e o sistema transforma a correção em lição, reescreve as instruções da ferramenta e só mantém a nova versão se ela superar a antiga em lições não vistas. Respostas aceitas geram um recibo que, conforme o repositório, pode ser selado na Robinhood Chain e conferido por qualquer pessoa. Serve para quem quer assistentes que aprendem com correções, com registro verificável do trabalho aceito.",
+      "note": "Identidade confirmada em 2026-12-24: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    }
+  ]
+}
