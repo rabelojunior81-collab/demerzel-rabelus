@@ -24,16 +24,16 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 128 de 129 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
-- **Data:** 2026-12-04 a 2026-12-18
-- **Verificação feita:** 3.740 projetos varridos; 864 relevantes (23,1%); 1.114 marcações (Alta 113, Média 459, Baixa 542); escopo: 128 de 129 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** 129 de 129 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Data:** 2026-12-04 a 2026-12-24
+- **Verificação feita:** 3.775 projetos varridos; 866 relevantes (22,9%); 1.119 marcações (Alta 113, Média 462, Baixa 544); escopo: 129 de 129 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (864 relevantes de 3.740 varridos, em 128 de 129 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-22
+- **Origem:** Matriz de Comparação Rabelus Lab (866 relevantes de 3.775 varridos, em 129 de 129 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-22
 - **Data:** 2026-12-12 a 2026-12-22
 - **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-22 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.114 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 22/dez, com a matriz completa em 128 de 128 episódios, nenhuma entrada, saída ou reordenação nas 6 pranchas (os 2 relevantes novos do Today #66 são da prancha 06: opentick/Média e grad/Baixa; nenhuma Alta nova); ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel

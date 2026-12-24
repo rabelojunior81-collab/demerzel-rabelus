@@ -14996,16 +14996,63 @@
      "justification_pt": "Alternativa aberta e auto-hospedada ao TradingView em um único binário, sem cadastro nem chaves de API: rodar o terminal no próprio servidor complementa a auto-hospedagem da prancha 06."
     }
    ]
+  },
+  {
+   "name": "kuku-remote",
+   "series": "Weekly",
+   "episode": 66,
+   "n": 2,
+   "timestamp": "00:35",
+   "github_url": "https://github.com/kukuvm/kuku-remote",
+   "type": "área de trabalho remota com relay próprio",
+   "boards": [
+    {
+     "board": "05",
+     "utility": "Média",
+     "justification_pt": "Área de trabalho remota de código aberto com criptografia de ponta a ponta, terminal remoto persistente sem SSH e relay próprio para controlar os próprios dispositivos: aplica acesso remoto seguro da prancha 05."
+    },
+    {
+     "board": "06",
+     "utility": "Baixa",
+     "justification_pt": "Os modos de conexão por relay próprio e a gestão dos próprios nós, sem depender de um serviço fechado, tocam a auto-hospedagem da prancha 06."
+    }
+   ]
+  },
+  {
+   "name": "bento",
+   "series": "Weekly",
+   "episode": 66,
+   "n": 10,
+   "timestamp": "04:01",
+   "github_url": "https://github.com/ThreeDotsLabs/bento",
+   "type": "ambiente de agentes com worktrees, diff e pull request",
+   "boards": [
+    {
+     "board": "01",
+     "utility": "Média",
+     "justification_pt": "Cada tarefa de agente ganha sua própria worktree e branch: aplica worktree e branch da prancha 01."
+    },
+    {
+     "board": "02",
+     "utility": "Média",
+     "justification_pt": "O usuário inspeciona o diff do que o agente mudou, comenta e abre um pull request sem sair do aplicativo: aplica revisão por diff e pull request da prancha 02."
+    },
+    {
+     "board": "05",
+     "utility": "Baixa",
+     "justification_pt": "Agentes também rodam em servidores remotos via SSH: o SSH da prancha 05 aparece como modo de acesso secundário."
+    }
+   ]
   }
  ],
  "per_board": {
   "01": {
    "board": "01",
    "title": "Git",
-   "total": 156,
+   "total": 157,
    "counts": {
     "Alta": 30,
-    "Média": 56,
+    "Média": 57,
     "Baixa": 70
    },
    "top_picks": [
@@ -15047,15 +15094,15 @@
      "reason": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: cobre controle de versão distribuído da prancha 01 de forma exemplar."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq. Atualização 2026-12-18: top 5 mantido; 30 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq. Atualização 2026-12-18: top 5 mantido; 30 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 30 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova."
   },
   "02": {
    "board": "02",
    "title": "GitHub",
-   "total": 98,
+   "total": 99,
    "counts": {
     "Alta": 16,
-    "Média": 32,
+    "Média": 33,
     "Baixa": 50
    },
    "top_picks": [
@@ -15098,7 +15145,7 @@
      "reason": "Issue rotulada dispara estações de agentes que entregam um pull request em rascunho para merge: cobre issue, PR e merge da prancha 02."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 16 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 16 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 16 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova."
   },
   "03": {
    "board": "03",
@@ -15204,11 +15251,11 @@
   "05": {
    "board": "05",
    "title": "SSH e Tailscale",
-   "total": 91,
+   "total": 93,
    "counts": {
     "Alta": 29,
-    "Média": 31,
-    "Baixa": 31
+    "Média": 32,
+    "Baixa": 32
    },
    "top_picks": [
     {
@@ -15251,16 +15298,16 @@
      "reason": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
     }
    ],
-   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 29 projetos Alta em 129 episódios; novas marcações do Weekly #66: kuku-remote (Média) e bento (Baixa), nenhuma Alta nova."
   },
   "06": {
    "board": "06",
    "title": "VPS na Hostinger",
-   "total": 565,
+   "total": 566,
    "counts": {
     "Alta": 11,
     "Média": 281,
-    "Baixa": 273
+    "Baixa": 274
    },
    "top_picks": [
     {
@@ -15304,7 +15351,7 @@
      "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
     }
    ],
-   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova."
+   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova. Atualização 2026-12-24: top 5 mantido; 11 projetos Alta em 129 episódios; nova marcação do Weekly #66: kuku-remote (Baixa), nenhuma Alta nova."
   }
  },
  "cross_board": [
@@ -20033,25 +20080,72 @@
      "justification_pt": "O processo de drenagem verifica o lote antes de publicar na branch principal, funcionando como gate de entrega contínua; não é GitHub Actions, sem workflow, job ou runner no resumo."
     }
    ]
+  },
+  {
+   "name": "kuku-remote",
+   "series": "Weekly",
+   "episode": 66,
+   "n": 2,
+   "timestamp": "00:35",
+   "github_url": "https://github.com/kukuvm/kuku-remote",
+   "type": "área de trabalho remota com relay próprio",
+   "boards": [
+    {
+     "board": "05",
+     "utility": "Média",
+     "justification_pt": "Área de trabalho remota de código aberto com criptografia de ponta a ponta, terminal remoto persistente sem SSH e relay próprio para controlar os próprios dispositivos: aplica acesso remoto seguro da prancha 05."
+    },
+    {
+     "board": "06",
+     "utility": "Baixa",
+     "justification_pt": "Os modos de conexão por relay próprio e a gestão dos próprios nós, sem depender de um serviço fechado, tocam a auto-hospedagem da prancha 06."
+    }
+   ]
+  },
+  {
+   "name": "bento",
+   "series": "Weekly",
+   "episode": 66,
+   "n": 10,
+   "timestamp": "04:01",
+   "github_url": "https://github.com/ThreeDotsLabs/bento",
+   "type": "ambiente de agentes com worktrees, diff e pull request",
+   "boards": [
+    {
+     "board": "01",
+     "utility": "Média",
+     "justification_pt": "Cada tarefa de agente ganha sua própria worktree e branch: aplica worktree e branch da prancha 01."
+    },
+    {
+     "board": "02",
+     "utility": "Média",
+     "justification_pt": "O usuário inspeciona o diff do que o agente mudou, comenta e abre um pull request sem sair do aplicativo: aplica revisão por diff e pull request da prancha 02."
+    },
+    {
+     "board": "05",
+     "utility": "Baixa",
+     "justification_pt": "Agentes também rodam em servidores remotos via SSH: o SSH da prancha 05 aparece como modo de acesso secundário."
+    }
+   ]
   }
  ],
  "totals": {
-  "swept": 3740,
-  "relevant": 864,
+  "swept": 3775,
+  "relevant": 866,
   "per_board": {
-   "01": 156,
-   "02": 98,
+   "01": 157,
+   "02": 99,
    "03": 57,
    "04": 147,
-   "05": 91,
-   "06": 565
+   "05": 93,
+   "06": 566
   },
   "utility": {
-   "Baixa": 542,
-   "Média": 459,
+   "Baixa": 544,
+   "Média": 462,
    "Alta": 113
   },
-  "multi_board": 228,
-  "episodes_swept": 128
+  "multi_board": 230,
+  "episodes_swept": 129
  }
 }
