@@ -53,7 +53,7 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Caminho no repositório:** `pesquisas/omarchy.html`
 - **Origem:** fontes oficiais do Omarchy (site, documentação e repositório) e Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
 - **Data:** 2026-12-05 a 2026-12-16
-- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.2; fontes e ressalvas preservadas no artefato
+- **Verificação feita:** conteúdo conferido contra as fontes oficiais; versão documentada: Omarchy 4.6.3; fontes e ressalvas preservadas no artefato
 - **Responsável:** Demerzel
 
 ## 7. Aprofundamento LARS Rabelus
