@@ -79,7 +79,7 @@ demerzel-rabelus/
 | [estudos-rabelus-lab/resumo-estudo.html](estudos-rabelus-lab/resumo-estudo.html) | Resumo de Estudo Rabelus Lab — 6 pranchas didáticas (Git, GitHub, CI/CD, Docker, SSH/Tailscale, VPS) | Pranchas didáticas Rabelus Lab | 2026-12-03 |
 | [github-trending/wikipedia.html](github-trending/wikipedia.html) | Wikipedia GitHub Trending Today — 129 episódios, 3.775 projetos únicos, + seção Omarchy (4.6.2) | Vídeos e descrições do canal Github Awesome | 2026-12-04 a 2026-12-23 |
 | [github-trending/matriz.html](github-trending/matriz.html) | Matriz de Comparação Rabelus Lab — 3.775 projetos varridos, 866 relevantes (129 de 129 episódios) | Episódios do GitHub Trending Today | 2026-12-04 a 2026-12-24 |
-| [github-trending/top-10-pranchas.html](github-trending/top-10-pranchas.html) | Top 10 por prancha — Rabelus Lab — 60 vagas, 866 relevantes de 3.775 varridos (129 de 129 episódios) | Matriz de Comparação Rabelus Lab + metadados do GitHub | 2026-12-12 a 2026-12-22 |
+| [github-trending/top-10-pranchas.html](github-trending/top-10-pranchas.html) | Top 10 por prancha — Rabelus Lab — 60 vagas, 866 relevantes de 3.775 varridos (129 de 129 episódios) | Matriz de Comparação Rabelus Lab + metadados do GitHub | 2026-12-12 a 2026-12-24 |
 | [github-trending/mapa-canal.html](github-trending/mapa-canal.html) | Mapa do Canal Github Awesome | Canal Github Awesome | 2026-12-20 |
 | [pesquisas/omarchy.html](pesquisas/omarchy.html) | Pesquisa Omarchy — versão 4.6.2 | Fontes oficiais do Omarchy | 2026-12-05 a 2026-12-16 |
 | [familia/lars.html](familia/lars.html) | Aprofundamento LARS Rabelus — 67 posts lidos na íntegra | Blog rabelus.com.br | 2026-12-05 |
