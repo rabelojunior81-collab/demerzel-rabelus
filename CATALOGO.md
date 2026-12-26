@@ -43,8 +43,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Mapa do Canal Github Awesome
 - **Caminho no repositório:** `github-trending/mapa-canal.html`
 - **Origem:** canal Github Awesome — mapeamento das séries e episódios do canal
-- **Data:** 2026-12-05 a 2026-12-24
-- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 24/dez/2026 (64,9 mil inscritos, inalterado no arredondamento, 549 vídeos, +1 desde 22/dez, 14.645.993 visualizações, +15.041 desde 22/dez; único vídeo longo novo em 48h é o Weekly #66 de 23/dez, já ingerido na Wikipedia na checagem diária das 09:30 de 24/dez; Today #66, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova ou parada nova; site agora abre com o Weekly #66; playlist Trending GitHub Repositories em 168, demais playlists inalteradas); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
+- **Data:** 2026-12-05 a 2026-12-26
+- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 26/dez/2026 (65 mil inscritos, +0,1 mil no arredondamento desde 24/dez, 549 vídeos, inalterado, 14.655.918 visualizações, +9.925 desde 24/dez; nenhum vídeo longo novo em 48h — o Weekly #66 de 23/dez segue o mais recente do canal; Today #66, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova ou parada nova; site segue abrindo com o Weekly #66; página de playlists não retornou contagens nesta checagem, sem alteração afirmada); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
 - **Responsável:** Demerzel
 
 ## 6. Pesquisa Omarchy
