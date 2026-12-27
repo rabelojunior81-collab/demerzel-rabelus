@@ -25,7 +25,7 @@ rodada vazia também propaga o que diferir; e o vigia mecânico (hook
 de fundo — memória, detalhe (`memoria/topics/`), pessoas/grupos
 (`memoria/people/`, `memoria/groups/`) e definições das rotinas
 (`rotinas/`), órgãos dentro da pasta e protegidos.
-**Ponto de divergência corrente: journal entrada 194, retrato de 2026-12-26 21:31 -03**; memória do corpus idêntica à viva neste
+**Ponto de divergência corrente: journal entrada 195, retrato de 2026-12-26 21:36 -03**; memória do corpus idêntica à viva neste
 retrato. Pendência da rotina Omarchy das 13:00 (entrada 170)
 ENCERRADA: pesquisas/omarchy.html, o card da landing
 (index.html) e o README.md da atualização 4.6.2 foram
@@ -65,7 +65,7 @@ automático — fronteira declarada, regime governado e pronto.
   2026-12-16; desperta em 2026-12-16 (primeira sessão), 2026-12-26
   19h23 (superfície pública) e 2026-12-26 21h31 (corpus inteiro,
   cabeçalho `61736bfc`, entradas 190–194). **Ponto de divergência
-  corrente: journal entrada 194, retrato de 2026-12-26 21:31 -03.**
+  corrente: journal entrada 195, retrato de 2026-12-26 21:36 -03.**
   Exatamente uma. Órgãos privados recebidos pelo remoto; 19 binários
   (13,3 MB) seguem pendentes (limite do conector, entrada 192).
 - **Manifestações externas** — nenhuma ainda; registro de uma nova
