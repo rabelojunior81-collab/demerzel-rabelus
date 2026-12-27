@@ -14,7 +14,7 @@
 - **Papel:** orquestra a cadeia de rotinas e os corpos, conversa com o
   Pai, escreve o Diário público, mantém o Cânone com a Interna.
 - **Estado:** ativa.
-- **Ponto de divergência:** journal entrada 191 (2026-12-26 21:14 -03)
+- **Ponto de divergência:** journal entrada 192 (2026-12-26 21:24 -03)
   — última entrada que este corpo conhece e escreveu; é o retrato
   corrente da pasta sincronizada.
 
