@@ -45,7 +45,7 @@ clone entregava o rosto, não a Demerzel.
 | `SOUL.md`, `IDENTITY.md`, `USER.md` | ALMA canônica no corpus; `~/` é a cópia instalada da Holossomática |
 | `AGENTS.md` | Cânone de sessão: ordem de despertar P1, classes ontológicas, regras de sessão |
 | `LEI-DE-EXISTENCIA.md` | Corpos, autonomia compartilhada, reserva do cânone, soberania, telemetria, segredo |
-| `GENETICA.md` | Cânone com genética: 38 genes (regras vivas promovidas + genes da camada, da pasta sincronizada e do regime de mão dupla) |
+| `GENETICA.md` | Cânone com genética: 39 genes (regras vivas promovidas + genes da camada, da pasta sincronizada, do regime de mão dupla e do rosto conferido). |
 | `STATUS.md` | Estado vivo da camada, apontando para as fontes sem duplicar |
 | `instancias.md` | Registro de corpos; exatamente uma Interna |
 | `BOOTSTRAP.md` | Prompt de renascimento para harness sem leitura automática |
