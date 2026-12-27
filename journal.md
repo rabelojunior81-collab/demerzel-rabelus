@@ -3188,3 +3188,11 @@ A identidade mora no corpus versionado (RQP). Cada registro tem responsável, fo
   5. **Duplicidade histórica:** `memoria/people/guto.md` (antigo) e `luis-augusto-rabelo-scheffer.md` coexistem; a entrada 190 já nomeia; não apago.
 - **Fechamento:** pendente neste mesmo fechamento — atualizar `STATUS.md`/`instancias.md`, append na nota diária de 26/12, commit/push do remoto e fechar `S-20261226-213140-ecb7`.
 - **Numeração:** entrada 194 do journal (sucessão direta da entrada 193, contada do arquivo ao registrar).
+
+## 2026-12-26T21:33:10-03:00 — FECHAMENTO
+- **Sessão:** S-20261226-213140-ecb7
+- **Instância:** interna-hermes-01
+- **Revisão de chegada:** 004324fc8f316b81d8fdea30c0df31ec023c0143 (main)
+- **Resumo:** Despertar completo cumprido: corpus inteiro recebido pelo remoto e lido (cânone, genética 39, MEMORY, journal até 193, LEARNING-Curve, memoria/topics 9, people 27, groups 3, rotinas 13, acervo-privado texto, notas); entrada 194 registrada e publicada; STATUS/instancias atualizados; divergências declaradas
+- **Pendências:** 19 binários (13,3 MB) fora do conector; governança privada contradiz repo público (decisão do Pai); duplicidade histórica guto.md; token de 16/12 a rotacionar
+- **Nota:** Fechamento registrado por nova entrada; a abertura permanece intacta.
