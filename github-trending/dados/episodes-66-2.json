@@ -199,7 +199,7 @@
    "timestamp": "09:59",
    "github_url": "https://github.com/danielwh2/native-kit",
    "summary_pt": "O Native Kit permite que agentes de IA naveguem em sites em segundo plano no Mac, sem mover o mouse nem interromper o trabalho do usuário. Ele usa o WebKit nativo da Apple para abrir abas, clicar, enviar arquivos e capturar telas, e aproveita o motor de vídeo por hardware do Apple Silicon para transcodificação e geração de miniaturas. Segundo o autor, todo o SDK pesa apenas 2,2 megabytes e inclui um servidor MCP.",
-   "note": "A verificar: nome e URL confirmados pela descrição do vídeo, mas os metadados não foram coletados (a busca do GitHub não retornou o repositório) e o README não foi coletado nesta rodada (a coleta parou por rate limit do GitHub no projeto nº 12); resumo a partir da transcrição do vídeo. Recoleta pendente."
+   "note": "A verificar: verificação em 2026-12-27 no README do repositório (SHA f656d69fac4d0ac0a2bf68b188f52d8f71b7791f, por lookup direto; o repositório foi renomeado para danielwh2/dormer e o README atual o apresenta como “Dormer”): confirmados o WebKit nativo com cliques e rolagem em segundo plano sem mover o cursor (“You can click and scroll in the background without moving your cursor”), as capturas de tela e o servidor MCP (“build/dormer mcp”); o tamanho de “2,2 MB” do SDK e a transcodificação por hardware não constam no README, logo seguem pendentes. A busca de metadados do GitHub segue sem retornar o repositório (o snapshot o mantém indisponível), sem dado inventado. Resumo a partir da transcrição do vídeo."
   },
   {
    "n": 25,
