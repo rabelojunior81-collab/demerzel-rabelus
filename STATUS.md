@@ -24,7 +24,7 @@ rodada vazia também propaga o que diferir; e o vigia mecânico (hook
 de fundo — memória, detalhe (`memoria/topics/`), pessoas/grupos
 (`memoria/people/`, `memoria/groups/`) e definições das rotinas
 (`rotinas/`), órgãos dentro da pasta e protegidos.
-**Ponto de divergência corrente: journal entrada 192, retrato de 2026-12-26 21:24 -03**; memória do corpus idêntica à viva neste
+**Ponto de divergência corrente: journal entrada 193, retrato de 2026-12-26 21:29 -03**; memória do corpus idêntica à viva neste
 retrato. Pendência da rotina Omarchy das 13:00 (entrada 170)
 ENCERRADA: pesquisas/omarchy.html, o card da landing
 (index.html) e o README.md da atualização 4.6.2 foram
