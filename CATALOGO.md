@@ -33,9 +33,9 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (866 relevantes de 3.775 varridos, em 129 de 130 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-24
-- **Data:** 2026-12-12 a 2026-12-24
-- **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-26, sobre o snapshot de metadados de 2026-12-24 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.119 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 26/dez, com a matriz completa em 129 de 130 episódios e nenhum episódio novo no período, nenhuma entrada, saída ou reordenação nas 6 pranchas; ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
+- **Origem:** Matriz de Comparação Rabelus Lab (870 relevantes de 3.810 varridos, em 130 de 130 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-27
+- **Data:** 2026-12-12 a 2026-12-28
+- **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-28, sobre o snapshot de metadados de 2026-12-27 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.124 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 28/dez, com a matriz completa em 130 de 130 episódios e o Today #67 classificado (4 relevantes novos, 5 marcações, nenhuma Alta nova), nenhuma entrada, saída ou reordenação nas 6 pranchas; ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel
 
 ## 5. Mapa do Canal Github Awesome

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-26",
-  "snapshot_date": "2026-12-24",
-  "episodes": 129,
-  "unique": 3775,
-  "relevant": 866,
-  "markings": 1119,
+  "generated": "2026-12-28",
+  "snapshot_date": "2026-12-27",
+  "episodes": 130,
+  "unique": 3810,
+  "relevant": 870,
+  "markings": 1124,
   "utility_totals": {
-    "Baixa": 544,
-    "Média": 462,
+    "Baixa": 547,
+    "Média": 464,
     "Alta": 113
   },
   "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
@@ -18,11 +18,11 @@
       "id": "01",
       "title": "Git",
       "concepts": "Controle de versão distribuído: árvore de trabalho, índice, commit, branch, tag, merge, conflito, push/fetch, local e remoto.",
-      "markings": 157,
+      "markings": 158,
       "counts": {
         "Alta": 30,
         "Média": 57,
-        "Baixa": 70
+        "Baixa": 71
       },
       "top10": [
         {
@@ -162,11 +162,11 @@
       "id": "02",
       "title": "GitHub",
       "concepts": "Hospedagem e colaboração: pull request, revisão por diff, issue, checks, permissões e regras de merge.",
-      "markings": 99,
+      "markings": 101,
       "counts": {
         "Alta": 16,
         "Média": 33,
-        "Baixa": 50
+        "Baixa": 52
       },
       "top10": [
         {
@@ -597,10 +597,10 @@
       "id": "05",
       "title": "SSH e Tailscale",
       "concepts": "Rede privada (tailnet, WireGuard), chave de usuário vs chave de host, OpenSSH vs Tailscale SSH, acesso remoto seguro.",
-      "markings": 93,
+      "markings": 94,
       "counts": {
         "Alta": 29,
-        "Média": 32,
+        "Média": 33,
         "Baixa": 32
       },
       "top10": [
@@ -742,10 +742,10 @@
       "id": "06",
       "title": "VPS na Hostinger",
       "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
-      "markings": 566,
+      "markings": 567,
       "counts": {
         "Alta": 11,
-        "Média": 281,
+        "Média": 282,
         "Baixa": 274
       },
       "top10": [
