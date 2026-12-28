@@ -15043,17 +15043,86 @@
      "justification_pt": "Agentes também rodam em servidores remotos via SSH: o SSH da prancha 05 aparece como modo de acesso secundário."
     }
    ]
+  },
+  {
+   "name": "iosmux",
+   "series": "Today",
+   "episode": 67,
+   "n": 19,
+   "timestamp": "07:55",
+   "github_url": "https://github.com/minpeter/iosmux",
+   "type": "kit de build e teste de apps iOS via Mac remoto",
+   "boards": [
+    {
+     "board": "05",
+     "utility": "Média",
+     "justification_pt": "A compilação e o teste dos aplicativos de iPhone rodam em um Mac conectado por SSH a partir da máquina Linux: aplica o acesso remoto seguro por SSH da prancha 05 na prática."
+    }
+   ]
+  },
+  {
+   "name": "botstack",
+   "series": "Today",
+   "episode": 67,
+   "n": 28,
+   "timestamp": "11:41",
+   "github_url": "https://github.com/ComposioHQ/botstack",
+   "type": "implantação de bots de IA na Vercel",
+   "boards": [
+    {
+     "board": "02",
+     "utility": "Baixa",
+     "justification_pt": "A implantação cria um repositório privado no GitHub como parte da configuração: toca a hospedagem de repositórios da prancha 02, sem colaboração, pull request ou revisão."
+    }
+   ]
+  },
+  {
+   "name": "madison",
+   "series": "Today",
+   "episode": 67,
+   "n": 31,
+   "timestamp": "12:53",
+   "github_url": "https://github.com/zernio-dev/madison",
+   "type": "agente de IA auto-hospedado de monitoramento de anúncios",
+   "boards": [
+    {
+     "board": "06",
+     "utility": "Média",
+     "justification_pt": "Agente de IA auto-hospedado que monitora anúncios: rodar o agente na própria infraestrutura complementa a auto-hospedagem da prancha 06."
+    }
+   ]
+  },
+  {
+   "name": "OpenFactory",
+   "series": "Today",
+   "episode": 67,
+   "n": 33,
+   "timestamp": "13:40",
+   "github_url": "https://github.com/AgentlyLabs/OpenFactory",
+   "type": "espaço de trabalho para equipe de agentes de codificação",
+   "boards": [
+    {
+     "board": "01",
+     "utility": "Baixa",
+     "justification_pt": "A equipe de agentes faz a fusão das alterações quando tudo passa: toca o merge da prancha 01, sem detalhar branch ou histórico Git no resumo."
+    },
+    {
+     "board": "02",
+     "utility": "Baixa",
+     "justification_pt": "Um revisor independente revisa as alterações antes da fusão: espelha a revisão de código da prancha 02, sem pull request ou GitHub mencionados no resumo."
+    }
+   ]
   }
  ],
  "per_board": {
   "01": {
    "board": "01",
    "title": "Git",
-   "total": 157,
+   "total": 158,
    "counts": {
     "Alta": 30,
     "Média": 57,
-    "Baixa": 70
+    "Baixa": 71
    },
    "top_picks": [
     {
@@ -15094,16 +15163,16 @@
      "reason": "Sistema de issues que vive dentro do próprio repositório Git, embutido no histórico: cobre controle de versão distribuído da prancha 01 de forma exemplar."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq. Atualização 2026-12-18: top 5 mantido; 30 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 30 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova."
+   "note": "Top 5 mantido em 2026-12-14 (todos Alta multi-board); 25 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: git-wt, critique, Parallel Code, gitas, deff, Overstory, diffity, Coasts e revdiff, além de dgit, mergeon, git-rewrite-commits e Furgit. Atualização 2026-12-16: top 5 mantido; 30 projetos Alta em 126 episódios; novas Alta fora por limite: git-commands-cheatsheet, Git-Identity-Manager, rift, contextvc, git-mq. Atualização 2026-12-18: top 5 mantido; 30 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 30 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; 30 projetos Alta em 130 episódios; nova marcação do Today #67: OpenFactory (Baixa), nenhuma Alta nova."
   },
   "02": {
    "board": "02",
    "title": "GitHub",
-   "total": 99,
+   "total": 101,
    "counts": {
     "Alta": 16,
     "Média": 33,
-    "Baixa": 50
+    "Baixa": 52
    },
    "top_picks": [
     {
@@ -15145,7 +15214,7 @@
      "reason": "Issue rotulada dispara estações de agentes que entregam um pull request em rascunho para merge: cobre issue, PR e merge da prancha 02."
     }
    ],
-   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 16 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 16 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova."
+   "note": "Top 5 mantido em 2026-12-14; 16 projetos Alta em 115 episódios (14/dez). Novas Alta fora por limite: gh-issue-sync, tuicr e GitHub Agentic Workflows, além de pr-lens e open-code-review. Atualização 2026-12-16: top 5 mantido; 16 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 16 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 16 projetos Alta em 129 episódios; nova marcação do Weekly #66: bento (Média), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; 16 projetos Alta em 130 episódios; novas marcações do Today #67: botstack e OpenFactory (ambas Baixa), nenhuma Alta nova."
   },
   "03": {
    "board": "03",
@@ -15195,7 +15264,7 @@
      "reason": "Executa localmente todo o pipeline de CI/CD do GitHub Actions antes do push, cobrindo workflow, job e entrega contínua da prancha 03."
     }
    ],
-   "note": "Prancha mais escassa: 6 projetos Alta em 115 episódios (14/dez) — jactionlint, runner-up, mobile-agent-testers, Pipedash e, desde 2026-12-14, actrun (5º top pick) e GitHub Agentic Workflows (Alta fora por limite). Atualização 2026-12-16: top 5 mantido; 7 projetos Alta em 126 episódios; novas Alta fora por limite: garnix-ci. Atualização 2026-12-18: top 5 mantido; 7 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "Prancha mais escassa: 6 projetos Alta em 115 episódios (14/dez) — jactionlint, runner-up, mobile-agent-testers, Pipedash e, desde 2026-12-14, actrun (5º top pick) e GitHub Agentic Workflows (Alta fora por limite). Atualização 2026-12-16: top 5 mantido; 7 projetos Alta em 126 episódios; novas Alta fora por limite: garnix-ci. Atualização 2026-12-18: top 5 mantido; 7 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-28: top 5 mantido; nenhuma marcação nova no Today #67; prancha segue com 57 coberturas em 130 episódios."
   },
   "04": {
    "board": "04",
@@ -15246,15 +15315,15 @@
      "reason": "Verifica arquivos Docker Compose em busca de erros de segurança — contêineres privilegiados, portas expostas, socket Docker montado, imagens sem pin: cobre Compose e imagem, conceitos centrais da prancha 04."
     }
    ],
-   "note": "18 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-14. Novas Alta fora por limite: learn-docker-and-k8s, HolyClaude e dockerfile-roast, além de kern, BlockGate, DockrTUI, DockTail, dockge, arcane, Dockpeek e kiri. Atualização 2026-12-16: top 5 mantido; 20 projetos Alta em 126 episódios; novas Alta fora por limite: sandboxd, dory. Atualização 2026-12-18: top 5 mantido; 20 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada."
+   "note": "18 projetos Alta; os 5 top picks são multi-board e foram mantidos em 2026-12-14. Novas Alta fora por limite: learn-docker-and-k8s, HolyClaude e dockerfile-roast, além de kern, BlockGate, DockrTUI, DockTail, dockge, arcane, Dockpeek e kiri. Atualização 2026-12-16: top 5 mantido; 20 projetos Alta em 126 episódios; novas Alta fora por limite: sandboxd, dory. Atualização 2026-12-18: top 5 mantido; 20 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-28: top 5 mantido; nenhuma marcação nova no Today #67; prancha segue com 147 coberturas em 130 episódios."
   },
   "05": {
    "board": "05",
    "title": "SSH e Tailscale",
-   "total": 93,
+   "total": 94,
    "counts": {
     "Alta": 29,
-    "Média": 32,
+    "Média": 33,
     "Baixa": 32
    },
    "top_picks": [
@@ -15298,15 +15367,15 @@
      "reason": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
     }
    ],
-   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 29 projetos Alta em 129 episódios; novas marcações do Weekly #66: kuku-remote (Média) e bento (Baixa), nenhuma Alta nova."
+   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 29 projetos Alta em 129 episódios; novas marcações do Weekly #66: kuku-remote (Média) e bento (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: iosmux (Média), nenhuma Alta nova."
   },
   "06": {
    "board": "06",
    "title": "VPS na Hostinger",
-   "total": 566,
+   "total": 567,
    "counts": {
     "Alta": 11,
-    "Média": 281,
+    "Média": 282,
     "Baixa": 274
    },
    "top_picks": [
@@ -15351,7 +15420,7 @@
      "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
     }
    ],
-   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova. Atualização 2026-12-24: top 5 mantido; 11 projetos Alta em 129 episódios; nova marcação do Weekly #66: kuku-remote (Baixa), nenhuma Alta nova."
+   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova. Atualização 2026-12-24: top 5 mantido; 11 projetos Alta em 129 episódios; nova marcação do Weekly #66: kuku-remote (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: madison (Média), nenhuma Alta nova."
   }
  },
  "cross_board": [
@@ -20127,25 +20196,46 @@
      "justification_pt": "Agentes também rodam em servidores remotos via SSH: o SSH da prancha 05 aparece como modo de acesso secundário."
     }
    ]
+  },
+  {
+   "name": "OpenFactory",
+   "series": "Today",
+   "episode": 67,
+   "n": 33,
+   "timestamp": "13:40",
+   "github_url": "https://github.com/AgentlyLabs/OpenFactory",
+   "type": "espaço de trabalho para equipe de agentes de codificação",
+   "boards": [
+    {
+     "board": "01",
+     "utility": "Baixa",
+     "justification_pt": "A equipe de agentes faz a fusão das alterações quando tudo passa: toca o merge da prancha 01, sem detalhar branch ou histórico Git no resumo."
+    },
+    {
+     "board": "02",
+     "utility": "Baixa",
+     "justification_pt": "Um revisor independente revisa as alterações antes da fusão: espelha a revisão de código da prancha 02, sem pull request ou GitHub mencionados no resumo."
+    }
+   ]
   }
  ],
  "totals": {
-  "swept": 3775,
-  "relevant": 866,
+  "swept": 3810,
+  "relevant": 870,
   "per_board": {
-   "01": 157,
-   "02": 99,
+   "01": 158,
+   "02": 101,
    "03": 57,
    "04": 147,
-   "05": 93,
-   "06": 566
+   "05": 94,
+   "06": 567
   },
   "utility": {
-   "Baixa": 544,
-   "Média": 462,
+   "Baixa": 547,
+   "Média": 464,
    "Alta": 113
   },
-  "multi_board": 230,
-  "episodes_swept": 129
+  "multi_board": 231,
+  "episodes_swept": 130
  }
 }

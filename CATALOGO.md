@@ -24,9 +24,9 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 129 de 130 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Origem:** 130 de 130 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
 - **Data:** 2026-12-04 a 2026-12-24
-- **Verificação feita:** 3.775 projetos varridos; 866 relevantes (22,9%); 1.119 marcações (Alta 113, Média 462, Baixa 544); escopo: 129 de 130 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 3.810 projetos varridos; 870 relevantes (22,8%); 1.124 marcações (Alta 113, Média 464, Baixa 547); escopo: 130 de 130 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
