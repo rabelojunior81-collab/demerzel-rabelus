@@ -1,0 +1,294 @@
+{
+ "episode": "67",
+ "series": "Today",
+ "title": "GitHub Trending Today #67: smooth, alma, pectin, darkline, hyperbox, inferrex, astryx, textglide",
+ "youtube_url": "https://www.youtube.com/watch?v=2RBwabIEpIs",
+ "video_id": "2RBwabIEpIs",
+ "page_url": "https://githubawesome.com/github-trending-today-66-2/",
+ "published": "2026-12-27",
+ "duration": "14:57",
+ "summary_pt": "Vídeo que o criador publicou em 27 de dezembro de 2026 como um segundo \"GitHub Trending Today #66\" e depois retitulou para \"GitHub Trending Today #67\" (no site do canal, a página segue com o slug github-trending-today-66-2), com 35 projetos em alta. A leva é dominada por ferramentas para agentes e desenvolvedores — alma, darkline, cli-kit, botstack, OpenFactory, madison e o kit de UI astryx, da Meta — e por utilidades de sistema e interface, como o smooth, que substitui a barra de tarefas do Windows 11, o hyperbox e o iosmux. Também traz a dupla blood-native e bloodshot, da anomalyco, na sequência do blood do Weekly #66, experimentos de voz (voice-disco-codex, speechless), OSINT (Chronos-OSINT) e curiosidades como o cat-cursor e a pulseira loop0.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "smooth",
+   "timestamp": "00:11",
+   "github_url": "https://github.com/fursonek/smooth",
+   "summary_pt": "O Smooth é uma shell para Windows 11 escrita em Rust que substitui a barra de tarefas, o menu Iniciar, o Alt+Tab e as configurações rápidas por uma barra flutuante de vidro com ilhas rearrastáveis e uma pílula central. Essa pílula se expande em painel inicial com player de música, área de transferência, lista de tarefas, notificações e calendário, e a barra também mostra limites de uso de planos de IA como Claude Code e Codex. Não usa motor de navegador, serviço em segundo plano nem conta, e pode rodar ao lado da barra normal sem alterar nada.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "alma",
+   "timestamp": "00:35",
+   "github_url": "https://github.com/yetone/alma",
+   "summary_pt": "O Alma é um harness de agentes de IA e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android, que mostra cada agente Claude Code, Codex e Pi como uma conversa de chat. Ele indica qual agente precisa de atenção e permite responder do computador ou do celular, aprovando comandos e enviando tarefas remotamente. Também traz um agente próprio com os principais provedores de modelo, skills, MCP, navegador embutido e memória local.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "pectin",
+   "timestamp": "01:00",
+   "github_url": "https://github.com/Cosmo/pectin",
+   "summary_pt": "O Pectin é um projeto experimental que roda o macOS diretamente, sem máquina virtual, em um Raspberry Pi 5, Compute Module 5 ou Raspberry Pi 500+, a partir de uma unidade própria preparada em um Mac com Apple Silicon — basta desplugar para voltar ao uso normal do Pi. Segundo o autor, funcionam gráficos de desktop acelerados por GPU, dois monitores, reprodução HEVC por hardware, Wi-Fi, Bluetooth, boot por NVMe via PCIe e o cabeçalho GPIO de 40 pinos. Recursos que dependem do Secure Enclave da Apple, como Apple Pay, e o Neural Engine não funcionam.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "darkline",
+   "timestamp": "01:26",
+   "github_url": "https://github.com/anomalyco/darkline",
+   "summary_pt": "O Darkline é um leitor e editor de PDF gratuito, de código aberto e local-first, construído em Rust, sem conta, assinatura ou envio de arquivos. Ele edita o texto original do PDF no lugar, move e substitui imagens, reorganiza páginas, faz redação permanente de informações sensíveis e traz OCR offline que transforma digitalizações em texto pesquisável, com exportação para Word, Excel e Markdown. Tudo o que o aplicativo faz também está disponível por CLI e por um servidor MCP opcional, para scripts e agentes de código automatizarem as mesmas operações.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "hyperbox",
+   "timestamp": "01:51",
+   "github_url": "https://github.com/daedlock/hyperbox",
+   "summary_pt": "O Hyperbox é um cliente de e-mail para Linux, macOS e Windows que reúne Gmail, Outlook, Fastmail, iCloud, Proton e qualquer servidor IMAP ou JMAP em uma única caixa de entrada, com cada conta em sua própria cor. É local-first: as mensagens ficam no computador, a busca de texto completo funciona offline e o HTML dos e-mails é desenhado na GPU, sem navegador embutido. Ao lado do correio, traz calendários e links de agendamento, além de um servidor MCP embutido para agentes como Claude Code e Codex gerenciarem contas selecionadas.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "paywall-expert",
+   "timestamp": "02:16",
+   "github_url": "https://github.com/adaptyteam/paywall-expert",
+   "summary_pt": "O Paywall Expert é uma skill de código aberto para Claude Code que ajuda desenvolvedores de apps por assinatura a decidir sobre paywalls e preços, com vereditos de lançar, aguardar ou reverter. Os cálculos vêm de um script Python incluído, e não do modelo: a receita líquida por usuário é o critério principal, e amostras pequenas recebem recomendação de aguardar. A skill também avalia capturas de tela de paywall, compara preços com o mercado, aponta riscos de rejeição na App Store e registra decisões anteriores.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "inferrex",
+   "timestamp": "02:41",
+   "github_url": "https://github.com/erfanzar/inferrex",
+   "summary_pt": "O Inferrex (Inferrax) é um motor de inferência nativo em Rust e Metal para Apple Silicon, sem dependência de Python, MLX ou llama.cpp, que lê checkpoints MLX SafeTensors, arquivos no formato .rax e repositórios do Hugging Face. Segundo o autor, ele roda modelos MoE de 95 bilhões de parâmetros em cerca de 23 GiB de memória unificada, carregando do SSD, sob demanda, apenas os especialistas que cada token usa. Ele expõe APIs compatíveis com OpenAI e Anthropic, permitindo conectar ferramentas como o Claude Code ao modelo local.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo e URL do GitHub verificada, com README coletado diretamente do repositório (a busca de metadados do GitHub não o retornou nesta rodada e o snapshot o marca indisponível); resumo a partir do README e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "astryx",
+   "timestamp": "03:08",
+   "github_url": "https://github.com/meta/astryx",
+   "summary_pt": "O Astryx é o sistema de design de código aberto da Meta, construído sobre React 19 e StyleX e atualmente em beta. Segundo a Meta, ele sustenta mais de 13.000 aplicativos da empresa e reúne mais de 150 componentes acessíveis, temas personalizáveis por variáveis CSS, modo escuro e modelos de página prontos. Um comando de configuração grava o guia do sistema para desenvolvedores e agentes de código usarem as mesmas diretrizes, e outro comando copia o código-fonte completo de um componente para o projeto, para ser modificado livremente.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "voice-disco-codex",
+   "timestamp": "03:35",
+   "github_url": "https://github.com/jamdesignlab/voice-disco-codex",
+   "summary_pt": "O Voice Disco · Codex edition é um estúdio musical de código aberto que roda no navegador, inspirado na demonstração Voice Disco do Google. Nele, o usuário fala o que quer mudar e o Codex edita a partitura enquanto o navegador toca a música; também é possível cantarolar ou cantar uma melodia para transformá-la em notas, sem passar pelo Codex. Um túnel 3D reage à música e à voz durante a sessão, e ao final as faixas podem ser mixadas e a música salva como arquivo WAV.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "blood-native",
+   "timestamp": "03:59",
+   "github_url": "https://github.com/erkamyaman/blood-native",
+   "summary_pt": "O Blood Native permite escrever aplicativos para iOS e Android em Blood, a nova linguagem compilada da Anomaly, com telas, lógica, animações e testes todos nessa linguagem, sem JSX e sem JavaScript. O código desenha visualizações nativas reais por meio do renderizador Fabric do React Native, mas o React nunca entra no caminho de renderização, e a criação, a execução, o hot reload e a build continuam sendo feitos com o Expo.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "textglide",
+   "timestamp": "04:28",
+   "github_url": "https://github.com/exezbcz/textglide",
+   "summary_pt": "O textglide é um complemento gratuito e de código aberto que assume a seleção de texto no PDF.js, o visualizador de PDF da Mozilla para a web. Em vez da colcha de caixas sobrepostas do comportamento padrão, ele mede a posição de cada letra com a fonte do próprio PDF, ordena os caracteres em linhas e colunas e desenha um único contorno limpo que não quebra em espaços em branco. O texto copiado sai em parágrafos, com as palavras hifenizadas reunidas.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "cli-kit",
+   "timestamp": "04:51",
+   "github_url": "https://github.com/benjilx/cli-kit",
+   "summary_pt": "O cli-kit é um conjunto de código aberto de barras de progresso e spinners para o terminal, desenhados apenas com caracteres comuns digitados. Ele pode envolver um loop em Python ou Node com o estilo escolhido, ou acompanhar qualquer comando de shell mostrando se ele funcionou; em logs e em CI, a animação para para manter a saída limpa. Todos os quadros das animações vivem em um único arquivo JSON, prontos para serem portados para outras linguagens.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "good-rag",
+   "timestamp": "05:18",
+   "github_url": "https://github.com/jeanxcrj/good-rag",
+   "summary_pt": "O GoodRag não tem relação com busca por IA: é uma ferramenta de código aberto de composição tipográfica para a web, em que \"rag\" é a borda irregular de um parágrafo. Com um único comando no projeto, ele marca em vermelho, como uma caneta, as bordas incômodas e as últimas linhas curtas; ao acionar a correção, ajusta quebras de linha e espaçamentos dentro de limites definidos pelo usuário, sem alterar nenhuma palavra.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "piratecontextprotocol",
+   "timestamp": "05:43",
+   "github_url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "summary_pt": "Apesar do nome, o Pirate Context Protocol não trata de pirataria: é um protocolo aberto que permite a agentes de IA usar um aplicativo por meio de um link web comum. O dono do aplicativo decide o que cada link pode ler ou alterar, o agente abre o link, vê as ações disponíveis e segue para a próxima, com o servidor verificando as permissões a cada chamada e a possibilidade de revogar o link a qualquer momento.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "talktofit-3d-exercises",
+   "timestamp": "06:09",
+   "github_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "summary_pt": "O Talk to Fit 3D Exercises é uma biblioteca de código aberto com, segundo o autor, 680 movimentos de treino exibidos em um corpo 3D masculino ou feminino, em vez de vídeo. Cada movimento é um arquivo de movimento de cerca de 280 kilobytes, segundo o autor, desenhado ao vivo, o que permite girar o corpo, reduzir a velocidade ou focar em um músculo específico, alternar entre a forma correta e um erro comum e ver, por cores, quais músculos estão trabalhando.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "viral-hook-launch",
+   "timestamp": "06:34",
+   "github_url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "summary_pt": "O Viral Hook Launch transforma um site em um vídeo de lançamento de produto de sete segundos: basta dar a URL ao agente de codificação para ele extrair logotipo, cores da marca, fontes, títulos e capturas de tela. O logotipo permanece centralizado enquanto, segundo o autor, 30 cenas se alternam rapidamente ao redor dele, desacelerando até a revelação final do nome. O vídeo final é renderizado com Remotion, segundo o autor, em 1080p e 60 quadros por segundo.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "Last-Drop",
+   "timestamp": "06:59",
+   "github_url": "https://github.com/1kleos1/Last-Drop",
+   "summary_pt": "O Last Drop trata a incômoda última gota após ir ao banheiro como um problema de software e usa uma simulação de fluidos em C++ para testar técnicas diferentes em, segundo o autor, 1.000 homens virtuais, cada um com anatomia e força muscular próprias. Segundo o autor, são mais de 20.000 simulações, que visualizam onde o líquido fica retido e ainda transformam o experimento em um jogo jogável, com resultados vindos de simulações físicas, e não de testes com humanos.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "project-genesis",
+   "timestamp": "07:27",
+   "github_url": "https://github.com/startvoyager/project-genesis",
+   "summary_pt": "O Project Genesis simula mundos 3D inteiros onde criaturas digitais evoluem ao longo de gerações, cada uma começando, segundo o autor, com 24 genes que determinam forma do corpo, movimento, visão e apetite. As escolhas têm custo: uma mandíbula mais forte, por exemplo, também exige carregar o peso extra. As criaturas caçam, se reproduzem, sofrem mutações e competem por comida em ambientes que vão de oceanos sem luz a mundos de baixa gravidade, onde o alimento flutua no ar.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "iosmux",
+   "timestamp": "07:55",
+   "github_url": "https://github.com/minpeter/iosmux",
+   "summary_pt": "O iosmux é um kit de ferramentas de código aberto que permite a agentes de codificação com IA construir e testar aplicativos de iPhone a partir de uma máquina Linux. A compilação roda em um Mac conectado por SSH e o aplicativo é instalado no iPhone ou iPad; um único comando executa o ciclo e entrega ao agente uma captura de tela e um mapa do que está na tela, com travas que impedem agentes de disputar o mesmo dispositivo. É um único binário em Rust que também funciona como servidor MCP.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "firing-order",
+   "timestamp": "08:20",
+   "github_url": "https://github.com/Meenic/firing-order",
+   "summary_pt": "O Firing Order permite acelerar um V8, trocar marchas em um supercarro ou ligar o motor de um avião de caça diretamente do terminal. Todos os sons são gerados ao vivo em C++, sem nenhuma amostra pré-gravada, simulando combustão, movimento dos pistões e ondas de pressão do escapamento, segundo o autor, 96.000 vezes por segundo. Também é possível mover o microfone virtual para dentro da cabine e gravar tudo como arquivo WAV.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "speechless",
+   "timestamp": "08:45",
+   "github_url": "https://github.com/andytyler/speechless",
+   "summary_pt": "O Speechless permite ditar no Mac sem emitir som: basta segurar a tecla Option direita, articular as palavras com a boca e ver a transcrição aparecer abaixo do notch da câmera. Ao soltar a tecla, o texto é colado onde estiver o cursor, e um toque duplo ativa o ditado sem as mãos. A leitura labial e a pontuação automática rodam inteiramente no Apple Silicon, com o microfone desligado.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "dardo",
+   "timestamp": "09:09",
+   "github_url": "https://github.com/manurueda/dardo",
+   "summary_pt": "O Dardo é um assistente de voz que controla o Mac: é possível pedir, por exemplo, para encontrar um trem, adicionar a viagem ao calendário e enviar uma mensagem a um amigo. Ele transforma as instruções em uma lista de verificação, opera os aplicativos e confere cada etapa, e permite ensinar atalhos de voz personalizados que disparam várias ações de uma vez. O reconhecimento de fala roda localmente, enquanto Claude, ChatGPT ou um modelo próprio cuidam do raciocínio.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "slop-sans-extension",
+   "timestamp": "09:35",
+   "github_url": "https://github.com/NousResearch/slop-sans-extension",
+   "summary_pt": "O Slop Sans Extension leva a detecção de clichês de IA ao Chrome e ao Firefox: ao navegar no Reddit, ler um artigo ou escrever no Google Docs, frases desgastadas como \"I hope this helps\" ganham um sublinhado ondulado vermelho. A correspondência acontece dentro da própria fonte, sem servidores nem requisições de rede, pode ser ativada ou desativada por site e funciona como dica de escrita, não como prova de autoria por IA.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "native-kit",
+   "timestamp": "09:59",
+   "github_url": "https://github.com/danielwh2/native-kit",
+   "summary_pt": "O Native Kit permite que agentes de IA naveguem em sites em segundo plano no Mac, sem mover o mouse nem interromper o trabalho do usuário. Ele usa o WebKit nativo da Apple para abrir abas, clicar, enviar arquivos e capturar telas, e aproveita o motor de vídeo por hardware do Apple Silicon para transcodificação e geração de miniaturas. Segundo o autor, todo o SDK pesa apenas 2,2 megabytes e inclui um servidor MCP.",
+   "note": "A verificar: verificação em 2026-12-27 no README do repositório (SHA f656d69fac4d0ac0a2bf68b188f52d8f71b7791f, por lookup direto; o repositório foi renomeado para danielwh2/dormer e o README atual o apresenta como “Dormer”): confirmados o WebKit nativo com cliques e rolagem em segundo plano sem mover o cursor (“You can click and scroll in the background without moving your cursor”), as capturas de tela e o servidor MCP (“build/dormer mcp”); o tamanho de “2,2 MB” do SDK e a transcodificação por hardware não constam no README, logo seguem pendentes. A busca de metadados do GitHub segue sem retornar o repositório (o snapshot o mantém indisponível), sem dado inventado. Resumo a partir da transcrição do vídeo."
+  },
+  {
+   "n": 25,
+   "name": "Chronos-OSINT",
+   "timestamp": "10:25",
+   "github_url": "https://github.com/Toolbloxindex/Chronos-OSINT",
+   "summary_pt": "O Chronos-OSINT estima quando um vídeo foi gravado analisando a cintilação de luzes ou o zumbido elétrico de fundo. Ele extrai as pequenas flutuações da frequência da rede elétrica e as compara com medições históricas, rodando tudo localmente no computador. Segundo o autor, em uma demonstração um clipe silencioso de 90 segundos de uma parede laranja resultou em um horário a até 15 segundos do horário registrado pela câmera.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "naimer-keyboard",
+   "timestamp": "10:53",
+   "github_url": "https://github.com/jackn11/naimer-keyboard",
+   "summary_pt": "O naimer-keyboard permite digitar em inglês usando apenas 10 teclas no Mac, em que cada tecla da fileira inicial representa uma coluna inteira de letras — por exemplo, pressionar g, h, d pode virar “the”. Um modelo de linguagem local interpreta o que foi digitado, revisa palavras anteriores à medida que a frase avança e detecta digitação com uma só mão, remapeando a outra metade do teclado para a mão ativa.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "Psyflow",
+   "timestamp": "11:17",
+   "github_url": "https://github.com/sai-vmax/Psyflow",
+   "summary_pt": "O Psyflow é um aplicativo gratuito e offline de ditado para Mac que limpa a fala enquanto a pessoa fala, corrigindo trocas no meio da frase — por exemplo, transformar “segunda às 6h, espera, não, às 9h30” em “segunda às 9h30”. Ele remove palavras de preenchimento, formata números e ajusta automaticamente o estilo de escrita para e-mails, conversas e código. Tudo roda no motor neural do Mac, sem assinaturas nem limites de palavras.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "botstack",
+   "timestamp": "11:41",
+   "github_url": "https://github.com/ComposioHQ/botstack",
+   "summary_pt": "O botstack permite implantar bots de IA próprios, sempre ativos, na Vercel com um único comando. Ao escolher o modelo e os canais de mensagem, ele cria um repositório privado no GitHub, configura PostgreSQL e Redis e cuida da implantação. Os bots conversam por Slack, Telegram, iMessage ou web, lembram de conversas anteriores e interagem com milhares de aplicativos por meio do Composio.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "Reyk",
+   "timestamp": "12:05",
+   "github_url": "https://github.com/nwah/Reyk",
+   "summary_pt": "O Reyk é uma fonte tipográfica de código aberto projetada para continuar legível em tamanhos pequenos e, ao mesmo tempo, ter personalidade suficiente para títulos grandes. Sua fonte variável permite ajustar suavemente peso e inclinação a partir de um único arquivo. O repositório inclui fontes para desktop e web e o código-fonte editável original dos glifos, para que designers personalizem letras individuais e reconstruam toda a família tipográfica.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "phonebox-dekko",
+   "timestamp": "12:30",
+   "github_url": "https://github.com/Aryan-Techie/phonebox-dekko",
+   "summary_pt": "O phonebox-dekko (Dekko) transforma um iPhone, iPad ou telefone Android antigo em um painel de controle com tela sensível ao toque para o computador. Apoiado de lado sobre a mesa, ele permite abrir aplicativos, mudar o volume, fazer uma captura de tela ou bloquear a tela com um toque. Em espera, mostra relógio, previsão do tempo e a próxima reunião com botão para entrar, e exibe um aviso quando uma sessão de codificação com IA termina.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "madison",
+   "timestamp": "12:53",
+   "github_url": "https://github.com/zernio-dev/madison",
+   "summary_pt": "O madison é um agente de IA auto-hospedado que monitora anúncios no Google e na Meta. Ele sinaliza campanhas que de repente consomem o orçamento ou seguem recebendo cliques sem conversões e, quando perguntado sobre o que mudou, detalha os números em conversa. Também aprende sobre produtos, clientes e voz da marca para redigir novos textos de anúncio, e, por padrão, toda alteração aguarda a aprovação do usuário.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "cat-cursor",
+   "timestamp": "13:17",
+   "github_url": "https://github.com/brocketdesign/cat-cursor",
+   "summary_pt": "O cat-cursor substitui o ponteiro do mouse por um gatinho animado — ou uma raposa ou coelhinho — que reage a cada movimento e clique. É possível jogar um novelo de lã pela tela, personalizar olhos, orelhas, cauda e acessórios, ou criar um personagem a partir de uma foto própria. No Mac, ele pode ainda ganhar superpoderes que disparam raios, fogo ou gelo conforme o cursor se move.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "OpenFactory",
+   "timestamp": "13:40",
+   "github_url": "https://github.com/AgentlyLabs/OpenFactory",
+   "summary_pt": "O OpenFactory transforma uma base de código existente em um espaço de trabalho para uma equipe de agentes de codificação com IA. Um único comando configura um líder, um construtor e um revisor independente; ao receber uma funcionalidade para construir, eles escrevem o código, executam testes, revisam as alterações e fazem a fusão quando tudo passa. Decisões envolvendo dinheiro, permissões, exclusões ou implantações em produção continuam aguardando a aprovação do usuário.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "loop0",
+   "timestamp": "14:04",
+   "github_url": "https://github.com/Het-Bhavsar/loop0",
+   "summary_pt": "O loop0 é um projeto de código aberto de um rastreador de atividade física sem tela que dá ao usuário acesso aos dados brutos dos sensores. Ele foi projetado para registrar sinais de pulso, ECG, movimento e temperatura da pele, com transferência por Bluetooth e sem assinatura. O repositório inclui placas de circuito, projetos da caixa, firmware e SDKs em Python e JavaScript, mas, segundo a fonte, a primeira pulseira física ainda não foi construída.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "bloodshot",
+   "timestamp": "14:29",
+   "github_url": "https://github.com/anomalyco/bloodshot",
+   "summary_pt": "O bloodshot é um estúdio de cinema de código aberto em que filmes inteiros são criados por meio de código. Em um único projeto, é possível construir modelos 3D, simular fogo e água, animar tipografia, posicionar câmeras e mixar som. Segundo o autor, cada filme é compilado em um executável nativo de cerca de 5 megabytes, e cada quadro é renderizado de forma independente, permitindo pré-visualizar uma tomada específica ou distribuir a renderização entre várias máquinas.",
+   "note": "Identidade confirmada em 2026-12-27: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da transcrição do vídeo (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 12 — recoleta pendente), sem afirmação numérica pendente."
+  }
+ ],
+ "numbering_history_pt": "Publicado originalmente pelo criador como um segundo \"GitHub Trending Today #66\" (o primeiro #66 é de 21/dez/2026); ingerido nesta enciclopédia como episódio #66-2 em 27/dez/2026, com rota e arquivo próprios para não fundir com o #66. O criador retitulou o vídeo no YouTube para \"GitHub Trending Today #67\"; por decisão do Pai em 28/dez/2026, o episódio foi renumerado para Today #67 em todo o acervo (dados, rota #/episodio/67 e superfícies), sem mudança de conteúdo nem de totais. A página do episódio no site do criador mantém o slug github-trending-today-66-2."
+}
