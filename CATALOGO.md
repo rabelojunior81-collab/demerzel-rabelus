@@ -15,25 +15,25 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — 130 episódios: Today #1–#67 (67), Weekly #38–#66 (29), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
-- **Data:** 2026-12-04 a 2026-12-27
-- **Verificação feita:** 130 episódios, 4.171 aparições, 3.810 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (903 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez e +34 do Today #67 em 27/dez), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** vídeos e descrições do canal Github Awesome — 131 episódios: Today #1–#67 (67), Weekly #38–#67 (30), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (quatro casos, dois novos em 16/dez)
+- **Data:** 2026-12-04 a 2026-12-29
+- **Verificação feita:** 131 episódios, 4.206 aparições, 3.845 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (938 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez, +34 do Today #67 em 27/dez e +35 do Weekly #67 em 30/dez), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 130 de 130 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Origem:** 130 de 131 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
 - **Data:** 2026-12-04 a 2026-12-24
-- **Verificação feita:** 3.810 projetos varridos; 870 relevantes (22,8%); 1.124 marcações (Alta 113, Média 464, Baixa 547); escopo: 130 de 130 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 3.810 projetos varridos; 870 relevantes (22,8%); 1.124 marcações (Alta 113, Média 464, Baixa 547); escopo: 130 de 131 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
 
 - **Nome:** Top 10 por prancha — Rabelus Lab
 - **Caminho no repositório:** `github-trending/top-10-pranchas.html` (dados em `github-trending/dados/top-10-pranchas.json`)
-- **Origem:** Matriz de Comparação Rabelus Lab (870 relevantes de 3.810 varridos, em 130 de 130 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-27
+- **Origem:** Matriz de Comparação Rabelus Lab (870 relevantes de 3.810 varridos, em 130 de 131 episódios), Wikipedia GitHub Trending Today e snapshot de metadados do GitHub de 2026-12-27
 - **Data:** 2026-12-12 a 2026-12-28
 - **Verificação feita:** ranking recalculado dos dados-fonte por prancha em 2026-12-28, sobre o snapshot de metadados de 2026-12-27 — utilidade Alta > Média > Baixa, desempate por estrelas e depois forks; repositórios renomeados deduplicados pelo endereço canônico; 60 vagas (10 por prancha), 1.124 marcações; nenhum metadado pendente de recoleta, ranking definitivo (não provisório); em 28/dez, com a matriz completa em 130 de 130 episódios e o Today #67 classificado (4 relevantes novos, 5 marcações, nenhuma Alta nova), nenhuma entrada, saída ou reordenação nas 6 pranchas; ressalva: 3 projetos Alta sem estrelas por repositório indisponível (ui-diff/02, diffity/01, git-commands-cheatsheet/01), estrela ausente nunca contada como zero; identidade visual Rabelus Lab estrita; layout verificado em 390 px, sem estouro horizontal; atualizado na revisão de 48h quando o ranking muda
 - **Responsável:** Demerzel
