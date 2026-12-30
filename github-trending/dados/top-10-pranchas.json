@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28",
-  "snapshot_date": "2026-12-27",
-  "episodes": 130,
-  "unique": 3810,
-  "relevant": 870,
-  "markings": 1124,
+  "generated": "2026-12-30",
+  "snapshot_date": "2026-12-30",
+  "episodes": 131,
+  "unique": 3845,
+  "relevant": 872,
+  "markings": 1126,
   "utility_totals": {
-    "Baixa": 547,
+    "Baixa": 548,
     "Média": 464,
-    "Alta": 113
+    "Alta": 114
   },
   "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
   "pending_metadata": 0,
@@ -597,9 +597,9 @@
       "id": "05",
       "title": "SSH e Tailscale",
       "concepts": "Rede privada (tailnet, WireGuard), chave de usuário vs chave de host, OpenSSH vs Tailscale SSH, acesso remoto seguro.",
-      "markings": 94,
+      "markings": 95,
       "counts": {
-        "Alta": 29,
+        "Alta": 30,
         "Média": 33,
         "Baixa": 32
       },
@@ -742,11 +742,11 @@
       "id": "06",
       "title": "VPS na Hostinger",
       "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
-      "markings": 567,
+      "markings": 568,
       "counts": {
         "Alta": 11,
         "Média": 282,
-        "Baixa": 274
+        "Baixa": 275
       },
       "top10": [
         {
