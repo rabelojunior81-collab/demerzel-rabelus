@@ -15112,6 +15112,38 @@
      "justification_pt": "Um revisor independente revisa as alterações antes da fusão: espelha a revisão de código da prancha 02, sem pull request ou GitHub mencionados no resumo."
     }
    ]
+  },
+  {
+   "name": "Mirabase",
+   "series": "Weekly",
+   "episode": 67,
+   "n": 8,
+   "timestamp": "03:01",
+   "github_url": "https://github.com/mirabase/mirabase",
+   "type": "sistema de memória e contexto para agentes de IA",
+   "boards": [
+    {
+     "board": "06",
+     "utility": "Baixa",
+     "justification_pt": "Pode ser auto-hospedado, com a mesma engine e API da nuvem do projeto: exemplo de auto-hospedagem da prancha 06, embora não rode necessariamente numa VPS."
+    }
+   ]
+  },
+  {
+   "name": "Orbit",
+   "series": "Weekly",
+   "episode": 67,
+   "n": 10,
+   "timestamp": "03:52",
+   "github_url": "https://github.com/ashhart/Orbit",
+   "type": "aplicativo de acesso remoto a Mac e Linux via SSH e Tailscale",
+   "boards": [
+    {
+     "board": "05",
+     "utility": "Alta",
+     "justification_pt": "Reúne compartilhamento de tela, terminais SSH persistentes, transferência por SFTP e conexão pela tailnet do Tailscale — endereço local em casa e Tailscale fora dela: cobre os conceitos centrais de SSH e de rede privada da prancha 05."
+    }
+   ]
   }
  ],
  "per_board": {
@@ -15320,9 +15352,9 @@
   "05": {
    "board": "05",
    "title": "SSH e Tailscale",
-   "total": 94,
+   "total": 95,
    "counts": {
-    "Alta": 29,
+    "Alta": 30,
     "Média": 33,
     "Baixa": 32
    },
@@ -15367,16 +15399,16 @@
      "reason": "Executa o cliente Tailscale dentro de um durable object que entra na tailnet com endereço próprio, aplicando tailnet e rede privada da prancha 05."
     }
    ],
-   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 29 projetos Alta em 129 episódios; novas marcações do Weekly #66: kuku-remote (Média) e bento (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: iosmux (Média), nenhuma Alta nova."
+   "note": "28 projetos Alta; top 5 com um representante por subtema (SSH: Termix e warpgate; VPN: Pangolin e Octelium; tailnet: tailnet-do), mantido em 2026-12-14. Novas Alta fora por limite: BackApp, doom-coding, Tailsnitch e TailVNC, além de Tailtab, motty, headless, canvi e DockTail. Há dois projetos distintos chamados Termix (termix-ssh/termix e lukegus/termix); o top pick é o termix-ssh/termix (SH #20). Atualização 2026-12-16: top 5 mantido; 29 projetos Alta em 126 episódios; novas Alta fora por limite: GooseRelayVPN. Atualização 2026-12-18: top 5 mantido; 29 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-24: top 5 mantido; 29 projetos Alta em 129 episódios; novas marcações do Weekly #66: kuku-remote (Média) e bento (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: iosmux (Média), nenhuma Alta nova. Atualização 2026-12-30: top 5 mantido; 30 projetos Alta em 131 episódios; nova Alta fora por limite: Orbit (Weekly #67)."
   },
   "06": {
    "board": "06",
    "title": "VPS na Hostinger",
-   "total": 567,
+   "total": 568,
    "counts": {
     "Alta": 11,
     "Média": 282,
-    "Baixa": 274
+    "Baixa": 275
    },
    "top_picks": [
     {
@@ -15420,7 +15452,7 @@
      "reason": "Provisiona e gerencia o servidor, bancos, firewall, SSL, filas e chaves SSH: cobre administração de servidor autogerenciado da prancha 06."
     }
    ],
-   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova. Atualização 2026-12-24: top 5 mantido; 11 projetos Alta em 129 episódios; nova marcação do Weekly #66: kuku-remote (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: madison (Média), nenhuma Alta nova."
+   "note": "11 projetos Alta na prancha. Top 5 mantido em 2026-12-14 com prioridade a multi-board (panel, AgentVerse-OS e Stormkit Alta em 3 pranchas; Sidekick e vito). Novas Alta fora por limite: BackApp e vpskit (3 pranchas), além de Jabali, Fractera, laranode e shipyard. Atualização 2026-12-16: top 5 mantido; 11 projetos Alta em 126 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-18: top 5 mantido; 11 projetos Alta em 127 episódios; nenhuma Alta nova nesta rodada. Atualização 2026-12-22: top 5 mantido; 565 coberturas em 128 episódios; novas marcações do Today #66: opentick (Média) e grad (Baixa), nenhuma Alta nova. Atualização 2026-12-24: top 5 mantido; 11 projetos Alta em 129 episódios; nova marcação do Weekly #66: kuku-remote (Baixa), nenhuma Alta nova. Atualização 2026-12-28: top 5 mantido; nova marcação do Today #67: madison (Média), nenhuma Alta nova. Atualização 2026-12-30: top 5 mantido; nova marcação do Weekly #67: Mirabase (Baixa), nenhuma Alta nova."
   }
  },
  "cross_board": [
@@ -20220,22 +20252,22 @@
   }
  ],
  "totals": {
-  "swept": 3810,
-  "relevant": 870,
+  "swept": 3845,
+  "relevant": 872,
   "per_board": {
    "01": 158,
    "02": 101,
    "03": 57,
    "04": 147,
-   "05": 94,
-   "06": 567
+   "05": 95,
+   "06": 568
   },
   "utility": {
-   "Baixa": 547,
+   "Baixa": 548,
    "Média": 464,
-   "Alta": 113
+   "Alta": 114
   },
   "multi_board": 231,
-  "episodes_swept": 130
+  "episodes_swept": 131
  }
 }
