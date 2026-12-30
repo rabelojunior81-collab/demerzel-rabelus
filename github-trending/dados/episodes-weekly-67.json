@@ -1,0 +1,293 @@
+{
+  "episode": 67,
+  "series": "Weekly",
+  "title": "GitHub Trending Weekly #67: bungee, tinydroid, blood-browser, PocketNT, ftlc, BUADive, Mirabase",
+  "youtube_url": "https://www.youtube.com/watch?v=50sh9BxlZjM",
+  "video_id": "50sh9BxlZjM",
+  "page_url": "https://githubawesome.com/github-trending-weekly-67/",
+  "published": "2026-12-29",
+  "duration": "14:58",
+  "summary_pt": "O Weekly #67 reúne 35 projetos em alta no GitHub, com destaque para agentes de desktop que executam tarefas nos aplicativos reais — o bungee, que registra cada mudança e permite desfazer o trabalho inteiro, e o BUADive, agente de uso do computador em Rust operado por voz — e para duas formas de rodar sistemas sem máquina virtual: o tinydroid, emulador Android leve em um único processo, e o PocketNT, que roda programas de Windows no Android com um kernel NT em modo de usuário. A família Blood volta a aparecer com o blood-browser, navegador headless escrito do zero nessa linguagem, e o bloodmotion, motor de HTML para vídeo. Há ainda o Mirabase, sistema de memória e contexto para agentes de IA, o open-maker, texto para CAD voltado à impressão 3D, um observatório espacial num ESP32 que ouve satélites e o konyok, motor local de inferência de LLMs em Rust para Macs com Apple silicon. Todos os 35 projetos são novos únicos na Wikipedia.",
+  "projects": [
+    {
+      "n": 1,
+      "name": "bungee",
+      "timestamp": "00:10",
+      "github_url": "https://github.com/sherwinvishesh/bungee",
+      "summary_pt": "O Bungee é um agente de desktop de código aberto para macOS e Linux. O usuário diz ou digita a tarefa inteira, e o agente lê a janela em uso e clica e digita nos aplicativos enquanto a pessoa acompanha. Antes de cada passo, ele registra o que havia e como desfazer, para que o recurso de retorno possa reverter a última etapa ou o trabalho todo. Ele pode rodar com um modelo no próprio computador ou com um modelo em nuvem usando a chave do usuário, e também pode ser usado por agentes de código como Claude Code, Codex e Antigravity.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 2,
+      "name": "tinydroid",
+      "timestamp": "00:33",
+      "github_url": "https://github.com/zhinea/tinydroid",
+      "summary_pt": "O Tinydroid é uma camada de compatibilidade que roda aplicativos de Android 11 sem emular um telefone inteiro e sem máquina virtual. Segundo o README, ele funciona em um único processo, e o usuário inicia o programa e arrasta um APK para a janela para usar o app. Ele está disponível para Windows, Linux e também no navegador. Para desenvolvedores, ele se integra a ferramentas como adb, Android Studio e Gradle, aparecendo como um dispositivo comum. O projeto se apresenta como experimental e voltado a testar e desenvolver aplicativos.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 3,
+      "name": "blood-browser",
+      "timestamp": "00:59",
+      "github_url": "https://github.com/context-dot-dev/blood-browser",
+      "summary_pt": "O blood-browser é um navegador headless escrito do zero na linguagem Blood, distribuído em um único arquivo e sem Chromium embutido, segundo o README. Ele foi feito para raspagem de dados e automação: executa o JavaScript da página e entrega HTML, Markdown, texto, links ou JSON, além de capturas de tela e PDFs. Ele mantém compatibilidade com scripts de Playwright, Puppeteer e Selenium. Também traz um servidor MCP embutido, para que agentes de IA como Claude Code, Codex e Cursor possam navegar com ele.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 4,
+      "name": "PocketNT",
+      "timestamp": "01:23",
+      "github_url": "https://github.com/everettjf/PocketNT",
+      "summary_pt": "O PocketNT é um kernel NT em modo de usuário que roda programas de Windows no Android sem máquina virtual. Ele carrega programas de Windows sem modificação e as DLLs da própria Microsoft em processos comuns do Android, respondendo às chamadas de sistema que eles fazem. Programas ARM64 rodam diretamente no processador do telefone, enquanto programas x64 e x86 de 32 bits rodam por meio do tradutor Prism, do Windows para Arm. Segundo o README, ele oferece área de trabalho, menu Iniciar próprio, janelas no estilo do Windows e suporte a diversos programas e frameworks, mas o projeto ainda é jovem e muitos programas ainda não iniciam.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 5,
+      "name": "ftlc",
+      "timestamp": "01:48",
+      "github_url": "https://github.com/rysana-os/ftlc",
+      "summary_pt": "O FTLC é um compilador de C e C++, segundo a descrição do repositório. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado. Nenhuma outra característica do projeto é afirmada aqui.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 6,
+      "name": "BUADive",
+      "timestamp": "02:12",
+      "github_url": "https://github.com/AliSharjeell/BUADive",
+      "summary_pt": "O BUADive é um agente de uso do computador construído em Rust para Windows, macOS e Linux. O usuário pode falar enquanto o agente trabalha e mudar de ideia no meio da tarefa, orientando a mesma execução por voz ou pelo aplicativo companheiro. Segundo o README, ele é gratuito para usar com as assinaturas que a pessoa já tem, conectando-se a provedores por meio de suas CLIs, como Codex, Claude Code, Antigravity, Cursor e outros, ou por chaves de API. O reconhecimento de fala e os atalhos locais rodam no próprio PC, segundo o README.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 7,
+      "name": "nb3-pixel-craft",
+      "timestamp": "02:36",
+      "github_url": "https://github.com/cayden970207/nb3-pixel-craft",
+      "summary_pt": "O nb3-pixel-craft é uma skill de agente de código aberto para criar um jogo em pixel art mesmo sem saber desenhar. A pessoa descreve o que imagina ao agente de IA, que produz personagens, animais de estimação, lugares, objetos e roupas prontos para o jogo. Segundo o README, o kit inclui estilos iniciais, manequins para sprites de personagens em visões isométrica e de cima, um extrator de grade sem perdas e um montador de folhas de sprites com espelhamento automático. Ele é voltado a quem quer montar personagens e cenários em pixel art a partir de instruções em linguagem natural.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 8,
+      "name": "Mirabase",
+      "timestamp": "03:01",
+      "github_url": "https://github.com/mirabase/mirabase",
+      "summary_pt": "O Mirabase é um sistema de memória e contexto de código aberto para agentes de IA, resumido pelo projeto como arquivos que entram e contexto que sai. Ele reúne arquivos versionados, conhecimento pesquisável e memória de longo prazo, e seu compilador de contexto monta, para cada tarefa, um único pacote de contexto citado e dentro de um orçamento de tokens. Um mesmo Space pode ser compartilhado por Claude Code, Codex, Cursor e qualquer cliente MCP, e aplicativos acessam o sistema por API REST ou pelos SDKs. Segundo o README, ele pode ser auto-hospedado ou usado na nuvem do próprio projeto, com a mesma engine e API.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 9,
+      "name": "tablextract",
+      "timestamp": "03:25",
+      "github_url": "https://github.com/context-dot-dev/tablextract",
+      "summary_pt": "O tablextract transforma tabelas desorganizadas em HTML e em PDFs baseados em texto em JSON limpo e estruturado. Segundo o README, ele usa um modelo pequeno, roda offline em Node.js e em navegadores e não exige chave de API. Ele pode ser usado como biblioteca em um aplicativo ou pela linha de comando, com saídas em registros estruturados, grade de células ou prévia legível. Para PDFs, ele trabalha com páginas de texto selecionável, e o próprio README observa que páginas escaneadas precisam de OCR antes.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 10,
+      "name": "Orbit",
+      "timestamp": "03:52",
+      "github_url": "https://github.com/ashhart/Orbit",
+      "summary_pt": "O Orbit é um aplicativo nativo para iPhone e iPad voltado ao compartilhamento de tela, ao SSH e à transferência de arquivos com computadores Mac e Linux. O usuário salva um computador com seu endereço local e seu endereço Tailscale, conectando pela rede local em casa e pela tailnet fora dela. Segundo o README, ele permite controlar a área de trabalho por toque ou usar o telefone como trackpad, manter terminais persistentes em espaços de trabalho SSH, navegar em arquivos por SFTP e acompanhar leituras de uso das máquinas. Ele também traz um companheiro para Apple Watch, para passar entre leituras recentes dos dispositivos.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 11,
+      "name": "anime-pilot",
+      "timestamp": "04:19",
+      "github_url": "https://github.com/andrewtdiz/anime-pilot",
+      "summary_pt": "O anime-pilot é uma personagem de anime construída inteiramente a partir de código no Clay Engine, sem Blender, sem gerador de malha e sem arquivo de modelo no repositório, segundo o README. Corpo, rosto, cabelo e roupas são calculados a partir de tabelas de números medidos em desenhos, e os olhos são desenhados por um shader a partir de curvas. Cabelo e casaco se movem com molas e repousam sobre o corpo, e os passos também vêm de números, em ritmos que vão de um passeio a uma corrida. Ao rodar o projeto, a personagem é gerada e aberta em um visualizador, e alterar um número no código muda o resultado.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 12,
+      "name": "PacketTriage",
+      "timestamp": "04:45",
+      "github_url": "https://github.com/devzeroo/PacketTriage",
+      "summary_pt": "O PacketTriage mostra o que há de errado com uma rede a partir de um arquivo PCAP, rodando inteiramente no navegador. Segundo a descrição do repositório, ele traz assinaturas para solução de problemas e DFIR, indicação de causa raiz, grafo de investigação, mapa mundial do tráfego, inventário de ativos, linha do tempo de incidentes e comparação antes e depois. Segundo o README, ele lê a captura, nomeia o que está quebrado em linguagem simples, mostra os pacotes que sustentam o diagnóstico e fornece o filtro do Wireshark para conferência. O projeto se apresenta como uma etapa de triagem antes do mergulho profundo em outras ferramentas.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 13,
+      "name": "rattle",
+      "timestamp": "05:11",
+      "github_url": "https://github.com/rattle-foundation/rattle",
+      "summary_pt": "O Rattle é uma linguagem de programação com sintaxe parecida com a de Rust, mantida pela Rattle Foundation. Ao escrever uma função, a pessoa declara acima dela o que ela garante, e o compilador, junto do assistente de provas AnTT, verifica se o código cumpre essa promessa ou mostra onde a prova falha, segundo o README. O projeto se volta, portanto, à verificação formal de programas. Há downloads para Linux e Windows, e o verificador de provas também roda em Macs com Apple silicon, segundo o README. O projeto se apresenta como comunitário e independente.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 14,
+      "name": "open-maker",
+      "timestamp": "05:34",
+      "github_url": "https://github.com/afterlight-engineering/open-maker",
+      "summary_pt": "O Open Maker é uma ferramenta gratuita e de código aberto de texto para CAD com IA, voltada à impressão 3D. A pessoa descreve o que quer, e a IA que ela já usa projeta a peça em 3D de forma paramétrica, permitindo ajustar medidas por controles, desmontar o modelo, vê-lo sobre uma mesa e prepará-lo para imprimir. Segundo o README, ele roda no próprio computador, em Mac ou Windows, com Claude Code, Codex ou Cursor, e também pode ser iniciado pelo navegador. Os desenhos geram arquivos reais para a impressora ou para programas de CAD, como STL, 3MF e STEP, segundo o README.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 15,
+      "name": "bloodql",
+      "timestamp": "05:58",
+      "github_url": "https://github.com/UrosNikolic/bloodql",
+      "summary_pt": "O bloodql é uma interface gráfica de código aberto para bancos de dados, para macOS e Linux, segundo a descrição do repositório. Ele trabalha com PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse, Convex, Trino e Cloudflare D1. Segundo o README, qualquer consulta pode virar um painel com gráficos e outros elementos visuais, e agentes como Claude Code, Codex e Cursor podem ser conectados via MCP para ler o esquema, escrever consultas e montar painéis, pedindo confirmação antes de alterar linhas. O README também destaca explicação de consultas lentas em linguagem simples, comparação de esquemas e um modo de proteção para bancos sensíveis.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 16,
+      "name": "opencities",
+      "timestamp": "06:25",
+      "github_url": "https://github.com/william-wei-zhu/opencities",
+      "summary_pt": "O OpenCities é um mapa 3D de código aberto de cidades reais e parques nacionais, construído de forma colaborativa. No site, a pessoa escolhe um avatar e percorre uma cidade a pé, em um carro ou em um tapete mágico, encontra outras pessoas no mesmo lugar e visita os marcos mais conhecidos de cada cidade. Segundo o README, todo o código e os dados das cidades estão no repositório, qualquer pessoa pode contribuir usando a IA que já utiliza, e qualquer cidade pode ser usada gratuitamente em outro projeto. As contribuições podem adicionar ou melhorar cidades, áreas, prédios e negócios, seguindo regras comuns de posição real, leveza e alinhamento com os vizinhos.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 17,
+      "name": "illustrate",
+      "timestamp": "06:49",
+      "github_url": "https://github.com/boraiks/illustrate",
+      "summary_pt": "O illustrate é uma skill de agente: a pessoa nomeia uma coisa e recebe um corte interativo que mostra como ela funciona. Segundo o README, a skill gera uma página explicativa com um desenho que pode ser manipulado, aberto em corte e girado, cobrindo máquinas como motores e bombas e também órgãos e partes do corpo humano. Ela é instalada na pasta de skills de agentes como Claude Code, Codex e Antigravity, e o pedido pode ser feito na própria língua do usuário. A página gerada explica o funcionamento do item nomeado a partir desse pedido.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 18,
+      "name": "esp32-space-observatory",
+      "timestamp": "07:13",
+      "github_url": "https://github.com/Keven-Crick/esp32-space-observatory",
+      "summary_pt": "O esp32-space-observatory é um projeto para ouvir satélites com uma placa ESP32-C6 e uma antena adesiva em uma janela, segundo a descrição do repositório. Ele traz um firmware apenas de recepção, construído sobre o ESP-SDR, com decodificadores para Starlink Direct to Cell, LTE e 5G NR. Segundo o README, trata-se de um scanner passivo que mede energia de rádio e lê transmissões públicas não criptografadas, sem decodificar chamadas ou mensagens privadas, e sem transmitir. O projeto inclui ainda uma página ao vivo com o céu em 3D e compartilhamento público opcional pelo ListenToSpace.com.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 19,
+      "name": "skylight",
+      "timestamp": "07:41",
+      "github_url": "https://github.com/COPPSARY/skylight",
+      "summary_pt": "O skylight é uma ilha dinâmica leve e nativa para o topo da área de trabalho no Windows 11, no macOS e no Linux, escrita em Rust. Em uma única barra, ele mostra a música em reprodução, com forma de onda ao vivo, e os limites de uso de ferramentas de IA, expandindo-se para o restante das funções quando o usuário aponta para ele e saindo do caminho das janelas. Entre os recursos estão controles de música com letras sincronizadas, acompanhamento de sessões de IA, status de builds e testes ao prefixar comandos com `sky`, informações de chamadas, alertas do sistema, timer de foco, lista de tarefas do dia, calendário, histórico da área de transferência e uma prateleira para arrastar arquivos e links. A barra é personalizável com temas, plugins e até um mascote em pixel art, e pode se ocultar enquanto uma janela ocupa o seu lugar.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 20,
+      "name": "spamml",
+      "timestamp": "08:05",
+      "github_url": "https://github.com/coworkinc/spamml",
+      "summary_pt": "O spamml é um modelo pequeno de detecção de spam e phishing para e-mail que roda em qualquer ambiente onde JavaScript roda. Segundo o README, ele não tem dependências nem faz chamadas de rede, é distribuído como JavaScript ESM simples para Node, Cloudflare Workers e navegadores, e devolve a probabilidade de uma mensagem ser indesejada a partir do conteúdo dela. A análise lê apenas a mensagem — assunto, texto, HTML, remetente, Reply-To e nomes e tipos de anexos — e não verifica SPF, DKIM, DMARC ou listas de bloqueio, que o README recomenda manter. O resultado inclui indicadores como sinalização, tipo, motivos em linguagem simples, categoria opcional e uma impressão digital da redação visível, além de um mecanismo de remetentes confiáveis ligado à verificação do remetente.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 21,
+      "name": "excalidraw-rs",
+      "timestamp": "08:29",
+      "github_url": "https://github.com/Venom-a/excalidraw-rs",
+      "summary_pt": "O excalidraw-rs traz o editor Excalidraw como um aplicativo nativo para Windows, Linux e macOS, escrito em Rust e sem navegador embutido, abrindo e salvando arquivos `.excalidraw` comuns; o README ressalta que é um projeto independente, sem vínculo ou endosso da equipe do Excalidraw. Ele oferece as ferramentas de desenho e o visual desenhado à mão do Excalidraw, com abas, modo escuro, página inicial, encaixe entre formas, modos zen e de visualização e minimapa. Inclui ainda fontes do sistema e do próprio Excalidraw, suporte a textos da direita para a esquerda, biblioteca de formas e imagens reutilizáveis, apresentações a partir dos quadros, exportação para PDF e PowerPoint e gráficos a partir de tabelas. Também traz paleta de comandos, conversão de Mermaid para formas editáveis e recursos com IA — como texto para diagrama e desenho por aplicativos de IA — usando chave de API própria ou um modelo local, mas sem a colaboração ao vivo da versão web.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 22,
+      "name": "system-lens",
+      "timestamp": "08:53",
+      "github_url": "https://github.com/Itskorrah/system-lens",
+      "summary_pt": "O system-lens (SystemLens) é um aplicativo de desktop gratuito, de código aberto e local-first para entender, controlar e otimizar um PC com Windows, explicando em linguagem simples o que encontra e mostrando cada alteração antes de aplicá-la, com desfazer quando isso é possível. Segundo o README, ele roda inteiramente no próprio PC, sem conta e sem telemetria, usando a internet apenas em ações pontuais como buscar aplicativos ou atualizações e testar a conexão. Na visão geral, executa verificações baseadas em evidências — como travamentos, saúde do disco e pressão de memória — e, na atividade, acompanha processador, memória, disco, gráficos e rede, com processos agrupados por aplicativo e serviços explicados. Também mapeia o armazenamento e encontra duplicados, mostra custos de repositórios e caches para desenvolvedores, ajuda na limpeza e nos aplicativos de inicialização, lista aplicativos instalados e pré-instalados, reúne configurações e ajustes do Windows e mantém uma linha do tempo do que mudou no sistema.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+    },
+    {
+      "n": 23,
+      "name": "dot-agents",
+      "timestamp": "09:16",
+      "github_url": "https://github.com/hidsp/dot-agents",
+      "summary_pt": "Segundo a descrição do repositório, o dot-agents gerencia regras, habilidades (skills), prompts e a configuração MCP de agentes de codificação com IA a partir de uma única fonte de verdade. Para isso, oferece uma CLI e um SDK em TypeScript. A proposta é centralizar em um só lugar aquilo que orienta o comportamento desses agentes, em vez de manter essas definições espalhadas.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 24,
+      "name": "slashfx",
+      "timestamp": "09:41",
+      "github_url": "https://github.com/KanghyuckMoon/slashfx",
+      "summary_pt": "Segundo a descrição do repositório, o slashfx gera efeitos de corte de espada a partir de poucos números. Os efeitos são exportados como flipbooks para uso no Unity e no Godot. O projeto é escrito em Rust e é voltado a quem cria efeitos visuais para jogos nessas duas engines.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 25,
+      "name": "nemo-for-blender",
+      "timestamp": "10:04",
+      "github_url": "https://github.com/mysteropodes/nemo-for-blender",
+      "summary_pt": "Segundo a descrição do repositório, o nemo-for-blender, apresentado como Nemo Kit, busca unir a potência do Blender à simplicidade de um aplicativo de motion design. Ele traz linha do tempo em camadas, chaves (keys), expressões, efeitos e desenho 2D. A descrição ressalta que é um projeto independente, sem afiliação com a Adobe, e o repositório é em Python.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 26,
+      "name": "zero-dive",
+      "timestamp": "10:32",
+      "github_url": "https://github.com/ZeroTheGOAT/zero-dive",
+      "summary_pt": "Segundo a descrição do repositório, o zero-dive permite controlar um PC com Windows por voz, usando qualquer modelo de IA. O projeto é escrito em Python. A descrição não detalha quais comandos de voz são suportados nem como a integração com os modelos é configurada.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 27,
+      "name": "konyok",
+      "timestamp": "10:58",
+      "github_url": "https://github.com/oy-ai/konyok",
+      "summary_pt": "Segundo a descrição do repositório, o konyok é um motor de inferência local de LLMs escrito em Rust para Macs com Apple silicon. A descrição cita servidor compatível com a API da OpenAI, suporte a GGUF, batching contínuo e MTP entre os recursos. Quanto ao desempenho, a descrição atribui ao projeto um ganho sobre o llama.cpp em requisições paralelas, afirmação do próprio autor que não é reproduzida aqui como fato independente.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 28,
+      "name": "bookworm",
+      "timestamp": "11:30",
+      "github_url": "https://github.com/resarytrew/bookworm",
+      "summary_pt": "Segundo a descrição do repositório, o bookworm é um leitor 3D de arquivos PDF, EPUB, FB2 e TXT, com viradas de página realistas. Ele permite anotações manuscritas e iluminação ajustável durante a leitura. A estante de livros fica local no navegador, e o projeto é escrito em TypeScript.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 29,
+      "name": "live-weights",
+      "timestamp": "11:55",
+      "github_url": "https://github.com/Aero-by-AI/live-weights",
+      "summary_pt": "Segundo a descrição do repositório, o live-weights permite editar os pesos de um LLM local em execução, em modelos GGUF servidos via llama.cpp ou Gufo. Ele reúne um editor de pesos ao vivo, um depurador e ferramentas de interpretabilidade. A edição é feita sem novo treinamento e sem recarregar o modelo, conforme a descrição, e o projeto é escrito em Python.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 30,
+      "name": "bloodmotion",
+      "timestamp": "12:18",
+      "github_url": "https://github.com/bikinmotion/bloodmotion",
+      "summary_pt": "Segundo a descrição do repositório, o bloodmotion se apresenta como uma alternativa ao Hyperframes, escrita na linguagem Blood. Trata-se de um motor que converte HTML em vídeo sem usar um navegador. A descrição não detalha formatos de saída nem recursos de animação suportados.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 31,
+      "name": "FigSmith",
+      "timestamp": "12:45",
+      "github_url": "https://github.com/jameshyojaelee/FigSmith",
+      "summary_pt": "Segundo a descrição do repositório, o FigSmith é um estúdio local-first, sob licença MIT, para figuras biológicas e animações científicas. Ele funciona em desktop, no navegador e por linha de comando (CLI). A descrição o vincula ao OpenScienceInfra.com, e o projeto é escrito em Python.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 32,
+      "name": "kiri",
+      "timestamp": "13:15",
+      "github_url": "https://github.com/ErikHellman/kiri",
+      "summary_pt": "Segundo a descrição do repositório, o kiri é um editor de texto para macOS, descrito pelo autor como rápido e de visual bonito. O projeto é escrito em Swift. A descrição é breve e não detalha recursos de edição, extensões ou formatos suportados.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 33,
+      "name": "tahoeui",
+      "timestamp": "13:37",
+      "github_url": "https://github.com/bravohenry/tahoeui",
+      "summary_pt": "Segundo a descrição do repositório, o tahoeui oferece uma única interface em React para pessoas e para agentes. Ainda segundo a descrição, ele traz componentes editáveis construídos com UI SDK e AI SDK. O projeto é escrito em TypeScript e é voltado a interfaces usadas tanto por usuários humanos quanto por agentes.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 34,
+      "name": "rustpdf",
+      "timestamp": "14:05",
+      "github_url": "https://github.com/badgujarkunal93-blip/rustpdf",
+      "summary_pt": "Segundo a descrição do repositório, o rustpdf reúne ferramentas offline de PDF para Windows e Linux, construídas em Rust — a descrição fala em 30 ferramentas, número do próprio autor. Com ele, é possível pré-visualizar, reordenar, unir, comprimir e converter PDFs localmente. O trabalho com os arquivos é feito na própria máquina, sem depender de serviço online, conforme a descrição.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    },
+    {
+      "n": 35,
+      "name": "DepBisect",
+      "timestamp": "14:31",
+      "github_url": "https://github.com/DoneitP1/DepBisect",
+      "summary_pt": "Segundo a descrição do repositório, o DepBisect encontra combinações de atualizações de dependências que quebram os testes do projeto. A busca é feita em ambientes Python limpos e reproduzíveis. O projeto é escrito em Python e é voltado a isolar qual combinação de versões atualizadas causa a falha.",
+      "note": "Identidade confirmada em 2026-12-30: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 23 — recoleta pendente), sem afirmação numérica pendente."
+    }
+  ]
+}
