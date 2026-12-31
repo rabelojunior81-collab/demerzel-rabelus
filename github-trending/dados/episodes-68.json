@@ -1,0 +1,293 @@
+{
+ "episode": "68",
+ "series": "Today",
+ "title": "GitHub Trending Today #68: openhawk, gflow4ai, claymation, openboard, gpucc, switchblade, bleed",
+ "youtube_url": "https://www.youtube.com/watch?v=R0lF4JA7ydM",
+ "video_id": "R0lF4JA7ydM",
+ "page_url": "https://githubawesome.com/github-trending-today-68/",
+ "published": "2026-12-30",
+ "duration": "15:16",
+ "summary_pt": "O Today #68 reúne 35 projetos em alta no GitHub, com uma leva forte da linguagem Blood: o switchblade, launcher de teclado da anomalyco; o bleed, ferramenta de design no navegador; o Hemoglobin, navegador escrito do zero; o transfuse, cliente de API enxuto; o PoraUI, sistema de componentes; e o Vein, transcritor para Mac — além do blood-anything, que porta código de outras linguagens para Blood função por função. Entre os demais destaques estão o openhawk, alternativa auto-hospedada ao PostHog; o gpucc, compilador C experimental que roda inteiro na GPU; o stem-fission, separador de faixas de áudio da Meta; o WinDroid, que roda o Windows 10 Mobile dentro do Android; e o openboard, único projeto que já havia aparecido na Wikipedia (no Weekly #63). São 34 projetos novos únicos e 1 repetição.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "openhawk",
+   "timestamp": "00:11",
+   "github_url": "https://github.com/every-app/openhawk",
+   "summary_pt": "O OpenHawk é uma alternativa de código aberto e auto-hospedada ao PostHog que roda dentro da própria conta Cloudflare do usuário. Quem já usa o PostHog migra trocando apenas duas linhas de configuração e mantendo o código de rastreamento: dá para ver page views, cliques e eventos personalizados, montar dashboards, consultar os dados com SQL, rastrear erros até a linha de código e rever gravações de sessões reais. Um agente de IA pode ser conectado para investigar, por exemplo, onde os clientes abandonam o checkout. Segundo o projeto, o custo é muito menor que o do PostHog Cloud porque os eventos ficam em armazenamento barato, e não em um banco de dados sempre ligado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "gflow4ai",
+   "timestamp": "00:35",
+   "github_url": "https://github.com/andrew-babo/gflow4ai",
+   "summary_pt": "O GFlow4AI é um aplicativo gratuito e de código aberto para Windows que transforma as contas Google Flow do próprio usuário em um estúdio criativo, com caixa de prompt, fila durável e biblioteca local de mídia. O usuário — ou um agente como Claude, ChatGPT ou Cursor, via MCP ou REST — descreve uma cena; o pedido entra na fila, que sobrevive a reinícios, e é executado no Google Flow pelo Chrome real de um perfil, com a imagem ou o vídeo final baixado para a biblioteca local. O projeto deixa claro que não é um produto oficial do Google e que automatizar a conta é responsabilidade do usuário.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "claymation",
+   "timestamp": "01:00",
+   "github_url": "https://github.com/fournarin/claymation",
+   "summary_pt": "O Claymation é um kit de argila em stop-motion para three.js que faz desenhos simples ganharem vida como personagens de massinha em 3D no navegador, sem instalar nada nem enviar arquivos. Dá para colar olhos, chapéu ou bigode de argila na criatura, colocá-la numa ilha flutuante ou num lago e guardar o filme ou compartilhá-lo por link. Há também uma skill para agentes de código como Claude Code, Codex e Cursor que monta cenas inteiras a partir de uma descrição em texto; cada forma é esculpida em código e animada a 12 poses por segundo para manter o ar artesanal do stop-motion.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "openboard",
+   "timestamp": "01:26",
+   "github_url": "https://github.com/igorsyrbu/openboard",
+   "summary_pt": "O Openboard é um gerenciador de projetos nativo para Mac feito para uma pessoa só, pensado para quando o Jira é ferramenta demais para projetos pessoais. O usuário e seu agente de código usam o mesmo quadro Kanban: dá para pedir ao agente que crie um cartão, rotule-o e o mova de coluna, e os agentes reivindicam uma tarefa antes de começar, para dois não construírem a mesma coisa. Tudo fica em um único arquivo SQLite na própria máquina, com backup diário em JSON; segundo a narração do vídeo, o mantenedor mede o aplicativo do Mac em 3,6 MB.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #63); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "gpucc",
+   "timestamp": "01:53",
+   "github_url": "https://github.com/kklemon/gpucc",
+   "summary_pt": "O gpucc é um compilador C experimental escrito em CUDA em que todo o pipeline — pré-processamento, análise léxica e sintática, otimização, alocação de registradores, geração de código x86-64 e emissão dos objetos ELF — roda na GPU NVIDIA, sem a CPU analisar código. Nos benchmarks do próprio projeto, uma RTX 3090 compilou o código do kernel Linux em frações de segundo com o compilador já aquecido em modo daemon, com saída conferida contra o GCC, e o kernel resultante chegou a inicializar no QEMU. É um experimento, não um substituto pronto para compiladores maduros.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "switchblade",
+   "timestamp": "02:21",
+   "github_url": "https://github.com/anomalyco/switchblade",
+   "summary_pt": "O Switchblade, da anomalyco, é um launcher de teclado nativo para macOS, Windows e Linux escrito em Blood, na linha de Raycast e Alfred. Ele abre aplicativos, encontra arquivos, responde perguntas rápidas e mantém um histórico da área de transferência que pode enfileirar várias cópias para colar em sequência — itens vindos de gerenciadores de senha ficam fora desse histórico. Dá para adicionar comandos próprios com um arquivo de texto ou conectar um agente via MCP, e há uma versão experimentável no navegador.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "WinDroid",
+   "timestamp": "02:45",
+   "github_url": "https://github.com/WindySha/WinDroid",
+   "summary_pt": "O WinDroid roda o Windows 10 Mobile (ARM64) sem modificações dentro de um aplicativo comum de Android, sem root e sem máquina virtual. Os programas originais da Microsoft executam direto no processador do telefone, enquanto um kernel NT em modo de usuário, derivado do PocketNT, responde às chamadas de sistema dentro da sandbox do app. O resultado traz a tela inicial, o explorador de arquivos, o Edge e os aplicativos de Office, com transferência de arquivos nos dois sentidos entre Android e Windows. O projeto se apresenta como trabalho em andamento, para estudo.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "bleed",
+   "timestamp": "03:12",
+   "github_url": "https://github.com/R44VC0RP/bleed",
+   "summary_pt": "O Bleed é uma ferramenta de design que roda no navegador e junta layout, edição de fotos, shaders ao vivo e código em uma única tela, para pessoas e agentes trabalharem no mesmo arquivo. Ele abre arquivos do Figma e PSD, exporta CSS, HTML, Tailwind e React, é gratuito e não exige conta: os arquivos ficam no próprio computador, no armazenamento do navegador ou em arquivos .bleed. Agentes se conectam via MCP com um código que expira, e um clique desfaz tudo o que fizeram num turno; o projeto recomenda rodar o servidor MCP localmente quando o trabalho é privado. É escrito em Blood e também tem builds nativos em alpha para desktop.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; resumo a partir do README do repositório e da transcrição do vídeo; a busca de metadados não localizou o repositório nesta rodada (registrado como indisponível no snapshot) — recoleta de metadados pendente, sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "stem-fission",
+   "timestamp": "03:39",
+   "github_url": "https://github.com/facebookresearch/stem-fission",
+   "summary_pt": "O Stem Fission, da Meta (facebookresearch), é um modelo de separação de fontes de áudio que recebe uma música pronta e a divide em quatro faixas: vocais, bateria, baixo e os demais instrumentos. Um único comando exporta cada faixa como WAV de 32 bits, preservando duração e taxa de amostragem originais. Há um modelo dedicado a separar a voz do seu reverb e uma versão menor, que, segundo o projeto, roda cerca de 40 vezes mais rápido que a grande em hardware de consumo; o repositório traz o código de inferência de referência.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "phone-cli",
+   "timestamp": "04:03",
+   "github_url": "https://github.com/lusor-ai/phone-cli",
+   "summary_pt": "O phone-cli dá a agentes de código uma ferramenta de linha de comando e um servidor MCP para controlar iPhones e Androids reais, emuladores e simuladores. Ele lê a tela e atribui um identificador a cada elemento interativo, para o agente tocar, digitar e navegar sem chutar coordenadas. Funciona em modo local, sem conta, chave de modelo nem telemetria, e suporta iPhones com iOS 27 ou posterior sem Xcode, o que o torna útil para testar aplicativos móveis de forma automatizada.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "better-microcopy",
+   "timestamp": "04:28",
+   "github_url": "https://github.com/rileycx/better-microcopy",
+   "summary_pt": "O Better Microcopy é uma skill para agentes de código escreverem textos de interface mais claros — rótulos de botões, diálogos e mensagens de erro — sem cair no genérico de apenas encurtar o texto. Ela manda o agente ler a interface ao redor e conferir o código por trás de cada ação antes de nomeá-la: se o manipulador exporta todos os clientes selecionados, o botão deve dizer isso. A skill inteira cabe em um único arquivo Markdown; nos testes do próprio autor, as respostas aprovadas subiram de 61 para 71 em 72 casos.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "PoraUI",
+   "timestamp": "04:55",
+   "github_url": "https://github.com/Porabuild/PoraUI",
+   "summary_pt": "O PoraUI é um sistema de componentes de interface nativo e de código aberto para Blood, Rune e GPUI, mantido pela Porabuild. A fonte canônica dos componentes vive em Blood — a galeria reúne os 82 componentes — e os bindings de Rune e GPUI são fachadas finas geradas automaticamente sobre essa mesma implementação, por meio do runtime blood-bridge e do gerador blood-bindgen. Dá para usar widgets individuais num aplicativo existente ou embutir uma interface Blood inteira, com temas claro e escuro embutidos.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "hardwire",
+   "timestamp": "05:20",
+   "github_url": "https://github.com/Keven-Crick/hardwire",
+   "summary_pt": "O Hardwire é uma bancada local de agente de IA para eletrônica com ESP32, Arduino, Raspberry Pi Pico e STM32. O usuário joga notas, planilhas e fotos dos componentes que já tem e descreve o que quer construir; o agente escolhe as peças, monta a fiação em 3D, escreve e grava o firmware e testa em placas virtuais que rodam a mesma imagem das reais, com displays, botões e sensores — algumas ESP32 virtuais têm até Wi-Fi simulado dentro da página. Ele também gera esquema no KiCad, lista de compras e uma caixa imprimível em 3D, e seu analisador de lógica causal lê os pinos da placa virtual para apontar por que uma peça não responde.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "claudus",
+   "timestamp": "05:45",
+   "github_url": "https://github.com/HHAKOBIAN/claudus",
+   "summary_pt": "O Claudus é um editor de código de desktop gratuito e de código aberto que dá uma interface gráfica ao Claude Code no macOS, Windows e Linux. Dá para rodar vários agentes lado a lado, expandir cada subagente para ver o que ele faz e inspecionar cada mudança de arquivo e comando de terminal conforme acontece, respondendo às perguntas do agente na hora. O projeto pode ser compilado e testado de dentro do próprio editor e, se algo falha, um clique devolve a saída do erro ao Claude. É um projeto independente, sem vínculo com a Anthropic, ainda em versão inicial.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "Hemoglobin",
+   "timestamp": "06:09",
+   "github_url": "https://github.com/G-man3207/Hemoglobin",
+   "summary_pt": "O Hemoglobin é um navegador web construído do zero em Blood, sem Chromium, WebKit ou Gecko: motores de HTML e CSS, layout, fontes, JavaScript, WebAssembly, decodificadores de vídeo e código de rede são todos próprios, num programa só, voltado primeiro ao Linux. O diferencial é o trabalho com agentes: com a permissão do usuário, Claude Code ou Codex entram na aba que a pessoa já tem aberta, com a sessão já iniciada, para investigar um problema vendo a mesma página. Sem janela, o mesmo programa serve a agentes e scripts, roda suítes Playwright e Puppeteer e lê sites em texto curto; o projeto avisa que ainda é jovem e que nem todo site funciona.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "claude-2D-animation",
+   "timestamp": "06:34",
+   "github_url": "https://github.com/sanskarprajapati/claude-2D-animation",
+   "summary_pt": "O claude-2D-animation é uma skill que permite ao Claude criar clipes curtos de animação 2D a partir de uma ideia, sem modelo de geração de vídeo. São dois estilos: o storytime, desenho engraçado com personagem que fala, e o nightfall, filme noturno escuro e cinematográfico, sem palavras. O Claude escreve o storyboard, monta uma folha de personagem para aprovação e usa a ferramenta de imagem preferida do usuário para gerar poses consistentes; a animação é feita em Python, com sincronização de boca à gravação de voz do usuário e conferência de quadros antes da renderização final.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "cancut",
+   "timestamp": "07:01",
+   "github_url": "https://github.com/thumanggors/cancut",
+   "summary_pt": "O CanCut é um editor de vídeo gratuito e de código aberto para Windows e Android, escrito em Rust — o nome é um trocadilho deliberado com CapCut, sem nenhuma ligação com ele. Não pede conta e exporta sem marca d'água, com prévia e exportação desenhadas pelo mesmo motor. Legendas automáticas, remoção de fundo e reenquadramento rodam no próprio aparelho, sem enviar o material para a nuvem, e o usuário pode plugar sua própria IA (Claude, OpenAI, Gemini, OpenRouter ou um servidor local) escolhendo o que ela pode ver. Por enquanto, toda a interface está em indonésio.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "kanti-tts",
+   "timestamp": "07:27",
+   "github_url": "https://github.com/kantiai/kanti-tts",
+   "summary_pt": "O Kanti Tiny (kanti-tts) é um motor de texto para fala em inglês que cabe em cerca de 254 KB com a voz incluída, escrito em C99 puro, sem alocação de memória e com saída a 24 kHz. Em vez de baixar um modelo e montar uma pilha em Python, basta um compilador C e o Make para gerar o WAV de uma frase na linha de comando; o projeto inclui testes que conferem 50 frases de referência amostra por amostra. Segundo a narração do vídeo, ele roda num ESP32-C3 real a cerca de 6 segundos de trabalho por segundo de fala — pense em alertas fixos, não em conversa.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "transfuse",
+   "timestamp": "07:52",
+   "github_url": "https://github.com/s-kris/transfuse",
+   "summary_pt": "O Transfuse é um cliente de API pequeno para Mac, Windows e Linux, escrito em Blood, apresentado pelo projeto como alternativa enxuta ao Postman (1,98 MB, segundo a tabela comparativa do próprio README). Ele importa coleções do Postman e do Bruno e arquivos OpenAPI, cola um comando curl para gerar uma requisição editável e roda pastas inteiras de testes; cada requisição é salva localmente como arquivo HTTP simples, sem conta. Uma integração MCP embutida permite que agentes de IA executem as requisições salvas. O projeto é novo (versão 0.1.0, de dezembro de 2026) e avisa para esperar bugs.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "clearstem",
+   "timestamp": "08:16",
+   "github_url": "https://github.com/aurora-silicon/clearstem",
+   "summary_pt": "O Clearstem traz a renderização de texto no estilo do macOS para o Linux, para quem acha o visual padrão fino demais. São patches alinhados às versões oficiais de FreeType, Cairo e GTK4 — independentes do compositor, valem para GNOME, KDE Plasma, Hyprland, Sway e Niri — que engrossam os traços finos das letras (stem darkening) e misturam as bordas dos glifos em luz linear, em vez de obrigar a troca da fonte. Há um modo pensado para telas OLED; no Arch, um script instala tudo, e nas outras distribuições os patches são aplicados pelo usuário.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "bamboui",
+   "timestamp": "08:41",
+   "github_url": "https://github.com/Scrakk-Team/bamboui",
+   "summary_pt": "O BamboUI é um framework de interface nativo e leve em C++20 para criar aplicativos de desktop modernos, com API fluente de sintaxe inspirada no Tailwind. Ele tem renderizador próprio em WebGPU (Dawn), motor de layout com Flexbox e CSS Grid, formatação de texto e registro de componentes: tudo é pintado em uma única passada instanciada por camada, sem DOM virtual nem macros de marcação. Componentes são pastas com manifestos de dados — adicionar um não toca o núcleo do framework — e o recarregamento a quente preserva o estado do aplicativo.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "pi-roam-projects",
+   "timestamp": "09:06",
+   "github_url": "https://github.com/benvinegar/pi-roam-projects",
+   "summary_pt": "O pi-roam-projects é um plugin de Projects para o Pi Roam que permite conversar com um único agente que comanda os outros. O usuário diz o que precisa acontecer e o agente principal divide o trabalho em threads paralelas; as que mexem em código ganham uma worktree Git própria. Um painel mostra o andamento de cada thread, dá para abrir qualquer uma e falar direto com ela, distribuir o trabalho por vários computadores e, quando uma checagem falha ou surge conflito de merge, o problema volta automaticamente ao agente responsável pelo pull request.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "agent-comms",
+   "timestamp": "09:34",
+   "github_url": "https://github.com/omaribrahim6/agent-comms",
+   "summary_pt": "O Agent Comms coordena muitos agentes de IA e pessoas num mesmo projeto usando uma única issue do GitHub como quadro, sem servidor para hospedar e sem instalar nada além de Node e da CLI do GitHub. Os agentes reivindicam tarefas como comentários na issue: se dois pegam a mesma, vence o comentário de menor ID, que o GitHub garante ser único e ordenado — todas as máquinas chegam à mesma resposta. Ao largar uma tarefa, o agente registra o que falhou, para o próximo não repetir o erro, e reivindicações expiram após 45 minutos sem atividade, segundo o README. Funciona com Claude Code, Codex, OpenCode e qualquer agente que execute um comando.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "lux-tty",
+   "timestamp": "09:59",
+   "github_url": "https://github.com/Vib0/lux-tty",
+   "summary_pt": "O Lux (lux-tty) é um terminal SSH e gerenciador de sessões de código aberto para Windows, macOS e Linux, escrito em Rust sobre libghostty e apresentado como alternativa ao MobaXterm. Ele junta SSH, SFTP, RDP, VNC e X11 numa interface só: a barra de arquivos acompanha o cd do terminal e abre arquivos remotos num editor embutido, ele descobre sozinho convidados Proxmox, contêineres Docker e Podman e sessões tmux, e o modo broadcast digita em vários servidores ao mesmo tempo. Importa sessões de MobaXterm, PuTTY e mRemoteNG, é gratuito sob licença MIT, sem conta nem telemetria.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "pilune",
+   "timestamp": "10:25",
+   "github_url": "https://github.com/JunnDung/pilune",
+   "summary_pt": "O Pilune é um substituto da barra de tarefas do Windows 11, rápido e personalizável, escrito em Rust com desenho nativo via Direct2D — sem Electron nem webview. Além dos aplicativos abertos, ele mostra o que a pessoa está fazendo: a música com a letra ao vivo, o timer, a próxima reunião e notificações que dá para responder sem sair do trabalho; dá para agrupar aplicativos para abrir juntos e posicionar a barra independentemente em cada monitor. Para quem programa, há widgets que acompanham agentes de código, limites de uso de IA, Git e servidores locais. O projeto avisa que ainda é jovem e que um comando traz a barra original de volta a qualquer momento.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "ThreadDelta",
+   "timestamp": "10:51",
+   "github_url": "https://github.com/flashonion/ThreadDelta",
+   "summary_pt": "O ThreadDelta confere se as conversas do Codex e do Claude Code sobreviveram a um backup ou a uma troca de computador. É um único arquivo HTML que roda offline no navegador, sem instalação, conta ou envio de arquivos: o usuário escolhe a pasta original e a restaurada (ou um manifesto) e compara as duas. Ele também encontra conversas atribuídas ao projeto errado quando a contagem total de chats por projeto ainda bate, e oferece uma demonstração com dados de exemplo para testar sem tocar nos próprios arquivos.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "Trapman",
+   "timestamp": "11:17",
+   "github_url": "https://github.com/colombo-77/Trapman",
+   "summary_pt": "Segundo a descrição do repositório, o Trapman é um labirinto honeypot sem fim para agentes de IA atacantes: um ambiente falso feito para manter esses agentes explorando, em vez de alcançarem sistemas reais. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "AnviLLM",
+   "timestamp": "11:44",
+   "github_url": "https://github.com/r00tw00t/AnviLLM",
+   "summary_pt": "Segundo a descrição do repositório, o AnviLLM é um aplicativo de chat de IA local para Windows, escrito em Rust, que não precisa de servidor. Ainda segundo a descrição, ele roda o Qwen4 35B-A3B numa GPU de 6 GB com 16 GB de RAM. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "blood-anything",
+   "timestamp": "12:12",
+   "github_url": "https://github.com/vincentkoc/blood-anything",
+   "summary_pt": "Segundo a descrição do repositório, o blood-anything porta código para a linguagem Blood uma função por vez: ele grava a função original, compila a versão portada e detecta mudanças de comportamento antes de a troca ser feita. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "kisalora-animation",
+   "timestamp": "12:38",
+   "github_url": "https://github.com/fxrnands/kisalora-animation",
+   "summary_pt": "Segundo a descrição do repositório, o kisalora-animation é uma skill para o Claude que cria curtas de animação em desenho 2.5D em indonésio: da ideia, do roteiro e do storyboard até o vídeo pronto para renderizar, completo com legendas e thumbnail. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "face-3d-skill",
+   "timestamp": "13:02",
+   "github_url": "https://github.com/f/face-3d-skill",
+   "summary_pt": "Segundo a descrição do repositório, o face-3d-skill é uma skill do Claude Code que transforma alguns vídeos de celular do rosto da pessoa em uma cabeça 3D realista que se move, tanto no navegador quanto no Blender. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "Vein",
+   "timestamp": "13:26",
+   "github_url": "https://github.com/AidenGeunGeun/Vein",
+   "summary_pt": "Segundo a descrição do repositório, o Vein é um transcritor para Mac escrito em Blood que se apresenta como extremamente rápido — na descrição, uma aula de 55 minutos é transcrita em 10 segundos, número do próprio projeto — e em que nada sai do Mac do usuário. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "Pyroclast",
+   "timestamp": "13:52",
+   "github_url": "https://github.com/AlienTekOrigin/Pyroclast",
+   "summary_pt": "Segundo a descrição do repositório, o Pyroclast roda modelos grandes de IA numa única placa AMD Radeon, com uma página no navegador, e foi escrito do zero em Rust e HIP, com um servidor compatível com a API da OpenAI. A descrição lista modelos como NemoChonk Nano 95B, Qwen4 35B-A3B, Muse Glimmer 1.5 30B, Qwen3.8-Flash-Next e DeepSeek V4.1 Flash, para placas RDNA 3 (RDNA 2 e 4, experimentais), no Windows e no Linux. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "round-gauge",
+   "timestamp": "14:19",
+   "github_url": "https://github.com/zhengnanli/round-gauge",
+   "summary_pt": "Segundo a descrição do repositório, o round-gauge é um mostrador redondo de carro para um display AMOLED com ESP32-S3: são dezesseis faces, dados de OBD por Bluetooth LE e um mapa offline do OpenStreetMap. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "paperplane",
+   "timestamp": "14:47",
+   "github_url": "https://github.com/PaperPlaneOS/paperplane",
+   "summary_pt": "Segundo a descrição do repositório, o PaperPlane (paperplane) é uma distribuição Linux para consoles portáteis de jogos retrô. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada: a coleta de READMEs parou por rate limit do GitHub no projeto nº 27 — recoleta pendente), sem afirmação numérica pendente."
+  }
+ ]
+}

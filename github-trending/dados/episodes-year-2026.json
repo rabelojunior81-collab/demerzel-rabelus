@@ -1,0 +1,293 @@
+{
+ "episode": "2026",
+ "series": "Year",
+ "title": "GitHub Trending Year 2026: rea, openclaw, skills, ECC, deepseek-harness, superpowers, andrej-karpathy-skills",
+ "youtube_url": "https://www.youtube.com/watch?v=2dDzya_VCEU",
+ "video_id": "2dDzya_VCEU",
+ "page_url": "https://githubawesome.com/top-35-github-repositories-trending-in-2026/",
+ "published": "2026-12-31",
+ "duration": "15:56",
+ "summary_pt": "O Year 2026 estreia a série anual do canal com os 35 projetos que dominaram o GitHub no ano — e, como o próprio autor observa, uma parcela surpreendente da lista é feita de arquivos de texto ensinando agentes a se comportar: coleções de skills (a do Matt Pocock, a oficial da Anthropic, a do Addy Osmani), diretrizes em um único CLAUDE.md a partir das observações de Andrej Karpathy, o harness tudo-plugin da DeepSeek e o spec-kit do GitHub. Entre os que não são skills: o openclaw, assistente aberto que atende nos aplicativos de mensagem; o orca, que comanda frotas de bots; o graphify e o Understand-Anything, que viram bases de código em grafos consultáveis; e o claude-mem, que dá memória entre sessões aos agentes. Dos 35, 21 são novos nesta Wikipedia e 14 já haviam aparecido ao longo do ano — o humanizer chega à quarta aparição.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "rea",
+   "timestamp": "00:12",
+   "github_url": "https://github.com/morluto/rea",
+   "summary_pt": "Dá a agentes de código uma forma de investigar software sem acesso ao código-fonte, via MCP: inspeciona binários nativos, apps Electron, pacotes Android, sites e mais, devolvendo evidências para o agente seguir. Dá para perguntar como um recurso funciona e o agente rastreia as partes relevantes antes de construir sua versão; a análise roda localmente, com Ghidra, Hopper ou IDA para trabalho nativo mais profundo.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #53); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "openclaw",
+   "timestamp": "00:38",
+   "github_url": "https://github.com/openclaw/openclaw",
+   "summary_pt": "O OpenClaw é um assistente de IA de código aberto que roda no próprio computador do usuário e o encontra nos canais que ele já usa — Discord, iMessage, Slack, Teams, Telegram, WhatsApp e mais de vinte outros —, com aplicativos nativos para macOS, iOS, Android, Windows e Linux. Um único Gateway o executa como assistente pessoal em um laptop ou como assistente compartilhado; estado, memória e credenciais ficam no hardware do usuário, e modelos e harnesses de agentes (Claude, Codex, modelos locais) são plugins trocáveis. O projeto é mantido pela OpenClaw Foundation e não tem plano pago nem serviço hospedado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "skills",
+   "timestamp": "01:03",
+   "github_url": "https://github.com/mattpocock/skills",
+   "summary_pt": "Coleção de skills de agente de Matt Pocock, feitas para engenharia de verdade e não para 'vibe coding': são pequenas, fáceis de adaptar e combináveis entre si, e funcionam com qualquer modelo. A instalação pode ser pelo plugin do Claude Code, que se atualiza sozinho, ou pelo skills.sh, que copia arquivos editáveis para dentro do projeto — o autor recomenda escolher um dos dois caminhos por agente, para não duplicar as skills.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "ECC",
+   "timestamp": "01:30",
+   "github_url": "https://github.com/affaan-m/ECC",
+   "summary_pt": "O ECC se apresenta como um sistema de otimização de desempenho para harnesses de agentes: reúne skills, instintos, memória, segurança e desenvolvimento guiado por pesquisa prévia, para Claude Code, Codex, OpenCode, Cursor e outros. Instala-se como plugin (ecc@ecc) pelos comandos nativos ou pelo instalador guiado; o código aberto é MIT, e existe uma camada hospedada, o ECC Pro, voltada a repositórios privados. O README insiste em instalar só dos canais oficiais do projeto, alertando que espelhos não oficiais podem conter malware.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "deepseek-harness",
+   "timestamp": "01:57",
+   "github_url": "https://github.com/deepseek-ai/deepseek-harness",
+   "summary_pt": "O harness de agentes da própria DeepSeek, cuja ideia organizadora é que tudo é um plugin — inclusive as partes que a maioria dos harnesses fixa no código. É construído sobre o Cordis, um framework de composabilidade já existente com artigo publicado, em vez de uma arquitetura sob medida; Node e NPX abrem uma UI web local na porta 3080. O readme é propositalmente enxuto: sem lista de recursos, sem tabela de benchmarks, sem promessas.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; terceira aparição do projeto na Wikipedia (a primeira foi no Today #45; também no Monthly #10); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "superpowers",
+   "timestamp": "02:21",
+   "github_url": "https://github.com/obra/superpowers",
+   "summary_pt": "Coleção de fluxos de trabalho de engenharia para assistentes de codificação com IA, como TDD, testes assíncronos, depuração sistemática e revisão de código. O projeto carrega esses fluxos automaticamente e permite até colaboração entre agentes paralelos, impondo consistência ao trabalho.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Monthly #1); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "andrej-karpathy-skills",
+   "timestamp": "02:46",
+   "github_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+   "summary_pt": "Um único arquivo CLAUDE.md com diretrizes para melhorar o comportamento do Claude Code, derivadas das observações de Andrej Karpathy sobre as armadilhas dos LLMs ao programar: os modelos fazem suposições sem checar, complicam demais o código e mexem em trechos que não entendem. O arquivo resume a resposta em quatro princípios — pensar antes de codar, simplicidade primeiro, mudanças cirúrgicas e execução guiada por objetivos verificáveis. O repositório é da Multica, plataforma aberta para rodar e gerenciar agentes de código.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "orca",
+   "timestamp": "03:15",
+   "github_url": "https://github.com/stablyai/orca",
+   "summary_pt": "O Orca é um ambiente aberto para rodar uma frota de bots com a assinatura que o usuário já tem (Claude Code, Codex e outros): pede-se uma correção pelo Slack, pelo Linear ou pelo GitHub e recebe-se de volta um pull request testado, executado pelo próprio agente do usuário. Um agente pode dividir uma tarefa grande e disparar agentes trabalhadores em workspaces próprios, trazendo os resultados de volta; dá para rodar na máquina local, em hosts SSH remotos ou em VMs na nuvem, acompanhar pelo aplicativo de celular e alternar entre a interface de conversa e o terminal sem perder o contexto.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "ponytail",
+   "timestamp": "03:40",
+   "github_url": "https://github.com/DietrichGebert/ponytail",
+   "summary_pt": "Plugin que ensina agentes de código a parar mais cedo, reutilizar o que existe, usar a plataforma e só escrever código novo quando a resposta menor realmente falha. Os mantenedores relatam 53% menos código, 26% de custo menor e 41% menos tempo de execução em seu benchmark agentic. A moral é simples: solução preguiçosa, não revisão preguiçosa.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Monthly #8); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "hermes-agent",
+   "timestamp": "04:08",
+   "github_url": "https://github.com/NousResearch/hermes-agent",
+   "summary_pt": "Agente autônomo da Nous Research, baseado no modelo Hermes, com um ciclo de aprendizado embutido: cria habilidades a partir da experiência e guarda conhecimento em memória de longo prazo. Segundo o vídeo, pode rodar numa VPS barata e ser acionado pelo Telegram enquanto trabalha em segundo plano.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #29); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "skills",
+   "timestamp": "04:30",
+   "github_url": "https://github.com/anthropics/skills",
+   "summary_pt": "Repositório público da Anthropic com a implementação das Skills do Claude: pastas de instruções, scripts e recursos que o Claude carrega dinamicamente para executar tarefas especializadas de forma repetível — de criar documentos com a identidade visual de uma empresa a analisar dados com os fluxos de uma organização. As skills de exemplo vão de aplicações criativas (arte, música, design) a tarefas técnicas (testar aplicativos web, gerar servidores MCP) e fluxos corporativos (comunicação, branding); cada uma vive em sua própria pasta, com um arquivo SKILL.md.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "graphify",
+   "timestamp": "04:59",
+   "github_url": "https://github.com/Graphify-Labs/graphify",
+   "summary_pt": "O Graphify transforma a base de código inteira — código, documentação, esquemas SQL, configurações e PDFs — em um grafo de conhecimento consultável, para rastrear dependências e entender como os componentes se conectam sem varrer arquivos um a um. Funciona como a skill /graphify dentro de assistentes como Claude Code, Cursor, Codex e Gemini CLI, com análise local e determinística da árvore sintática, e mantém o grafo sempre ativo ao longo do ciclo de desenvolvimento, dando ao agente um contexto reutilizável entre sessões.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório, sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "agency-agents",
+   "timestamp": "05:28",
+   "github_url": "https://github.com/msitarzewski/agency-agents",
+   "summary_pt": "Coleção que se apresenta, na descrição do repositório, como 'uma agência de IA completa ao alcance dos dedos': um conjunto de agentes especializados — de especialistas em frontend a agentes de comunidade —, cada um com personalidade, processos e entregáveis comprovados. Nesta rodada, o resumo se limita à descrição do repositório, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "ui-ux-pro-max-skill",
+   "timestamp": "05:57",
+   "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "summary_pt": "Skill de IA que, segundo a descrição do repositório, fornece inteligência de design para construir interfaces e experiências de usuário profissionais em múltiplas plataformas. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "opencode",
+   "timestamp": "06:26",
+   "github_url": "https://github.com/anomalyco/opencode",
+   "summary_pt": "O agente de codificação de código aberto da anomalyco — a mesma organização do opencode original e de outros projetos da casa já catalogados nesta Wikipedia. Segundo os metadados coletados, o repositório é escrito majoritariamente em Rust. Nesta rodada, o resumo se limita à descrição do repositório, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "gstack",
+   "timestamp": "06:50",
+   "github_url": "https://github.com/garrytan/gstack",
+   "summary_pt": "Conjunto de ferramentas de Garry Tan para entregar código escrito por agentes com confiança, segundo a descrição do repositório: revisão, QA, uma guarda contra comandos destrutivos e pull requests que carregam a própria evidência, voltado ao Claude Code e a outros agentes de codificação. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "taste-skill",
+   "timestamp": "07:13",
+   "github_url": "https://github.com/Leonxlnx/taste-skill",
+   "summary_pt": "Skills que prometem dar 'gosto' a agentes de codificação, segundo a descrição do repositório: direção de arte, imagens de referência e uma checagem no navegador, em vez das páginas genéricas que agentes costumam gerar. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "spec-kit",
+   "timestamp": "07:40",
+   "github_url": "https://github.com/github/spec-kit",
+   "summary_pt": "Kit de ferramentas oficial do GitHub para ajudar a começar com desenvolvimento guiado por especificação (SDD, spec-driven development) ou com qualquer outro processo, segundo a descrição do repositório. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "caveman",
+   "timestamp": "08:09",
+   "github_url": "https://github.com/JuliusBrussee/caveman",
+   "summary_pt": "Skill para agentes que força a IA a falar como um homem das cavernas, cortando artigos e gentilezas e respondendo com frases primitivas e mínimas, sem perder a precisão técnica, e reduzindo o consumo de tokens de saída em até 75%.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Monthly #6); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "agent-skills",
+   "timestamp": "08:38",
+   "github_url": "https://github.com/addyosmani/agent-skills",
+   "summary_pt": "Coleção de skills de engenharia de nível de produção para agentes de codificação com IA, de Addy Osmani, segundo a descrição do repositório. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "paperclip",
+   "timestamp": "09:06",
+   "github_url": "https://github.com/paperclipai/paperclip",
+   "summary_pt": "Aplicativo de código aberto para gerenciar agentes no trabalho, segundo a descrição do repositório — apresentado por ele como o aplicativo que todos usam para isso. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "cc-switch",
+   "timestamp": "09:33",
+   "github_url": "https://github.com/farion1231/cc-switch",
+   "summary_pt": "Assistente desktop multiplataforma tudo-em-um para Claude Code, Codex, OpenCode, DeepSeek Harness e outros agentes, segundo a descrição do repositório, que aponta ccswitch.io como único site oficial. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "t3code",
+   "timestamp": "09:59",
+   "github_url": "https://github.com/pingdotgg/t3code",
+   "summary_pt": "O t3code é o painel de controle de código aberto do Theo para os agentes de codificação com IA que rodam na própria máquina. Entra-se nos agentes já usados, como Codex e Claude Code, e roda-se um comando para iniciar um servidor local. Depois gerencia-se todos eles de um só lugar — aplicativo web, aplicativo desktop ou aplicativos para iOS e Android —, com modos de permissão, várias contas e controle de código-fonte, podendo rodar em segundo plano.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #57); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "hyperframes",
+   "timestamp": "10:27",
+   "github_url": "https://github.com/heygen-com/hyperframes",
+   "summary_pt": "Aposta em escrever HTML e renderizar vídeo: cada quadro é descrito como página web e vira saída de vídeo de verdade. A tese é que esse é o formato que agentes de IA autoram com mais facilidade, sem ensinar ao agente uma DSL de vídeo ou API de linha do tempo.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #36); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "archify",
+   "timestamp": "10:51",
+   "github_url": "https://github.com/tt-a1i/archify",
+   "summary_pt": "Skill de agente que transforma qualquer ideia, plano ou base de código em um diagrama interativo ou em uma resposta de uma página, segundo a descrição do repositório: são dez tipos de diagrama, diagnóstico de arquitetura, vídeo de história e walkthroughs de pull request, para Claude Code, Codex, Cursor e outros. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "open-design",
+   "timestamp": "11:19",
+   "github_url": "https://github.com/nexu-io/open-design",
+   "summary_pt": "Alternativa local e open source ao design do Claude, sem vínculo com fornecedor nem paywall de nuvem: conecta-se ao Claude Code, Cursor, Codex ou Gemini CLI e usa esses agentes como motor de design, combinando com arquivos design.md para gerar um protótipo React a partir do prompt e exportar a UI final em HTML, PDF ou PowerPoint.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; quarta aparição do projeto na Wikipedia (a primeira foi no Monthly #6; também no Monthly #7, no Today #33); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "impeccable",
+   "timestamp": "11:41",
+   "github_url": "https://github.com/pbakaus/impeccable",
+   "summary_pt": "Skill de design instalável para agentes de código como o Claude Code, que atua como diretor criativo contra o visual genérico que agentes costumam gerar para interfaces. Segundo o autor, reúne 24 comandos de direcionamento e um detector com 63 regras determinísticas para afastar clichês de UI.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #27); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "autoresearch",
+   "timestamp": "12:09",
+   "github_url": "https://github.com/karpathy/autoresearch",
+   "summary_pt": "Laboratório de IA automatizado de Andrej Karpathy, em poucos scripts em Python: apontado para um modelo, ele altera a arquitetura de treinamento, roda um ciclo curto de treino na GPU, verifica a perda de validação e decide manter ou descartar a mudança. A ideia é deixar rodando durante a noite e acordar com um modelo otimizado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #26); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "Understand-Anything",
+   "timestamp": "12:32",
+   "github_url": "https://github.com/KnowifyLab/Understand-Anything",
+   "summary_pt": "Ferramenta que transforma código em um grafo de conhecimento interativo que se pode explorar, pesquisar e interrogar, segundo a descrição do repositório — cuja máxima é que grafos devem ensinar, não impressionar. Funciona com Claude Code, Codex, Cursor, Copilot, Gemini CLI e outros. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "claude-mem",
+   "timestamp": "12:58",
+   "github_url": "https://github.com/thedotmack/claude-mem",
+   "summary_pt": "Sistema de contexto persistente entre sessões para agentes, segundo a descrição do repositório: captura tudo o que o agente faz durante as sessões, comprime esse material com IA e injeta o contexto relevante de volta nas sessões futuras. Funciona com Claude Code, OpenClaw e outros agentes. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "OpenMontage",
+   "timestamp": "13:23",
+   "github_url": "https://github.com/OpenMontageInc/OpenMontage",
+   "summary_pt": "Sistema aberto de produção de vídeo com agentes de IA, segundo a descrição do repositório: transforma prompts em linguagem natural em vídeos completos, passando por roteiro, animação, narração, edição e renderização final. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "rtk",
+   "timestamp": "13:51",
+   "github_url": "https://github.com/rtk-ai/rtk",
+   "summary_pt": "Proxy de CLI em Rust que fica entre o terminal e o agente e comprime agressivamente a saída dos comandos antes que ela entre no contexto do LLM: remove espaços, deduplica erros e resume árvores de diretórios. Segundo o vídeo, isso reduz drasticamente os tokens em comandos comuns de desenvolvimento.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #30); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "career-ops",
+   "timestamp": "14:17",
+   "github_url": "https://github.com/career-ops-hq/career-ops",
+   "summary_pt": "Agente aberto de busca de emprego com um mapa compartilhado de quem está contratando, segundo a descrição do repositório: milhões de vagas de dezenas de milhares de empresas, cada vaga pontuada de 1 a 5 contra o currículo do usuário, com currículo adaptado e amigável a sistemas ATS. Nesta rodada, o resumo se limita a essa descrição, porque o README não foi coletado.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir da descrição do repositório (README não coletado nesta rodada — coleta interrompida por rate limit do GitHub; recoleta pendente), sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "security-audit-skill",
+   "timestamp": "14:41",
+   "github_url": "https://github.com/cloudflare/security-audit-skill",
+   "summary_pt": "Skill de auditoria de segurança da Cloudflare que tenta tornar as revisões de agentes mais difíceis de falsificar. Executa uma auditoria em seis fases — reconhecimento, caça, validação, relatório, saída JSON estruturada e verificação independente por agentes novos — com a restrição útil da revisão adversarial: o agente que encontra um bug não avalia o próprio trabalho.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; terceira aparição do projeto na Wikipedia (a primeira foi no Monthly #8; também no Weekly #55); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "humanizer",
+   "timestamp": "15:09",
+   "github_url": "https://github.com/blader/humanizer",
+   "summary_pt": "Skill de editor open-source que reescreve texto gerado por IA para soar humano: identifica e remove padrões de IA e injeta personalidade real na escrita. Detecta marcas típicas — frases clichês, estruturas planas e jargão de marketing — e reescreve as frases para que pareçam autênticas.",
+   "note": "Identidade confirmada em 2026-12-31: nome confirmado pela descrição do vídeo e URL do GitHub verificada; quarta aparição do projeto na Wikipedia (a primeira foi no Monthly #4; também no Today #19, no Today #38); resumo a partir do verbete anterior, sem afirmação numérica pendente."
+  }
+ ]
+}
