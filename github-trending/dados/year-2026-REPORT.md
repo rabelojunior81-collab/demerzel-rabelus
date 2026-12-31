@@ -65,3 +65,10 @@ README.md e CHANGELOG.md atualizados a partir dos dados; cache do
 service worker v63 → v64; gate `check-catalogo.cjs` PASS. Push público
 ÚNICO cobrindo esta ingestão e a do Today #68 (entrada 225, que estava
 nomeada como pendente): ver a entrada do journal deste fechamento.
+
+Pushes públicos confirmados (head lido de volta em c27099c6):
+9e57f4f7 (wikipedia-data.js), c42bf317 (index.html, CATALOGO.md,
+README.md, CHANGELOG.md, sw.js) e c27099c6 (wikipedia.html,
+episodes-68.json, episodes-year-2026.json, repo-metadata.json,
+today-68-REPORT.md, year-2026-REPORT.md). Fechamento registrado na
+entrada 226 do journal.
