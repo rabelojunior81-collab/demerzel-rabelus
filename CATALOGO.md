@@ -15,18 +15,18 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — 131 episódios: Today #1–#67 (67), Weekly #38–#67 (30), Monthly #1–#13 (13), Self-Hosted #1–#21 (21); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (cinco casos, o quinto acrescentado em 30/dez)
+- **Origem:** vídeos e descrições do canal Github Awesome — 133 episódios: Today #1–#68 (68), Weekly #38–#67 (30), Monthly #1–#13 (13), Self-Hosted #1–#21 (21), Year 2026 (1); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (cinco casos, o quinto acrescentado em 30/dez)
 - **Data:** 2026-12-04 a 2026-12-29
-- **Verificação feita:** 131 episódios, 4.206 aparições, 3.845 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (938 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez, +34 do Today #67 em 27/dez e +35 do Weekly #67 em 30/dez), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 133 episódios, 4.276 aparições, 3.900 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (1.008 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez, +34 do Today #67 em 27/dez, +35 do Weekly #67 em 30/dez, +35 do Today #68 em 31/dez e +35 do Year 2026 em 31/dez), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 131 de 131 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Origem:** 131 de 133 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
 - **Data:** 2026-12-04 a 2026-12-30
-- **Verificação feita:** 3.845 projetos varridos; 872 relevantes (22,7%); 1.126 marcações (Alta 114, Média 464, Baixa 548); escopo: 131 de 131 episódios; contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 3.845 projetos varridos; 872 relevantes (22,7%); 1.126 marcações (Alta 114, Média 464, Baixa 548); escopo: 131 de 133 episódios (o Today #68 e o Year 2026, de 31/dez, aguardam a classificação da matriz 48h); contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
