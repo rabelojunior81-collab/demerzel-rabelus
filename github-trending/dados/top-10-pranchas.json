@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-30",
-  "snapshot_date": "2026-12-30",
-  "episodes": 131,
-  "unique": 3845,
-  "relevant": 872,
-  "markings": 1126,
+  "generated": "2027-01-01",
+  "snapshot_date": "2027-01-01",
+  "episodes": 134,
+  "unique": 3907,
+  "relevant": 880,
+  "markings": 1136,
   "utility_totals": {
-    "Baixa": 548,
-    "Média": 464,
-    "Alta": 114
+    "Baixa": 555,
+    "Média": 466,
+    "Alta": 115
   },
   "criterion": "Por prancha: utilidade Alta > Média > Baixa; desempate por estrelas (desc), depois forks (desc). Repositórios renomeados deduplicados pelo endereço canônico dos metadados.",
   "pending_metadata": 0,
@@ -18,10 +18,10 @@
       "id": "01",
       "title": "Git",
       "concepts": "Controle de versão distribuído: árvore de trabalho, índice, commit, branch, tag, merge, conflito, push/fetch, local e remoto.",
-      "markings": 158,
+      "markings": 159,
       "counts": {
         "Alta": 30,
-        "Média": 57,
+        "Média": 58,
         "Baixa": 71
       },
       "top10": [
@@ -162,11 +162,11 @@
       "id": "02",
       "title": "GitHub",
       "concepts": "Hospedagem e colaboração: pull request, revisão por diff, issue, checks, permissões e regras de merge.",
-      "markings": 101,
+      "markings": 105,
       "counts": {
         "Alta": 16,
-        "Média": 33,
-        "Baixa": 52
+        "Média": 34,
+        "Baixa": 55
       },
       "top10": [
         {
@@ -597,11 +597,11 @@
       "id": "05",
       "title": "SSH e Tailscale",
       "concepts": "Rede privada (tailnet, WireGuard), chave de usuário vs chave de host, OpenSSH vs Tailscale SSH, acesso remoto seguro.",
-      "markings": 95,
+      "markings": 97,
       "counts": {
-        "Alta": 30,
+        "Alta": 31,
         "Média": 33,
-        "Baixa": 32
+        "Baixa": 33
       },
       "top10": [
         {
@@ -742,11 +742,11 @@
       "id": "06",
       "title": "VPS na Hostinger",
       "concepts": "Máquina virtual KVM, vCPU/RAM/disco, VPS autogerenciada, hPanel, backup vs snapshot, Docker Manager, auto-hospedagem.",
-      "markings": 568,
+      "markings": 571,
       "counts": {
         "Alta": 11,
         "Média": 282,
-        "Baixa": 275
+        "Baixa": 278
       },
       "top10": [
         {
