@@ -1,0 +1,293 @@
+{
+ "episode": "14",
+ "series": "Monthly",
+ "title": "GitHub Trending monthly #14（2026.12）",
+ "youtube_url": "https://www.youtube.com/watch?v=dhFLjv7ANbw",
+ "video_id": "dhFLjv7ANbw",
+ "page_url": "https://githubawesome.com/github-trending-monthly-14-2026-12/",
+ "published": "2027-01-01",
+ "duration": "15:38",
+ "summary_pt": "O Monthly #14 recapitula dezembro de 2026 com 35 projetos — e o mês foi, em boa parte, o da resposta aberta ao SkyDive: o freefall, o opensky, o DeskDive e o skyfall disputam o papel de agente que vê a tela e age no computador, do multiplataforma ao 100% local. A outra leva forte é a da linguagem Blood, da anomalyco: o próprio blood, o bloodshot (estúdio de cinema que compila para um binário nativo) e o blood-browser (navegador escrito do zero, sem Chromium). Completam o mês duas ferramentas rivais de modelagem 3D para agentes (sculta e bob), o rattle, linguagem com verificação formal da Anthropic, o WSM, que abre apps de Mac no Windows, e o MFlashKV, que liga a GPU direto ao SSD. Como toda Monthly de recapitulação, quase tudo já passou pelas séries semanais e diárias de dezembro: são 28 repetições e apenas 7 projetos novos únicos nesta Wikipedia.",
+ "projects": [
+  {
+   "n": 1,
+   "name": "freefall",
+   "timestamp": "00:12",
+   "github_url": "https://github.com/walidboulanouar/freefall",
+   "summary_pt": "Agente de voz e tela open-source, principalmente para macOS, com Windows e Linux em prévia segundo o autor. Ele transmite tela e voz, começa a agir enquanto o usuário ainda fala e delega julgamentos rápidos a um modelo de decisão veloz, deixando o planejamento para o modelo maior, com suporte a vários provedores ou modelo local. É voltado a quem quer comandar o computador falando e ver o agente clicar por ele.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 2,
+   "name": "sculta",
+   "timestamp": "00:41",
+   "github_url": "https://github.com/wrong-nebula/sculta",
+   "summary_pt": "O Sculta é um motor de modelagem 3D em Rust puro, feito para agentes de IA: a partir de poucas linhas de texto descrevendo uma peça, ele gera um modelo 3D verificado, uma imagem de prévia e um arquivo CAD, sem Blender nem GPU. As arestas são escolhidas pelo nome (como a borda superior), e não por número — mais fácil para modelos de linguagem — e cada resultado é conferido em busca de lacunas e arestas quebradas; uma etapa que falha é desfeita, com o erro explicado. Cada execução também relata tamanho, volume e defeitos em texto e pode renderizar a prévia para o agente ver o próprio trabalho. Segundo o projeto, em testes de uma versão anterior com modelos de IA, seus scripts acertaram mais tarefas e usaram menos tokens que a API Python do Blender (números do próprio projeto).",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 3,
+   "name": "rattle",
+   "timestamp": "01:09",
+   "github_url": "https://github.com/anthropics/rattle",
+   "summary_pt": "Linguagem de pesquisa da Anthropic, parecida com Rust e com tipos dependentes, voltada à verificação de ponta a ponta de programas, até os bytes do executável no processador. Busca compilações muito rápidas e binários rápidos para programação de sistemas, com backend próprio verificado; é uma prévia de pesquisa, sem manutenção ativa e sem auditoria de segurança.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 4,
+   "name": "blood",
+   "timestamp": "01:37",
+   "github_url": "https://github.com/anomalyco/blood",
+   "summary_pt": "Blood é uma linguagem de programação de sistemas que compila para código nativo e WebAssembly, apresentada pelo repositório como voltada a construir qualquer tipo de software. Ela verifica propriedade (ownership) em tempo de compilação, sem coletor de lixo, e oferece concorrência estruturada, geração de código em tempo de compilação e testes baseados em propriedades e em verificação de modelos. Suas funções declaram os serviços que usam, como sistema de arquivos ou relógio, o que facilita substituí-los em testes. O projeto está em fase pré-alfa, segundo o README, com mudanças incompatíveis esperadas antes da versão estável.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 5,
+   "name": "smooth",
+   "timestamp": "02:00",
+   "github_url": "https://github.com/fursonek/smooth",
+   "summary_pt": "O Smooth é uma shell para Windows 11 escrita em Rust que substitui a barra de tarefas, o menu Iniciar, o Alt+Tab e as configurações rápidas por uma barra flutuante de vidro com ilhas rearrastáveis e uma pílula central. Essa pílula se expande em painel inicial com player de música, área de transferência, lista de tarefas, notificações e calendário, e a barra também mostra limites de uso de planos de IA como Claude Code e Codex. Não usa motor de navegador, serviço em segundo plano nem conta, e pode rodar ao lado da barra normal sem alterar nada.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 6,
+   "name": "NoModem",
+   "timestamp": "02:24",
+   "github_url": "https://github.com/jonathanmuller/NoModem",
+   "summary_pt": "Projeto que transforma o rádio Wi-Fi de um ESP32-S3 em um telefone LTE definido por software, sem chip de modem nem cartão SIM físico. Com um perfil SoftSIM, a placa entra na rede móvel, recebe IP e expõe sockets UDP e TCP comuns via ESP-IDF; inclui ainda um scanner de células somente recepção.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 7,
+   "name": "Game-Anything",
+   "timestamp": "02:51",
+   "github_url": "https://github.com/HKUDS/Game-Anything",
+   "summary_pt": "Transforma qualquer objetivo de aprendizado em um jogo de navegador cujas regras carregam as ideias do assunto. Você descreve a meta a um assistente de código como Claude Code ou Codex, joga, reflete e revisa; um CLI pré-visualiza, verifica e publica os jogos, e cada um expõe uma API para que agentes de reinforcement learning treinem sob as mesmas regras.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 8,
+   "name": "opensky",
+   "timestamp": "03:20",
+   "github_url": "https://github.com/saadkamal/opensky",
+   "summary_pt": "Agente de desktop gratuito e open-source para macOS, Windows e Linux, controlado por voz ou texto. Ele abre aplicativos, aponta botões, clica, rola e digita entre janelas, podendo usar conta ou chave própria de provedores de IA ou rodar localmente com modelos abertos e transcrição offline. É voltado a quem quer operar o computador conversando, com opção de manter o processamento na própria máquina.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 9,
+   "name": "humanoit",
+   "timestamp": "03:47",
+   "github_url": "https://github.com/azakhary/humanoit",
+   "summary_pt": "Editor 3D de personagens open-source que roda no navegador, reunindo escultura de corpo e rosto, grooming de cabelo por fios, desenho de roupas por moldes e animação num só projeto. A proposta é ajustar proporções, pentear mechas, costurar painéis de tecido e simular o caimento sem trocar de aplicativo, com exportação para formatos 3D comuns. Serve a artistas e criadores que querem prototipar personagens completos numa única aba.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 10,
+   "name": "WSM",
+   "timestamp": "04:10",
+   "github_url": "https://github.com/mxhm11cr/WSM",
+   "summary_pt": "O WSM (Windows Subsystem for macOS) traz aplicativos de Mac para a área de trabalho do Windows, no espírito app a app do WSL: ele cuida da instalação, da inicialização e dos serviços de fundo do macOS, e os apps suportados abrem em janelas próprias ao lado dos programas do Windows, com atalhos no menu Iniciar, área de transferência compartilhada e acesso configurável a pastas do Windows; o ambiente pode pausar quando ocioso e retomar quando necessário. Por baixo roda uma máquina virtual de macOS — o README afirma que o uso com o macOS Tahoe é geralmente estável no dia a dia, incluindo Xcode e o simulador de iOS, enquanto o macOS 27 segue experimental. Vale lembrar, como observa a narração do vídeo, que os termos da Apple só permitem o macOS em hardware Apple.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 11,
+   "name": "ACE-Music-V1-Flash",
+   "timestamp": "04:40",
+   "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "summary_pt": "O ACE-Music-V1-Flash é um modelo aberto de geração de música feito para rodar na máquina do próprio usuário. Segundo o vídeo, ele parte do Qwen 3.5 2B retrabalhado como um transformer em laço, cujas camadas do meio rodam duas vezes por token. O modelo escreve um plano, uma partitura opcional em notação ABC e depois os tokens musicais que um modelo de difusão transforma em áudio, transmitindo a música enquanto ela é escrita. Segundo a equipe, o primeiro áudio sai em 4,4 segundos em uma RTX 5090.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 12,
+   "name": "alma",
+   "timestamp": "05:04",
+   "github_url": "https://github.com/yetone/alma",
+   "summary_pt": "O Alma é um harness de agentes de IA e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android, que mostra cada agente Claude Code, Codex e Pi como uma conversa de chat. Ele indica qual agente precisa de atenção e permite responder do computador ou do celular, aprovando comandos e enviando tarefas remotamente. Também traz um agente próprio com os principais provedores de modelo, skills, MCP, navegador embutido e memória local.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 13,
+   "name": "omega",
+   "timestamp": "05:28",
+   "github_url": "https://github.com/future-agi/omega",
+   "summary_pt": "Framework open-source em TypeScript para agentes autônomos e equipes de agentes de longa duração, pensados para perseguir metas, agir proativamente em agendas e eventos e persistir entre sessões e falhas. Ele conecta ferramentas e memória, permite colaboração entre especialistas e busca autoaperfeiçoamento contínuo, com cliente Python e implantação via Docker. Serve a quem constrói sistemas agênticos que precisam viver além de uma única requisição e resposta.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 14,
+   "name": "explainer-video",
+   "timestamp": "05:57",
+   "github_url": "https://github.com/doorlessai/explainer-video",
+   "summary_pt": "Skill para agentes de código que gera vídeos explicativos a partir de templates determinísticos em Three.js, WebGL e Canvas, inspirados nos estilos visuais de canais conhecidos de animação e divulgação. Em vez de gerar imagem por modelo de vídeo, ela renderiza localmente um MP4 com voz, legendas e som a partir de um prompt e do estilo escolhido. É voltada a criadores e equipes que querem vídeos explicativos editáveis e reproduzíveis em código.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 15,
+   "name": "bloodshot",
+   "timestamp": "06:20",
+   "github_url": "https://github.com/anomalyco/bloodshot",
+   "summary_pt": "O bloodshot é um estúdio de cinema de código aberto em que filmes inteiros são criados por meio de código. Em um único projeto, é possível construir modelos 3D, simular fogo e água, animar tipografia, posicionar câmeras e mixar som. Segundo o autor, cada filme é compilado em um executável nativo de cerca de 5 megabytes, e cada quadro é renderizado de forma independente, permitindo pré-visualizar uma tomada específica ou distribuir a renderização entre várias máquinas.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 16,
+   "name": "zword",
+   "timestamp": "06:45",
+   "github_url": "https://github.com/sai2fast/zword",
+   "summary_pt": "Motor de engenharia reversa em Rust, feito para agentes de IA. Descompila binários inteiros — de executáveis Linux e Windows a firmware, caches de kernel Apple, .NET e WebAssembly — em pseudocódigo C tipado, com referências cruzadas e diffs; os agentes o chamam por um servidor MCP, e ele importa e exporta dados do Ghidra e do IDA.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 17,
+   "name": "DeskDive",
+   "timestamp": "07:10",
+   "github_url": "https://github.com/lymvista/DeskDive",
+   "summary_pt": "Alternativa open-source em Rust, nativa e leve, para agentes que operam a tela do computador no Linux, Windows e macOS. Captura a tela localmente e executa cliques com baixa latência segundo o autor, aceitando diferentes modelos de IA e expondo um servidor MCP via stdio para agentes de código. É voltado a quem quer controle de desktop por agente com binário enxuto e escolha livre de modelo.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #65); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 18,
+   "name": "open-ui",
+   "timestamp": "07:39",
+   "github_url": "https://github.com/21ar/open-ui",
+   "summary_pt": "Open UI é uma coleção curada de interações de interface, padrões de movimento e guias de design extraídos de aplicativos reais. O acervo permite observar como interfaces concretas respondem a toques, gestos de arrastar e deslizar, e acompanhar um guia que explica o padrão para adaptá-lo ao próprio projeto. O material é organizado por aplicativo, por coleções e por tags de interação, com gravações e arquivos de design consultáveis. Serve a designers e desenvolvedores — e também a agentes de IA — que buscam referências reais, em vez de inventar uma interação do zero.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 19,
+   "name": "blood-browser",
+   "timestamp": "08:09",
+   "github_url": "https://github.com/context-dot-dev/blood-browser",
+   "summary_pt": "O blood-browser é um navegador headless escrito do zero na linguagem Blood, distribuído em um único arquivo e sem Chromium embutido, segundo o README. Ele foi feito para raspagem de dados e automação: executa o JavaScript da página e entrega HTML, Markdown, texto, links ou JSON, além de capturas de tela e PDFs. Ele mantém compatibilidade com scripts de Playwright, Puppeteer e Selenium. Também traz um servidor MCP embutido, para que agentes de IA como Claude Code, Codex e Cursor possam navegar com ele.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 20,
+   "name": "bob",
+   "timestamp": "08:37",
+   "github_url": "https://github.com/Bndrwe/bob",
+   "summary_pt": "Motor de modelagem 3D, animação e renderização fotorrealista feito para agentes de IA, em um único arquivo sem dependências. O agente escreve um script curto, lê as verificações que o Bob devolve e corrige os próprios erros até entregar o modelo, a imagem ou o vídeo; os arquivos também abrem no Blender e em outras ferramentas 3D.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 21,
+   "name": "MRNote",
+   "timestamp": "09:04",
+   "github_url": "https://github.com/mrnote-ai/MRNote",
+   "summary_pt": "O MRNote é um espaço de trabalho com IA que junta, num único canvas, notas, quadro branco, bancos de dados e arquivos reais de Word, Excel, PowerPoint e PDF — uma alternativa pronta a Notion, Miro e Microsoft Office construída sobre editores de código aberto. Os arquivos aparecem como janelas lado a lado e continuam editáveis, com colaboração ao vivo no mesmo documento, e uma IA trabalha dentro deles; há ainda diagramas, SDK e integração via MCP para apps de IA. Segundo o projeto, ele nasceu do MR Office, e os editores e o front-end são publicados sob AGPL — quem planeja hospedar a própria instância deve conferir o que mais é necessário.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 22,
+   "name": "spannercg",
+   "timestamp": "09:33",
+   "github_url": "https://github.com/cloudspannerecosystem/spannercg",
+   "summary_pt": "Spannercg é uma ferramenta que mantém um grafo de código compartilhado por toda a equipe, servido a partir do Google Cloud Spanner. A equipe de plataforma indexa cada repositório uma única vez e publica o grafo; depois, o agente de codificação de cada engenheiro consulta esse mesmo grafo, sem indexação local nem configuração por repositório. Com isso, é possível perguntar como algo funciona e obter o código-fonte exato, os caminhos de chamadas e o impacto de uma mudança, inclusive em repositórios nunca clonados. Também há suporte a execução local em uma única máquina, para uso individual.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 23,
+   "name": "mcpfs",
+   "timestamp": "09:58",
+   "github_url": "https://github.com/openai/mcpfs",
+   "summary_pt": "Da OpenAI, transforma servidores MCP num sistema de arquivos navegável pelo terminal Linux. Lê recursos e skills com comandos Unix, busca ferramentas e executa como scripts shell; vários servidores podem compartilhar um mount, exposto a VMs via VirtioFS.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #63); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 24,
+   "name": "quant-trading-math",
+   "timestamp": "10:27",
+   "github_url": "https://github.com/51bodila/quant-trading-math",
+   "summary_pt": "O quant-trading-math é uma biblioteca gratuita em Python para aprender a matemática por trás das finanças quantitativas. Segundo o vídeo, o conteúdo se organiza em 10 níveis e 50 fórmulas, cobrindo de probabilidade e estatística até cálculo estocástico, derivativos e risco de portfólio. Cada fórmula traz explicação em linguagem simples, exemplo resolvido, pergunta de entrevista e uma função testada usando apenas NumPy e SciPy. Uma skill de agente pode atuar como tutora ao longo do estudo.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 25,
+   "name": "tinydroid",
+   "timestamp": "10:53",
+   "github_url": "https://github.com/zhinea/tinydroid",
+   "summary_pt": "O Tinydroid é uma camada de compatibilidade que roda aplicativos de Android 11 sem emular um telefone inteiro e sem máquina virtual. Segundo o README, ele funciona em um único processo, e o usuário inicia o programa e arrasta um APK para a janela para usar o app. Ele está disponível para Windows, Linux e também no navegador. Para desenvolvedores, ele se integra a ferramentas como adb, Android Studio e Gradle, aparecendo como um dispositivo comum. O projeto se apresenta como experimental e voltado a testar e desenvolver aplicativos.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 26,
+   "name": "pixelcore",
+   "timestamp": "11:18",
+   "github_url": "https://github.com/xikhar/pixelcore",
+   "summary_pt": "O Pixelcore dá aos agentes de codificação um motor WebGL para criar jogos e animações em pixel art. A partir de uma foto e de um pedido — como um loop de 6 segundos ao amanhecer — o agente constrói a cena em camadas, e o motor calcula sombras e reflexos antes de ajustar cada quadro à paleta de cores escolhida. É possível pré-visualizar o loop no navegador, conferir onde ele se repete e exportá-lo como GIF ou MP4.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #63); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 27,
+   "name": "simbox",
+   "timestamp": "11:44",
+   "github_url": "https://github.com/anshpay/simbox",
+   "summary_pt": "O Simbox dá ao agente de código uma forma segura e repetível de reproduzir bugs e provar a correção: ele injeta falhas HTTP, compara o estado realmente gravado em SQLite, JSON ou plist e roda iOS, Android e macOS a partir de uma única CLI. O exemplo do projeto é uma cobrança duplicada — a tela pode parecer certa enquanto o banco cobra duas vezes — e o Simbox verifica o que o app de fato armazenou e permite repetir a primeira falha. O README classifica como já funcionando a reprodução com verificação em SQLite e a captura/restauração de dados em emulador Android, e como experimental as comparações de paridade; rodar simuladores Apple no Linux esbarra nas restrições dos termos da Apple, como a própria narração ressalva.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 28,
+   "name": "PocketNT",
+   "timestamp": "12:14",
+   "github_url": "https://github.com/everettjf/PocketNT",
+   "summary_pt": "O PocketNT é um kernel NT em modo de usuário que roda programas de Windows no Android sem máquina virtual. Ele carrega programas de Windows sem modificação e as DLLs da própria Microsoft em processos comuns do Android, respondendo às chamadas de sistema que eles fazem. Programas ARM64 rodam diretamente no processador do telefone, enquanto programas x64 e x86 de 32 bits rodam por meio do tradutor Prism, do Windows para Arm. Segundo o README, ele oferece área de trabalho, menu Iniciar próprio, janelas no estilo do Windows e suporte a diversos programas e frameworks, mas o projeto ainda é jovem e muitos programas ainda não iniciam.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #67); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 29,
+   "name": "tern",
+   "timestamp": "12:42",
+   "github_url": "https://github.com/stencil-hq/tern",
+   "summary_pt": "Terminal multiplexador nativo em Rust, sem Electron nem Chromium: as sessões sobrevivem ao fechamento da janela e acompanham o usuário entre desktop, celular e navegador. Traz blocos integrados e lentes de comando que transformam saídas de ferramentas em tabelas e árvores legíveis, além de exibir diagramas Mermaid, equações e páginas web junto ao shell.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Today #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 30,
+   "name": "MFlashKV",
+   "timestamp": "13:06",
+   "github_url": "https://github.com/MiniMax-AI/MFlashKV",
+   "summary_pt": "O MFlashKV, da MiniMax, permite que kernels de aceleradores (GPU e afins) leiam e escrevam blocos de 4 KiB diretamente num SSD NVMe, sem a CPU emitir cada requisição: cada elo de E/S é dono de um par de filas NVMe, os pedidos são agrupados por elo e enfileirados em duas etapas na stream nativa. Há caminhos para NVIDIA CUDA, AMD HIP, Moore Threads MUSA e Ascend, com a mesma API C++ nos três primeiros; a aplicação é dona da memória dos dados e escolhe o elo de cada pedido. Na prática, é infraestrutura para servir modelos grandes quando a memória da GPU — cara — não comporta o cache KV, com o cuidado, destacado na narração, de que por padrão ele assume o controlador do disco inteiro e as escritas pulam o sistema de arquivos.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 31,
+   "name": "skyfall",
+   "timestamp": "13:29",
+   "github_url": "https://github.com/PycKamil/skyfall",
+   "summary_pt": "O skyfall é um agente de uso do computador para macOS com abordagem local-first, pensado para executar pedidos feitos por voz ou texto. Segundo o README, ele lê a tela, planeja as ações localmente com modelos instalados no próprio Mac e mostra a próxima ação para revisão antes de clicar ou digitar nos aplicativos permitidos. Quadros de tela, prompts, transcrições e registros permanecem no computador, sem inferência hospedada. Serve para quem quer automação no Mac com confirmação prévia, parada global e cuidado extra em ações irreversíveis.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #66); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 32,
+   "name": "covex-neuron",
+   "timestamp": "13:56",
+   "github_url": "https://github.com/Covex-Code/covex-neuron",
+   "summary_pt": "O Covex Neuron é um motor de inferência de LLMs de código aberto para AWS Trainium, construído sobre o vLLM, que otimiza a entrega de tokens por usuário conforme a concorrência aumenta. Segundo o projeto, ele serve hoje o Amazon Ergo, modelo MoE de 1,1 trilhão de parâmetros com contexto de 512K (números do próprio projeto), numa única instância Trainium2. A tabela de benchmarks do README compara a linha de base de dezembro de 2026 com a configuração atual — marcada pelo próprio projeto como preliminar — e mostra ganhos de velocidade por usuário nas faixas de concorrência medidas; a narração ressalva que os números novos são preliminares e que a velocidade resultante ainda é baixa para uso interativo.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 33,
+   "name": "wet-pixels",
+   "timestamp": "14:22",
+   "github_url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "summary_pt": "O Wet Pixels é uma skill para agentes de IA e um kit de ferramentas em Python para pixel art de verdade em qualquer engine de jogo: os mesmos pixels funcionam como objetos inteligentes dentro do jogo e, no Godot, respondem em tempo real à iluminação 3D, ao clima e à hora do dia em toda a cena. Ele ataca os defeitos clássicos do gênero — arte inconsistente, tamanhos de pixel misturados, paletas conflitantes, iluminação chapada, pés deslizando, animações tremidas, contornos piscando e sombras estáticas — transformando cada correção feita numa cena em ferramenta reutilizável na próxima, com camadas editáveis e rastreabilidade de cada pixel até o desenho original. O desenho, a animação e a exportação de sprite sheets também funcionam sem o Godot, só com Python.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo, URL do GitHub verificada e metadados coletados; resumo a partir do README do repositório e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 34,
+   "name": "cpp-3d-styles",
+   "timestamp": "14:45",
+   "github_url": "https://github.com/petergpt/cpp-3d-styles",
+   "summary_pt": "O cpp-3d-styles é uma biblioteca de estilos de animação em que cada estilo vem acompanhado de um filme curto, de uma receita do visual e do código C++ que o renderizou. Segundo o vídeo, são 630 estilos, cada um com um filme de 6 segundos. O fluxo sugerido é entregar a um agente de código o link do repositório e uma história, para ele propor estilos, adaptar o C++ à cena, renderizar os quadros e devolver um MP4 com código editável. Os estilos podem ser explorados em um visualizador online ou baixados como pacote de skill para o agente.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  },
+  {
+   "n": 35,
+   "name": "PixelPerch",
+   "timestamp": "15:10",
+   "github_url": "https://github.com/Rover1218/PixelPerch",
+   "summary_pt": "O PixelPerch é um aplicativo gratuito para Windows 11, escrito em Rust, que adiciona ao topo da tela uma pílula no estilo dynamic island. Ele também oferece um dock de vidro opcional que pode substituir a barra de tarefas. A pílula concentra controles de música com letras sincronizadas, busca, lembretes de calendário, notas, prateleira de arquivos, capturas de tela e histórico da área de transferência. O app ainda mede o tempo de tela por aplicativo, dado que, segundo o autor, nunca sai do PC do usuário.",
+   "note": "Identidade confirmada em 2027-01-01: nome confirmado pela descrição do vídeo e URL do GitHub verificada; segunda aparição do projeto na Wikipedia (a primeira foi no Weekly #64); resumo a partir do verbete anterior e da transcrição do vídeo, sem afirmação numérica pendente."
+  }
+ ]
+}
