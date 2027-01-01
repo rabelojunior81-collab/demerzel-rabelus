@@ -15,18 +15,18 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 
 - **Nome:** Wikipedia GitHub Trending Today
 - **Caminho no repositório:** `github-trending/wikipedia.html`
-- **Origem:** vídeos e descrições do canal Github Awesome — 133 episódios: Today #1–#68 (68), Weekly #38–#67 (30), Monthly #1–#13 (13), Self-Hosted #1–#21 (21), Year 2026 (1); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (cinco casos, o quinto acrescentado em 30/dez)
-- **Data:** 2026-12-04 a 2026-12-29
-- **Verificação feita:** 133 episódios, 4.276 aparições, 3.900 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (1.008 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez, +34 do Today #67 em 27/dez, +35 do Weekly #67 em 30/dez, +35 do Today #68 em 31/dez e +35 do Year 2026 em 31/dez), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
+- **Origem:** vídeos e descrições do canal Github Awesome — 134 episódios: Today #1–#68 (68), Weekly #38–#67 (30), Monthly #1–#14 (14), Self-Hosted #1–#21 (21), Year 2026 (1); seção Omarchy a partir das fontes oficiais do Omarchy e dos Casos da casa do blog da família Rabelus (cinco casos, o quinto acrescentado em 30/dez)
+- **Data:** 2026-12-04 a 2027-01-01
+- **Verificação feita:** 134 episódios, 4.311 aparições, 3.907 projetos únicos, com todas as URLs de GitHub verificadas contra as descrições dos vídeos; correções verificadas contra os READMEs dos repositórios e aplicadas (com selo "Verificado" e data; 1.145 selos, +100 da verificação 48h em 21/dez e +59 da verificação 48h em 23/dez); itens de identidade confirmada sem afirmação numérica pendente selados como "Identidade confirmada" (1.043 selos; critério decidido em 13/dez/2026, +35 do Today #65, +278 da verificação 48h em 15/dez, +34 do Weekly #65 em 18/dez, +35 do Today #66 em 22/dez, +35 do Weekly #66 em 24/dez, +34 do Today #67 em 27/dez, +35 do Weekly #67 em 30/dez, +35 do Today #68 em 31/dez, +35 do Year 2026 em 31/dez e +35 do Monthly #14 em 01/jan), distinto do selo de README; restam 173 itens "A verificar"; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 3. Matriz de Comparação Rabelus Lab
 
 - **Nome:** Matriz de Comparação Rabelus Lab
 - **Caminho no repositório:** `github-trending/matriz.html`
-- **Origem:** 131 de 133 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
+- **Origem:** 131 de 134 episódios do GitHub Trending Today (canal Github Awesome), classificados por utilidade para as 6 pranchas do Rabelus Lab
 - **Data:** 2026-12-04 a 2026-12-30
-- **Verificação feita:** 3.845 projetos varridos; 872 relevantes (22,7%); 1.126 marcações (Alta 114, Média 464, Baixa 548); escopo: 131 de 133 episódios (o Today #68 e o Year 2026, de 31/dez, aguardam a classificação da matriz 48h); contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
+- **Verificação feita:** 3.845 projetos varridos; 872 relevantes (22,7%); 1.126 marcações (Alta 114, Média 464, Baixa 548); escopo: 131 de 134 episódios (o Today #68 e o Year 2026, de 31/dez, e o Monthly #14, de 01/jan, aguardam a classificação da matriz 48h); contagens por prancha e por nível de utilidade conferidas contra os dados-fonte em `github-trending/dados/`; layout verificado em 390 px, sem estouro horizontal
 - **Responsável:** Demerzel
 
 ## 4. Top 10 por prancha — Rabelus Lab
@@ -43,8 +43,8 @@ Inventário dos artefatos do corpus, com proveniência, verificação e respons�
 - **Nome:** Mapa do Canal Github Awesome
 - **Caminho no repositório:** `github-trending/mapa-canal.html`
 - **Origem:** canal Github Awesome — mapeamento das séries e episódios do canal
-- **Data:** 2026-12-05 a 2026-12-28
-- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 28/dez/2026 (65 mil inscritos, inalterado no arredondamento exibido, 550 vídeos, +1 desde 26/dez, 14.671.302 visualizações, +15.384 desde 26/dez; um vídeo longo novo desde 26/dez — o episódio do Today publicado em 27/dez, ingerido na Wikipedia no mesmo dia como Today #66-2 e retitulado pelo criador no YouTube para Today #67, enquanto no site segue "Today #66" com slug github-trending-today-66-2; Weekly #66, Monthly #13 e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma série nova ou parada nova; site passou a abrir com esse post do Today, seguido do Weekly #66); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
+- **Data:** 2026-12-05 a 2027-01-01
+- **Verificação feita:** séries e episódios conferidos contra o canal; última checagem de saúde em 01/jan/2027 (65,2 mil inscritos, 554 vídeos, +3 desde 30/dez, 14.717.591 visualizações, +29.494 desde 30/dez; três vídeos longos novos desde 30/dez — o Today #68, de 30/dez, o Year 2026, de 31/dez, e o Monthly #14, de 01/jan, este ingerido na Wikipedia no mesmo dia pela checagem; a série Year, criada por decisão do Pai em 31/dez/2026, entra no mapa como série ativa com 1 episódio; Weekly #67, de 29/dez, e Self-Hosted de 8/dez seguem os últimos das suas séries; nenhuma outra série nova ou parada nova; site passou a abrir com o post do Monthly #14, seguido do Year 2026 e do Today #68); Shorts fora do escopo de ingestão (são apenas recortes dos vídeos longos)
 - **Responsável:** Demerzel
 
 ## 6. Pesquisa Omarchy
