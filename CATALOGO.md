@@ -180,4 +180,40 @@ Novos artefatos entram neste catálogo no momento em que entram no corpus, com o
 - **Verificação feita:** acervo primeiro — 69 vizinhos de serving/quantização entre os 3.705 projetos pelo método declarado (llama.cpp/Ollama 31, vLLM 14, SGLang 4; engines de referência não catalogados como projetos); web em 2026-12-20 para fichas, licenças, benchmarks em V100 e preços; correção à premissa da mãe: a fronteira partiu em flagship trilionário que não cabe e classe Flash MIT/Apache de poucos ativos que cabe, 1 réplica por nó de 8 V100 em pack calibrado de 2–3,125 bpw (V100 sem FP8/BF16 exclui o checkpoint oficial); vazão estimada ~7.400–13.700 tok/s de saída, contexto vendável 128K/256K, custo R$ 8,6–13,1/Mtok a 25% de ocupação contra API dos fabricantes 3–10× mais barata no token puro; estimativas e cenários rotulados; identidade Rabelus Lab estrita, 390px sem estouro na auditoria do build (telefone do Pai decide)
 - **Responsável:** Demerzel
 
+## 20. Prancha Blood e Ecossistema Anomaly
+
+- **Nome:** Prancha Blood e Ecossistema Anomaly
+- **Caminho no repositório:** `pesquisas/blood-ecossistema-anomaly.html`
+- **Origem:** prancha construída em 2026-12-22 a partir do dossiê `pesquisa-blood-anomaly/`; publicada no Quant Space só em 2027-01-02, no saneamento ordenado pelo Pai (o espelhamento ficou pendente desde 22/dez e nunca executou — journal, entradas 169 e 250)
+- **Data:** 2026-12-22; atualizada em 2027-01-02
+- **Verificação feita:** ajustes de 28/dez aplicados sobre a leitura de 2027-01-02 (varredura passo 0 do saneamento, fontes primárias GitHub): Blood 38.160 estrelas, compilador na v0.0.30 (sem v0.0.31), bloodshot 9.693 estrelas em v0.1.2 com bloco escrito do README lido na fonte, bleed 2.665, blood-native 841, darkline 2.460; peças novas blood-git (01/jan) e blood-graphics (02/jan), blood-bank e orc-blood de terceiros; linha de releases das ferramentas b* (blood-tools 0.3.0, bgrep 0.1.10, bjq 0.1.3, bdiff 0.2.4 e oito ferramentas novas via tap anomalyco/tap); 40 advisories de segurança contados na fonte primária; camada "o que terceiros mediram" separando alegação de medição; formulação Windows, ressalvas e lacunas Executor/Translate/rift intactas; identidade Rabelus Lab estrita
+- **Responsável:** Demerzel
+
+## 21. Prancha Qwen — a família inteira
+
+- **Nome:** Prancha Qwen — a família inteira
+- **Caminho no repositório:** `pesquisas/qwen-familia.html`
+- **Origem:** sessão de 2027-01-01 (etapa 1 da frente Blood); publicada no Quant Space em 2027-01-02, no saneamento ordenado pelo Pai (journal, entrada 250)
+- **Data:** 2027-01-01; atualizada em 2027-01-02
+- **Verificação feita:** dossiê `pesquisa/familia-qwen-dados.md` (fontes primárias HF e GitHub QwenLM); atualização de 2027-01-02: Qwen-Audio-4 (30/dez, fechado, só API; números de idiomas marcados como afirmação do anúncio), Qwen-Image-3.5 (30/dez, fechado, só API), Qwen Code v0.36.1 (02/jan, único lançamento oficial aberto de 01–02/jan, Apache 2.0) com SDK TypeScript v0.1.68; Qwen4-35B-A3B sem movimento oficial (só derivados de terceiros); "Qwen4-Coder" não confirmado em fonte primária; nota da descontinuação do qwen3-tts-flash hospedado em 01/mar/2027 (pesos abertos permanecem); aberto separado de fechado, licença lida na fonte
+- **Responsável:** Demerzel
+
+## 22. Matriz de Referências — Construção em Blood
+
+- **Nome:** Matriz de Referências — Construção em Blood
+- **Caminho no repositório:** `pesquisas/matriz-referencias-blood.html`
+- **Origem:** sessão de 2027-01-01 (etapa 1 da frente Blood); publicada no Quant Space em 2027-01-02, no saneamento ordenado pelo Pai (journal, entrada 250)
+- **Data:** 2027-01-01; atualizada em 2027-01-02
+- **Verificação feita:** clones de estudo lidos por dentro em 01/jan (opencode, pi-agent, pandacode, tessy-fenix); varredura de 2027-01-02 contra os HEADs de 01/jan: PandaCode parado em 25bdc2b (v0.3.200) com a correção material de que já hospeda o Qwen Code via ACP (qwen --acp); OpenCode em 8a9267f (dev) com ai-blood vivo e acoplado; Pi com 27+ commits concentrados no Pi Roam, sem tag nova; Herdr 57.198 estrelas, Apache 2.0, v0.9.5; peças novas blood-git e blood-graphics
+- **Responsável:** Demerzel
+
+## 23. Tessy em Blood — Estudo e Estratégia
+
+- **Nome:** Tessy em Blood — Estudo e Estratégia
+- **Caminho no repositório:** `pesquisas/tessy-blood.html`
+- **Origem:** sessão de 2027-01-01; estratégia aprovada pelo Pai ("espetacular"); publicada no Quant Space em 2027-01-02, no saneamento ordenado pelo Pai (journal, entrada 250)
+- **Data:** 2027-01-01; atualizada em 2027-01-02
+- **Verificação feita:** repositório tessy-fenix lido por dentro (HEAD 16f36e20, 25/dez; reconferência do HEAD pelo conector devida e marcada na prancha); arquitetura da estratégia intacta (fork rastreado do PandaCode + OpenCode embutido como runtime + portes por paridade + RFP como lei + multitude); leituras de apoio do §8 atualizadas em 2027-01-02 (âncora do fork estável, Qwen Code via ACP, OpenCode e ai-blood, Pi/Roam, Herdr, blood-git e blood-graphics); decisões do §8 seguem abertas e do Pai
+- **Responsável:** Demerzel
+
 **Verificação deste catálogo:** os contadores acima são conferidos por `scripts/check-catalogo.cjs` contra os dados em `github-trending/dados/` (episódios, aparições, projetos únicos, matriz, metadados, Omarchy e LARS). A publicação é reprovada se o catálogo divergir dos dados — ver [GOVERNANCE.md](GOVERNANCE.md) §13. Rodar antes de cada push: `node scripts/check-catalogo.cjs` (a partir da raiz do repositório).

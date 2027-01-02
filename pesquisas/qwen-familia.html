@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Prancha Qwen — a família inteira</title>
+<style>
+:root{
+  --bg:#ffffff; --ink:#0a0a0a; --muted:#5a5a5a; --line:#e6e6e3; --line2:#F0F0EF;
+  --head:#EDEDED; --bar:#0a0a0a; --bar-ink:#fff; --chip:#f4f4f2; --chip-on:#0a0a0a; --chip-on-ink:#fff;
+  --warn-bg:#0a0a0a; --soft:#fafafa;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0e0e0e; --ink:#f2f2f0; --muted:#a8a8a3; --line:#2a2a28; --line2:#222220; --head:#1c1c1a; --bar:#f2f2f0; --bar-ink:#0a0a0a; --chip:#1e1e1c; --chip-on:#f2f2f0; --chip-on-ink:#0a0a0a; --soft:#161616; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,[role="button"],select,summary{ min-height:2.25rem }
+a{color:var(--ink);text-underline-offset:3px}
+.top{background:var(--head);border-bottom:3px solid var(--ink);padding:14px 16px 12px}
+.top-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.lab{font-weight:700;letter-spacing:.14em;font-size:11px}
+.lab span{font-weight:400;letter-spacing:.02em}
+.date{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(28px,6vw,52px);line-height:.95;letter-spacing:-.03em;margin:14px 0 8px;font-weight:700;text-transform:uppercase}
+h1 em{font-style:normal;border-bottom:6px solid var(--ink)}
+.lede{font-size:15px;line-height:1.55;max-width:72ch;margin:0;color:var(--ink)}
+.lede b{background:var(--ink);color:var(--bg);padding:1px 5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.meta span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink);padding:6px 8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 40px}
+.bar{background:var(--bar);color:var(--bar-ink);padding:10px 12px;margin:28px -16px 0;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+@media(min-width:700px){.bar{margin-left:0;margin-right:0}}
+.bar h2{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.bar small{font-size:11px;opacity:.75;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.intro-grid{display:grid;gap:0;border:1px solid var(--line);border-top:none}
+@media(min-width:760px){.intro-grid{grid-template-columns:1.3fr .7fr}}
+.cell{padding:16px;border-bottom:1px solid var(--line)}
+.cell:last-child{border-bottom:none}
+@media(min-width:760px){.cell{border-bottom:none}.cell+.cell{border-left:1px solid var(--line)}}
+.cell h3{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.cell p,.cell li{font-size:14px;line-height:1.6}
+.cell ul{margin:6px 0 0;padding-left:18px}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-top:none}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi:nth-child(2n){border-right:none}
+@media(min-width:760px){.kpi{border-bottom:none}.kpi:nth-child(2n){border-right:1px solid var(--line)}.kpi:last-child{border-right:none}}
+.kpi strong{display:block;font-size:28px;line-height:1;letter-spacing:-.02em}
+.kpi span{display:block;margin-top:6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.4}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 8px;border-bottom:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap}
+.chip{appearance:none;border:1px solid var(--ink);background:var(--chip);color:var(--ink);padding:8px 12px;font:inherit;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;min-height:36px}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink)}
+.search{flex:1;min-width:180px}
+.search input{width:100%;min-height:36px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);padding:8px 10px;font:inherit;font-size:14px;border-radius:0}
+.timeline{border:1px solid var(--line);border-top:none}
+.tl{display:grid;grid-template-columns:86px 1fr;border-bottom:1px solid var(--line2)}
+.tl:last-child{border-bottom:none}
+.tl time{padding:12px;font-size:11px;font-weight:700;letter-spacing:.06em;border-right:1px solid var(--line);background:var(--soft)}
+.tl div{padding:12px 14px;font-size:14px;line-height:1.55}
+.tl div b{text-transform:uppercase;letter-spacing:.02em}
+.cards{display:grid;gap:0;border:1px solid var(--line);border-top:none}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}.cards .card:nth-child(odd){border-right:1px solid var(--line)}}
+.card{padding:16px;border-bottom:1px solid var(--line)}
+.card[hidden]{display:none}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card h3{margin:0;font-size:17px;line-height:1.15;letter-spacing:-.01em}
+.tag{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);padding:4px 6px;white-space:nowrap}
+.tag.closed{background:var(--ink);color:var(--bg)}
+.card p{font-size:13.5px;line-height:1.6;color:var(--ink);margin:8px 0 0}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);margin-top:12px}
+.specs div{padding:8px 10px;border-bottom:1px solid var(--line2);border-right:1px solid var(--line2)}
+.specs div:nth-child(2n){border-right:none}
+.specs div:nth-last-child(-n+2){border-bottom:none}
+.specs dt{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.specs dd{margin:2px 0 0;font-size:13px;font-weight:700;line-height:1.35}
+.verdict{margin-top:12px;padding:10px 12px;background:var(--soft);border-left:4px solid var(--ink);font-size:13px;line-height:1.55}
+.verdict b{letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+.spot{border:2px solid var(--ink);border-top:none;padding:0}
+.spot-head{padding:16px;border-bottom:1px solid var(--line)}
+.spot-head h3{font-size:clamp(22px,4vw,34px);margin:0;line-height:1;letter-spacing:-.02em;text-transform:uppercase}
+.spot-head p{font-size:14px;line-height:1.6;margin:8px 0 0;max-width:70ch}
+.spot-grid{display:grid}
+@media(min-width:760px){.spot-grid{grid-template-columns:1fr 1fr}}
+.spot-grid>div{padding:16px}
+.spot-grid>div+div{border-top:1px solid var(--line)}
+@media(min-width:760px){.spot-grid>div+div{border-top:none;border-left:1px solid var(--line)}}
+.spot-grid h4{margin:0 0 8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.spot-grid li,.spot-grid p{font-size:13.5px;line-height:1.6}
+.spot-grid ul{margin:0;padding-left:18px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+.tablebox{border:1px solid var(--line);border-top:none;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.45}
+th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--soft)}
+tr:last-child td{border-bottom:none}
+td b{white-space:nowrap}
+@media(max-width:640px){
+  thead{display:none}
+  tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
+  td{display:block;border:none;padding:4px 12px}
+  td::before{content:attr(data-l);display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+}
+.note{border:1px solid var(--line);border-top:none;padding:14px 16px;font-size:13.5px;line-height:1.65}
+.note b{text-transform:uppercase;letter-spacing:.06em;font-size:11px}
+.warn{background:var(--ink);color:var(--bg);padding:16px;border-top:none}
+.warn h3{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.warn p{margin:0;font-size:14px;line-height:1.6;max-width:75ch}
+.fit{display:grid;border:1px solid var(--line);border-top:none}
+@media(min-width:760px){.fit{grid-template-columns:repeat(3,1fr)}.fit>article+article{border-left:1px solid var(--line)}}
+.fit article{padding:16px;border-bottom:1px solid var(--line)}
+.fit article:last-child{border-bottom:none}
+@media(min-width:760px){.fit article{border-bottom:none}}
+.fit h3{margin:0;font-size:16px}
+.fit .sub{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.fit ul{margin:10px 0 0;padding-left:18px;font-size:13.5px;line-height:1.65}
+.pill{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border:1px solid var(--ink);margin:2px 2px 2px 0}
+.pill.no{opacity:.45;text-decoration:line-through}
+.funnel{border:1px solid var(--line);border-top:none}
+.funnel li{padding:14px 16px;border-bottom:1px solid var(--line2);font-size:14px;line-height:1.6;list-style:none}
+.funnel ul{margin:0;padding:0}
+.funnel li:last-child{border-bottom:none}
+.funnel b{text-transform:uppercase;letter-spacing:.04em}
+.reading{border:1px solid var(--line);border-top:none;padding:16px}
+.reading p{font-size:14px;line-height:1.7;margin:0 0 10px}
+.reading p:last-child{margin-bottom:0}
+footer{margin-top:28px;border-top:3px solid var(--ink);padding-top:14px;font-size:12px;line-height:1.7;color:var(--muted)}
+footer b{color:var(--ink)}
+.empty{padding:20px;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-top:none}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-row"><div class="lab">RABELUS LAB <span>— prancha de estudo</span></div><div class="date">Snapshot · 2 jan 2027 · Curitiba</div></div>
+  <h1>Qwen —<br>a família <em>inteira</em></h1>
+  <p class="lede">Não é um modelo. É um ecossistema da Alibaba (Tongyi Qianwen) que em três anos virou <b>texto, código, visão, voz, imagem, vídeo e utilitários</b> — quase tudo em pesos abertos. Esta prancha junta gerações, tamanhos, licenças e, o que importa aqui: <b>o que roda na nossa casa, hoje e no próximo hardware.</b></p>
+  <div class="meta"><span>Foco do Pai: TTS · STT · Imagem</span><span>469 repos no Hugging Face em dez/2026</span><span>Leitura em ~12 min</span></div>
+</header>
+
+<div class="wrap">
+
+  <div class="filters" role="group" aria-label="Filtrar famílias">
+    <button class="chip" data-f="all" aria-pressed="true">Tudo</button>
+    <button class="chip" data-f="texto" aria-pressed="false">Texto</button>
+    <button class="chip" data-f="voz" aria-pressed="false">Voz — TTS / STT</button>
+    <button class="chip" data-f="imagem" aria-pressed="false">Imagem</button>
+    <button class="chip" data-f="visao" aria-pressed="false">Visão / Omni</button>
+    <button class="chip" data-f="codigo" aria-pressed="false">Código</button>
+    <button class="chip" data-f="util" aria-pressed="false">Utilitários</button>
+    <label class="search"><input id="q" type="search" placeholder="Buscar modelo — ex.: TTS, 35B, VL, Image…" aria-label="Buscar modelo"></label>
+  </div>
+  <p id="count" style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:8px 0 0">Mostrando a família completa</p>
+
+  <!-- COMO LER -->
+  <section>
+    <div class="bar"><h2>01 · Como ler um nome Qwen</h2><small>Sem isso, o resto confunde</small></div>
+    <div class="intro-grid">
+      <div class="cell">
+        <h3>Anatomia — Qwen4-35B-A3B</h3>
+        <ul>
+          <li><b>35B</b> = parâmetros totais. <b>A3B</b> = só ~3B ativos por token (MoE). É por isso que um “35B” roda rápido: ele pensa como um 3B e sabe como um 35B.</li>
+          <li><b>Instruct</b> = responde direto. <b>Thinking</b> = raciocina antes (cadeia de pensamento), melhor em problema difícil, mais lento.</li>
+          <li><b>2507 / 2512</b> = revisão de julho / dezembro. <b>Next</b> = arquitetura híbrida nova. <b>Max / Plus / Flash</b> = faixas da API (topo / equilíbrio / velocidade) — Max e Plus em geral <i>não</i> têm pesos.</li>
+          <li><b>VL</b> = visão. <b>Omni</b> = tudo entra, fala sai. <b>Coder / Math</b> = especialistas.</li>
+        </ul>
+      </div>
+      <div class="cell">
+        <h3>A virada arquitetural</h3>
+        <p>Do Qwen3-Next (set/2025) em diante, a família trocou atenção total em toda camada por um híbrido <b>3× Gated DeltaNet (atenção linear, memória constante) + 1× atenção com gate</b>. Resultado prático: contexto de 262K nativo — e 1M no Qwen4 — sem a conta de KV-cache explodir. É a mesma ideia que depois sustenta Qwen3.5, 3.8 e Qwen4.</p>
+        <p style="color:var(--muted)">Em português simples: modelos que cabem em contexto gigante sem pedir uma GPU gigante junto.</p>
+      </div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><strong>201</strong><span>idiomas e dialetos no Qwen3.5 — eram 119 no Qwen3</span></div>
+      <div class="kpi"><strong>1M</strong><span>tokens de contexto nativo no Qwen4-35B-A3B</span></div>
+      <div class="kpi"><strong>97 ms</strong><span>primeiro pacote de áudio do Qwen3-TTS 12Hz</span></div>
+      <div class="kpi"><strong>52</strong><span>línguas e dialetos transcritos pelo Qwen3-ASR</span></div>
+    </div>
+  </section>
+
+  <!-- LINHA DO TEMPO -->
+  <section>
+    <div class="bar"><h2>02 · Linha do tempo</h2><small>2023 → jan 2027</small></div>
+    <div class="timeline">
+      <div class="tl"><time>2023–24</time><div><b>Qwen → Qwen2 → Qwen2.5.</b> A base: LLMs densos, Qwen2.5-Coder e Qwen2.5-Math viram referência aberta, Qwen2.5-VL e Qwen2-Audio abrem visão e áudio.</div></div>
+      <div class="tl"><time>29 abr 2025</time><div><b>Qwen3.</b> 8 modelos abertos, 0.6B a 235B-A22B, 36 trilhões de tokens, modo híbrido thinking / non-thinking no mesmo modelo. Apache 2.0.</div></div>
+      <div class="tl"><time>jun–jul 2025</time><div><b>Especialistas Qwen3.</b> Embedding + Reranker (5 jun), Coder 480B-A35B e 30B-A3B, revisão <b>2507</b> com 256K nativo.</div></div>
+      <div class="tl"><time>4 ago 2025</time><div><b>Qwen-Image.</b> 20B, foco declarado em duas coisas: texto dentro da imagem e edição precisa. Apache 2.0. Edit em 18 ago.</div></div>
+      <div class="tl"><time>set–out 2025</time><div><b>Qwen3-Next 80B-A3B</b> estreia o híbrido DeltaNet. <b>Qwen3-VL</b> (2B a 235B) e <b>Qwen3-Omni 30B-A3B</b>. Qwen3-Max passa de 1 trilhão de parâmetros — só API.</div></div>
+      <div class="tl"><time>dez 2025</time><div><b>Qwen-Image-2512 + Edit-2511 + Layered.</b> A linha de imagem fecha o ano ainda 100% Apache 2.0. Layered separa a imagem em camadas RGBA editáveis.</div></div>
+      <div class="tl"><time>22–29 jan 2026</time><div><b>A semana da voz.</b> Qwen3-TTS (22 jan) e Qwen3-ASR (29 jan), ambos abertos, Apache 2.0. É o lançamento que muda o jogo para a Demerzel — ver §05.</div></div>
+      <div class="tl"><time>fev–mar 2026</time><div><b>Qwen3.5.</b> Nativamente multimodal desde o treino: 397B-A17B (16 fev), 122B / 35B-A3B / 27B (24 fev), 9B / 4B / 2B / 0.8B (2 mar). Qwen3-Coder-Next para agentes. Qwen-Image-2.0 só hospedado.</div></div>
+      <div class="tl"><time>abr–set 2026</time><div><b>Qwen3.6 / 3.7 / 3.8.</b> Gerações de API com contexto de 1M; 3.8 traz o aberto de 27B e o Flash-Next que <i>previews</i> a arquitetura do Qwen4. Qwen-Audio 3.0 (jul) e 3.1 (23 set) — só API.</div></div>
+      <div class="tl"><time>20 set 2026</time><div><b>Qwen-Image-2.1.</b> Pesos voltam, mas a licença muda: 7B, 2K nativo, transparência real — sob <b>Qwen Research License</b>, sem uso comercial sem acordo. Ver alerta no §06.</div></div>
+      <div class="tl"><time>16 nov 2026</time><div><b>Qwen4-Max.</b> Fechado, API: backbone de 2.4T, 71B ativos, 1M de contexto, $1.50 / $4.50 por 1M de tokens.</div></div>
+      <div class="tl"><time>4 dez 2026</time><div><b>Qwen4-35B-A3B.</b> Primeiro Qwen4 aberto, Apache 2.0, multimodal, 1M nativo. <b>É o modelo que roda hoje na casa</b> — ver destaque abaixo.</div></div>
+      <div class="tl"><time>30 dez 2026</time><div><b>Qwen-Audio-4 + Qwen-Image-3.5.</b> A fronteira nova chega <b>fechada, só API</b>: voz com Live full-duplex, TTS, ASR e ASR-Streaming (§05) e imagem com geração+edição num modelo só (§06). Nenhum dos dois publicou pesos.</div></div>
+      <div class="tl"><time>1–2 jan 2027</time><div><b>Qwen Code v0.36.1.</b> A v0.36.0 (1º jan) é superada pela v0.36.1 (2 jan), com SDK TypeScript v0.1.68 — o <b>único lançamento oficial aberto</b> da Qwen nesses dois dias (Apache 2.0). No Qwen4-35B-A3B, zero movimento oficial; só derivados de terceiros.</div></div>
+    </div>
+  </section>
+
+  <!-- DESTAQUE CASA -->
+  <section>
+    <div class="bar"><h2>03 · O nosso — Qwen4-35B-A3B</h2><small>Já está rodando</small></div>
+    <div class="spot">
+      <div class="spot-head">
+        <h3>Qwen4-35B-A3B</h3>
+        <p>Na casa, ele roda como <b>qwen4-llama.service</b> no i5 (40 GB de RAM: 32+8), quantização <b>UD-Q2_K_XL</b>, contexto configurado de <b>131.072</b> sobre a RTX 3060 Ti de 8 GB — muito abaixo do 1M nativo do modelo. Ou seja: hoje usamos uma fração do que ele aguenta em contexto, por limite de VRAM, não do modelo.</p>
+      </div>
+      <div class="spot-grid">
+        <div>
+          <h4>Ficha (model card, 4 dez 2026)</h4>
+          <ul>
+            <li>35B totais, ~3B ativos · +20B de embedding n-gram · +2B de MTP (multi-token prediction)</li>
+            <li>40 camadas: 10× (3 DeltaNet + 1 Qwen Sparse Attention) · 256 experts, 8 roteados + 1 compartilhado</li>
+            <li>Entrada: texto, imagem e vídeo · Saída: texto · 4 níveis de raciocínio: off / low / high / xhigh</li>
+            <li>Contexto nativo: 1.048.576 tokens · Licença: Apache 2.0 · Também em FP8 oficial</li>
+            <li>Na API: $0.06 entrada / $0.36 saída por 1M — o aberto mais barato da geração</li>
+          </ul>
+        </div>
+        <div>
+          <h4>O que isso significa na prática</h4>
+          <ul>
+            <li><b>Upgrade natural, não troca de família:</b> mesma linhagem do Qwen que o Christian já usa no desenvolvimento local — a pilha (llama.cpp, GGUF) não muda.</li>
+            <li><b>A 3060 de 12 GB planejada ajuda duas vezes:</b> mais folga para subir o contexto além de 128K e para quantizações menos agressivas que Q2.</li>
+            <li><b>Ele já enxerga:</b> por ser multimodal nativo, o mesmo modelo cobre tarefas que antes pediriam um VL separado.</li>
+            <li><b>Cuidado:</b> o download em 4 bits fica em ~36–37 GB em disco (com a tabela n-gram). Espaço e RAM mandam tanto quanto VRAM.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="note"><b>Atualização · 2 jan 2027 —</b> Desde 1º jan, <b>zero movimento oficial</b> no Qwen4-35B-A3B: nenhum release, revisão ou model card novo nas fontes primárias (Hugging Face, GitHub QwenLM, Model Studio). O que apareceu foram <b>derivados de terceiros</b> — GGUFs e merges da comunidade — registrados aqui como sinal de ecossistema, <b>não</b> como peças da família. E o registro negativo: <b>“Qwen4-Coder” não foi confirmado em nenhuma fonte primária</b>; não entra nesta prancha como fato.</div>
+  </section>
+
+  <!-- FAMILIAS -->
+  <section id="familias">
+    <div class="bar"><h2>04 · O núcleo de texto</h2><small>LLMs gerais</small></div>
+    <div class="cards">
+      <article class="card" data-cat="texto" data-name="qwen3 235b 32b 8b 30b moe denso thinking">
+        <div class="card-top"><h3>Qwen3 — a geração que consolidou</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>Oito modelos: densos 0.6B / 1.7B / 4B / 8B / 14B / 32B e MoE 30B-A3B e 235B-A22B. Thinking e resposta direta no mesmo checkpoint. A revisão 2507 separou Instruct e Thinking e levou o contexto a 256K (~1M com extensão).</p>
+        <dl class="specs"><div><dt>Contexto</dt><dd>128K → 256K (2507)</dd></div><div><dt>Idiomas</dt><dd>119</dd></div><div><dt>Treino</dt><dd>36T tokens</dd></div><div><dt>Para nós</dt><dd>8B / 14B = dia a dia leve</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Ainda é a linha mais documentada e com mais GGUF pronto. Para hardware modesto, continua sendo a escolha sem surpresa.</div>
+      </article>
+      <article class="card" data-cat="texto" data-name="qwen3 next 80b a3b hibrido deltanet ultralongo">
+        <div class="card-top"><h3>Qwen3-Next-80B-A3B</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>O laboratório da família: 80B totais, só ~3B ativos, 512 experts, atenção híbrida. A própria Qwen diz que o Base supera o Qwen3-32B com 10% do custo de treino e 10× o throughput acima de 32K de contexto. Instruct e Thinking separados.</p>
+        <dl class="specs"><div><dt>Contexto</dt><dd>262K → ~1M (YaRN)</dd></div><div><dt>Camadas</dt><dd>48 híbridas</dd></div><div><dt>Peso Q8</dt><dd>~85 GB — servidor</dd></div><div><dt>Para nós</dt><dd>Referência, não local</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Não é para a nossa GPU. É para entender de onde Qwen3.5 e Qwen4 herdaram o cérebro.</div>
+      </article>
+      <article class="card" data-cat="texto" data-name="qwen3.5 397b 122b 35b 27b 9b multimodal nativo agente">
+        <div class="card-top"><h3>Qwen3.5 — multimodal desde o berço</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>Diferença estrutural: texto, imagem e vídeo entram <i>misturados no treino</i>, não colados depois. Nove tamanhos, todos com 262K nativo e thinking por padrão. O 27B denso empata com modelos bem maiores em SWE-bench Verified (72.4, segundo avaliações de terceiros).</p>
+        <dl class="specs"><div><dt>Tamanhos</dt><dd>0.8B → 397B-A17B</dd></div><div><dt>Idiomas</dt><dd>201</dd></div><div><dt>35B-A3B em Q4</dt><dd>~20 GB — pede 24 GB</dd></div><div><dt>27B em Q4</dt><dd>~17–18 GB</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> O 35B-A3B desta geração é o “irmão” direto do nosso Qwen4-35B-A3B. Se um dia faltar GGUF do Qwen4, ele é o plano B imediato.</div>
+      </article>
+      <article class="card" data-cat="texto" data-name="qwen3.6 qwen3.7 qwen3.8 max plus flash api 1m">
+        <div class="card-top"><h3>Qwen3.6 / 3.7 / 3.8 — as gerações de nuvem</h3><span class="tag closed">API · sem pesos*</span></div>
+        <p>Plus, Max e Flash com contexto de 1M, uso de computador e raciocínio longo. O 3.8-Max se apoia num backbone de 2.4T-A95B. *Exceção: o Qwen3.8 tem um aberto de 27B e o Flash-Next aberto (licença comunitária Qwen) que antecipou o Qwen4.</p>
+        <dl class="specs"><div><dt>Contexto</dt><dd>1M</dd></div><div><dt>Acesso</dt><dd>Model Studio / Qwen Cloud</dd></div><div><dt>Uso típico</dt><dd>Agente pesado via API</dd></div><div><dt>Para nós</dt><dd>Consulta pontual, não base</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Servem como teto de comparação e válvula de escape via API. A base da casa continua sendo peso aberto local.</div>
+      </article>
+      <article class="card" data-cat="texto" data-name="qwen4 max 35b a3b aberto 1m novembro dezembro 2026">
+        <div class="card-top"><h3>Qwen4 — Max + 35B-A3B</h3><span class="tag">Misto</span></div>
+        <p>Dois modelos só, por enquanto: o Max fechado (2.4T, 71B ativos, visão nativa, vídeo até 2h) e o 35B-A3B aberto detalhado no §03. A novidade além do DeltaNet é a <b>tabela n-gram</b> ao lado da rede — memória de pares/trincas de palavras que barateia o que a rede teria de reaprender.</p>
+        <dl class="specs"><div><dt>Max</dt><dd>$1.50 / $4.50 por 1M</dd></div><div><dt>35B-A3B</dt><dd>$0.06 / $0.36 por 1M</dd></div><div><dt>Contexto</dt><dd>1M nativo, os dois</dd></div><div><dt>Licença do aberto</dt><dd>Apache 2.0</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Geração jovem: só dois tamanhos. Não existe ainda Qwen4 pequeno (4B/9B) nem Qwen4-Coder/VL/TTS com esse nome — quem promete isso está vendendo outra geração com rótulo novo.</div>
+      </article>
+      <article class="card" data-cat="texto codigo" data-name="qwq reasoning raciocinio matematica qwen math">
+        <div class="card-top"><h3>QwQ + Qwen-Math — raciocínio</h3><span class="tag">Aberto · Apache 2.0*</span></div>
+        <p>QwQ-32B é o pensador aberto da era Qwen2.5/3 (o QwQ-Plus vive na API). A linha Math (7B/72B) especializou em matemática com treino dedicado. Hoje, o papel dos dois foi absorvido pelos modos Thinking das gerações novas — mas os checkpoints seguem úteis onde se quer só raciocínio, sem multimodal junto.</p>
+        <dl class="specs"><div><dt>QwQ-32B</dt><dd>32B, 131K</dd></div><div><dt>Math</dt><dd>1.5B / 7B / 72B</dd></div><div><dt>*Licença</dt><dd>Math 72B usa licença Qwen</dd></div><div><dt>Para nós</dt><dd>Legado / nicho</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Não começar por aqui em 2027. Começar pelo Thinking do Qwen4/3.5 e só descer ao especialista se faltar desempenho.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- VOZ -->
+  <section>
+    <div class="bar"><h2>05 · Voz — o interesse nº 1 do Pai</h2><small>TTS · STT · tempo real</small></div>
+    <div class="note"><b>Resumo em uma frase —</b> Em janeiro de 2026 a Qwen abriu, na mesma semana e em Apache 2.0, a síntese e o reconhecimento de fala que faltavam para uma pilha de voz 100% local em português: <b>Qwen3-TTS fala (inclusive clonando com 3 segundos) e Qwen3-ASR escuta (52 línguas)</b>. Os modelos mais novos de áudio (Qwen-Audio 3.1) são melhores no papel, mas são só API — não substituem os abertos para quem quer rodar em casa. E a geração seguinte confirmou a direção: o <b>Qwen-Audio-4 (30 dez 2026) também é fechado, só API</b> — a sucessão de voz da Qwen é fechada, e a camada aberta continua sendo Qwen3-TTS / Qwen3-ASR.</div>
+    <div class="cards">
+      <article class="card" data-cat="voz" data-name="qwen3 tts sintese voz clonagem voicedesign customvoice 12hz 25hz streaming portugues">
+        <div class="card-top"><h3>Qwen3-TTS — a voz</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>Treinado em <b>+5 milhões de horas</b> de fala em 10 línguas — <b>português incluído</b>. Três jeitos de obter uma voz: <b>clonar</b> (Base, com ~3 s de referência + transcrição), <b>desenhar</b> (VoiceDesign, por descrição em texto: idade, tom, personalidade) e <b>pronta</b> (CustomVoice, 9 timbres premium com controle por instrução). Streaming real, com primeiro pacote em <b>97 ms</b> no tokenizer de 12Hz.</p>
+        <dl class="specs"><div><dt>Tamanhos</dt><dd>0.6B e 1.7B (12Hz)</dd></div><div><dt>Tokenizers</dt><dd>12Hz (16 codebooks) · 25Hz*</dd></div><div><dt>VRAM prática (1.7B)</dt><dd>~6–8 GB estimados</dd></div><div><dt>VRAM prática (0.6B)</dt><dd>~4–6 GB estimados</dd></div></dl>
+        <div class="verdict"><b>Para a casa —</b> É a candidata direta a trocar/complementar a pilha local de TTS em teste (Qwen3-TTS 1.7B VoiceDesign era a primeira opção registrada; Chatterbox pt-BR, o desafiante). O 1.7B cabe na 3060 Ti de hoje e sobra na de 12 GB. *A linha 25Hz (Base / CustomVoice / VoiceEditing) consta do relatório técnico; os lançados primeiro foram os 12Hz.</div>
+      </article>
+      <article class="card" data-cat="voz" data-name="qwen3 asr reconhecimento fala transcricao forcedaligner 52 linguas">
+        <div class="card-top"><h3>Qwen3-ASR — o ouvido</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>Dois tamanhos, <b>0.6B e 1.7B</b>, com identificação de língua + transcrição em <b>52 línguas e dialetos</b> num modelo só. O 0.6B declara TTFT médio de 92 ms e, em lote, transcrever 2.000 s de áudio em 1 s (concorrência 128). Erro médio de 5,76% (WER) do 1.7B no Open ASR Leaderboard, segundo rastreadores. Acompanha o <b>ForcedAligner-0.6B</b>: alinha texto↔fala com timestamps em 11 línguas, de forma não-autorregressiva.</p>
+        <dl class="specs"><div><dt>Tamanhos</dt><dd>0.6B · 1.7B</dd></div><div><dt>Línguas</dt><dd>52 + dialetos</dd></div><div><dt>Alinhador</dt><dd>0.6B, 11 línguas</dd></div><div><dt>Lançamento</dt><dd>29 jan 2026</dd></div></dl>
+        <div class="verdict"><b>Para a casa —</b> Fecha o par com o TTS: entrada por voz → ASR local → LLM local (Qwen4-35B) → TTS local. Nenhum elo precisa sair da casa. É a espinha de uma Demerzel falante sem nuvem.</div>
+      </article>
+      <article class="card" data-cat="voz visao" data-name="qwen3 omni audio realtime conversa voz multimodal 30b">
+        <div class="card-top"><h3>Qwen3-Omni / 3.5-Omni — conversa completa</h3><span class="tag">Misto</span></div>
+        <p>Um modelo que ouve, vê e <b>responde falando</b> (arquitetura Thinker–Talker). O aberto é o <b>Qwen3-Omni-30B-A3B</b> (Instruct / Thinking / Captioner): 119 línguas de texto, 19 de entrada de fala, 10 de saída de fala. Os 3.5-Omni e 3.5-Omni-Flash/Light, e o Realtime com VAD para assistente ao vivo, vivem na API.</p>
+        <dl class="specs"><div><dt>Aberto</dt><dd>30B-A3B, Apache 2.0</dd></div><div><dt>Entrada</dt><dd>Texto, imagem, áudio, vídeo</dd></div><div><dt>Saída</dt><dd>Texto + fala</dd></div><div><dt>Para nós</dt><dd>Pesado p/ 8–12 GB</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Conceito ideal, peso errado para hoje. Com TTS+ASR separados, montamos o mesmo comportamento com peças de 0.6–1.7B que cabem — e trocamos cada peça sem trocar o resto.</div>
+      </article>
+      <article class="card" data-cat="voz" data-name="qwen audio 3.0 3.1 tts next asr next realtime api hospedado">
+        <div class="card-top"><h3>Qwen-Audio 3.0 / 3.1 — a vitrine hospedada</h3><span class="tag closed">Fechado · só API</span></div>
+        <p>Setembro de 2026: cinco modelos — ASR, <b>ASR-Next</b> (quem falou, quando, emoção, sons do ambiente), TTS, <b>TTS-Next</b> (fala + efeitos + ambiente numa passada só) e Realtime (ouve e fala junto, aceita interrupção). O TTS 3.0 liderou a arena da Artificial Analysis (~1.237 Elo) ao lançar. Preços caíram até 95% na linha 3.1.</p>
+        <dl class="specs"><div><dt>Pesos</dt><dd>Não publicados</dd></div><div><dt>TTS línguas</dt><dd>16 + 20 dialetos chineses</dd></div><div><dt>Fala contínua</dt><dd>Até 3 min por chamada</dd></div><div><dt>Acesso</dt><dd>Model Studio</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Serve como referência de qualidade e plano B pago. Não entra na pilha local: sem pesos, não há o que guardar — e esta prancha é sobre o que a gente pode <i>ter</i>.</div>
+      </article>
+      <article class="card" data-cat="voz" data-name="qwen audio 4 live full duplex tts asr streaming fechado api 30 dez 2026">
+        <div class="card-top"><h3>Qwen-Audio-4 — a sucessão, fechada</h3><span class="tag closed">Fechado · só API</span></div>
+        <p>Lançado em <b>30 dez 2026</b>: a geração nova de voz da Qwen reúne num modelo só <b>Live full-duplex</b> (conversa em tempo real, ouve e fala junto), <b>TTS</b>, <b>ASR</b> e <b>ASR-Streaming</b> (transcrição contínua enquanto a fala acontece). <b>Sem pesos abertos</b>: o acesso é só por API. A sucessão de voz da Qwen, portanto, é fechada — quem roda voz local continua na geração Qwen3.</p>
+        <dl class="specs"><div><dt>Lançamento</dt><dd>30 dez 2026</dd></div><div><dt>Pesos</dt><dd>Não publicados</dd></div><div><dt>Modos</dt><dd>Live · TTS · ASR · ASR-Streaming</dd></div><div><dt>Idiomas (anúncio)</dt><dd>ASR 153 · TTS 138 + 24 dialetos*</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> *Os números de idiomas são <b>afirmação do anúncio de lançamento</b>, não verificados na documentação técnica. Para a casa, nada muda na pilha: a camada aberta de voz continua sendo <b>Qwen3-TTS + Qwen3-ASR</b> — o Audio-4 é referência de fronteira e plano B pago, não peça guardável.</div>
+      </article>
+    </div>
+    <div class="note"><b>Como montar a voz da casa (receita mínima) —</b> 1) Qwen3-ASR-1.7B transcreve (ou o 0.6B, se a latência mandar). 2) Qwen4-35B-A3B responde. 3) Qwen3-TTS-12Hz-1.7B-VoiceDesign cria a voz por descrição <i>ou</i> o 1.7B-Base clona de uma referência autorizada de ~3 s. 4) ForcedAligner-0.6B carimba os tempos quando precisar de legenda/corte. Tudo Apache 2.0, tudo local, português nos dois sentidos.</div>
+    <div class="warn"><h3>Nota de serviço — o hospedado tem data para acabar</h3><p>O modelo hospedado <b>qwen3-tts-flash</b> (serviço de API) será <b>descontinuado em 1º de março de 2027</b>. A descontinuação atinge só o serviço na nuvem: os <b>pesos abertos do Qwen3-TTS permanecem</b> publicados (Apache 2.0) e rodando localmente. Quem depende da API precisa migrar até a data; quem guardou o peso, não depende de serviço nenhum.</p></div>
+  </section>
+
+  <!-- IMAGEM -->
+  <section>
+    <div class="bar"><h2>06 · Imagem — Qwen-Image</h2><small>Gerar · editar · camadas</small></div>
+    <div class="cards">
+      <article class="card" data-cat="imagem" data-name="qwen image 20b texto na imagem edicao apache agosto 2025">
+        <div class="card-top"><h3>Qwen-Image (1.0) — 20B</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>Diffusion Transformer de 20B com encoder vision-language congelado lendo o prompt. Nasceu com duas promessas cumpridas: <b>texto legível dentro da imagem</b> (inclusive chinês denso) e <b>edição precisa</b>. BF16 ocupa ~41 GB só o transformer — na prática, ComfyUI com offload ou quantização.</p>
+        <dl class="specs"><div><dt>Lançamento</dt><dd>4 ago 2025</dd></div><div><dt>Parâmetros</dt><dd>20B (DiT)</dd></div><div><dt>Pipeline</dt><dd>Diffusers / ComfyUI</dd></div><div><dt>Para nós</dt><dd>Via offload / API local*</dd></div></dl>
+        <div class="verdict"><b>Para a casa —</b> É o gerador aberto “de verdade” para cartaz, prancha e peça com texto. Pesado para 12 GB sem truque (offload de encoder para RAM — aí os 40 GB do i5 ajudam). *Rodar inteiro na VRAM pede placa de 24 GB+.</div>
+      </article>
+      <article class="card" data-cat="imagem" data-name="qwen image edit 2509 2511 layered camadas rgba edicao multiplas imagens">
+        <div class="card-top"><h3>Edit 2509 / 2511 + Layered</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p><b>Edit</b> (ago/2025) edita com uma imagem; o <b>2509</b> (set) aceita várias imagens de referência e melhora consistência de personagem; o <b>2511</b> (dez) refina. O <b>Layered</b> (19 dez 2025) faz o inverso de gerar: pega uma imagem pronta e a <b>separa em camadas RGBA editáveis</b> — fundo, objeto, texto viram peças móveis.</p>
+        <dl class="specs"><div><dt>Base</dt><dd>Mesmo 20B</dd></div><div><dt>Entrada Edit</dt><dd>1 → várias imagens</dd></div><div><dt>Layered</dt><dd>Imagem → camadas RGBA</dd></div><div><dt>Licença</dt><dd>Apache 2.0 (linha 1.x)</dd></div></dl>
+        <div class="verdict"><b>Para a casa —</b> O Layered conversa direto com o nosso método de cenas: gerar, separar em camadas e recompor sem regenerar tudo a cada correção.</div>
+      </article>
+      <article class="card" data-cat="imagem" data-name="qwen image 2512 dezembro 2025 atualizacao texto">
+        <div class="card-top"><h3>Qwen-Image-2512</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>A atualização de 30 dez 2025 do modelo de 20B: mesmo tamanho, melhor texto em imagem, rostos e detalhes finos. É, até aqui, <b>o último Qwen-Image grande com licença plenamente permissiva</b> — o ponto seguro para qualquer uso que possa virar produto.</p>
+        <dl class="specs"><div><dt>Lançamento</dt><dd>30 dez 2025</dd></div><div><dt>Parâmetros</dt><dd>20B</dd></div><div><dt>Formato</dt><dd>BF16 safetensors, Diffusers</dd></div><div><dt>Uso comercial</dt><dd>Liberado (Apache 2.0)</dd></div></dl>
+        <div class="verdict"><b>Recomendação —</b> Para guardar e usar sem pedir licença a ninguém: <b>2512 + Edit-2511 + Layered</b>. É o trio que fica na biblioteca da casa.</div>
+      </article>
+      <article class="card" data-cat="imagem" data-name="qwen image 2.0 2.1 turbo 7b 2k transparencia research license">
+        <div class="card-top"><h3>Qwen-Image-2.0 / 2.1 / Turbo</h3><span class="tag closed">2.1: pesquisa apenas</span></div>
+        <p>O <b>2.0</b> (fev/2026) unificou gerar+editar, prompt de 1K tokens e 2K nativo — mas só hospedado. O <b>2.1</b> (20 set 2026) devolveu os pesos <i>menores</i>: DiT de <b>7B</b> (32 camadas) + encoder Qwen3-VL 8B + VAE RGBA de 64 canais, 2K nativo, até 10 referências, <b>transparência nativa</b>, ~33 GB em BF16 (~14 GB nos repacks INT8/W4A8). O <b>Turbo</b> (9 out) faz em 8 passos.</p>
+        <dl class="specs"><div><dt>DiT</dt><dd>7B · 32 camadas</dd></div><div><dt>Saída</dt><dd>Até 2752×1536</dd></div><div><dt>INT8 (ComfyUI)</dt><dd>~17 GB download</dd></div><div><dt>Licença 2.1</dt><dd>Research — ver alerta</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Tecnicamente é o mais interessante para a 3060 12 GB (cabe no repack INT8). Juridicamente é o mais restrito. Experimentar, sim; construir produto em cima, só com licença comercial separada.</div>
+      </article>
+      <article class="card" data-cat="imagem" data-name="qwen image 3.5 geracao edicao referencias rgba 4.2mp fechado api 30 dez 2026">
+        <div class="card-top"><h3>Qwen-Image-3.5 — geração + edição, fechado</h3><span class="tag closed">Fechado · só API</span></div>
+        <p>Confirmado em detalhe em <b>30 dez 2026</b>: <b>geração e edição num modelo só</b>, estabilidade em <b>mais de 100 rodadas de edição</b> seguidas, até <b>10 imagens de referência</b> por operação, <b>transparência RGBA nativa</b> e saída de até <b>4,2 MP</b>. É o novo topo da linha de imagem — e é <b>fechado, só API</b>, sem pesos publicados.</p>
+        <dl class="specs"><div><dt>Lançamento</dt><dd>30 dez 2026</dd></div><div><dt>Pesos</dt><dd>Não publicados</dd></div><div><dt>Edição</dt><dd>100+ rodadas estáveis · até 10 referências</dd></div><div><dt>Saída</dt><dd>Até 4,2 MP · RGBA nativo</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> A fronteira de imagem anda para a nuvem, como a de voz. A recomendação aberta desta prancha <b>não muda</b>: a linha segura continua sendo <b>Qwen-Image-2512 + Edit-2511 (Apache 2.0)</b> — é ela que se guarda e se usa sem pedir licença.</div>
+      </article>
+    </div>
+    <div class="warn"><h3>⚠ Alerta de licença — imagem</h3><p>Toda a linha Qwen-Image até o 2512 é <b>Apache 2.0</b> (uso comercial livre). O <b>Qwen-Image-2.1 e o Turbo</b> mudaram para a <b>Qwen Research License</b>: só pesquisa e avaliação; uso comercial exige licença separada pedida à Qwen. Não misturar os dois regimes na mesma peça sem anotar qual modelo gerou o quê.</p></div>
+  </section>
+
+  <!-- VISAO / CODIGO / UTIL -->
+  <section>
+    <div class="bar"><h2>07 · Visão, código e utilitários</h2><small>O resto da família</small></div>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Família</th><th>Modelos-chave</th><th>O que faz</th><th>Acesso</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Família"><b>Qwen3-VL</b></td><td data-l="Modelos">2B · 4B · 8B · 32B densos; 30B-A3B · 235B-A22B MoE — Instruct + Thinking</td><td data-l="O que faz">Lê imagem e vídeo, OCR, documento, gráfico, localização espacial, “ver a tela e agir”. Contexto entrelaçado de 256K.</td><td data-l="Acesso">Aberto, Apache 2.0 (set–out 2025)</td></tr>
+          <tr><td data-l="Família"><b>Qwen3-Coder</b></td><td data-l="Modelos">480B-A35B · 30B-A3B (jul 2025); Coder-Next ~80B sobre o Next (fev 2026)</td><td data-l="O que faz">Código em escala de repositório, uso de ferramentas, agente de programação. Versões Plus/Flash de API com 1M de contexto.</td><td data-l="Acesso">Abertos, Apache 2.0</td></tr>
+          <tr><td data-l="Família"><b>Embedding / Reranker</b></td><td data-l="Modelos">0.6B · 4B · 8B (5 jun 2025); VL-Embedding/Reranker 2B · 8B</td><td data-l="O que faz">Busca semântica, RAG, classificação e reordenação. O Embedding-8B liderou o MTEB multilíngue ao lançar.</td><td data-l="Acesso">Aberto, Apache 2.0</td></tr>
+          <tr><td data-l="Família"><b>Qwen3Guard</b></td><td data-l="Modelos">Guard-Gen + Guard-Stream</td><td data-l="O que faz">Classificador de segurança de conteúdo para entrada/saída de LLM — a peça de moderação da própria família.</td><td data-l="Acesso">Aberto</td></tr>
+          <tr><td data-l="Família"><b>Qwen-Audio (entender)</b></td><td data-l="Modelos">Qwen2-Audio → linha Audio 3.x</td><td data-l="O que faz">Entender fala, música e som ambiente e responder em texto. Não confundir com ASR (transcrever) nem TTS (falar).</td><td data-l="Acesso">2-Audio aberto; 3.x API</td></tr>
+          <tr><td data-l="Família"><b>Vídeo (API)</b></td><td data-l="Modelos">Linha de geração de vídeo hospedada*</td><td data-l="O que faz">Texto→vídeo e imagem→vídeo aparecem nos catálogos atuais de nuvem Qwen com nomes próprios fora do núcleo Qwen.</td><td data-l="Acesso">Só API — sem pesos Qwen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>Nota honesta sobre vídeo —</b> Diferente de imagem e voz, <b>não há um “Qwen-Video” aberto equivalente</b> nesta família até este snapshot. Quem precisa de vídeo aberto hoje olha para fora da família Qwen; dentro dela, vídeo é entrada (VL/Omni entendem) e serviço hospedado, não peso guardável. *Nomes de vídeo nos catálogos de 2026 variam por região e plano.</div>
+    <div class="cards">
+      <article class="card" data-cat="codigo util" data-name="qwen code agente cli terminal sdk typescript v0.36.1 apache">
+        <div class="card-top"><h3>Qwen Code — o agente da família</h3><span class="tag">Aberto · Apache 2.0</span></div>
+        <p>O CLI de agente de código da Qwen (terminal, sobre os modelos da família). A <b>v0.36.0 saiu em 1º jan 2027 e já foi superada pela v0.36.1, em 2 jan</b>, acompanhada do <b>SDK TypeScript v0.1.68</b>. É o <b>único lançamento oficial aberto da Qwen em 1–2 jan 2027</b> — todo o resto do período foi fronteira fechada (Audio-4, Image-3.5) ou derivado de terceiros.</p>
+        <dl class="specs"><div><dt>Versão atual</dt><dd>v0.36.1 · 2 jan 2027</dd></div><div><dt>Anterior</dt><dd>v0.36.0 · 1º jan 2027</dd></div><div><dt>SDK</dt><dd>TypeScript v0.1.68</dd></div><div><dt>Licença</dt><dd>Apache 2.0</dd></div></dl>
+        <div class="verdict"><b>Leitura fria —</b> Não é modelo, é ferramenta de agente: roda sobre os modelos — inclusive o Qwen4-35B-A3B local. É a peça da família que conversa direto com a multitude de CLIs que a casa já opera.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HARDWARE -->
+  <section>
+    <div class="bar"><h2>08 · Encaixe no hardware da casa</h2><small>A conta que decide tudo</small></div>
+    <div class="fit">
+      <article>
+        <h3>RTX 3060 Ti · 8 GB</h3><div class="sub">Hoje · com o i5 de 40 GB de RAM</div>
+        <ul>
+          <li><span class="pill">Qwen4-35B-A3B Q2</span> roda — é a configuração atual, ctx 128K</li>
+          <li><span class="pill">TTS 1.7B</span><span class="pill">ASR 1.7B</span> cabem, um por vez</li>
+          <li><span class="pill">Qwen3 8B/14B</span><span class="pill">VL 4B/8B*</span> uso leve</li>
+          <li><span class="pill no">Qwen-Image 20B inteiro</span> só com offload pesado</li>
+          <li>Regra: um modelo grande por vez; RAM segura o resto.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>RTX 3060 · 12 GB</h3><div class="sub">Planejada · decisão já tomada pelo Pai</div>
+        <ul>
+          <li><span class="pill">Qwen4-35B-A3B</span> quantização melhor e/ou ctx maior</li>
+          <li><span class="pill">TTS + ASR residentes</span> par de voz completo junto</li>
+          <li><span class="pill">Qwen-Image-2.1 INT8</span> ~17 GB c/ offload parcial*</li>
+          <li><span class="pill">Qwen3.5-9B Q8</span><span class="pill">Coder 30B-A3B Q2/Q3</span> experimentos</li>
+          <li>MoE é quem mais ganha: ativos pequenos, VRAM vira folga de contexto.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Mac mini M4 · 16 GB</h3><div class="sub">Base · memória unificada</div>
+        <ul>
+          <li><span class="pill">Qwen3 4B/8B MLX</span><span class="pill">TTS 0.6B</span><span class="pill">ASR 0.6B</span></li>
+          <li><span class="pill">Embedding 0.6B/4B</span> busca local e RAG leve</li>
+          <li><span class="pill no">35B-A3B confortável</span> só quantização extrema, lento</li>
+          <li>Papel ideal: satélite silencioso — voz leve, busca e rascunho; o pesado fica no PC.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="note"><b>Como estimar qualquer modelo em 10 segundos —</b> Peso em GB ≈ parâmetros × bytes por peso: BF16 = ×2 · Q8 = ×1 · Q4 = ×0,55 · Q2 = ×0,35. Some 15–25% de folga + KV-cache do seu contexto. MoE não muda a conta do <i>peso</i> (todos os experts moram no disco/VRAM) — muda a conta da <i>velocidade</i> (só os ativos trabalham). É por isso que 35B-A3B “cabe apertado e responde folgado”. *Estimativas de comunidade para GGUF/repacks, não especificação oficial.</div>
+  </section>
+
+  <!-- FUNIL -->
+  <section>
+    <div class="bar"><h2>09 · Funil — o que aproveitar, em que ordem</h2><small>Decisão da prancha</small></div>
+    <div class="funnel"><ul>
+      <li><b>1 · Já temos — consolidar.</b> Qwen4-35B-A3B local. Próximo passo barato: testar contexto e quantização um degrau acima quando a 3060 de 12 GB chegar, antes de qualquer troca de modelo.</li>
+      <li><b>2 · Voz local completa — montar já.</b> Qwen3-TTS 1.7B (VoiceDesign + Base) + Qwen3-ASR 1.7B + ForcedAligner 0.6B. Tudo Apache 2.0, português nos dois sentidos, peças pequenas. É o ganho maior por GB de toda a prancha — e atende direto ao stack de voz local que estava em teste adiado, não cancelado.</li>
+      <li><b>3 · Imagem guardável — baixar e arquivar.</b> Qwen-Image-2512 + Edit-2511 + Layered (Apache 2.0). Usar via ComfyUI com offload; tratar o 2.1 como laboratório, nunca como base de peça final sem licença.</li>
+      <li><b>4 · Olhos sob demanda.</b> Qwen3-VL-8B (Instruct) para documento, foto e tela — mesmo ecossistema GGUF, sem virar residente. O 4B, se a VRAM apertar.</li>
+      <li><b>5 · Busca da casa.</b> Qwen3-Embedding-0.6B/4B + Reranker para o acervo (Wikipedia, corpus, dossiês): pequeno, aberto e multiplica o valor de tudo que já está guardado.</li>
+      <li><b>6 · Não fazer agora.</b> Omni 30B local, Next-80B, 397B, Max via API como base, Qwen-Image-2.1 em produção, e qualquer “Qwen4-TTS/VL” anunciado por terceiros — não existem como lançamentos oficiais neste snapshot.</li>
+    </ul></div>
+  </section>
+
+  <section>
+    <div class="bar"><h2>10 · Leitura fria</h2><small>O que a família realmente é</small></div>
+    <div class="reading">
+      <p>A Qwen venceu a corrida do aberto não com um modelo, mas com <b>cobertura</b>: para cada tarefa que uma casa técnica precisa — responder, programar, enxergar, ouvir, falar, desenhar, buscar — existe um Qwen aberto, em Apache 2.0, com tamanho que cabe em algum hardware honesto. Nenhuma outra família aberta cobre voz + imagem + texto com a mesma licença e o mesmo ecossistema de ferramentas.</p>
+      <p>Os sinais de mudança estão nos dois lançamentos mais recentes: o Qwen-Image-2.1 trocou Apache por licença de pesquisa, e as gerações novas de áudio (3.1 e o Audio-4, de 30 dez) ficaram só na API — assim como o Qwen-Image-3.5. A direção é visível — <b>a fronteira anda para a nuvem; o aberto vira a geração anterior, ainda excelente</b>. Conclusão prática para quem guarda conhecimento: baixar e arquivar <i>agora</i> os abertos que importam (TTS, ASR, Image-2512, o 35B-A3B) é a jogada certa, porque a janela Apache não é garantida na próxima geração.</p>
+      <p>Para esta casa, a família Qwen já não é “um modelo em teste”: é a <b>pilha inteira em potencial</b> — cérebro (Qwen4-35B), ouvido (ASR), voz (TTS), olhos (VL) e mão que desenha (Image) falando a mesma língua, literalmente: português está nas três pontas.</p>
+    </div>
+  </section>
+
+  <footer>
+    <b>Fontes e método.</b> Fichas cruzadas de model cards e repositórios oficiais Qwen (Hugging Face / ModelScope / GitHub QwenLM), relatórios técnicos do Qwen3-TTS (22 jan 2026) e Qwen3-ASR (29 jan 2026), e guias de família conferidos em dezembro de 2026 (InferenceHub, Qwen.day, PacketNebula e AI-Opensource para o Qwen-Image-2.1, TensorCore para contas de VRAM). Preços de API são os de tabela de dez/2026 e mudam sem aviso. Tamanhos em disco e VRAM marcados como estimados são contas de quantização/comunidade, não especificação da Alibaba. Dados da casa (modelo em produção, serviço, RAM e placas) vêm do registro da casa, não da web. Snapshot de 1º de janeiro de 2027, atualizado em 2 de janeiro de 2027 pela varredura de fontes primárias (Hugging Face, GitHub QwenLM, Model Studio) — licenças lidas na fonte, com data de leitura; lançamentos posteriores exigem nova revisão desta prancha.<br>
+    <b>Rabelus Lab</b> · Prancha Qwen — a família inteira · Documento de estudo, sem peças geradas pelos modelos citados.
+  </footer>
+</div>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var q=document.getElementById('q');
+  var count=document.getElementById('count');
+  var active='all';
+  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function apply(){
+    var term=norm(q.value.trim());
+    var shown=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat')||'';
+      var okCat=(active==='all'||cat.split(' ').indexOf(active)>-1);
+      var okTerm=(!term||norm(c.textContent+' '+(c.getAttribute('data-name')||'')).indexOf(term)>-1);
+      var show=okCat&&okTerm;
+      c.hidden=!show;
+      if(show) shown++;
+    });
+    // hide empty section card containers' bars stay; show count
+    count.textContent = shown===cards.length && !term ? 'Mostrando a família completa — '+cards.length+' fichas' : 'Mostrando '+shown+' de '+cards.length+' fichas';
+    var sec=document.getElementById('familias');
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      active=ch.getAttribute('data-f');
+      apply();
+      document.getElementById('familias').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+  q.addEventListener('input',apply);
+  apply();
+})();
+</script>
+</body>
+</html>

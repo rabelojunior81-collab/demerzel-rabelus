@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Matriz de Referências — Construção em Blood</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --paper: #ffffff;
+        --ink: #000000;
+        --band: #EDEDED;
+        --line: #F0F0EF;
+        --hair: #E3E3E1;
+        --bar-bg: #000000;
+        --bar-ink: #ffffff;
+        --mute: #4d4d4b;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #0b0b0b;
+          --ink: #EDEDED;
+          --band: #1b1b1b;
+          --line: #2a2a2a;
+          --hair: #2e2e2c;
+          --bar-bg: #EDEDED;
+          --bar-ink: #000000;
+          --mute: #a9a9a5;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      a { color: var(--ink); }
+      .num { font-variant-numeric: tabular-nums; }
+
+      /* ---------- header band ---------- */
+      .band {
+        background: var(--band);
+        border-bottom: 3px solid var(--ink);
+        padding: 20px 20px 22px;
+      }
+      .wordmark {
+        font-weight: 700;
+        letter-spacing: .22em;
+        font-size: 12px;
+        text-transform: uppercase;
+        margin: 0 0 14px;
+      }
+      h1 {
+        font-size: clamp(30px, 6vw, 52px);
+        line-height: 1.04;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        margin: 0 0 10px;
+        max-width: 20ch;
+      }
+      .standfirst {
+        font-size: clamp(16px, 2.6vw, 20px);
+        line-height: 1.4;
+        margin: 0;
+        max-width: 62ch;
+      }
+      .meta {
+        margin: 16px 0 0;
+        padding-top: 10px;
+        border-top: 1px solid var(--ink);
+        font-size: 12.5px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+      }
+
+      /* ---------- nav ---------- */
+      nav.indice {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0;
+        border-bottom: 1px solid var(--ink);
+      }
+      nav.indice a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        padding: 6px 16px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        text-decoration: none;
+        border-right: 1px solid var(--hair);
+      }
+      nav.indice a:hover, nav.indice a:focus-visible { background: var(--band); }
+
+      main { padding: 0 20px 8px; max-width: 1240px; margin: 0 auto; }
+      .band, nav.indice { padding-left: max(20px, calc((100% - 1240px) / 2 + 20px)); padding-right: max(20px, calc((100% - 1240px) / 2 + 20px)); }
+
+      /* ---------- section bars ---------- */
+      .bar {
+        background: var(--bar-bg);
+        color: var(--bar-ink);
+        margin: 34px -20px 0;
+        padding: 10px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 4px 16px;
+      }
+      .bar h2 {
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        margin: 0;
+      }
+      .bar .n {
+        font-size: 12px;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        opacity: .75;
+      }
+      section { padding-top: 20px; }
+      p.lede { font-size: 17px; line-height: 1.55; max-width: 72ch; margin: 0 0 14px; }
+      p.txt { max-width: 72ch; margin: 0 0 12px; }
+
+      /* ---------- four lenses ---------- */
+      .lentes {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border: 1px solid var(--ink);
+        margin-top: 18px;
+      }
+      .lente { padding: 14px 16px 16px; border-right: 1px solid var(--hair); }
+      .lente:last-child { border-right: 0; }
+      .lente h3 {
+        font-size: 13px;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        margin: 0 0 8px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--ink);
+      }
+      .lente p { margin: 0; font-size: 14.5px; line-height: 1.5; }
+
+      /* ---------- filter ---------- */
+      .filtro {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin: 2px 0 14px;
+      }
+      .filtro .rotulo {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        margin-right: 4px;
+      }
+      .filtro button {
+        font: inherit;
+        font-size: 13.5px;
+        font-weight: 700;
+        padding: 6px 14px;
+        background: var(--paper);
+        color: var(--ink);
+        border: 1px solid var(--ink);
+        border-radius: 0;
+        cursor: pointer;
+      }
+      .filtro button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+      .filtro .contagem { font-size: 13px; color: var(--mute); margin-left: auto; }
+
+      /* ---------- matrix table ---------- */
+      table.matriz { width: 100%; border-collapse: collapse; border: 1px solid var(--ink); }
+      table.matriz caption { text-align: left; font-size: 13px; color: var(--mute); padding: 0 0 8px; }
+      table.matriz th, table.matriz td {
+        text-align: left;
+        vertical-align: top;
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--hair);
+        font-size: 14.5px;
+        line-height: 1.5;
+      }
+      table.matriz thead th {
+        background: var(--band);
+        font-size: 12px;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        border-bottom: 2px solid var(--ink);
+        white-space: nowrap;
+      }
+      table.matriz tbody tr:last-child td { border-bottom: 0; }
+      .ref-nome { font-size: 17px; font-weight: 700; line-height: 1.25; display: block; }
+      .ref-repo { display: block; font-size: 13px; margin-top: 3px; word-break: break-word; }
+      .ref-dados { display: block; font-size: 12.5px; color: var(--mute); margin-top: 5px; line-height: 1.45; }
+      .papel { font-weight: 700; }
+      .estado {
+        display: inline-block;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        border: 1px solid var(--ink);
+        padding: 4px 8px;
+        line-height: 1.35;
+      }
+      tr[hidden] { display: none; }
+
+      /* ---------- weaving table ---------- */
+      table.tecer { width: 100%; border-collapse: collapse; border: 1px solid var(--ink); }
+      table.tecer th, table.tecer td {
+        text-align: left; vertical-align: top;
+        padding: 11px 14px;
+        border-bottom: 1px solid var(--hair);
+        font-size: 14.5px; line-height: 1.5;
+      }
+      table.tecer thead th {
+        background: var(--band);
+        font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+        border-bottom: 2px solid var(--ink);
+      }
+      table.tecer tbody tr:last-child td { border-bottom: 0; }
+      table.tecer td.camada { font-weight: 700; white-space: nowrap; }
+
+      /* ---------- rules list ---------- */
+      ol.regras { list-style: none; margin: 0; padding: 0; border: 1px solid var(--ink); }
+      ol.regras li {
+        display: flex; gap: 16px;
+        padding: 13px 16px;
+        border-bottom: 1px solid var(--hair);
+        font-size: 15px; line-height: 1.55;
+      }
+      ol.regras li:last-child { border-bottom: 0; }
+      ol.regras .rn {
+        font-weight: 700; font-size: 20px; line-height: 1.2;
+        min-width: 1.4em;
+      }
+      ol.regras p { margin: 0; max-width: 78ch; }
+
+      /* ---------- linked boards + sources ---------- */
+      ul.plana { list-style: none; margin: 0; padding: 0; }
+      ul.plana li {
+        padding: 11px 2px;
+        border-bottom: 1px solid var(--hair);
+        font-size: 15px;
+        display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: space-between;
+      }
+      ul.plana li:last-child { border-bottom: 0; }
+      ul.plana .quando { color: var(--mute); font-size: 13px; white-space: nowrap; }
+      ul.fontes { list-style: none; margin: 0; padding: 0; }
+      ul.fontes li { padding: 9px 2px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+      ul.fontes li:last-child { border-bottom: 0; }
+      ul.fontes a { font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+      .nota { font-size: 13.5px; color: var(--mute); max-width: 78ch; }
+      footer {
+        margin: 40px -20px 0;
+        border-top: 3px solid var(--ink);
+        padding: 14px 20px 26px;
+        font-size: 12.5px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        display: flex; flex-wrap: wrap; gap: 6px 22px; justify-content: space-between;
+      }
+
+      /* ---------- phone: tables become stacked blocks ---------- */
+      @media (max-width: 860px) {
+        .lentes { grid-template-columns: 1fr 1fr; }
+        .lente:nth-child(2) { border-right: 0; }
+        .lente:nth-child(1), .lente:nth-child(2) { border-bottom: 1px solid var(--hair); }
+
+        table.matriz, table.matriz tbody, table.matriz tr, table.matriz td { display: block; width: 100%; }
+        table.matriz caption { display: block; width: 100%; }
+        table.matriz thead { display: none; }
+        table.matriz { border: 0; }
+        table.matriz tbody tr {
+          border: 1px solid var(--ink);
+          margin-bottom: 14px;
+          padding: 6px 0 10px;
+        }
+        table.matriz td { border-bottom: 0; padding: 8px 14px 2px; }
+        table.matriz td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 11px; font-weight: 700;
+          letter-spacing: .12em; text-transform: uppercase;
+          color: var(--mute);
+          margin-bottom: 3px;
+        }
+        table.matriz td.refcell::before { display: none; }
+
+        table.tecer, table.tecer tbody, table.tecer tr, table.tecer td { display: block; width: 100%; }
+        table.tecer thead { display: none; }
+        table.tecer { border: 0; }
+        table.tecer tbody tr { border: 1px solid var(--ink); margin-bottom: 12px; padding: 6px 0 8px; }
+        table.tecer td { border-bottom: 0; padding: 7px 14px 1px; }
+        table.tecer td.camada { white-space: normal; font-size: 16px; }
+        table.tecer td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 11px; font-weight: 700;
+          letter-spacing: .12em; text-transform: uppercase;
+          color: var(--mute);
+          margin-bottom: 2px;
+        }
+        table.tecer td.camada::before { display: none; }
+        .filtro .contagem { margin-left: 0; width: 100%; }
+      }
+      @media (max-width: 480px) {
+        .lentes { grid-template-columns: 1fr; }
+        .lente { border-right: 0; border-bottom: 1px solid var(--hair); }
+        .lente:last-child { border-bottom: 0; }
+        main { padding: 0 14px 8px; }
+        .bar { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
+        footer { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
+        .band { padding-left: 14px; padding-right: 14px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="band">
+      <p class="wordmark">Rabelus Lab</p>
+      <h1>Matriz de Referências — Construção em Blood</h1>
+      <p class="standfirst">Os repositórios clonados para leitura, tecidos numa matriz só: o que cada um ensina por dentro — lógica, código, estruturas e dependências — e onde cada peça entra na nossa construção em Blood.</p>
+      <p class="meta">
+        <span>Prancha interna</span>
+        <span>02 de janeiro de 2027</span>
+        <span>Varredura de 02/jan contra os HEADs de 01/jan</span>
+        <span>Leitura de dentro para fora</span>
+        <span>Nenhum fork</span>
+      </p>
+    </header>
+
+    <nav class="indice" aria-label="Índice da prancha">
+      <a href="#metodo">Método</a>
+      <a href="#matriz">A matriz</a>
+      <a href="#tecelagem">Tecelagem</a>
+      <a href="#regras">Regras da leitura</a>
+      <a href="#coligadas">Coligadas</a>
+      <a href="#fontes">Fontes</a>
+    </nav>
+
+    <main>
+
+      <!-- ============ MÉTODO ============ -->
+      <div class="bar" id="metodo"><h2>01 · O método</h2><span class="n">Consulta, não fork</span></div>
+      <section aria-labelledby="metodo">
+        <p class="lede">Quatro referências clonadas para leitura — três repositórios, nenhum fork. Cada um é lido de dentro para fora: a lógica das decisões, o código que as implementa, as estruturas que as sustentam e as dependências que as amarram. Todos são open source e poderiam ser forkados; a decisão, por enquanto, é só consultar.</p>
+        <p class="txt">O que a matriz registra não é o que eles fazem, mas o que deles se pode tecer na nossa escrita em Blood — a aplicação grande que nasce em Blood desde o início, nativa, sem web server e sem Electron, como a Anomaly fez com o OpenCode. Juntos, os três agentes e o workspace formam o substrato: o núcleo mínimo do Pi, a maturidade do OpenCode, o multiplayer do Roam e a janela calma do PandaCode. As duas frentes que nenhum deles resolve — terminal e sandbox — foram buscadas à parte, e a busca pousou: nas duas, a peça central já existe em Blood. O terminal tem o motor VT da própria linguagem e sessões feitas para agentes; a sandbox tem o sistema de efeitos e capacidades da linguagem e uma escada de execução do simulado à micro-VM.</p>
+        <div class="lentes">
+          <div class="lente">
+            <h3>Lógica</h3>
+            <p>As decisões de desenho: por que o núcleo é mínimo, por que sessões são árvores, por que papéis se herdam por lugar.</p>
+          </div>
+          <div class="lente">
+            <h3>Código</h3>
+            <p>A implementação concreta — contratos, loops, handlers — lida para ser reescrita em Blood, não copiada.</p>
+          </div>
+          <div class="lente">
+            <h3>Estruturas</h3>
+            <p>Monorepos, pacotes, árvores de arquivos, esquemas de sessão: a forma que cada sistema tem por dentro.</p>
+          </div>
+          <div class="lente">
+            <h3>Dependências</h3>
+            <p>O que cada peça puxa junto — runtimes, bibliotecas, serviços — e o que a Blood já oferece no lugar.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MATRIZ ============ -->
+      <div class="bar" id="matriz"><h2>02 · A matriz</h2><span class="n">4 referências + 2 frentes + peças novas</span></div>
+      <section aria-labelledby="matriz">
+        <div class="filtro" role="group" aria-label="Filtrar a matriz">
+          <span class="rotulo">Ver</span>
+          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="agente" aria-pressed="false">Agentes</button>
+          <button type="button" data-filtro="plataforma" aria-pressed="false">Plataforma e workspace</button>
+          <button type="button" data-filtro="frente" aria-pressed="false">Frentes de busca</button>
+          <span class="contagem" id="contagem">7 linhas na matriz</span>
+        </div>
+
+        <table class="matriz">
+          <caption>Cada linha: o papel da referência no substrato, o que se lê por dentro dela e o aproveitamento concreto para a escrita em Blood.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Referência</th>
+              <th scope="col">Papel no substrato</th>
+              <th scope="col">Por dentro — lógica, código, estruturas, dependências</th>
+              <th scope="col">Aproveitamento em Blood</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-cat="agente">
+              <td class="refcell">
+                <span class="ref-nome">OpenCode</span>
+                <span class="ref-repo">github.com/anomalyco/opencode</span>
+                <span class="ref-dados">MIT · <span class="num">238.507</span> ★ na leitura da casa, 01/jan/2027 · HEAD <span class="num">8a9267f</span> (branch dev) · tag cli-rs-v0.1.0-preview.12 (01/jan) · servidor estável 2.7.0 · varredura 02/jan/2027</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">O agente completo — e a prova do caminho sem Electron.</span></td>
+              <td data-label="Por dentro">Monorepo TypeScript compilado pelo Bun num binário único, com uma regra de dependência escrita: Schema → Core/Protocol → Server, e clientes finos que dependem só de Schema e Protocol. TUI sobre a OpenTUI, de núcleo Zig; sessões persistidas, permissões <em>allow / ask / deny</em>, LSP, snapshot e undo. O desktop abandonou o Electron: hoje é um workspace Rust sobre a Rune, o framework nativo da própria Anomaly. E desde 28/dez o repositório porta a camada de IA para Blood: <em>packages/ai-blood</em>, 118 arquivos .blood, em regime de paridade com o original, verificado por runner diferencial. Na varredura de 02/jan, o ai-blood está vivo e acoplado: o commit de HEAD (<span class="num">8a9267f</span>, no branch dev) obriga sincronizar <em>ai</em>, <em>ai-rs</em> e <em>ai-blood</em> no mesmo PR — o regime de paridade está ativo no upstream.</td>
+              <td data-label="Aproveitamento em Blood">O desenho de sessões e do sistema de permissões; o ai-blood como ponte viva entre o agente maduro e a nossa escrita em Blood; a demonstração de que um agente completo vive sem Electron e sem webview; e o regime de paridade ativo no upstream, que reforça a rota de portes da nossa construção.</td>
+              <td data-label="Estado"><span class="estado">Clone de leitura</span></td>
+            </tr>
+
+            <tr data-cat="agente">
+              <td class="refcell">
+                <span class="ref-nome">Pi — Pi Agent</span>
+                <span class="ref-repo">github.com/earendil-works/pi</span>
+                <span class="ref-dados">MIT · ex-badlogic/pi-mono · <span class="num">131.011</span> ★ na leitura da casa, 01/jan/2027 · v1.12.0 (25/dez) · 27+ commits novos sem tag nova · varredura 02/jan/2027</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">O harness mínimo — o substrato do agente.</span></td>
+              <td data-label="Por dentro">Monorepo em quatro pacotes com dependência num sentido só: <em>pi-ai</em> (API unificada de modelos) → <em>pi-agent-core</em> (o loop do agente, sem nenhuma ferramenta) → <em>pi-coding-agent</em> (o produto, com as quatro ferramentas: read, write, edit, bash) e <em>pi-tui</em> ao lado. Prompt de sistema abaixo de 1.000 tokens; quatro modos de execução — interativo, print/JSON, RPC e SDK; sessões em árvore JSONL, com ramificação; extensões em TypeScript.</td>
+              <td data-label="Aproveitamento em Blood">O desenho do nosso núcleo: contrato de ferramentas no core, ferramentas na camada de produto; sessões como árvore de arquivos — a mesma matéria da memória da casa; extensibilidade sem inchar o centro.</td>
+              <td data-label="Estado"><span class="estado">Clone de leitura</span></td>
+            </tr>
+
+            <tr data-cat="plataforma">
+              <td class="refcell">
+                <span class="ref-nome">Pi Roam</span>
+                <span class="ref-repo">dentro de earendil-works/pi — apps/roam · packages/chord · Pi Durable</span>
+                <span class="ref-dados">MIT · alpha público em 21/dez/2026 · Earendil · foco dos 27+ commits novos desde 25/dez · varredura 02/jan/2027</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">A camada multiplayer — pessoas e agentes na mesma sala.</span></td>
+              <td data-label="Por dentro">Três conceitos sustentam tudo: <em>Places, Things e Roles</em> — papéis (Viewer, Participant, Editor, Admin) concedidos num lugar e herdados para baixo. Quase tudo é plugin, inclusive o aplicativo de código; o agente escreve plugins novos e os carrega no meio da conversa. O Pi Durable dá checkpoints e timers que sobrevivem a crash; o Chord, o estado compartilhado. Os limites são declarados por eles mesmos: sem sandbox no alpha e sem uma boa interface de terminal. Na varredura de 02/jan: nenhuma tag nova desde a v1.12.0 (25/dez), e o trabalho dos 27+ commits novos do repositório concentrou-se aqui, no multiplayer.</td>
+              <td data-label="Aproveitamento em Blood">O modelo de lugares, coisas e papéis para a família digital trabalhar junta dentro do aplicativo; plugins escritos e carregados a quente; sessões duráveis. Os dois limites declarados viram as frentes 5 e 6 desta matriz.</td>
+              <td data-label="Estado"><span class="estado">Clone de leitura — mesmo repositório do Pi</span></td>
+            </tr>
+
+            <tr data-cat="plataforma">
+              <td class="refcell">
+                <span class="ref-nome">PandaCode</span>
+                <span class="ref-repo">github.com/aicodeking/pandacode</span>
+                <span class="ref-dados">Rust + Tauri 2 · <span class="num">1.709</span> ★ (29/dez/2026) · HEAD <span class="num">25bdc2b</span> · v0.3.200 — inalterado na varredura de 02/jan/2027 · endereço dado por ele · licença própria sobre base MIT</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">O workspace desktop — muitos agentes, uma janela calma.</span></td>
+              <td data-label="Por dentro">Aplicativo Rust sobre Tauri 2 — a webview do sistema — que roda os CLIs de agente já instalados, direto ou pelo protocolo ACP, com até seis threads em mosaico e painéis de Git, terminal e navegador na mesma janela; estado em SQLite. Correção da varredura de 02/jan: a cabine também hospeda o <strong>Qwen Code</strong> como harness, via ACP — comando <em>qwen --acp</em>, com seção própria no <em>docs/providers.md</em>, verificado contra o Qwen Code 0.29.0; a versão atual do Qwen Code é a <span class="num">0.36.1</span> (02/jan). A leitura de 01/jan o omitia da contagem de harnesses. E o repositório não avançou um commit: HEAD <span class="num">25bdc2b</span>, v0.3.200 — a âncora do fork está estável. A licença é a PandaCode License, sobre base MIT: forks públicos devem linkar de volta para o original.</td>
+              <td data-label="Aproveitamento em Blood">O desenho do workspace multi-agente — mosaico de threads, painéis, calma visual. E o contraponto que confirma a nossa rota: ele resolve o desktop com webview; a nossa construção resolve com a <em>ui</em> nativa da Blood — sem webview, sem Electron, sem servidor.</td>
+              <td data-label="Estado"><span class="estado">Clone de leitura</span></td>
+            </tr>
+
+            <tr data-cat="frente">
+              <td class="refcell">
+                <span class="ref-nome">Terminal</span>
+                <span class="ref-repo">anomalyco/blood — pkg/vt · ttb · bmux · blood-core · bloodtty · bloodterm</span>
+                <span class="ref-dados">Frente de busca · leitura da casa, 01/jan/2027 — READMEs lidos na íntegra</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">O shell de terminal dentro do aplicativo — existe em Blood, e a peça central é da própria linguagem.</span></td>
+              <td data-label="Por dentro">O motor VT é first-party: <em>pkg/vt</em> — parser VT/ANSI, estado de tela, scrollback e reflow — nomeado por três READMEs independentes. Em cima dele, terminais completos já distribuídos: <em>bloodtty</em> (1.0.4, macOS, com núcleo embutível via C ABI), <em>bloodterm</em> (Windows/Linux, ConPTY) e <em>hemopty</em> (Blood 0.0.30). E a camada que interessa à bancada: o <em>ttb</em> (MIT) — daemon dono de todos os shells, que sobrevivem às janelas, com CLI para agentes (<em>send / capture / wait</em>) e git worktree por tarefa; o <em>bmux</em> — PTY POSIX puro em Blood, zero C externo, socket Unix 0600 com mesmo UID e o protocolo OSC 7501, pelo qual o pane declara <em>blocked kind=permission</em>: o sistema sabe quando um agente espera permissão, sem raspar tela; e o <em>blood-core</em> (Apache-2.0), reescrita do herdr-core — sessões que sobrevivem até à queda do núcleo, agentes que iniciam e mensageiam agentes, direitos assinados. O Herdr de origem, na varredura de 02/jan: <span class="num">57.198</span> ★, Apache-2.0, estável na v0.9.5 (out/2026), sem release em janeiro — peça estável da multitude. A fronteira exata do que falta: o PTY só existe copiado dentro dos projetos — não há um pacote <em>pty</em> reutilizável, nem componente de terminal embutível multiplataforma (o único núcleo embutível é macOS).</td>
+              <td data-label="Aproveitamento em Blood">Adotar o desenho das sessões que sobrevivem (ttb, blood-core) e o status declarado do bmux; a obra nova é nomeada: um pacote <em>pty</em> reutilizável e o componente de terminal embutível sobre <em>pkg/vt</em> + <em>pkg/ui</em> — agora com três implementações completas para ler por dentro, em vez de uma folha em branco.</td>
+              <td data-label="Estado"><span class="estado">Peças confirmadas em Blood — obra nova delimitada</span></td>
+            </tr>
+
+            <tr data-cat="frente">
+              <td class="refcell">
+                <span class="ref-nome">Sandbox</span>
+                <span class="ref-repo">efeitos e caps da Blood · bloodkit · bloodhut · bloodjs · casket · bpack</span>
+                <span class="ref-dados">Frente de busca · leitura da casa, 01/jan/2027 — READMEs lidos na íntegra</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">Isolamento para o que o agente executa — em duas metades: onde o código roda, e o que as mãos podem fazer.</span></td>
+              <td data-label="Por dentro">O vazio nas referências continua sendo o dado — o SECURITY.md do OpenCode declara que permissões são consciência para o usuário, não isolamento; o Pi roda em modo YOLO; o Roam alpha não tem sandbox. Mas a peça central existe e é da linguagem: os efeitos tipados (<em>needs / provide</em>) — a função declara o que precisa e o host fornece a implementação, com <em>MemFs</em> e <em>http.Call.Loopback</em> oficiais, mundos fechados trocáveis na borda do programa — e os <em>caps:</em> por dependência no manifesto, com FFI como permissão separada. A execução isolada vem em escada: o <em>bloodkit</em>, bash virtual + VFS em memória em Blood puro com <em>caps: []</em> — prova em tempo de compilação de zero syscalls ao host, paridade 371/371 contra o GNU Bash (números do autor) e saída como Wasm de zero imports; o <em>bloodhut</em>, que começa nesse shell simulado e escala para micro-VM Linux real (snapshot, fork, sleep) com os mesmos arquivos, sem o agente perceber — só Apple Silicon, v1, e o próprio README avisa que ninguém revisou a segurança; o <em>bloodjs</em>, caixa de scripts embutidos em que o convidado só enxerga as funções que o app registra, com limites de passos e memória; e o <em>casket</em> e o <em>bpack</em> da Anomaly, para isolar builds e montar imagens OCI (<em>lib/oci</em> com <em>caps: []</em>) — o casket se declara protótipo, não fronteira de segurança. O governo das mãos fecha a frente: o broker da fundação da Tessy (token por inicialização, bilhete descartável, ambiente filtrado), o Omahanashi (permissão pelo efeito sobre uma cópia, conferir antes de aplicar; olhar de novo antes de clicar) e a regra do SkyCUA — confirmação humana para o destrutivo vive na nossa camada, nunca no modelo.</td>
+              <td data-label="Aproveitamento em Blood">A escada como desenho: efeitos e <em>caps:</em> contêm o que é código nosso; o simulado do bloodkit é o primeiro andar da execução; a micro-VM, o andar real quando o comando precisa de mais; e o governo — bilhete, efeito-sobre-cópia, confirmação humana — como política sobre tudo. Obra nova: o andar Linux/Windows da sandbox de execução e um broker de permissões como biblioteca (hoje só existe como código de projeto).</td>
+              <td data-label="Estado"><span class="estado">Peças confirmadas em Blood — decisão de adoção pendente</span></td>
+            </tr>
+
+            <tr data-cat="frente">
+              <td class="refcell">
+                <span class="ref-nome">Peças novas — blood-git e blood-graphics</span>
+                <span class="ref-repo">github.com/anomalyco/blood-git (bgit) · github.com/anomalyco/blood-graphics</span>
+                <span class="ref-dados">Varredura de 02/jan/2027 · blood-git de 01/jan · blood-graphics de 02/jan</span>
+              </td>
+              <td data-label="Papel no substrato"><span class="papel">A pilha candidata cresce: versionamento e gráficos nascem em Blood.</span></td>
+              <td data-label="Por dentro">O <em>blood-git</em> (bgit, 01/jan) é um motor Git puro em Blood — a camada de versionamento escrita na própria linguagem, sem depender do git do sistema. O <em>blood-graphics</em> (02/jan) traz gráficos e simulação em Blood — a matéria que alimenta o bloodshot e os jogos.</td>
+              <td data-label="Aproveitamento em Blood">O bgit é candidato direto para a camada de versionamento da nossa aplicação: sessões, branches e histórico na mesma linguagem do resto da construção. O blood-graphics entra como substrato gráfico para a mídia e os jogos dentro do aplicativo.</td>
+              <td data-label="Estado"><span class="estado">Peças novas — leitura de 02/jan/2027</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ============ TECELAGEM ============ -->
+      <div class="bar" id="tecelagem"><h2>03 · Tecelagem</h2><span class="n">Onde cada peça entra</span></div>
+      <section aria-labelledby="tecelagem">
+        <p class="txt">A leitura só vale tecida: cada camada da nossa construção tem uma referência que a ensina e uma peça Blood que a recebe.</p>
+        <table class="tecer">
+          <thead>
+            <tr>
+              <th scope="col">Camada da construção</th>
+              <th scope="col">Referência que ensina</th>
+              <th scope="col">Peça Blood que recebe</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="camada">Núcleo do agente</td>
+              <td data-label="Referência que ensina">Pi, pelo mínimo; OpenCode, pelo maduro — loop, ferramentas, sessões, permissões</td>
+              <td data-label="Peça Blood que recebe">Blood pura: efeitos tipados e concorrência estruturada; sessões como árvore de arquivos</td>
+            </tr>
+            <tr>
+              <td class="camada">Camada de modelos</td>
+              <td data-label="Referência que ensina">pi-ai, a API unificada com troca de provedor no meio da conversa; OpenCode, provider-agnóstico</td>
+              <td data-label="Peça Blood que recebe">packages/ai-blood do próprio OpenCode — 118 arquivos .blood como ponto de partida</td>
+            </tr>
+            <tr>
+              <td class="camada">Presença multiplayer</td>
+              <td data-label="Referência que ensina">Pi Roam — Places, Things e Roles; Chord; Pi Durable</td>
+              <td data-label="Peça Blood que recebe">BloodDB, a memória versionada com branches e merge; blade, o runtime auto-hospedável; e o blood-git (bgit, 01/jan) como candidato direto à camada de versionamento</td>
+            </tr>
+            <tr>
+              <td class="camada">Workspace desktop</td>
+              <td data-label="Referência que ensina">PandaCode — mosaico de threads e painéis numa janela só</td>
+              <td data-label="Peça Blood que recebe">pkg <em>ui</em> nativa — sem Electron, sem webview, sem web server</td>
+            </tr>
+            <tr>
+              <td class="camada">Terminal embutido</td>
+              <td data-label="Referência que ensina">A lacuna do Roam; ttb e blood-core pelo desenho das sessões; bmux pelo PTY e pelo status declarado (OSC 7501)</td>
+              <td data-label="Peça Blood que recebe">pkg <em>vt</em> da linguagem + pacote <em>pty</em> a extrair do bmux/ttb — obra nova nomeada</td>
+            </tr>
+            <tr>
+              <td class="camada">Sandbox</td>
+              <td data-label="Referência que ensina">Nenhuma das quatro referências — o vazio é o dado; a resposta veio da própria linguagem e do ecossistema</td>
+              <td data-label="Peça Blood que recebe">Efeitos <em>needs/provide</em> e <em>caps:</em> da linguagem; bloodkit (simulado) → bloodhut (micro-VM) como escada de execução</td>
+            </tr>
+            <tr>
+              <td class="camada">Voz e mídia</td>
+              <td data-label="Referência que ensina">Omahanashi, o motor de voz da casa, já escrito em Blood</td>
+              <td data-label="Peça Blood que recebe">blood-sound, bloodshot, bloodpdf e blood-browser — substrato mapeado na etapa 1; o blood-graphics (02/jan) alimenta o bloodshot e os jogos</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ============ REGRAS ============ -->
+      <div class="bar" id="regras"><h2>04 · Regras da leitura</h2><span class="n">O que vale para toda linha</span></div>
+      <section aria-labelledby="regras">
+        <ol class="regras">
+          <li><span class="rn">1</span><p><strong>Nada de fork por enquanto.</strong> O clone é para leitura, de dentro para fora. Fork é decisão separada — e é dele.</p></li>
+          <li><span class="rn">2</span><p><strong>Licença conferida antes de qualquer aproveitamento de código.</strong> MIT e Apache-2.0 liberam a reescrita; a licença do PandaCode exige link de volta em forks públicos — registrado na linha dele.</p></li>
+          <li><span class="rn">3</span><p><strong>Métrica sempre com data.</strong> Estrela de hoje não é estrela de amanhã: o OpenCode lido pela casa em 01/jan marcava 238.507; a Blood saltou de 3.814 a 33.947 estrelas em dez dias.</p></li>
+          <li><span class="rn">4</span><p><strong>Cada leitura registra a versão da Blood em que foi feita.</strong> O HEAD quebra compatibilidade a cada release — sem compatibilidade retroativa antes do 1.0 — e a comunidade fixa versões antigas. Peça lida numa versão não se presume igual na seguinte.</p></li>
+          <li><span class="rn">5</span><p><strong>O que não se confirma, marca-se como não confirmado</strong> — nunca se preenche por inferência. O vorma, confirmado vazio na etapa 1, é o exemplo; nesta prancha, o mesmo vale ao contrário: o que a busca confirmou entra como confirmado, com a prova nomeada — e o que segue aberto fica aberto: nenhum repo “clot” é peça de terminal (o da casa é gravador de tela), e a sandbox de execução em Linux/Windows segue obra nova, porque o bloodhut é só Apple Silicon.</p></li>
+        </ol>
+      </section>
+
+      <!-- ============ COLIGADAS ============ -->
+      <div class="bar" id="coligadas"><h2>05 · Pranchas coligadas</h2><span class="n">O mesmo trabalho, outras frentes</span></div>
+      <section aria-labelledby="coligadas">
+        <ul class="plana">
+          <li><span><strong>Prancha Blood + ecossistema Anomaly</strong> — a linguagem, o compilador e os 112 repositórios da organização</span><span class="quando">22/dez/2026</span></li>
+          <li><span><strong>Funil de aproveitamento do acervo</strong> — 19 ports e reescritas, 8 ferramentas de linguagem, 8 flagships selecionados para a construção</span><span class="quando">01/jan/2027</span></li>
+          <li><span><strong>Prancha da família Qwen</strong> — modelos, voz e imagem, e o encaixe nas três máquinas da casa</span><span class="quando">01/jan/2027</span></li>
+          <li><span><strong>Prancha da Tessy</strong> — o corpus dela lido com o viés da reescrita completa em Blood, sem web server e sem Electron</span><span class="quando">Separada · em construção</span></li>
+          <li><span><strong>Omahanashi</strong> — o motor de voz do Christian, escrito do zero em Blood, de pé na barra da casa</span><span class="quando">Casa · 28/dez/2026</span></li>
+        </ul>
+      </section>
+
+      <!-- ============ FONTES ============ -->
+      <div class="bar" id="fontes"><h2>06 · Fontes</h2><span class="n">Repositórios e leituras</span></div>
+      <section aria-labelledby="fontes">
+        <ul class="fontes">
+          <li><a href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener">github.com/anomalyco/opencode</a> — o agente, o SECURITY.md e o packages/ai-blood</li>
+          <li><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">github.com/earendil-works/pi</a> — o monorepo do Pi e, dentro dele, o Roam (apps/roam, packages/chord)</li>
+          <li><a href="https://earendil.com/posts/pi-roam/" target="_blank" rel="noopener">earendil.com/posts/pi-roam</a> — o lançamento do Pi Roam, com os limites declarados do alpha</li>
+          <li><a href="https://github.com/aicodeking/pandacode" target="_blank" rel="noopener">github.com/aicodeking/pandacode</a> — o workspace, a arquitetura Tauri e a PandaCode License</li>
+          <li><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">github.com/anomalyco/blood</a> — compilador, biblioteca padrão, o motor pkg/vt e o sistema de efeitos e caps</li>
+          <li><a href="https://github.com/nathabonfim59/ttb" target="_blank" rel="noopener">github.com/nathabonfim59/ttb</a> — o daemon dono dos shells, com CLI para agentes e worktree por tarefa</li>
+          <li><a href="https://github.com/qapquiz/bmux" target="_blank" rel="noopener">github.com/qapquiz/bmux</a> — PTY POSIX puro em Blood e o protocolo de status OSC 7501</li>
+          <li><a href="https://github.com/Walkercito/blood-core" target="_blank" rel="noopener">github.com/Walkercito/blood-core</a> — sessões que sobrevivem ao núcleo, mensageria entre agentes, direitos assinados</li>
+          <li><a href="https://github.com/ilyasakin/bloodkit" target="_blank" rel="noopener">github.com/ilyasakin/bloodkit</a> — bash virtual + VFS em memória com caps: [], zero syscalls ao host</li>
+          <li><a href="https://github.com/ogentoai/bloodhut" target="_blank" rel="noopener">github.com/ogentoai/bloodhut</a> — a escada do shell simulado à micro-VM Linux, com snapshot, fork e sleep</li>
+          <li><a href="https://github.com/bona-sh/bloodjs" target="_blank" rel="noopener">github.com/bona-sh/bloodjs</a> — a caixa de scripts embutidos, com funções registradas e limites de passos e memória</li>
+          <li><a href="https://github.com/anomalyco/blood-git" target="_blank" rel="noopener">github.com/anomalyco/blood-git</a> — o bgit, motor Git puro em Blood (01/jan), candidato à camada de versionamento</li>
+          <li><a href="https://github.com/anomalyco/blood-graphics" target="_blank" rel="noopener">github.com/anomalyco/blood-graphics</a> — gráficos e simulação em Blood (02/jan), que alimentam o bloodshot e os jogos</li>
+        </ul>
+        <p class="nota">Métricas marcadas como “leitura da casa” vêm do acervo Rabelus (GitHub API, 01/jan/2027); a varredura de atualização é de 02/jan/2027, contra os HEADs registrados em 01/jan; as demais trazem a data na própria linha. Estrelas e versões mudam — a matriz registra a leitura, não o presente.</p>
+      </section>
+
+      <footer>
+        <span>Rabelus Lab — prancha interna</span>
+        <span>Matriz de Referências · Construção em Blood</span>
+        <span>02 · jan · 2027</span>
+      </footer>
+
+    </main>
+
+    <script>
+      (function () {
+        var buttons = Array.prototype.slice.call(document.querySelectorAll('.filtro button[data-filtro]'));
+        var rows = Array.prototype.slice.call(document.querySelectorAll('table.matriz tbody tr'));
+        var contagem = document.getElementById('contagem');
+        var nomes = { todas: 'linhas', agente: 'agentes', plataforma: 'plataforma e workspace', frente: 'frentes de busca' };
+        function aplicar(filtro) {
+          var visiveis = 0;
+          rows.forEach(function (tr) {
+            var mostra = filtro === 'todas' || tr.getAttribute('data-cat') === filtro;
+            tr.hidden = !mostra;
+            if (mostra) visiveis++;
+          });
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b.getAttribute('data-filtro') === filtro ? 'true' : 'false');
+          });
+          contagem.textContent = visiveis + (visiveis === 1 ? ' linha' : ' linhas') + ' · ' + nomes[filtro];
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener('click', function () { aplicar(b.getAttribute('data-filtro')); });
+        });
+      })();
+    </script>
+  </body>
+</html>

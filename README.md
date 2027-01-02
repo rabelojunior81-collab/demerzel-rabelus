@@ -95,6 +95,10 @@ demerzel-rabelus/
 | [pesquisas/rabelus-nodes-nichos-loja.html](pesquisas/rabelus-nodes-nichos-loja.html) | Rabelus Nodes - Nichos e Loja de Conveniência (derivada nº 17, lote 2) | Acervo da casa + web 2026-12-19 (bloco11) | 2026-12-19 |
 | [pesquisas/rabelus-nodes-fundamento.html](pesquisas/rabelus-nodes-fundamento.html) | Rabelus Nodes - Fundamento Agente Não É LLM (derivada nº 18, lote 3) | Acervo da casa + web 2026-12-20 (bloco12) | 2026-12-20 |
 | [pesquisas/rabelus-nodes-fronteira-serving.html](pesquisas/rabelus-nodes-fronteira-serving.html) | Rabelus Nodes - Modelos de Fronteira e Serving (derivada nº 19, lote 3) | Acervo da casa + web 2026-12-20 (bloco13) | 2026-12-20 |
+| [pesquisas/blood-ecossistema-anomaly.html](pesquisas/blood-ecossistema-anomaly.html) | Prancha Blood e Ecossistema Anomaly — a linguagem Blood da Anomaly e o ecossistema (compilador, ferramentas b*, bloodshot, blood-native, darkline, segurança) | Acervo da casa + web (2026-12-22; atualização 2027-01-02) | 2026-12-22 |
+| [pesquisas/qwen-familia.html](pesquisas/qwen-familia.html) | Prancha Qwen — a família inteira: texto, voz, imagem e código, aberto × fechado com licença | Fontes primárias HF/GitHub QwenLM (2027-01-01; atualização 2027-01-02) | 2027-01-01 |
+| [pesquisas/matriz-referencias-blood.html](pesquisas/matriz-referencias-blood.html) | Matriz de Referências — Construção em Blood: PandaCode, OpenCode, Pi/Roam, Herdr e harnesses, com HEAD e licença | Clones lidos por dentro + web (2027-01-01; atualização 2027-01-02) | 2027-01-01 |
+| [pesquisas/tessy-blood.html](pesquisas/tessy-blood.html) | Tessy em Blood — Estudo e Estratégia: a Tessy por dentro e a estratégia aprovada da reescrita em Blood | Repositório tessy-fenix + acervo (2027-01-01; atualização 2027-01-02) | 2027-01-01 |
 
 O inventário completo, com proveniência e verificação de cada artefato, está em [CATALOGO.md](CATALOGO.md).
 
